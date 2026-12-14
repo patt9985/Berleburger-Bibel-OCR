@@ -226,7 +226,7 @@
 
 *Die Zerstörung Jericho.*
 
-**1.** Jericho aber verschloß sich und wurde eingeschlossen vor dem Angesicht der Kinder Israel: es war niemand der aus⸗noch der eingieng.
+**1.** Jericho aber verschloß sich und wurde eingeschlossen vor dem Angesicht der Kinder Israel: es war niemand der aus⸗ noch der eingieng.
 
 **2.** Und der HERR sprach zu Josua: Siehe da ich habe Jericho samt ihrem Könige in deine Hand gegeben / welches tapfere Helden sind.
 
@@ -404,7 +404,7 @@
 
 **32.** Und er schrieb daselbst auf die Steine die Abschrifft des Gesetzes Moseh / welches er vor den Kindern Israel geschrieben hatte.
 
-**33.** Und das gantze Israel / mit seinen Aeltesten und Amtleuten / und seinen Richtern / stunden auf diss⸗und auf jenseit der Laden / vor den Priestern den Leviten her / die die Lade des Bunds des HErrn trugen / die Fremdlinge sowol als die Einheimischen / eine Hälffte davon gegen dem Berge Gerissim über / und die andere Hälffte davon gegen dem Berge Ebal über / gleichwie Moseh der Knecht des HErrn geboten hatte / das Volck Israel vors erste zu segnen.
+**33.** Und das gantze Israel / mit seinen Aeltesten und Amtleuten / und seinen Richtern / stunden auf diss⸗ und auf jenseit der Laden / vor den Priestern den Leviten her / die die Lade des Bunds des HErrn trugen / die Fremdlinge sowol als die Einheimischen / eine Hälffte davon gegen dem Berge Gerissim über / und die andere Hälffte davon gegen dem Berge Ebal über / gleichwie Moseh der Knecht des HErrn geboten hatte / das Volck Israel vors erste zu segnen.
 
 **34.** Und nach diesem ließ er ausrufen alle Worte des Gesetzes / den Segen und den Fluch / nach allem das geschrieben stehet im Buch des Gesetzes.
 
@@ -2198,7 +2198,7 @@
 
 **5.** Es nahmen aber die von Gilead die Ueberfahrten des Jordans ein gegen Ephraim: und es geschah wann die Entrunnenen von Ephraim sprachen; Laß mich hinübergehen: so sprachen die Männer von Gilead zu ihm; Bist du ein Ephrathiter? Wann er nein sagte:
 
-**6.** So sprachen sie zu ihm; Sprich doch Schibboleth: und so er sprach / Sibboleth / und sich nicht konte schikken es recht zu reden; so griffen sie ihn / und schlachteten ihn bey den Ueberfahrten des Jordans: und es fielen zu derselben Zeit von Ephraim zwey und vierzig tausend.
+**6.** So sprachen sie zu ihm; Sprich doch Schibboleth: und so er sprach / Sibboleth / und sich nicht konte schicken es recht zu reden; so griffen sie ihn / und schlachteten ihn bey den Ueberfahrten des Jordans: und es fielen zu derselben Zeit von Ephraim zwey und vierzig tausend.
 
 **7.** Jephtah aber richtete Israel sechs Jahre; und es starb Jephtah der Gileaditer / und ward begraben in den Städten Gileads.
 
@@ -2402,7 +2402,7 @@
 
 **19.** Und sie ließ ihn einschlafen auf ihren Knien / und rief einem Mann / und ließ ihm die sieben Zöpffe seines Haupts abschären: und sie fieng an ihn zu schwächen / und seine Krafft wiech von ihm.
 
-**20.** Und sie sprach: Philister über dir Simson! Da er nun von seinem Schlaf erwachte / und gedachte; Ich will ausgehen / wie ein⸗und abermal / und mich abschütteln: da wußte er nicht / daß der HErr von ihm gewichen war.
+**20.** Und sie sprach: Philister über dir Simson! Da er nun von seinem Schlaf erwachte / und gedachte; Ich will ausgehen / wie ein⸗ und abermal / und mich abschütteln: da wußte er nicht / daß der HErr von ihm gewichen war.
 
 **21.** Und die Philister griefen ihn / und stachen ihm seine Augen aus / und führeten ihn hinab gen Gassa / und bunden ihn mit zwey ehernen Ketten / und er mußte mahlen im Gefangen⸗Haus.
 
@@ -3604,7 +3604,7 @@
 
 **14.** Also daß die erste Schlacht / die Jonathan und sein Waffenträger thät / war bey zwantzig Mann / beynahe auf einer halben Hufen von einem Joch eines Ackers.
 
-**15.** Und es kam ein Schrecken auf das Heer in dem Felde und auf das gantze Volck: auch sie selbst / das Lager und die verheerende Rotten / erschrakken; und das Land erbebete / dieweil es ein Schrecken von GOtt war.
+**15.** Und es kam ein Schrecken auf das Heer in dem Felde und auf das gantze Volck: auch sie selbst / das Lager und die verheerende Rotten / erschracken; und das Land erbebete / dieweil es ein Schrecken von GOtt war.
 
 **16.** Und die Wächter Sauls zu Gibea Benjamin sahen es / und siehe der Haufe zerrann daß er durchgieng und geschlagen wurde.
 
@@ -4918,7 +4918,7 @@
 
 **1.** Und es kamen alle Stämme Israels zu David gen Hebron / und sie sprachen / sagende: Siehe / wir sind deines Gebeins und deines Fleisches!
 
-**2.** So auch von gestern und vorgestern her / da Saul König über uns war / hast du Israel aus⸗und eingeführet; und der HErr hat zu dir gesprochen: Du sollst mein Volck Israel weyden / und du sollst der Fürst seyn über Israel.
+**2.** So auch von gestern und vorgestern her / da Saul König über uns war / hast du Israel aus⸗ und eingeführet; und der HErr hat zu dir gesprochen: Du sollst mein Volck Israel weyden / und du sollst der Fürst seyn über Israel.
 
 **3.** Und es kamen alle Aeltesten Israels zum Könige gen Hebron; und der König David machte mit ihnen einen Bund zu Hebron vor dem Angesicht des HErrn: und sie salbten David zum König über Israel.
 
@@ -6348,7 +6348,7 @@
 
 **35.** Und der König setzte Benaja / den Sohn Jojada / an seine Statt über das Heer; und Zadok den Priester setzte der König an Abjathars Statt.
 
-**36.** Und der König sandte hin und ließ Simei rufen / und sprach zu ihm: Baue dir ein Haus zu Jerusalem / und wohne daselbst / und gehe von dannen nicht heraus weder hie⸗noch dahin.
+**36.** Und der König sandte hin und ließ Simei rufen / und sprach zu ihm: Baue dir ein Haus zu Jerusalem / und wohne daselbst / und gehe von dannen nicht heraus weder hie⸗ noch dahin.
 
 **37.** Und es soll geschehen / an dem Tage da du wirst hinausgehen / und über den Bach Kidron gehen / so sollst du gewiß wissen / daß du allerdings sterben mußst: dein Blut müsse auf deinem Kopff seyn!
 
@@ -6360,7 +6360,7 @@
 
 **41.** Und es ward Salomo angezeigt / daß Simei von Jerusalem gen Gath gezogen und wiederkommen wäre.
 
-**42.** Da sandte der König hin und ließ dem Simei rufen / und sprach zu ihm: Hab ich dich nicht beschworen bey dem HErrn / und dir bezeuget und gesprochen; An dem Tage / da du wirst ausziehen und hie⸗oder dahin gehen / so sollst du gewiß wissen / daß du allerdings sterben mußst? Und du sprachest zu mir: Das Wort ist gut / das ich gehöret habe.
+**42.** Da sandte der König hin und ließ dem Simei rufen / und sprach zu ihm: Hab ich dich nicht beschworen bey dem HErrn / und dir bezeuget und gesprochen; An dem Tage / da du wirst ausziehen und hie⸗ oder dahin gehen / so sollst du gewiß wissen / daß du allerdings sterben mußst? Und du sprachest zu mir: Das Wort ist gut / das ich gehöret habe.
 
 **43.** Warum hast du dann nicht gehalten den Eydschwur des HErrn / und das Gebot das ich dir geboten habe?
 
@@ -6386,7 +6386,7 @@
 
 **6.** Da sprach Salomo: Du hast an deinem Knecht David meinem Vater / grose Gutthätigkeit bewiesen / gleichwie er vor deinem Angesicht einhergegangen ist in Wahrheit und in Gerechtigkeit / und in Aufrichtigkeit des Hertzens gegen dich; und hast ihm diese grose Gutthätigkeit gehalten / und ihm einen Sohn gegeben / der auf seinem Stul sitzet / wie es an diesem Tage ist.
 
-**7.** Und nun HErr mein GOtt! du hast deinen Knecht zum Könige gemacht an meines Vaters Davids statt. So bin ich ein kleiner Knabe / ich weiß weder aus⸗noch einzugehen.
+**7.** Und nun HErr mein GOtt! du hast deinen Knecht zum Könige gemacht an meines Vaters Davids statt. So bin ich ein kleiner Knabe / ich weiß weder aus⸗ noch einzugehen.
 
 **8.** Und dein Knecht ist unter deinem Volck das du erwählet hast / einem grosen Volck / das nicht kan gezählet noch gerechnet werden für der Menge.
 
@@ -7320,7 +7320,7 @@
 
 **16.** Und es war Krieg zwischen Asa und zwischen Baesa dem Könige Israel alle ihre Tage.
 
-**17.** Baesa aber / der König Israel / zog herauf wider Juda / und bauete Rama / daß er keinem verstattete weder aus⸗noch einzugehen zu Asa dem König in Juda.
+**17.** Baesa aber / der König Israel / zog herauf wider Juda / und bauete Rama / daß er keinem verstattete weder aus⸗ noch einzugehen zu Asa dem König in Juda.
 
 **18.** Da nahm Asa alle das Silber und Gold / das übrig war in den Schätzen des Hauses des HErrn und den Schätzen des Hauses des Königs / und gab sie in die Hand seiner Knechte / und der König Asa sandte sie zu Benhadad / dem Sohn Tabrimmon / des Sohns Hesjon / dem König in Syrien / der zu Damascon wohnete / und ließ ihm sagen:
 
@@ -8652,7 +8652,7 @@
 
 **18.** Ferner sprach er; Nimm die Pfeile! Und er nahm sie. Da sprach er zum Könige Israel: Schlage gegen die Erde! Und er schlug dreymal und stund stille.
 
-**19.** Da ward der Mann Gottes zornig über ihn / und sprach: Du hättest fünff⸗oder sechsmal schlagen sollen / alsdann würdest du die Syrer geschlagen haben bis zum Aufreiben zu; nun aber wirst du die Syrer dreymal schlagen.
+**19.** Da ward der Mann Gottes zornig über ihn / und sprach: Du hättest fünff⸗ oder sechsmal schlagen sollen / alsdann würdest du die Syrer geschlagen haben bis zum Aufreiben zu; nun aber wirst du die Syrer dreymal schlagen.
 
 **20.** Und Elisa starb / und sie begruben ihn. Es kamen aber die Kriegs⸗Truppen der Moabiter in das Land zu Eingang des Jahrs.
 
@@ -9070,7 +9070,7 @@
 
 **25.** Hast du nicht von ferne her gehöret / daß ich solches gethan habe? und von den vorigen Tagen her hab ich es beschlossen. Nun habe ich es kommen lassen / daß du die veste Städte zu Steinhaufen solltest zerstören.
 
-**26.** Darum sind ihre Einwohner so ohnmächtig gewesen: sie sind erschrokken und zu schanden worden: sie sind worden wie die Kräuter des Feldes und das grüne Gras / wie das Heu auf den Dächern / und das Brandkorn ehe es in die Höhe kommt.
+**26.** Darum sind ihre Einwohner so ohnmächtig gewesen: sie sind erschrocken und zu schanden worden: sie sind worden wie die Kräuter des Feldes und das grüne Gras / wie das Heu auf den Dächern / und das Brandkorn ehe es in die Höhe kommt.
 
 **27.** Ich weiß beydes dein Bleiben und dein Ausziehen und dein Eingehen / und dein Toben wider mich.
 
@@ -11452,7 +11452,7 @@
 
 **9.** So laß nun HErr GOtt dein Wort wahr werden an meinem Vater David! Dann du hast mich zum König gemacht über ein Volck deß so viel ist als Staub der Erden.
 
-**10.** So gib mir nun Weißheit und Erkenntniß / daß ich vor diesem Volck aus⸗und eingehen möge! Dann wer kan diß dein grosses Volck richten?
+**10.** So gib mir nun Weißheit und Erkenntniß / daß ich vor diesem Volck aus⸗ und eingehen möge! Dann wer kan diß dein grosses Volck richten?
 
 **11.** Da sprach GOtt zu Salomo: Darum daß dieses in deinem Hertzen gewesen / und hast nicht gebeten um Reichthum / Güter und Ehre / noch um die Seele deren die dich hassen; und hast auch nicht um viele Tage gebeten / sondern hast für dich um Weißheit und Erkenntniß gebeten / daß du mein Volck richten mögest / worüber ich dich zum König gemacht habe;
 
@@ -11840,9 +11840,9 @@
 
 **17.** Und der König ließ einen grosen elfenbeinenen Thron machen / und überzog ihn mit reinem Golde.
 
-**18.** Und der Thron hatte sechs Stuffen und einen Fußschemel von Golde an dem Thron / so zusammengefasset waren; und es waren Lehnen auf diß⸗und auf jenseit an dem Ort da der Sitz war / und zween Löwen stunden bey den Lehnen.
+**18.** Und der Thron hatte sechs Stuffen und einen Fußschemel von Golde an dem Thron / so zusammengefasset waren; und es waren Lehnen auf diß⸗ und auf jenseit an dem Ort da der Sitz war / und zween Löwen stunden bey den Lehnen.
 
-**19.** Und zwölff Löwen stunden daselbst auf den sechs Stuffen auf diß⸗und auf jenseit. Es ist deßgleichen nicht gemacht worden in allen Königreichen.
+**19.** Und zwölff Löwen stunden daselbst auf den sechs Stuffen auf diß⸗ und auf jenseit. Es ist deßgleichen nicht gemacht worden in allen Königreichen.
 
 **20.** Und alle Trinckgefässe des Königs Salomo waren gölden / und alle Gefässe im Hause des Waldes Libanon waren von lauterm Golde. Das Silber war nicht im geringsten geachtet in den Tagen Salomo.
 
@@ -12124,7 +12124,7 @@
 
 *Des Asa Sünden und Strafe.*
 
-**1.** Im sechs und dreystigsten Jahr des Königreichs Asa zog herauf Baesa der König Israel wider Juda / und bauete Rama / daß er niemand verstattete weder aus⸗noch einzugehen zu Asa dem König Juda.
+**1.** Im sechs und dreystigsten Jahr des Königreichs Asa zog herauf Baesa der König Israel wider Juda / und bauete Rama / daß er niemand verstattete weder aus⸗ noch einzugehen zu Asa dem König Juda.
 
 **2.** Aber Asa nahm heraus Silber und Gold aus den Schätzen im Hause des HErrn und im Hause des Königs / und sandte zu Ben⸗Hadad dem König in Syrien / der zu Damascon wohnete / und ließ sagen:
 

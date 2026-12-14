@@ -842,7 +842,7 @@
 
 **49.** Und er streckte seine Hand aus über seine Jünger, und sprach: Siehe da meine Mutter und meine Brüder!
 
-**50.** Denn so iemand wird den Willen meines Vaters, der in⸗den Himmeln ist, thun; derselbe ist mein Bruder, Schwester, und Mutter.
+**50.** Denn so iemand wird den Willen meines Vaters, der in den Himmeln ist, thun; derselbe ist mein Bruder, Schwester, und Mutter.
 
 ### Das XIII. Capitel
 
@@ -1526,7 +1526,7 @@
 
 **36.** Wiederum sandte er andere Knechte, mehr dann der ersten, und sie machtens ihnen eben so.
 
-**37.** Hernach aber sandte er seinen Sohn zu denselben, und sprach: Sie werden⸗sich vor meinem Sohn scheuen.
+**37.** Hernach aber sandte er seinen Sohn zu denselben, und sprach: Sie werden sich vor meinem Sohn scheuen.
 
 **38.** Da aber die Ackersleute den Sohn sahen, sprachen sie unter einander bey sich selbst: Dieser ist der Erbe; kommt, laßt uns ihn tödten, und sein Erbtheil behalten!
 
@@ -1882,7 +1882,7 @@
 
 **24.** Es kam aber auch herbey der das eine Talent empfangen hatte und sprach: HErr, ich kannte dich, daß du ein harter Mensch bist; der du erndtest wo du nicht gesäet hast, und sammlest wo du nicht gestreuet hast.
 
-**25.** Und ich furchte mich, gieng hin und verbarg dein Talent in⸗der Erden. Siehe da hast du das Deine!
+**25.** Und ich furchte mich, gieng hin und verbarg dein Talent in der Erden. Siehe da hast du das Deine!
 
 **26.** Sein Herr aber antwortete und sprach zu ihm: Du böser und fauler Knecht! wußtest du, daß ich erndte wo ich nicht gesäet habe, und sammle wohin ich nicht gestreuet habe:
 
@@ -2530,7 +2530,7 @@
 
 **19.** Und die Sorgen dieses Weltlauffs und der Betrug des Reichthums und die Begierden nach den übrigen Dingen gehen hinein, und ersticken das Wort, und es wird unfruchtbar.
 
-**20.** Und diese sinds die auf die gute Erde gesäet sind, die das Wort hören und annehmen, und Frucht bringen: das eine dreyssig⸗ und das andere sechzig⸗und eines hundertfältig.
+**20.** Und diese sinds die auf die gute Erde gesäet sind, die das Wort hören und annehmen, und Frucht bringen: das eine dreyssig⸗ und das andere sechzig⸗ und eines hundertfältig.
 
 **21.** Und er sprach zu ihnen: Kommt dann das Licht, daß man es unter das Korn⸗Maß, oder unter das Bett, setze? nicht, daß es auf den Leuchter gesetzt werde?
 
@@ -2928,7 +2928,7 @@
 
 **34.** Und er rief das Volck samt seinen Jüngern herzu, und sprach zu ihnen: Wer mir nachfolgen will, der verläugne sich selbst, und hebe sein Creutz auf, und folge mir.
 
-**35.** Dann wer da seine Seele wird erhalten wollen, der wird sie verderben: Wer aber um meinet⸗und des Evangelii willen seine Seele verderben wird, dieser wird sie erhalten.
+**35.** Dann wer da seine Seele wird erhalten wollen, der wird sie verderben: Wer aber um meinet⸗ und des Evangelii willen seine Seele verderben wird, dieser wird sie erhalten.
 
 **36.** Denn was wird es einem Menschen nutzen, wann er die gantze Welt gewinnen, und seiner Seelen verlustig würde?
 
@@ -3022,7 +3022,7 @@
 
 **41.** Dann so iemand euch tränken wird mit einem Becher Wassers in meinem Namen, darum daß ihr Christi seyt, wahrlich ich sage euch, er wird seinen Lohn keineswegs verliehren!
 
-**42.** Und so iemand einen der Kleinen, die an mich glauben, wird geärgert haben; demselben wäre besser, so ein Mühlstein um seinen Hals herum⸗gelegt, und er ins Meer geworffen worden wäre.
+**42.** Und so iemand einen der Kleinen, die an mich glauben, wird geärgert haben; demselben wäre besser, so ein Mühlstein um seinen Hals herum gelegt, und er ins Meer geworffen worden wäre.
 
 **43.** Und wenn deine Hand dich ärgert, so haue dieselbe ab: Es ist dir besser, daß du als ein Krüppel ins Leben eingehest, als daß du zwo Hände habest, und hingehest in den tiefen Höllen⸗Ort, in das unauslöschliche Feur.
 
@@ -3870,7 +3870,7 @@
 
 **11.** Daß euch heute ein Heyland gebohren ist, welcher ist Christus der HERR, in der Stadt Davids.
 
-**12.** Und diß soll euch das Zeichen seyn: ihr werdet das Kindlein in Windeln gewikkelt finden, in der Krippe liegend.
+**12.** Und diß soll euch das Zeichen seyn: ihr werdet das Kindlein in Windeln gewickelt finden, in der Krippe liegend.
 
 **13.** Und alsobald war bey dem Engel eine Menge eines himmlischen Heers, die GOtt lobten, und sprachen:
 
@@ -3964,7 +3964,7 @@
 
 **4.** Wie geschrieben ist im Buch der Reden Esajä des Profeten, der da spricht: Es ist eine Stimme eines Rufenden in der Wüsten; Bereitet den Weg des HErrn, machet richtig seine Pfade.
 
-**5.** Ein iedes Thal soll ausgefüllt werden, und ein ieder Berg und Hügel soll erniedriget werden, und die Krümmen sollen zum geraden⸗und die rauhen zu ebenen Wegen werden.
+**5.** Ein iedes Thal soll ausgefüllt werden, und ein ieder Berg und Hügel soll erniedriget werden, und die Krümmen sollen zum geraden⸗ und die rauhen zu ebenen Wegen werden.
 
 **6.** Und alles Fleisch wird das Heyl GOttes sehen.
 
@@ -5038,7 +5038,7 @@
 
 **28.** Daselbst wird seyn das Heulen und das Zähn⸗klappen, wann ihr sehen werdet Abraham und Isaac und Jacob und alle die Profeten in dem Königreich GOttes, euch aber hinausgeworffen.
 
-**29.** Und es werden kommen von Auf⸗und Niedergang, und von Mitternacht und Mittag, und sich im Königreich GOttes zu Tisch niederlegen.
+**29.** Und es werden kommen von Auf⸗ und Niedergang, und von Mitternacht und Mittag, und sich im Königreich GOttes zu Tisch niederlegen.
 
 **30.** Und siehe es sind Letzten, welche die Ersten seyn werden; und sind Ersten, die die Letzten seyn werden.
 
@@ -5078,7 +5078,7 @@
 
 **11.** Dann ein ieder der sich selbst erhöhet wird erniedriget werden; und der sich selbst erniedriget, wird erhöhet werden.
 
-**12.** Er sprach aber auch zu dem der ihn berufen hatte: Wann du ein Mittags⸗oder Abendmahl machest, so berufe nicht deine Freunde, noch deine Brüder, noch deine Verwandten, noch reiche Nachbaren, damit nicht etwan auch sie dich wieder berufen, und dir eine Wiedervergeltung geschehe.
+**12.** Er sprach aber auch zu dem der ihn berufen hatte: Wann du ein Mittags⸗ oder Abendmahl machest, so berufe nicht deine Freunde, noch deine Brüder, noch deine Verwandten, noch reiche Nachbaren, damit nicht etwan auch sie dich wieder berufen, und dir eine Wiedervergeltung geschehe.
 
 **13.** Sondern wann du ein Gastmahl machest, so berufe Arme, Krüppel, Lahme, Blinde:
 
@@ -5586,7 +5586,7 @@
 
 **27.** Es kamen aber etliche der Sadducäer herzu, die da widersprechen, daß eine Auferstehung sey, fragten ihn,
 
-**28.** Und sprachen: Lehrmeister, Moses hat uns geschrieben: wenn iemands Bruder, der ein Weib hat, stürbe, und derselbe Kinder⸗los stürbe; daß sein Bruder das Weib nehmen, und seinem Bruder Samen erwekken sollte.
+**28.** Und sprachen: Lehrmeister, Moses hat uns geschrieben: wenn iemands Bruder, der ein Weib hat, stürbe, und derselbe Kinder⸗los stürbe; daß sein Bruder das Weib nehmen, und seinem Bruder Samen erwecken sollte.
 
 **29.** Nun waren sieben Brüder; und der erste nahm ein Weib, und starb ohne Kinder.
 
@@ -5662,7 +5662,7 @@
 
 **16.** Ihr werdet aber auch von Eltern und Brüdern und Verwandten und Freunden überliefert werden, und sie werden aus euch tödten.
 
-**17.** Und ihr werdet gehasset werden von iederman um meines⸗Namens willen.
+**17.** Und ihr werdet gehasset werden von iederman um meines Namens willen.
 
 **18.** Und nicht ein Haar von eurem Haupt soll verlohren gehen.
 
@@ -5960,7 +5960,7 @@
 
 **52.** Dieser gieng zu Pilato, und bat um den Leib JEsu.
 
-**53.** Und er nahm denselben herab, und wikkelte ihn in fein Leinwand, und legte ihn in eine Grabstätte die in einen Stein gehauen, darin noch niemalen iemand gelegen war.
+**53.** Und er nahm denselben herab, und wickelte ihn in fein Leinwand, und legte ihn in eine Grabstätte die in einen Stein gehauen, darin noch niemalen iemand gelegen war.
 
 **54.** Und es war der Tag der Zurüstung, und der Sabbath erschien.
 
@@ -6186,7 +6186,7 @@
 
 **51.** JEsus antwortete und sprach zu ihm: Weil ich dir gesagt habe, ich habe dich gesehen unter dem Feigenbaum; so glaubest du? Du wirst grösere Dinge sehen als diese.
 
-**52.** Und er sprach zu ihm: Wahrlich wahrlich ich sage euch: Von nun an werdet ihr den Himmel geöffnet sehen, und die Engel GOttes auf⸗und absteigen über den Sohn des Menschen.
+**52.** Und er sprach zu ihm: Wahrlich wahrlich ich sage euch: Von nun an werdet ihr den Himmel geöffnet sehen, und die Engel GOttes auf⸗ und absteigen über den Sohn des Menschen.
 
 ### Das II. Capitel
 
@@ -6996,7 +6996,7 @@
 
 *Rede Christi von rechten Hirten und Schafen, und ernstes Gespräch Christi mit den Juden auf der Kirchweihe von seiner Person.*
 
-**1.** Wahrlich wahrlich ich sage euch: Wer nicht durch die Thür in den Schaf⸗Hofeingehet, sondern anderwärts oben einsteiget, derselbe ist ein Dieb und ein Mörder.
+**1.** Wahrlich wahrlich ich sage euch: Wer nicht durch die Thür in den Schaf⸗Hof eingehet, sondern anderwärts oben einsteiget, derselbe ist ein Dieb und ein Mörder.
 
 **2.** Wer aber durch die Thür eingehet, der ist ein Hirt der Schafe.
 
@@ -7012,7 +7012,7 @@
 
 **8.** Alle die vor mir gekommen sind, sind Diebe und Mörder: aber die Schafe haben sie nicht gehöret.
 
-**9.** Ich bin die Thür: Wann iemand durch mich eingehet, der wird erhalten werden, und wird ein⸗und ausgehen und Weyde finden.
+**9.** Ich bin die Thür: Wann iemand durch mich eingehet, der wird erhalten werden, und wird ein⸗ und ausgehen und Weyde finden.
 
 **10.** Der Dieb kommt nicht, als nur daß er stele und schlachte und verderbe. Ich bin gekommen daß sie Leben haben und Ueberfluß haben mögen.
 
@@ -7182,7 +7182,7 @@
 
 **49.** Einer aber aus ihnen, Kajafas, der desselben Jahrs oberster Priester war, sprach zu ihnen: Ihr wisset gar nichts;
 
-**50.** Bedencket auch nicht, daß es uns fürträglich sey, daß ein einiger⸗Mensch für das Volck sterbe, und nicht das gantze Volck verderbe!
+**50.** Bedencket auch nicht, daß es uns fürträglich sey, daß ein einiger Mensch für das Volck sterbe, und nicht das gantze Volck verderbe!
 
 **51.** Dieses aber sprach er nicht von sich selbst, sondern, weil er desselben Jahrs oberster Priester war, weissagte er, daß JEsus sterben würde für das Volck:
 
@@ -7304,7 +7304,7 @@
 
 ### Das XIII. Capitel
 
-*Christi Liebes⸗und Demuth⸗Exempel in dem Fußwaschen, Eröffnung von der Verrätherey Judä und Petri Verläugnung.*
+*Christi Liebes⸗ und Demuth⸗Exempel in dem Fußwaschen, Eröffnung von der Verrätherey Judä und Petri Verläugnung.*
 
 **1.** Vor dem Fest der Ostern aber, da JEsus wußte, daß seine Stunde gekommen war, daß er aus dieser Welt sollte zum Vater hinübergehen, nachdem er die Seinigen geliebet, die in der Welt waren, so liebete er sie bis ans Ende.
 
