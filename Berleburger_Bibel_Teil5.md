@@ -2,7 +2,7 @@
 
 *Der Heiligen Schrifft Fünffter Theil, oder des Neuen Testaments Erster Theil: Nämlich die Vier Evangelisten, Matthäus, Marcus, Lucas, Johannes; Nach dem Grund-Text aufs neue übersehen … Gedruckt zu Berlenburg, Im Jahr der Menschwerdung Christi 1735.*
 
-> **Hinweis zur Textgrundlage:** Diese Datei enthält nur den Bibeltext (Bücher, Kapitel mit Inhaltsangabe, Verse) ohne die Vorreden, Erklärungen und Anmerkungen der Herausgeber. Die Versnummer 1 fehlt im Druck oft (Kapitelanfang mit Initiale) und wurde ergänzt. Grundlage ist das Digitalisat der Universitäts- und Landesbibliothek Sachsen-Anhalt. Ein erster Text wurde per Texterkennung (Tesseract 5) erzeugt, dann wurden alle Bücher Vers für Vers anhand der Seitenbilder abgeschrieben und korrigiert; Druckfehler der Vorlage sind stehen gelassen. Kleine Einschübe des Übersetzers im Vers stehen wie im Druck in Klammern. Die Kapitel- und Verszählung folgt dem Druck (z. B. fehlt Marc. 1,45 im Druck, Marc. 4,41 steht ohne eigene Nummer in Vers 40, Joh. 1 hat 52 Verse; die verdruckte Versnummer „19.“ in Joh. 20,29 ist berichtigt). Abkürzungsstriche (Him̄el) sind ausgeschrieben. `[?]` steht hinter Wörtern, in denen im Druck Buchstaben fehlen oder ein Fleck sie verdeckt; das Wort ist dann sinngemäß ergänzt. Die Kapitelzahlen sind in üblicher Form geschrieben (der Druck schreibt z. B. IIX für VIII). Die Schreibweise folgt der Vorlage; abweichend davon ist das lange ſ als rundes s und das übergeschriebene e als Umlaut (ä, ö, ü) wiedergegeben.
+> **Hinweis zur Textgrundlage:** Diese Datei enthält nur den Bibeltext (Bücher, Kapitel mit Inhaltsangabe, Verse) ohne die Vorreden, Erklärungen und Anmerkungen der Herausgeber. Die Versnummer 1 fehlt im Druck oft (Kapitelanfang mit Initiale) und wurde ergänzt. Grundlage ist das Digitalisat der Universitäts- und Landesbibliothek Sachsen-Anhalt. Ein erster Text wurde per Texterkennung (Tesseract 5) erzeugt, dann wurden alle Bücher Vers für Vers anhand der Seitenbilder abgeschrieben und korrigiert; Druckfehler der Vorlage sind stehen gelassen. Kleine Einschübe des Übersetzers im Vers stehen wie im Druck in Klammern. Die Kapitel- und Verszählung folgt dem Druck (z. B. steht Marc. 4,41 ohne eigene Nummer in Vers 40, Joh. 1 hat 52 Verse; die verdruckte Versnummer „19.“ in Joh. 20,29 ist berichtigt). Marc. 1,45 und das Schlusswort „Amen“ in Matth. 28,20 sind im Druck dieses Teils versehentlich ausgefallen; beide sind hier nach der Berichtigung der Herausgeber im Siebenden Theil (am Ende der Offenbahrung) ergänzt. Abkürzungsstriche (Him̄el) sind ausgeschrieben. `[?]` steht hinter Wörtern, in denen im Druck Buchstaben fehlen oder ein Fleck sie verdeckt; das Wort ist dann sinngemäß ergänzt. Die Kapitelzahlen sind in üblicher Form geschrieben (der Druck schreibt z. B. IIX für VIII). Die Schreibweise folgt der Vorlage; abweichend davon ist das lange ſ als rundes s und das übergeschriebene e als Umlaut (ä, ö, ü) wiedergegeben.
 
 ## Das Evangelium Matthäi
 
@@ -2258,7 +2258,7 @@
 
 **19.** So gehet nun hin, und machet zu Jüngern alle Völcker, und taufet sie in den Namen des Vaters und des Sohns und des heiligen Geistes.
 
-**20.** Und lehret sie halten alles was ich euch befohlen habe. Und siehe ich bin mit euch alle Tage, bis ans Ende der Welt.
+**20.** Und lehret sie halten alles was ich euch befohlen habe. Und siehe ich bin mit euch alle Tage, bis ans Ende der Welt. Amen.
 
 ## Das Evangelium Marci
 
@@ -2353,6 +2353,8 @@
 **43.** Und er bedrohete ihn ernstlich, und trieb ihn alsobald hinaus;
 
 **44.** Und sprach zu ihm: Sehe zu, daß du niemand nichts sagest; sondern gehe hin, zeige dich dem Priester, und bringe für deine Reinigung herzu was Moses verordnet hat, ihnen zum Zeugniß.
+
+**45.** Er aber, als er hinausgekommen, fieng an vieles auszurufen, und die Sache durchhin ruchtbar zu machen, also daß er nicht mehr offentlich in eine Stadt hinein gehen konte, sondern er war draussen in wüsten Oertern, und sie kamen allenthalben her zu ihm.
 
 ### Das II. Capitel
 
