@@ -1624,7 +1624,7 @@
 
 **28.** Das wäre auch eine Missethat für die Richter: sintemal ich GOtt von oben verläugnet hätte.
 
-**29.** Hab ich mich gefreuet über den Unfall meines Hassers / und mich wakker erzeiget / wann ihn übels getroffen?
+**29.** Hab ich mich gefreuet über den Unfall meines Hassers / und mich wacker erzeiget / wann ihn übels getroffen?
 
 **30.** Ja ich hab meinem Gaumen nicht verstattet zu sündigen / daß ich im Fluch seine Seele begehrt hätte.
 
@@ -1756,7 +1756,7 @@
 
 **28.** Er hat meine Seele erlöset / daß sie nicht führe ins Verderben; und hat mein Leben das Licht anschauen lassen.
 
-**29.** Siehe diß alles wircket GOt zwey⸗oder dreymal bey einem Manne:
+**29.** Siehe diß alles wircket GOt zwey⸗ oder dreymal bey einem Manne:
 
 **30.** Daß er seine Seele zurückbringe aus dem Verderben / daß er erleuchtet werde mit dem Licht der Lebendigen.
 
@@ -2442,7 +2442,7 @@
 
 **2.** HErr / du wollest mich nicht in deinem Zorn bestrafen / und mich nicht in deinem Grimm züchtigen.
 
-**3.** HErr sey mir gnädig! dann ich bin ohnmächtig. Heyle mich HErr! dann meine Gebeine sind erschrokken;
+**3.** HErr sey mir gnädig! dann ich bin ohnmächtig. Heyle mich HErr! dann meine Gebeine sind erschrocken;
 
 **4.** Und meine Seele ist sehr erschrocken: Du aber o HErr wie lange?
 
@@ -2652,7 +2652,7 @@
 
 ### Der XIII. Psalm
 
-*Ein Bitt⸗und Klag⸗Psalm einer mit der göttlichen Verlassung ringenden Seele.*
+*Ein Bitt⸗ und Klag⸗Psalm einer mit der göttlichen Verlassung ringenden Seele.*
 
 **1.** Dem Fürsänger: ein Psalm Davids.
 
@@ -3378,7 +3378,7 @@
 
 ### Der XXXIV. Psalm
 
-*Von göttlichem Schutz und Rettung der Seinigen / zur Erweckung des Vertrauens / ein Lehr⸗und Danck⸗Psalm.*
+*Von göttlichem Schutz und Rettung der Seinigen / zur Erweckung des Vertrauens / ein Lehr⸗ und Danck⸗Psalm.*
 
 **1.** Von David / da er seine Gebährde verändert vor Abimelech / da er ihn verstieß / und er weggieng.
 
@@ -4198,7 +4198,7 @@
 
 **4.** Für der Stimme des Feindes / vonwegen der Bedrängung des Gottlosen. Dann sie wollen die Ungerechtigkeit auf mich schieben / und sind mir im Zorn gram.
 
-**5.** Mein Hertz ängstet sich in meinem Inwendigen / und die Schrekken des Todes sind auf mich gefallen.
+**5.** Mein Hertz ängstet sich in meinem Inwendigen / und die Schrecken des Todes sind auf mich gefallen.
 
 **6.** Forcht und Beben ist mich ankommen / und Grauen hat mich bedecket.
 
@@ -5756,7 +5756,7 @@
 
 **4.** Auf dem Instrument von zehen Sayten und auf der Laute / mit einem sinnreichen Gedicht auf der Harfen.
 
-**5.** Dann du HErr hast mich erfreuet mit deinem Werck! Ich will frohlokken in den Geschäfften deiner Hände!
+**5.** Dann du HErr hast mich erfreuet mit deinem Werck! Ich will frohlocken in den Geschäfften deiner Hände!
 
 **6.** HErr wie sind deine Wercke so gros! Deine Gedancken sind so sehr tief!
 
@@ -5930,7 +5930,7 @@
 
 ### Der XCVIII. Psalm
 
-*Triumfirendes Lob⸗und Freuden⸗Lied über das Heyl durch Christum.*
+*Triumfirendes Lob⸗ und Freuden⸗Lied über das Heyl durch Christum.*
 
 **1.** Ein Psalm. Singet dem HErrn ein neues Lied! dann er hat Wunder gethan. Es hat ihn erlöset seine Rechte und sein heiliger Arm.
 
@@ -8550,7 +8550,7 @@
 
 **14.** Die Weisen verwahren die Erkenntniß; aber eines Tohren Mund ist der Schrecken nahe.
 
-**15.** Das Gut des Reichen ist seine veste Stadt: aber der Geringen Schrekken ist ihr Armuth.
+**15.** Das Gut des Reichen ist seine veste Stadt: aber der Geringen Schrecken ist ihr Armuth.
 
 **16.** Der Lohn des Gerechten ist zum Leben: aber das Einkommen des Gottlosen ist zur Sünde.
 
@@ -8608,7 +8608,7 @@
 
 **9.** Ein Heuchler wird seinen Nächsten mit dem Munde verderben: aber die Gerechten werden durch die Erkenntniß befreyet werden.
 
-**10.** Eine Stadt wird jauchzen beym Wolstand der Gerechten: und wann die Gottlosen vergehen / wird Frohlokken seyn.
+**10.** Eine Stadt wird jauchzen beym Wolstand der Gerechten: und wann die Gottlosen vergehen / wird Frohlocken seyn.
 
 **11.** Durch den Segen der Aufrichtigen wird eine Stadt erhaben: aber durch den Mund der Gottlosen wird sie niedergerissen.
 
@@ -10396,9 +10396,9 @@
 
 **3.** Des Tages / da die Hüter des Hauses zittern / und sich krümmen müssen die tapfferen Männer / und stille stehen die Müllerinnen / weil ihrer so wenig worden sind / und die durch die Fenster sehen / finster worden sind:
 
-**4.** Und die Thüren auf der Gassen geschlossen werden / wann die Stimme des Mahlens leise gehet / und man aufsteht auf den Gesang der Vögel / und sich bükken alle Töchter des Gesangs.
+**4.** Und die Thüren auf der Gassen geschlossen werden / wann die Stimme des Mahlens leise gehet / und man aufsteht auf den Gesang der Vögel / und sich bücken alle Töchter des Gesangs.
 
-**5.** Da man sich auch förchtet für einer Höhe / und lauter Schrekken auf dem Wege hat; und der Mandelbaum blühet; und die Heuschrecke sich beladen hat; und die Begierde vergangen ist: wann der Mensch nach dem Haus seiner Ewigkeit hingehet; da die Kläger auf der Gassen umhergehen.
+**5.** Da man sich auch förchtet für einer Höhe / und lauter Schrecken auf dem Wege hat; und der Mandelbaum blühet; und die Heuschrecke sich beladen hat; und die Begierde vergangen ist: wann der Mensch nach dem Haus seiner Ewigkeit hingehet; da die Kläger auf der Gassen umhergehen.
 
 **6.** Ehe sich der silberne Strick entferne / und die göldene Schaale sich zerstösset / und der Eymer an der Quelle zerbrochen wird / und das Rad an dem Brunnen zerstossen wird:
 

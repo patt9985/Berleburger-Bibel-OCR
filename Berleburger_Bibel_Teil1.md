@@ -224,7 +224,7 @@
 
 **21.** Und sein Bruder hieß Jubal. Derselbe ist ein Urheber geworden aller die auf der Harfen und Pfeiffe spielen.
 
-**22.** Und auch sie die Zilla die gebahr den Thubalkain / den Meister aller Kupffer⸗und Eisen⸗Schmiede. Und die Schwester des Thubalkain war Naema.
+**22.** Und auch sie die Zilla die gebahr den Thubalkain / den Meister aller Kupffer⸗ und Eisen⸗Schmiede. Und die Schwester des Thubalkain war Naema.
 
 **23.** Und Lamech sprach zu seinen Weibern: Du Ada und Zilla / höret meine Stimme! Ihr Weiber Lamechs nehmt zu Ohren meine Rede! Ob ich schon Männer erschlagen habe mir zur Wunden / und Jünglinge mir zur Beulen.
 
@@ -430,7 +430,7 @@
 
 **12.** Und er harrete noch andere sieben Tage / und ließ die Daube aus: die kam aber hinfort nicht mehr wieder zu ihm.
 
-**13.** Und es geschah im sechshundertsten und ersten Jahr / am ersten Tag des ersten Monats / vertrocknete das Gewässer auf der Erden. Da that Noah das Dach des Kastens weg / und er sahe zu / und siehe da war der Erdboden trokken worden.
+**13.** Und es geschah im sechshundertsten und ersten Jahr / am ersten Tag des ersten Monats / vertrocknete das Gewässer auf der Erden. Da that Noah das Dach des Kastens weg / und er sahe zu / und siehe da war der Erdboden trocken worden.
 
 **14.** Im andern Monat aber / am sieben und zwantzigsten Tage des Monats / da ist die Erde trocken worden.
 
@@ -456,7 +456,7 @@
 
 **1.** Und GOtt segnete Noah und seine Söhne / und sprach zu ihnen: Seyt fruchtbar und mehret euch / und erfüllet die Erde.
 
-**2.** Und eure Forcht und euer Schrekken sey über alle Thiere der Erden / und über alle Vögel des Himmels / in allem was auf dem Erdboden kreucht / und in allen Fischen des Meers; die sind in euere Hand gegeben.
+**2.** Und eure Forcht und euer Schrecken sey über alle Thiere der Erden / und über alle Vögel des Himmels / in allem was auf dem Erdboden kreucht / und in allen Fischen des Meers; die sind in euere Hand gegeben.
 
 **3.** Alles was sich reget / was da lebet / das sey eure Speise. Wie das grüne Kraut hab ich euch das alles gegeben.
 
@@ -812,7 +812,7 @@
 
 **12.** Und es geschah als die Sonne wollte untergehen / da fiel ein tiefer Schlaf auf Abram / und siehe Schrecken und grose Finsterniß überfiel ihn.
 
-**13.** Da sprach er zu Abram: Das sollt du gewiß wissen / daß dein Same wird ein Fremdling seyn / in einem Land das nicht ihr ist; und sie werden ihnen dienen müssen / und sie werden sie drükken / vierhundert Jahre.
+**13.** Da sprach er zu Abram: Das sollt du gewiß wissen / daß dein Same wird ein Fremdling seyn / in einem Land das nicht ihr ist; und sie werden ihnen dienen müssen / und sie werden sie drücken / vierhundert Jahre.
 
 **14.** Ich will aber auch das Volck / dem sie dienen müssen / richten: und nach diesem sollen sie ausziehen mit groser Haabe.
 
@@ -1626,7 +1626,7 @@
 
 **28.** So gebe dir nun GOTT vom Thau des Himmels / und von der Fettigkeit der Erden / und Korn und Mosts die Fülle!
 
-**29.** Völcker müssen dir dienen / und Leute müssen sich vor dir bücken! Werde ein Herr über deine Brüder / und deiner Mutter Söhne müssen sich vor dir bükken! Die dir fluchen / da müsse ein ieder verflucht seyn: und die dich segnen / da müsse ein ieder gesegnet seyn!
+**29.** Völcker müssen dir dienen / und Leute müssen sich vor dir bücken! Werde ein Herr über deine Brüder / und deiner Mutter Söhne müssen sich vor dir bücken! Die dir fluchen / da müsse ein ieder verflucht seyn: und die dich segnen / da müsse ein ieder gesegnet seyn!
 
 **30.** Und es geschah / wie Isaac vollendet hatte zu segnen den Jacob / da begab sichs / als Jacob nur so eben hinausgegangen war von seines Vaters Isaacs Angesicht / da kam Esau / sein Bruder / von seiner Jagd.
 
@@ -4212,7 +4212,7 @@
 
 **22.** Und es geschah an dem sechsten Tage sammleten sie des Brods zweyfältig / ie zwey Gomer für einen. Und alle Obersten der Gemeinde kamen hinein und verkündigtens Moseh.
 
-**23.** Und er sprach zu ihnen: Das ists was der HErr geredet hat: Morgen ist die Ruhe des heiligen Sabbaths des HErrn; was ihr backen wollt das bakket / und was ihr kochen wollt das kochet: alles übrige aber lasset für euch liegen zur Verwahrung auf den Morgen.
+**23.** Und er sprach zu ihnen: Das ists was der HErr geredet hat: Morgen ist die Ruhe des heiligen Sabbaths des HErrn; was ihr backen wollt das backet / und was ihr kochen wollt das kochet: alles übrige aber lasset für euch liegen zur Verwahrung auf den Morgen.
 
 **24.** Und sie liessen dasselbe liegen auf den Morgen / wie Moseh geboten hatte: da wards nicht stinckend / und war auch kein Wurm drinnen.
 
@@ -4850,7 +4850,7 @@
 
 **33.** Und du sollst den Fürhang unter die Häfften hängen / und sollst daselbst inwendig des Fürhangs hineinbringen die Lade des Zeugnisses / daß der Fürhang euch einen Unterscheid mache zwischen dem Heiligen und zwischen dem Allerheiligsten.
 
-**34.** Und du sollst den Versöhn⸗Dekkel thun auf die Lade des Zeugnisses in dem Allerheiligsten.
+**34.** Und du sollst den Versöhn⸗Deckel thun auf die Lade des Zeugnisses in dem Allerheiligsten.
 
 **35.** Den Tisch aber sollst du ausser dem Fürhang setzen / und den Leuchter gegen dem Tisch über / auf die Seite der Wohnung gegen Mittag / und den Tisch sollst du stellen auf die Seite gegen Mitternacht.
 
@@ -5330,7 +5330,7 @@
 
 **21.** Ferner sprach der HErr: Siehe es ist ein Ort bey mir / da sollst du dich auf den Felsen stellen.
 
-**22.** Und es soll geschehen / wann meine Herrlichkeit wird vorübergehen / so will ich dich in die Klufft des Felsen stellen / und will meine Hand über dich dekken / bis ich werde vorübergegangen seyn.
+**22.** Und es soll geschehen / wann meine Herrlichkeit wird vorübergehen / so will ich dich in die Klufft des Felsen stellen / und will meine Hand über dich decken / bis ich werde vorübergegangen seyn.
 
 **23.** Und wann ich meine Hand werde hinweggethan haben / so wirst du mein Hinterstes sehen. Dann mein Angesicht kan nicht gesehen werden.
 
@@ -5656,7 +5656,7 @@
 
 **14.** Da waren die Umhänge von fünffzehen Ehlen auf der einen Seiten / mit ihren drey Säulen und deren drey Füssen.
 
-**15.** Und auf der andern Seiten auf diss⸗und auf jenseits des Thors des Vorhoffs waren die Umhänge von fünffzehen Ehlen / mit ihren drey Säulen und deren drey Füssen.
+**15.** Und auf der andern Seiten auf diss⸗ und auf jenseits des Thors des Vorhoffs waren die Umhänge von fünffzehen Ehlen / mit ihren drey Säulen und deren drey Füssen.
 
 **16.** Alle Umhänge des Vorhoffs umher waren von gezwirntem fein⸗Linnen⸗Garn.
 
@@ -6156,7 +6156,7 @@
 
 ### Das VII. Capitel
 
-*Das Essen des Schuld⸗und Lob⸗Opffers / die Webe⸗Brust und Hebe⸗Schulter.*
+*Das Essen des Schuld⸗ und Lob⸗Opffers / die Webe⸗Brust und Hebe⸗Schulter.*
 
 **1.** Und diß ist das Gesetz des Schuld⸗Opffers: das ist das Allerheiligste.
 
@@ -7140,7 +7140,7 @@
 
 **26.** Und ihr sollt mir heilig seyn / dann ich der HErr bin heilig: Darum habe ich euch abgesondert von den Völckern / daß ihr mein wäret.
 
-**27.** Und wann in einem Mann oder Weib ein Zauber⸗oder Wahrsager⸗Geist seyn wird / die sollen allerdings getödtet werden; man soll sie steinigen: ihr Blut ist auf ihnen!
+**27.** Und wann in einem Mann oder Weib ein Zauber⸗ oder Wahrsager⸗Geist seyn wird / die sollen allerdings getödtet werden; man soll sie steinigen: ihr Blut ist auf ihnen!
 
 ### Das XXI. Capitel
 
@@ -7300,7 +7300,7 @@
 
 **16.** Bis an den andern Tag nach dem siebenden Sabbath sollt ihr fünffzig Tage zählen / da sollt ihr dem HErrn ein neu Speisopffer opffern.
 
-**17.** Ihr sollt aus euren Wohnungen Brod zum Webe⸗Opffer bringen; […] sollen zwey von zwo Zehenden Semmelmähl seyn: sie sollen gesäurt gebakken werden / zu Erstlingen dem HErrn.
+**17.** Ihr sollt aus euren Wohnungen Brod zum Webe⸗Opffer bringen; […] sollen zwey von zwo Zehenden Semmelmähl seyn: sie sollen gesäurt gebacken werden / zu Erstlingen dem HErrn.
 
 **18.** Und ihr sollt neben dem Brod herzubringen sieben Lämmer / die vollkommen und eines Jahrs alt sind / und einen jungen Farren und zween Widder: die sollen ein Brandopffer dem HErrn werden / nebst ihrem Speis⸗opffer und ihren Tranck⸗opffern / zum Feur⸗Opffer eines lieblichen Geruchs dem HErrn.
 
@@ -7926,7 +7926,7 @@
 
 **24.** Und der Fürst des väterlichen Hauses von den Gersoniten war Eliasaph / der Sohn Lael.
 
-**25.** Und die Hut der Söhne Gerson an der Hütten der Zusammenkunfft war die Wohnung und die Hütte / ihre Dekke / und das Tuch in der Thür der Hütten der Zusammenkunfft;
+**25.** Und die Hut der Söhne Gerson an der Hütten der Zusammenkunfft war die Wohnung und die Hütte / ihre Decke / und das Tuch in der Thür der Hütten der Zusammenkunfft;
 
 **26.** Und die Umhänge des Vorhofs / und das Tuch in der Thür des Vorhofs / welcher um die Wohnung und um den Altar her gehet / und seine Seile zu seinem gantzen Dienst.
 
@@ -8004,7 +8004,7 @@
 
 **10.** Und sollen denselben und alle seine Gefässe in eine Decke von Dachs⸗Fellen thun / und sollen ihn auf die Stange legen.
 
-**11.** Und über den göldenen Altar sollen sie ein himmelblau Gewand breiten / und dasselbe bedecken mit einer Dekke von Dachs⸗Fellen / und seine Stangen anlegen.
+**11.** Und über den göldenen Altar sollen sie ein himmelblau Gewand breiten / und dasselbe bedecken mit einer Decke von Dachs⸗Fellen / und seine Stangen anlegen.
 
 **12.** Und sie sollen alle Geräthe des Diensts / womit sie im Heiligthum dienen / nehmen und in ein himmelblau Gewand hineinthun / und sollen sie mit einer Decke von Dachs⸗Fellen bedecken / und auf die Stangen legen.
 
@@ -10540,7 +10540,7 @@
 
 **14.** Die Tage aber die wir von KadesBarnea gezogen sind / bis wir über den Bach Sared hinübergegangen / sind acht und dreyssig Jahre ; bis daß das gantze Geschlecht der Kriegsleute aus dem Lager ein Ende hatte / wie der HErr ihnen geschworen hatte.
 
-**15.** Dazu war auch die Hand des HErrn wider sie / daß er sie mit Schrekken verstieß mitten aus dem Lager / bis daß ihrer ein Ende wurde.
+**15.** Dazu war auch die Hand des HErrn wider sie / daß er sie mit Schrecken verstieß mitten aus dem Lager / bis daß ihrer ein Ende wurde.
 
 **16.** Und es geschah / da aller der Kriegsleute ein Ende war / daß sie sturben unter dem Volck;
 
