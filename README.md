@@ -47,15 +47,11 @@ Der Text folgt in Wortlaut, Schreibweise und Zeichensetzung dem Druck (z. B. *GO
 
 ## Entstehung und Qualität
 
-Grundlage sind die Digitalisate der [Universitäts- und Landesbibliothek Sachsen-Anhalt](https://digitale.bibliothek.uni-halle.de/search/quick?query=Berleburger+Bibel) (ULB Halle). Die Seiten wurden per Texterkennung (Tesseract 5 mit Fraktur-Modellen) erfasst. Danach wurde der Text Vers für Vers anhand der Seitenbilder abgeschrieben und korrigiert.
+Grundlage sind die Digitalisate der [Universitäts- und Landesbibliothek Sachsen-Anhalt](http://dx.doi.org/10.25673/85107) (ULB Halle). 
 
-Anschließend wurde der Text in drei weiteren Durchgängen geprüft:
+Die Seiten wurden per Texterkennung (Tesseract 5 mit Fraktur-Modellen) erfasst. Danach wurde der Text Vers für Vers anhand der Seitenbilder abgeschrieben und korrigiert. Anschließend wurde der Text in drei weiteren Durchgängen geprüft, inklusive Abgleich mit einer zweiten, unabhängigen Texterkennung (Modell *deu_latf*), Prüfung auf auffällige Wortformen, die im übrigen Text nicht vorkommen, und gezielter Suche nach modernisierten Schreibweisen (z. B. *kehrte* statt *kehrete*, *fünf* statt *fünff*). Kandidaten wurden am Ausschnitt des Seitenbilds geprüft. Dabei wurden insgesamt rund 400 Stellen berichtigt. 
 
-1. Abgleich mit einer zweiten, unabhängigen Texterkennung (Modell *deu_latf*). Jede Abweichung wurde am Seitenbild entschieden.
-2. Prüfung auf auffällige Wortformen, die im übrigen Text nicht vorkommen.
-3. Gezielte Suche nach modernisierten Schreibweisen (z. B. *kehrte* statt *kehrete*, *fünf* statt *fünff*). Kandidaten wurden am Ausschnitt des Seitenbilds geprüft.
-
-Dabei wurden insgesamt rund 400 Stellen berichtigt. Trotzdem können einzelne Lesefehler verblieben sein, besonders bei schwer unterscheidbaren Fraktur-Buchstaben (n/u, f/ſ, b/h). Korrekturen sind willkommen, bitte mit Angabe von Teil, Buch, Kapitel und Vers.
+Trotzdem können einzelne Lesefehler verblieben sein, besonders bei schwer unterscheidbaren Fraktur-Buchstaben (n/u, f/ſ, b/h). Korrekturen sind willkommen, bitte mit Angabe von Teil, Buch, Kapitel und Vers.
 
 ## Rechtliches
 
