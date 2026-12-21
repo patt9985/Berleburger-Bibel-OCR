@@ -36,7 +36,7 @@
 
 **13.** Gedencket an das Wort das euch Moseh / der Knecht des HErrn / gebot und sprach: Der HErr euer GOtt hat euch zur Ruhe gebracht / und hat euch diß Land gegeben.
 
-**14.** Eure Weiber / eure Kinder und euer Vieh / lasset bleiben in dem Lande / das euch Moseh gegeben hat auf disseit des Jordans: ihr aber sollt vor dem Angesicht eurer Brüder in Heers⸗Ordnung hinüberziehen / alle die tapfere Helden sind / daß ihr ihnen helffet;
+**14.** Eure Weiber / eure Kinder und euer Vieh / lasset bleiben in dem Lande / das euch Moseh gegeben hat auf disseit des Jordans: ihr aber sollt vor dem Angesicht eurer Brüder in Heers-Ordnung hinüberziehen / alle die tapfere Helden sind / daß ihr ihnen helffet;
 
 **15.** Bis daß der HErr eure Brüder wird zur Ruhe gebracht haben wie euch / daß auch sie das Land erblich einnehmen / das ihnen der HErr euer GOtt geben wird: So sollt ihr wieder umkehren in das Land eurer Erbschafft / daß ihr es erblich besitzet / das euch Moseh / der Knecht des HErrn / gegeben hat auf disseit des Jordans gegen der Sonnen Aufgang.
 
@@ -152,7 +152,7 @@
 
 **6.** Damit diß ein Zeichen sey unter euch / wann eure Kinder morgen fragen werden und sprechen: Wozu sind euch diese Steine?
 
-**7.** So sollt ihr zu ihnen sagen: wie die Wasser des Jordans vor der Lade des Bundes des HErrn seyen abgerissen worden; da er über den Jordan hinübergieng / so wurden die Wassere des Jordans abgerissen: daß also diese Steine zu einem Gedenck⸗Zeichen seyn sollen den Kindern Israel bis in Ewigkeit.
+**7.** So sollt ihr zu ihnen sagen: wie die Wasser des Jordans vor der Lade des Bundes des HErrn seyen abgerissen worden; da er über den Jordan hinübergieng / so wurden die Wassere des Jordans abgerissen: daß also diese Steine zu einem Gedenck-Zeichen seyn sollen den Kindern Israel bis in Ewigkeit.
 
 **8.** Da thäten die Kinder Israel also / gleichwie Josua geboten hatte / und huben zwölff Steine auf mitten aus dem Jordan / gleichwie der HErr zu Josua geredet hatte / nach der Zahl der Stämme der Kinder Israel / und brachten sie mit sich hinüber in das Nachtlager / und liessen sie daselbst.
 
@@ -162,7 +162,7 @@
 
 **11.** Und es geschah / nachdem das gantze Volck alle war hinübergegangen / da gieng die Lade des HErrn hinüber / und die Priester vor dem Volck her.
 
-**12.** Und die Kinder Ruben und die Kinder Gad und der halbe Stamm Manasseh giengen in Heers⸗Ordnung hinüber vor den Kindern Israel her / gleichwie Moseh zu ihnen geredt hatte.
+**12.** Und die Kinder Ruben und die Kinder Gad und der halbe Stamm Manasseh giengen in Heers-Ordnung hinüber vor den Kindern Israel her / gleichwie Moseh zu ihnen geredt hatte.
 
 **13.** Bey vierzig tausend gerüstet zum Heer giengen vor dem Angesicht des HErrn zum Streit hinüber auf den flachen Feldern von Jericho.
 
@@ -226,37 +226,37 @@
 
 *Die Zerstörung Jericho.*
 
-**1.** Jericho aber verschloß sich und wurde eingeschlossen vor dem Angesicht der Kinder Israel: es war niemand der aus⸗ noch der eingieng.
+**1.** Jericho aber verschloß sich und wurde eingeschlossen vor dem Angesicht der Kinder Israel: es war niemand der aus- noch der eingieng.
 
 **2.** Und der HERR sprach zu Josua: Siehe da ich habe Jericho samt ihrem Könige in deine Hand gegeben / welches tapfere Helden sind.
 
 **3.** Und ihr sollt um die Stadt hergehen alles was Kriegsmänner sind / so daß ihr die Stadt umringet zu einem mal: also sollst du sechs Tage thun.
 
-**4.** Und sieben Priester sollen sieben Posaunen von Widder⸗Hörnern vor der Laden her tragen; und am siebenden Tag sollt ihr siebenmal um die Stadt her gehen / und die Priester sollen mit den Posaunen blasen.
+**4.** Und sieben Priester sollen sieben Posaunen von Widder-Hörnern vor der Laden her tragen; und am siebenden Tag sollt ihr siebenmal um die Stadt her gehen / und die Priester sollen mit den Posaunen blasen.
 
-**5.** Und es soll geschehen wann man mit dem Widder⸗Horn langsam thönen wird / als ihr der Posaunen Schall höret / so soll das gantze Volck ein gros Feld⸗Geschrey machen; so wird die Stadtmaur auf ihrer Stelle niederfallen: da soll das Volck hinaufsteigen / ein ieglicher stracks vor sich.
+**5.** Und es soll geschehen wann man mit dem Widder-Horn langsam thönen wird / als ihr der Posaunen Schall höret / so soll das gantze Volck ein gros Feld-Geschrey machen; so wird die Stadtmaur auf ihrer Stelle niederfallen: da soll das Volck hinaufsteigen / ein ieglicher stracks vor sich.
 
-**6.** Da rief Josua / der Sohn Nun / den Priestern / und sprach zu ihnen: Traget die Lade des Bundes / und sieben Priester sollen sieben Posaunen von Widder⸗Hörnern vor der Lade des HErrn her tragen.
+**6.** Da rief Josua / der Sohn Nun / den Priestern / und sprach zu ihnen: Traget die Lade des Bundes / und sieben Priester sollen sieben Posaunen von Widder-Hörnern vor der Lade des HErrn her tragen.
 
 **7.** Zum Volck aber sprach er: Ziehet hinüber und gehet um die Stadt her / und wer gerüstet ist gehe hinüber vor der Laden des HErrn her.
 
-**8.** Und es geschah / als es Josua zu dem Volck gesagt hatte / da trugen die sieben Priester sieben Posaunen von Widder⸗Hörnern vor dem Angesicht des HErrn: sie giengen hinüber und bliesen mit den Posaunen / und die Lade des Bundes des HErrn folgete ihnen nach.
+**8.** Und es geschah / als es Josua zu dem Volck gesagt hatte / da trugen die sieben Priester sieben Posaunen von Widder-Hörnern vor dem Angesicht des HErrn: sie giengen hinüber und bliesen mit den Posaunen / und die Lade des Bundes des HErrn folgete ihnen nach.
 
 **9.** Und wer gerüstet war gieng vor den Priestern her die die Posaunen bliesen: und der hinterste Haufe folgete der Laden hinten nach / da man immerfort mit den Posaunen blies.
 
-**10.** Josua aber gebot dem Volck und sprach: Ihr sollt kein Feld⸗Geschrey machen noch eure Stimme hören lassen / auch soll kein Wort aus eurem Munde gehen / bis auf den Tag da ich zu euch sage; Machet ein Feld⸗Geschrey! so sollt ihr ein Feld⸗Geschrey machen.
+**10.** Josua aber gebot dem Volck und sprach: Ihr sollt kein Feld-Geschrey machen noch eure Stimme hören lassen / auch soll kein Wort aus eurem Munde gehen / bis auf den Tag da ich zu euch sage; Machet ein Feld-Geschrey! so sollt ihr ein Feld-Geschrey machen.
 
 **11.** Also ließ er die Lade des HErrn um die Stadt gehen / und zu einem mal umringen; darnach kamen sie in das Lager / und blieben über nacht in dem Lager.
 
 **12.** Darnach stund Josua am Morgen früh auf / und die Priester trugen die Lade des HErrn.
 
-**13.** Und sieben Priester trugen sieben Posaunen von Widder⸗Hörnern vor der Lade des HErrn her / sie giengen immerfort und bliesen mit den Posaunen: Und wer gerüstet war / gieng vor ihnen her; und der hinterste Haufe folgete der Lade des HErrn nach / da man immerfort mit den Posaunen blies.
+**13.** Und sieben Priester trugen sieben Posaunen von Widder-Hörnern vor der Lade des HErrn her / sie giengen immerfort und bliesen mit den Posaunen: Und wer gerüstet war / gieng vor ihnen her; und der hinterste Haufe folgete der Lade des HErrn nach / da man immerfort mit den Posaunen blies.
 
 **14.** Und sie giengen um die Stadt am andern Tage zu einem mal / und kamen wieder in das Lager. Also thäten sie sechs Tage.
 
 **15.** Und es geschah am siebenden Tage / da machten sie sich früh auf / als die Morgenröthe aufgieng / und giengen um die Stadt nach derselbigen Weise zu sieben malen; nur an diesem Tag giengen sie zu sieben malen um die Stadt.
 
-**16.** Und es geschah am siebenden mal / da die Priester mit den Posaunen bliesen / so sprach Josua zu dem Volck: Machet ein Feld⸗Geschrey! dann der HErr hat euch die Stadt gegeben.
+**16.** Und es geschah am siebenden mal / da die Priester mit den Posaunen bliesen / so sprach Josua zu dem Volck: Machet ein Feld-Geschrey! dann der HErr hat euch die Stadt gegeben.
 
 **17.** Die Stadt aber soll zum Bann werden / sie und alles was darinnen ist / für den HErrn. Nur allein die Hure Rahab soll leben bleiben / sie und alles was bey ihr in dem Hause ist. Dann sie hat die Boten verborgen / die wir ausgesendet haben.
 
@@ -264,7 +264,7 @@
 
 **19.** Und alles Silber und Gold samt dem ehernen und eisernen Geräthe das soll dem HErrn heilig seyn / es soll in des HErrn Schatz kommen.
 
-**20.** Und das Volck machte ein Feld⸗Geschrey / da sie mit den Posaunen bliesen: und es geschah / als das Volck den Hall der Posaunen hörete / da machte das Volck ein gros Feld⸗Geschrey / und die Maur fiel auf ihrer Stelle nieder / und das Volck stieg hinauf in die Stadt / ein ieglicher stracks vor sich / und sie gewonnen die Stadt.
+**20.** Und das Volck machte ein Feld-Geschrey / da sie mit den Posaunen bliesen: und es geschah / als das Volck den Hall der Posaunen hörete / da machte das Volck ein gros Feld-Geschrey / und die Maur fiel auf ihrer Stelle nieder / und das Volck stieg hinauf in die Stadt / ein ieglicher stracks vor sich / und sie gewonnen die Stadt.
 
 **21.** Und sie verbanneten alles was in der Stadt war / von den Männern bis zu den Weibern / von den Jungen bis zu den Alten / und bis zu den Ochsen und Schafen und Eseln / mit der Schärfe des Schwerdts.
 
@@ -290,7 +290,7 @@
 
 **3.** Und sie kamen wieder zu Josua und sprachen zu ihm: Laß nicht das gantze Volck hinaufziehen; bey zweytausend Mann oder bey dreytausend Mann die können hinaufziehen und Ai schlagen: Bemühe nicht das gantze Volck dahin; dann ihrer sind wenig.
 
-**4.** Also zogen daselbst⸗hinauf vom Volck bey drey⸗tausend Mann; und sie flohen für den Männern zu Ai.
+**4.** Also zogen daselbst-hinauf vom Volck bey drey-tausend Mann; und sie flohen für den Männern zu Ai.
 
 **5.** Und die Männer von Ai schlugen von ihnen bey sechs und dreyssig Mann / und jagten ihnen nach vor das Thor bis gen Sebarim / und schlugen sie in dem Hinabsteigen. Da zerschmoltz dem Volck das Hertz / und ward zu Wasser.
 
@@ -340,11 +340,11 @@
 
 *Die Eroberung Ai / und Aufrichtung des Altars auf dem Berge Ebal.*
 
-**1.** Und der HErr sprach zu Josua: Fürchte dich nicht und erschrecke nicht! Nimm mit dir alles Kriegs⸗Volck / und mache dich auf und zeuch hinauf gen Ai: Siehe da ich habe den König zu Ai samt seinem Volck und seiner Stadt und seinem Land in deine Hand gegeben.
+**1.** Und der HErr sprach zu Josua: Fürchte dich nicht und erschrecke nicht! Nimm mit dir alles Kriegs-Volck / und mache dich auf und zeuch hinauf gen Ai: Siehe da ich habe den König zu Ai samt seinem Volck und seiner Stadt und seinem Land in deine Hand gegeben.
 
 **2.** Und du sollst mit Ai und ihrem Könige thun / gleichwie du mit Jericho und ihrem Könige gethan hast: nur allein ihren Raub und ihr Vieh sollt ihr für euch erbeuten. Stelle dir einen Hinterhalt gegen die Stadt hinter derselben.
 
-**3.** Da machte sich Josua auf und alles Kriegs⸗Volck / hinaufzuziehen gen Ai: und Josua erwählete dreyssigtausend Mann / tapffere Helden / und sandte sie aus bey der Nacht;
+**3.** Da machte sich Josua auf und alles Kriegs-Volck / hinaufzuziehen gen Ai: und Josua erwählete dreyssigtausend Mann / tapffere Helden / und sandte sie aus bey der Nacht;
 
 **4.** Und gebot ihnen und sprach: Sehet ihr sollt der Hinterhalt seyn gegen die Stadt von hinten her der Stadt! Machet euch nicht allzuferne von der Stadt / daß ihr allesamt bereit seyet.
 
@@ -360,7 +360,7 @@
 
 **10.** Und Josua machte sich am Morgen früh auf / und musterte das Volck; und er zog hinauf samt den Aeltesten Israel vor dem Volck her gen Ai.
 
-**11.** Und alles Kriegs⸗Volck das bey ihm war zog hinauf und naheten hinzu / und kamen vor die Stadt / und lagerten sich gegen Mitternacht von Ai / und das Thal war zwischen ihm und zwischen Ai.
+**11.** Und alles Kriegs-Volck das bey ihm war zog hinauf und naheten hinzu / und kamen vor die Stadt / und lagerten sich gegen Mitternacht von Ai / und das Thal war zwischen ihm und zwischen Ai.
 
 **12.** Er hatte aber bey fünfftausend Mann genommen und sie zum Hinterhalt gestellet zwischen Bethel und zwischen Ai / gegen Abend von der Stadt.
 
@@ -396,7 +396,7 @@
 
 **28.** Und Josua verbrannte Ai / und machte sie zu einem ewigen Haufen der Verwüstung bis auf diesen Tag.
 
-**29.** Und er ließ den König von Ai an einen Baum hencken / bis an die Abend⸗Zeit. Als aber die Sonne war untergangen / gebot Josua daß man seinen Leichnam vom Baum herabthät / und wurfen ihn an die Thür des Stadtthors / und richteten einen grosen Steinhaufen über ihm auf / der bis auf diesen Tag da ist.
+**29.** Und er ließ den König von Ai an einen Baum hencken / bis an die Abend-Zeit. Als aber die Sonne war untergangen / gebot Josua daß man seinen Leichnam vom Baum herabthät / und wurfen ihn an die Thür des Stadtthors / und richteten einen grosen Steinhaufen über ihm auf / der bis auf diesen Tag da ist.
 
 **30.** Dazumal bauete Josua einen Altar dem HErrn dem GOtt Israels / auf dem Berge Ebal.
 
@@ -404,7 +404,7 @@
 
 **32.** Und er schrieb daselbst auf die Steine die Abschrifft des Gesetzes Moseh / welches er vor den Kindern Israel geschrieben hatte.
 
-**33.** Und das gantze Israel / mit seinen Aeltesten und Amtleuten / und seinen Richtern / stunden auf diss⸗ und auf jenseit der Laden / vor den Priestern den Leviten her / die die Lade des Bunds des HErrn trugen / die Fremdlinge sowol als die Einheimischen / eine Hälffte davon gegen dem Berge Gerissim über / und die andere Hälffte davon gegen dem Berge Ebal über / gleichwie Moseh der Knecht des HErrn geboten hatte / das Volck Israel vors erste zu segnen.
+**33.** Und das gantze Israel / mit seinen Aeltesten und Amtleuten / und seinen Richtern / stunden auf diß- und auf jenseit der Laden / vor den Priestern den Leviten her / die die Lade des Bunds des HErrn trugen / die Fremdlinge sowol als die Einheimischen / eine Hälffte davon gegen dem Berge Gerissim über / und die andere Hälffte davon gegen dem Berge Ebal über / gleichwie Moseh der Knecht des HErrn geboten hatte / das Volck Israel vors erste zu segnen.
 
 **34.** Und nach diesem ließ er ausrufen alle Worte des Gesetzes / den Segen und den Fluch / nach allem das geschrieben stehet im Buch des Gesetzes.
 
@@ -454,7 +454,7 @@
 
 **20.** Dieses wollen wir ihnen thun / daß wir sie beym Leben erhalten / und nicht ein groser Zorn über uns komme / um des Eyds willen den wir ihnen geschworen haben.
 
-**21.** Und die Obersten sprachen zu ihnen: Lasset sie leben / daß sie Holtzhauer und Wasser⸗schöpffer seyen der gantzen Gemeine / gleichwie die Obersten zu ihnen geredet haben.
+**21.** Und die Obersten sprachen zu ihnen: Lasset sie leben / daß sie Holtzhauer und Wasser-schöpffer seyen der gantzen Gemeine / gleichwie die Obersten zu ihnen geredet haben.
 
 **22.** Da rief ihnen Josua und redete zu ihnen und sprach: Warum habt ihr uns betrogen und gesagt; Wir sind sehr ferne von euch? so ihr doch mitten unter uns wohnet.
 
@@ -466,17 +466,17 @@
 
 **26.** Und er thät ihnen also / und errettete sie aus der Hand der Kinder Israel / daß sie dieselben nicht erwürgeten.
 
-**27.** Also stellte sie Josua an demselben Tage zu Holtzhauern und Wasser⸗Schöpffern für die Gemeine / und für den Altar des HErrn bis auf diesen Tag / an den Ort den er erwählen würde.
+**27.** Also stellte sie Josua an demselben Tage zu Holtzhauern und Wasser-Schöpffern für die Gemeine / und für den Altar des HErrn bis auf diesen Tag / an den Ort den er erwählen würde.
 
 ### Das X. Capitel
 
 *Wunderbarer Sieg über fünff Könige / und zu dessen Behuf erhaltener Stillstand der Sonnen.*
 
-**1.** Und es geschah als Adoni⸗Zedek der König zu Jerusalem / hörete daß Josua Ai gewonnen und sie verbannet hatte / gleichwie er Jericho und ihrem Könige gethan habe / also habe er auch an Ai und ihrem König gethan; und daß die Einwohner zu Gibeon Friede mit Israel gemacht hatten / und mitten unter ihnen waren:
+**1.** Und es geschah als Adoni-Zedek der König zu Jerusalem / hörete daß Josua Ai gewonnen und sie verbannet hatte / gleichwie er Jericho und ihrem Könige gethan habe / also habe er auch an Ai und ihrem König gethan; und daß die Einwohner zu Gibeon Friede mit Israel gemacht hatten / und mitten unter ihnen waren:
 
 **2.** Da forchten sie sich sehr; dann Gibeon war eine grose Stadt / wie eine von den königlichen Städten / und dieweil sie gröser war als Ai / und alle ihre Männer Helden.
 
-**3.** Da sandte Adoni⸗Zedek / der König von Jerusalem / zu Hoham dem König zu Hebron / und zu Piream dem König zu Jarmuth / und zu Japhia dem König zu Lachis / und zu Debir dem König zu Eglon / und ließ sagen:
+**3.** Da sandte Adoni-Zedek / der König von Jerusalem / zu Hoham dem König zu Hebron / und zu Piream dem König zu Jarmuth / und zu Japhia dem König zu Lachis / und zu Debir dem König zu Eglon / und ließ sagen:
 
 **4.** Kommt herauf zu mir und helfft mir / daß wir Gibeon schlagen! dann sie hat mit Josua und mit den Kindern Israel Frieden gemacht.
 
@@ -484,7 +484,7 @@
 
 **6.** Aber die Männer zu Gibeon sandten zu Josua ins Lager gen Gilgal und liessen sagen: Zeuch deine Hände nicht ab von deinen Knechten / komm zu uns herauf eilend / und erlöse uns und hilff uns! dann es haben sich wider uns versammlet alle Könige der Amoriter / die auf dem Gebirge wohnen.
 
-**7.** Und Josua zog hinauf von Gilgal / er und alles Kriegs⸗Volck mit ihm / und alle tapffere Helden.
+**7.** Und Josua zog hinauf von Gilgal / er und alles Kriegs-Volck mit ihm / und alle tapffere Helden.
 
 **8.** Und der HErr sprach zu Josua: Förchte dich nicht für ihnen! dann ich habe sie in deine Hand gegeben: Es wird keiner aus ihnen vor deinem Angesicht stehen können.
 
@@ -512,13 +512,13 @@
 
 **20.** Und es geschah als Josua und die Kinder Israel sie vollends geschlagen hatten mit einem sehr grosen Schlag / bis daß sie alle waren / und die übrigen so von ihnen übergeblieben in die vesten Städte hineingekommen waren:
 
-**21.** Da kehrete das gantze Volck wieder um in das Lager zu Josua gen Makkeda im Frieden; niemand hatte seine Zunge wider iemand von den Kindern Israel gereget.
+**21.** Da kehrte das gantze Volck wieder um in das Lager zu Josua gen Makkeda im Frieden; niemand hatte seine Zunge wider iemand von den Kindern Israel gereget.
 
 **22.** Und Josua sprach: Machet auf das Loch der Höle / und bringet zu mir heraus diese fünff Könige aus der Höle.
 
 **23.** Und sie thaten also / und brachten zu ihm diese fünff Könige heraus aus der Höle / den König zu Jerusalem / den König zu Hebron / den König zu Jarmuth / den König zu Lachis / den König zu Eglon.
 
-**24.** Und es geschah als sie diese Könige zu Josua herausgebracht hatten / da rief Josua allen Männern von Israel / und sprach zu den Obersten der Kriegs⸗leute die mit ihm gezogen waren: Kommet herzu / stellet eure Füsse auf die Hälse dieser Könige! Und sie kamen herzu / und stelleten ihre Füsse auf ihre Hälse.
+**24.** Und es geschah als sie diese Könige zu Josua herausgebracht hatten / da rief Josua allen Männern von Israel / und sprach zu den Obersten der Kriegs-leute die mit ihm gezogen waren: Kommet herzu / stellet eure Füsse auf die Hälse dieser Könige! Und sie kamen herzu / und stelleten ihre Füsse auf ihre Hälse.
 
 **25.** Und Josua sprach zu ihnen: Fürchtet euch nicht und erschrecket nicht / stärcket euch und seyt tapffer! Dann also wird der HErr allen euren Feinden thun / wider die ihr streitet.
 
@@ -550,7 +550,7 @@
 
 **39.** Und gewann sie samt ihrem Könige und allen ihren Städten: und sie schlugen sie mit der Schärffe des Schwerdts / und verbanneten alle Seelen die drinnen waren; er ließ nicht überbleiben einen der übrig gewesen wäre: gleichwie er an Hebron gethan hatte / also thät er an Debir und an ihrem Könige / und gleichwie er an Libna und an ihrem Könige gethan hatte.
 
-**40.** Also schlug Josua das gantze Land / das Gebirge und die Mittags⸗Seite / und die Gründe und die Felsklippen / mit allen ihren Königen: er ließ nicht überbleiben einen der übrig gewesen wäre / und verbannete alles was Athem hatte / gleichwie der HErr der GOtt Israel geboten hatte.
+**40.** Also schlug Josua das gantze Land / das Gebirge und die Mittags-Seite / und die Gründe und die Felsklippen / mit allen ihren Königen: er ließ nicht überbleiben einen der übrig gewesen wäre / und verbannete alles was Athem hatte / gleichwie der HErr der GOtt Israel geboten hatte.
 
 **41.** Und Josua schlug sie von KadesBarnea an und bis gen Gasa / und das gantze Land Gosen und bis gen Gibeon.
 
@@ -674,7 +674,7 @@
 
 **5.** Dazu das Land der Gibliter / und der gantze Libanon gegen der Sonnen Aufgang / von BaalGad an unter dem Berge Hermon / bis man kommet gen Hamath.
 
-**6.** Alle die auf dem Gebirge wohnen von dem Libanon an bis an die Saltz⸗Soden / alle Zidonier. Ich will sie vertreiben vor den Kindern Israel her: Laß dasselbe nur ins Loos kommen vor Israel zum Erbtheil / gleichwie ich dir geboten habe.
+**6.** Alle die auf dem Gebirge wohnen von dem Libanon an bis an die Saltz-Soden / alle Zidonier. Ich will sie vertreiben vor den Kindern Israel her: Laß dasselbe nur ins Loos kommen vor Israel zum Erbtheil / gleichwie ich dir geboten habe.
 
 **7.** So theile nun diß Land zum Erbtheil unter die neun Stämme / und den halben Stamm Manasseh;
 
@@ -690,7 +690,7 @@
 
 **13.** Die Kinder Israel aber vertrieben nicht die Gesuriter und die Maachathiter / sondern es wohnete Gesur und Maachath mitten unter Israel bis auf diesen Tag.
 
-**14.** Nur allein dem Stamm Levi gab er kein Erbtheil: Die Feur⸗Opffer des HErrn / des GOttes Israel / das ist sein Erbtheil / gleichwie er demselben geredt hat.
+**14.** Nur allein dem Stamm Levi gab er kein Erbtheil: Die Feur-Opffer des HErrn / des GOttes Israel / das ist sein Erbtheil / gleichwie er demselben geredt hat.
 
 **15.** Also gab Moseh dem Stamm der Kinder Ruben nach ihren Geschlechten /
 
@@ -754,7 +754,7 @@
 
 **10.** Und nun siehe der HErr hat mich beym Leben erhalten / wie er geredt hat! Es sind nun fünf und vierzig Jahre / von damals an daß der HErr diß Wort zu Moseh geredet hat / da Israel in der Wüsten einherzog: und nun siehe ich bin heute fünff und achtzig Jahre alt.
 
-**11.** Ich bin noch diesen Tag so starck / als ich war an dem Tage da mich Moseh aussandte: Wie meine Krafft war dazumal / also ist auch meine Krafft ietzt / zu streiten und aus⸗ und einzugehen.
+**11.** Ich bin noch diesen Tag so starck / als ich war an dem Tage da mich Moseh aussandte: Wie meine Krafft war dazumal / also ist auch meine Krafft ietzt / zu streiten und aus- und einzugehen.
 
 **12.** So gib mir nun diß Gebirge / davon der HErr geredt hat an demselben Tage! Dann du hasts gehört an demselben Tage. Dann es sind die Enakim daselbst / und sind grose und veste Städte: Vielleicht wird der HErr mit mir seyn / daß ich sie vertreibe / gleichwie der HErr geredt hat.
 
@@ -768,21 +768,21 @@
 
 *Das Erbtheil des Stamms Juda.*
 
-**1.** Und es war das Loos des Stamms der Kinder Juda nach ihren Geschlechten / an der Grentze Edom die Wüste Zin gegen Mittag / vom Aeussersten der Mittags⸗Seite her.
+**1.** Und es war das Loos des Stamms der Kinder Juda nach ihren Geschlechten / an der Grentze Edom die Wüste Zin gegen Mittag / vom Aeussersten der Mittags-Seite her.
 
-**2.** Daß ihre Mittags⸗Grentze war vom Aeussersten des Saltzmeers an / von dem Meerbusen an der nach Mittag hin siehet:
+**2.** Daß ihre Mittags-Grentze war vom Aeussersten des Saltzmeers an / von dem Meerbusen an der nach Mittag hin siehet:
 
 **3.** Und kommt hinaus bis von Mittag her gen Akrabbim hinauf / und gehet durch Zinna herdurch / und gehet hinauf von Mittag her gen KadesBarnea / und gehet durch Hezron / und gehet hinauf gen Addar / und lencket sich um Karkaa her;
 
 **4.** Und gehet durch Azmon / und kommt hinaus an den Bach Egyptens: da sollen die Ausgänge der Grentze nach dem Meer seyn; das soll eure Grentze gegen Mittag seyn.
 
-**5.** Und die Grentze gegen Morgen soll das Saltzmeer seyn bis an des Jordans Ende. Und die Grentze an der Mitternachts⸗Ecke ist von dem Meer⸗Busen / vom Ende des Jordans an.
+**5.** Und die Grentze gegen Morgen soll das Saltzmeer seyn bis an des Jordans Ende. Und die Grentze an der Mitternachts-Ecke ist von dem Meer-Busen / vom Ende des Jordans an.
 
 **6.** Da gehet die Grentze hinauf gen BethHogla / und gehet von mitternachtwärts durch BethAraba: da gehet die Grentze hinauf zum Stein Bohans / des Sohns Ruben.
 
-**7.** Und die Grentze gehet hinauf gen Debir vom Thal Achor an / und nach Mitternacht hin wendet sie sich gen Gilgal / welche gegen⸗über ist nach Adummim hinauf / die von Mittag her nach dem Bach hin liegt. Darnach gehet die Grentze hinüber zu dem Wasser des Sonnen⸗Brunnens / und deren Ausgänge sollen seyn an dem Brunnen Rogel.
+**7.** Und die Grentze gehet hinauf gen Debir vom Thal Achor an / und nach Mitternacht hin wendet sie sich gen Gilgal / welche gegen-über ist nach Adummim hinauf / die von Mittag her nach dem Bach hin liegt. Darnach gehet die Grentze hinüber zu dem Wasser des Sonnen-Brunnens / und deren Ausgänge sollen seyn an dem Brunnen Rogel.
 
-**8.** Darnach gehet die Grentze hinauf zum Thal des Sohns Hinnom / nach der Seite des Jebusiters hin von Mittag her / das ist Jerusalem: Da gehet die Grentze hinauf nach der Spitze des Berges / der vor dem Thal Hinnom her ligt gegen Abend / welcher ist am Aeussersten des Riesen⸗Thals gegen Mitternacht zu.
+**8.** Darnach gehet die Grentze hinauf zum Thal des Sohns Hinnom / nach der Seite des Jebusiters hin von Mittag her / das ist Jerusalem: Da gehet die Grentze hinauf nach der Spitze des Berges / der vor dem Thal Hinnom her ligt gegen Abend / welcher ist am Aeussersten des Riesen-Thals gegen Mitternacht zu.
 
 **9.** Darnach ziehet sich die Grentze von des Berges Spitze zu dem Brunnen des Wassers Nephthoah / und gehet hinaus zu den Städten des Gebirges Ephron. Da ziehet sich die Grentze gen Baala / das ist KiriathJearim.
 
@@ -804,7 +804,7 @@
 
 **18.** Es geschah aber da sie einzog / so reitzte sie ihn an / von ihrem Vater ein Feld zu begehren / und sprang von dem Esel herab. Da sprach Caleb zu ihr: Was ist dir?
 
-**19.** Und sie sprach: Gib mir einen Segen! Dann du hast mir ein Mittags⸗Land gegeben / so gib mir auch Wasserquellen. Da gab er ihr Quellen an hohen und Quellen an niederen Oertern.
+**19.** Und sie sprach: Gib mir einen Segen! Dann du hast mir ein Mittags-Land gegeben / so gib mir auch Wasserquellen. Da gab er ihr Quellen an hohen und Quellen an niederen Oertern.
 
 **20.** Diß ist das Erbtheil des Stamms der Kinder Juda nach ihren Geschlechten.
 
@@ -816,13 +816,13 @@
 
 **24.** Siph und Telem und Bealoth.
 
-**25.** Und Hazor⸗Hadatta und Kerijoth / Hezron / das ist Hazor.
+**25.** Und Hazor-Hadatta und Kerijoth / Hezron / das ist Hazor.
 
 **26.** Amam und Sema und Molada.
 
-**27.** Und Hazar⸗Gadda und Hesmon und Beth⸗Paleth.
+**27.** Und Hazar-Gadda und Hesmon und Beth-Paleth.
 
-**28.** Und Hazar⸗Sual und Beer⸗Seba und Bisjothja.
+**28.** Und Hazar-Sual und Beer-Seba und Bisjothja.
 
 **29.** Baela und Ijim und Ezem.
 
@@ -834,13 +834,13 @@
 
 **33.** In den Gründen war Esthaol / und Zorah und Asna.
 
-**34.** Und Sanoah / und En⸗Gannim / Thappuah und Enam.
+**34.** Und Sanoah / und En-Gannim / Thappuah und Enam.
 
 **35.** Jarmuth und Adullam / Socho und Aseka.
 
 **36.** Und Saaraim / und Adithaim / und Gedera und Gederothaim. Vierzehen Städte mit ihren Dörffern.
 
-**37.** Zenan und Hadasa und Migdal⸗Gad.
+**37.** Zenan und Hadasa und Migdal-Gad.
 
 **38.** Und Dilean und Mizpe und Joktheel.
 
@@ -864,7 +864,7 @@
 
 **48.** Auf dem Gebirge aber war Samir und Jatthir und Socho.
 
-**49.** Und Danna und Kirjath⸗Sanna / das ist Debir.
+**49.** Und Danna und Kirjath-Sanna / das ist Debir.
 
 **50.** Und Anab und Esthemo und Anim.
 
@@ -882,7 +882,7 @@
 
 **57.** Kain / Gibea und Thimna: Zehen Städte mit ihren Dörffern.
 
-**58.** Halhul / Beth⸗Zur und Gedor.
+**58.** Halhul / Beth-Zur und Gedor.
 
 **59.** Und Maarath / und BethAnoth und Elthekon: sechs Städte mit ihren Dörffern.
 
@@ -896,19 +896,19 @@
 
 ### Das XVI. Capitel
 
-*Das Erb⸗Loos der Kinder Ephraims.*
+*Das Erb-Loos der Kinder Ephraims.*
 
 **1.** Hernach kam das Loos für die Kinder der Josephs heraus vom Jordan gegen Jericho / bis zum Wasser bey Jericho gegen Aufgang: nämlich die Wüste die hinaufgehet von Jericho auf das Gebirge gen Bethel /
 
 **2.** Und gehet von Bethel hinaus gen Luß / und gehet durch die Grentze der Architer gen Atharoth.
 
-**3.** Darnach gehet sie hinab gegen Abend zu der Grentze der Japhlethiter / bis an die Grentze des niedern Beth⸗Horons und bis gen Gaser / und ihre Ausgänge sind am Meer.
+**3.** Darnach gehet sie hinab gegen Abend zu der Grentze der Japhlethiter / bis an die Grentze des niedern Beth-Horons und bis gen Gaser / und ihre Ausgänge sind am Meer.
 
 **4.** Also haben die Kinder Josephs / Manasseh und Ephraim / ihr Erbtheil bekommen.
 
-**5.** Und das war die Grentze der Kinder Ephraims nach ihren Geschlechten: nämlich es war die Grentze ihres Erbtheils gegen Aufgang Athroth⸗Addar / bis gen obern BethHoron.
+**5.** Und das war die Grentze der Kinder Ephraims nach ihren Geschlechten: nämlich es war die Grentze ihres Erbtheils gegen Aufgang Athroth-Addar / bis gen obern BethHoron.
 
-**6.** Und die Grentze gehet hinaus gegen Abend nach Michmethat von Mitternacht her: da lencket sich die Grentze herum gegen dem Aufgang nach Thaanath⸗Silo / und gehet durch dieselbe herdurch vom Aufgang her nach Janoha /
+**6.** Und die Grentze gehet hinaus gegen Abend nach Michmethat von Mitternacht her: da lencket sich die Grentze herum gegen dem Aufgang nach Thaanath-Silo / und gehet durch dieselbe herdurch vom Aufgang her nach Janoha /
 
 **7.** Und gehet hinab von Janoha gen Atharoth und Naaratha / und stösset an Jericho / und gehet aus am Jordan.
 
@@ -924,7 +924,7 @@
 
 **1.** Hernach kam das Loos für den Stamm Manasseh / ob er schon der Erstgebohrne Josephs war / für Machir den Erstgebohrnen des Manasseh / den Vater Gileads. Dieweil derselbe ein streitbarer Mann war / so bekam er Gilead und Basan.
 
-**2.** Hernach kam es für die übergebliebene Kinder Manasseh nach ihren Geschlechten / für die Kinder Abieser und für die Kinder Heleck und für die Kinder Asriel und für die Kinder Sechem und für die Kinder⸗Hepher und für die Kinder Semida. Diß sind die Kinder Manasseh / des Sohns Josephs / die Mannsbilder nach ihren Geschlechten.
+**2.** Hernach kam es für die übergebliebene Kinder Manasseh nach ihren Geschlechten / für die Kinder Abieser und für die Kinder Heleck und für die Kinder Asriel und für die Kinder Sechem und für die Kinder-Hepher und für die Kinder Semida. Diß sind die Kinder Manasseh / des Sohns Josephs / die Mannsbilder nach ihren Geschlechten.
 
 **3.** Aber Zelophchad / der Sohn Hepher / des Sohns Gilead / des Sohns Machir / des Sohns Manasseh / der hatte keine Söhne / sondern nur Töchter / und diß sind die Namen seiner Töchter; Machla und Noha / Hogla / Milca und Thirza.
 
@@ -934,7 +934,7 @@
 
 **6.** Dann die Töchter Manasseh bekamen ein Erbtheil mitten unter seinen Söhnen / und das Land Gilead wurde den übrigen Kindern Manasseh.
 
-**7.** Und die Grentze Manasseh war von Aser an gen Michmethat / die vor Sichem liegt / und die Grentze gehet zur Rechten an die Einwohner von En⸗Thappuah.
+**7.** Und die Grentze Manasseh war von Aser an gen Michmethat / die vor Sichem liegt / und die Grentze gehet zur Rechten an die Einwohner von En-Thappuah.
 
 **8.** Es kam zwar das Land Thappuah an Manasseh / das Thappuah aber an der Grentze Manasseh wurde den Kindern Ephraim.
 
@@ -942,7 +942,7 @@
 
 **10.** Gegen Mittag war es dem Ephraim / und gegen Mitternacht dem Manasseh / und das Meer war seine Grentze / und an Aser stiessen sie von Mitternacht her / und an Isaschar von Morgen her.
 
-**11.** Und es hatte Manasseh unter Isaschar und unter Aser BethSean mit ihren Töchtern / und Jibleam mit ihren Töchtern / und die Einwohner zu Dor mit ihren Töchtern / und die Einwohner zu Endor mit ihren Töchtern / und die Einwohner zu Thaanach mit ihren Töchtern / und die Einwohner zu Megiddo mit ihren Töchtern / drey Theile des Land⸗Strichs.
+**11.** Und es hatte Manasseh unter Isaschar und unter Aser BethSean mit ihren Töchtern / und Jibleam mit ihren Töchtern / und die Einwohner zu Dor mit ihren Töchtern / und die Einwohner zu Endor mit ihren Töchtern / und die Einwohner zu Thaanach mit ihren Töchtern / und die Einwohner zu Megiddo mit ihren Töchtern / drey Theile des Land-Strichs.
 
 **12.** Und die Kinder Manasseh konten sie aus diesen Städten nicht vertreiben / sondern die Cananiter unterstunden sich zu bleiben in diesem Lande.
 
@@ -952,7 +952,7 @@
 
 **15.** Da sprach Josua zu ihnen: Weil du ein gros Volck bist / so gehe hinauf in den Wald / und räume daselbst für dich aus im Lande der Pheresiter und der Riesen / weil dir das Gebirge Ephraim zu enge ist.
 
-**16.** Da sprachen die Kinder Joseph: Das Gebirge wird für uns nicht genug seyn; auch sind eiserne Wagen bey allen Cananitern / die im Land des Thals wohnen / bey denen zu Beth⸗Sean und ihren Töchtern / und bey denen im Thal Jisreel.
+**16.** Da sprachen die Kinder Joseph: Das Gebirge wird für uns nicht genug seyn; auch sind eiserne Wagen bey allen Cananitern / die im Land des Thals wohnen / bey denen zu Beth-Sean und ihren Töchtern / und bey denen im Thal Jisreel.
 
 **17.** Und Josua sprach zum Hause Joseph / zu Ephraim und zu Manasseh / und sagte: Du bist ein gros Volck und hast eine grose Macht / du sollst nicht nur ein Loos haben;
 
@@ -986,29 +986,29 @@
 
 **12.** Und ihre Grentze war an der Ecke gegen Mitternacht vom Jordan an / da gehet die Grentze hinauf an der Seite von Jericho von Mitternacht her / und gehet hinauf auf das Gebirge gegen Abend / und ihre Ausgänge sind an der Wüste von BethAven.
 
-**13.** Da gehet die Grentze von dannen vor Luß vorbey / an der Seiten von Luß gegen Mittag / das ist BethEl / und gehet die Grentze hinab gen Athroth⸗Addar / an den Berg der von Mittag her liegt / nach dem niedern Beth⸗Horon zu.
+**13.** Da gehet die Grentze von dannen vor Luß vorbey / an der Seiten von Luß gegen Mittag / das ist BethEl / und gehet die Grentze hinab gen Athroth-Addar / an den Berg der von Mittag her liegt / nach dem niedern Beth-Horon zu.
 
-**14.** Darnach ziehet sich die Grentze und lencket sich um an der Abend⸗Ecke gegen Mittag / von dem Berge der vor BethHoron gegen Mittag liegt; und ihre Ausgänge sollen seyn bey Kiriath⸗Baal / das ist KiriathJearim / die Stadt der Kinder Juda: Diß ist die Ecke gegen Abend.
+**14.** Darnach ziehet sich die Grentze und lencket sich um an der Abend-Ecke gegen Mittag / von dem Berge der vor BethHoron gegen Mittag liegt; und ihre Ausgänge sollen seyn bey Kiriath-Baal / das ist KiriathJearim / die Stadt der Kinder Juda: Diß ist die Ecke gegen Abend.
 
 **15.** Aber die Ecke gegen Mittag ist vom Aeussersten von KiriathJearim an / da gehet die Grentze hinaus gegen Abend / und gehet hinaus zum Brunnen des Wassers Nephthoah.
 
-**16.** Da gehet die Grentze hinab ans Ende des Berges / der vor dem Thal des Sohns Hinnom liegt / welches im Riesen⸗Grunde gegen Mitternacht liegt / und gehet hinab durchs Thal Hinnom an der Seite der Jebusiter gegen Mittag / und gehet hinab zum Brunnen Rogel /
+**16.** Da gehet die Grentze hinab ans Ende des Berges / der vor dem Thal des Sohns Hinnom liegt / welches im Riesen-Grunde gegen Mitternacht liegt / und gehet hinab durchs Thal Hinnom an der Seite der Jebusiter gegen Mittag / und gehet hinab zum Brunnen Rogel /
 
-**17.** Und ziehet sich von Mitternacht und gehet hinaus zum Sonnen⸗Brunnen / und gehet hinaus gen Gelilot die gegen über ist nach Adummim hinauf / und gehet hinab zum Stein Bohan / des Sohns Ruben /
+**17.** Und ziehet sich von Mitternacht und gehet hinaus zum Sonnen-Brunnen / und gehet hinaus gen Gelilot die gegen über ist nach Adummim hinauf / und gehet hinab zum Stein Bohan / des Sohns Ruben /
 
 **18.** Und gehet fort zur Seite hin neben dem flachen Felde gegen Mitternacht / und gehet hinab auf das flache Feld.
 
-**19.** Da gehet die Grentze an der Seite BethHogla vorbey gegen Mitternacht / und ihre Ausgänge sind die Grentze an dem Busen des Saltzmeers gegen Mitternacht / an dem Aeussersten des Jordans gegen Mittag. Diß ist die Mittags⸗Grentze.
+**19.** Da gehet die Grentze an der Seite BethHogla vorbey gegen Mitternacht / und ihre Ausgänge sind die Grentze an dem Busen des Saltzmeers gegen Mitternacht / an dem Aeussersten des Jordans gegen Mittag. Diß ist die Mittags-Grentze.
 
 **20.** Und der Jordan soll ihn an der Ecke gegen Morgen umgrentzen. Diß ist das Erbtheil der Kinder Benjamins in ihren Grentzen umher / nach ihren Geschlechten.
 
-**21.** Die Städte aber des Stamms der Kinder Benjamin nach ihren Geschlechten sind: Jericho und Beth⸗Hogla / und das Thal Keziz.
+**21.** Die Städte aber des Stamms der Kinder Benjamin nach ihren Geschlechten sind: Jericho und Beth-Hogla / und das Thal Keziz.
 
 **22.** Und BethAraba / und Zemaraim und BethEl.
 
 **23.** Und Avvim / und Para und Ophra.
 
-**24.** Und Chephar⸗Ammonai / und Ophni und Gaba: Zwölff Städte mit ihren Dörffern.
+**24.** Und Chephar-Ammonai / und Ophni und Gaba: Zwölff Städte mit ihren Dörffern.
 
 **25.** Gibeon / und Rama und Beeroth.
 
@@ -1036,7 +1036,7 @@
 
 **7.** Ajin / Rimmon / und Ether und Asan: vier Städte mit ihren Dörffern.
 
-**8.** Darzu alle Dörffer die um diese Städte herum liegen bis gen Baalath⸗Beer / nämlich Ramath gegen Mittag. Diß ist das Erbtheil des Stamms der Kinder Simeon nach ihren Geschlechten.
+**8.** Darzu alle Dörffer die um diese Städte herum liegen bis gen Baalath-Beer / nämlich Ramath gegen Mittag. Diß ist das Erbtheil des Stamms der Kinder Simeon nach ihren Geschlechten.
 
 **9.** Aus der Schnur der Kinder Juda war das Erbtheil der Kinder Simeon: weil das Theil der Kinder Juda ihnen zu gros war / darum erbten die Kinder Simeon mitten unter ihrem Erbtheil.
 
@@ -1046,9 +1046,9 @@
 
 **12.** Und kehret sich wieder von Sarid morgenwärts gegen der Sonnen Aufgang / an der Grentze Chisloth Tabor / und gehet hinaus gen Dabrath / und gehet hinauf gen Japhia.
 
-**13.** Und von dannen gehet sie morgenwärts gegen dem Aufgang durch Gittha⸗Hepher / Ittha Kazin / und gehet hinaus gen Rimmon⸗Methoar / nämlich Nea.
+**13.** Und von dannen gehet sie morgenwärts gegen dem Aufgang durch Gittha-Hepher / Ittha Kazin / und gehet hinaus gen Rimmon-Methoar / nämlich Nea.
 
-**14.** Darnach gehet die Grentze um dasselbe her von Mitternacht gen Han⸗Nathon / und deren Ausgänge sind im Thal JiphthaEl /
+**14.** Darnach gehet die Grentze um dasselbe her von Mitternacht gen Han-Nathon / und deren Ausgänge sind im Thal JiphthaEl /
 
 **15.** Und Katthat / und Nahalal / und Simron / und Jidala und BethLehem: zwölff Städte mit ihren Dörffern.
 
@@ -1078,7 +1078,7 @@
 
 **28.** Und Ebron und Rehob / und Hammon und Kana / bis an gros Zidon.
 
-**29.** Da kehret sich die Grentze wieder gen Rama / und bis zu der vesten Stadt Tyrus / und die Grentze kehrt sich wieder gen Hosa / und ihre Ausgänge sind am Meer / von dem Land⸗Theil gen Achsib hin.
+**29.** Da kehret sich die Grentze wieder gen Rama / und bis zu der vesten Stadt Tyrus / und die Grentze kehrt sich wieder gen Hosa / und ihre Ausgänge sind am Meer / von dem Land-Theil gen Achsib hin.
 
 **30.** Und Umma und Aphek / und Rehob / zwey und zwantzig Städte mit ihren Dörffern.
 
@@ -1094,7 +1094,7 @@
 
 **36.** Und Adama und Rama / und Hazor.
 
-**37.** Und Kedes und Edrei / und En⸗Hazor.
+**37.** Und Kedes und Edrei / und En-Hazor.
 
 **38.** Und Jiron und MigdalEl / Harem und BethAnath / und BethSemes: neunzehen Städte mit ihren Dörffern.
 
@@ -1126,7 +1126,7 @@
 
 ### Das XX. Capitel
 
-*Aussonderung der Frey⸗Städte.*
+*Aussonderung der Frey-Städte.*
 
 **1.** Und der HErr redete zu Josua und sprach:
 
@@ -1236,7 +1236,7 @@
 
 **43.** Also gab der HErr Israel das gantze Land das er geschworen hatte ihren Vätern zu geben / und sie nahmen es erblich ein und wohneten darinnen.
 
-**44.** Und der HErr gab ihnen Ruhe rings⸗umher / nach allem wie er ihren Vätern geschworen hatte; und es bestund von allen ihren Feinden keiner vor ihnen / der HErr gab alle ihre Feinde in ihre Hand.
+**44.** Und der HErr gab ihnen Ruhe rings-umher / nach allem wie er ihren Vätern geschworen hatte; und es bestund von allen ihren Feinden keiner vor ihnen / der HErr gab alle ihre Feinde in ihre Hand.
 
 **45.** Da fiel nicht ein Wort dahin von allem dem guten Wort das der HErr geredet hatte zum Hause Israel / das alles kam.
 
@@ -1294,9 +1294,9 @@
 
 **25.** Der HErr hat ja den Jordan zur Grentze gesetzt zwischen uns und zwischen euch / den Kindern Rubens und den Kindern Gads: ihr habt kein Theil an dem HErrn! So würden eure Kinder machen / daß unsere Kinder aufhöreten / daß sie gar nicht den HErrn fürchteten.
 
-**26.** Darum sprachen wir: Laßt uns doch das für uns thun / daß wir einen Altar bauen! nicht zum Brandopffer noch zum Schlacht⸗opffer:
+**26.** Darum sprachen wir: Laßt uns doch das für uns thun / daß wir einen Altar bauen! nicht zum Brandopffer noch zum Schlacht-opffer:
 
-**27.** Sondern er soll ein Zeuge seyn zwischen uns und zwischen euch / und zwischen unseren Geschlechten nach uns / daß wir des HErrn Dienst vor seinem Angesicht bedienen mögen / mit unsern Brandopffern und mit unsern Schlachtopffern und mit unsern Danckopffern / und eure Kinder morgen nicht sagen mögen zu unsern Kindern: Ihr habt kein Theil an dem HErrn!
+**27.** Sondern er soll ein Zeuge seyn zwischen uns und zwischen euch / und zwischen unseren Geschlechten nach uns / daß wir des HErrn Dienst vor seinem Angesicht bedienen mögen / mit unsern Brandopfern und mit unsern Schlachtopffern und mit unsern Danckopffern / und eure Kinder morgen nicht sagen mögen zu unsern Kindern: Ihr habt kein Theil an dem HErrn!
 
 **28.** Darum sprachen wir: So es geschehen mögte / daß sie zu uns oder zu unsern Geschlechten morgen sprechen würden; so wollten wir sagen: Sehet das Muster des Altars des HErrn / den unsere Väter gemacht haben; nicht zum Brandopffer noch zum Schlachtopffer / sondern er soll ein Zeuge seyn zwischen uns und zwischen euch.
 
@@ -1306,7 +1306,7 @@
 
 **31.** Und Pinehas / der Sohn Eleazars / des Priesters / sprach zu den Kindern Rubens und zu den Kindern Gads und zu den Kindern Manasseh: Heute erkennen wir / daß der HErr mitten unter uns ist / daß ihr diese Treulosheit an dem HErrn nicht begangen habt. Vor das mal habt ihr die Kinder Israel aus der Hand des HErrn errettet.
 
-**32.** Und Pinehas / der Sohn Eleazars / des Priesters / kehrete wieder um mit den Fürsten / von den Kindern Rubens und von den Kindern Gads aus dem Lande Gilead ins Land Canaan zu den Kindern Israel / und brachten ihnen Antwort wieder.
+**32.** Und Pinehas / der Sohn Eleazars / des Priesters / kehrte wieder um mit den Fürsten / von den Kindern Rubens und von den Kindern Gads aus dem Lande Gilead ins Land Canaan zu den Kindern Israel / und brachten ihnen Antwort wieder.
 
 **33.** Und das Wort gefiel wol in den Augen der Kinder Israel / und die Kinder Israel lobten GOtt / und sagten nicht mehr daß sie hinauf wollten ziehen wider sie mit einem Heer / zu verderben das Land da die Kinder Rubens und die Kinder Gads innen wohneten.
 
@@ -1314,9 +1314,9 @@
 
 ### Das XXIII. Capitel
 
-*Josuä Rede an die general⸗Versammlung des Volcks.*
+*Josuä Rede an die general-Versammlung des Volcks.*
 
-**1.** Und es geschah nach langer Zeit / nachdem daß der HErr Israel zur Ruhe gebracht hatte für allen ihren Feinden rings⸗umher / da Josua alt worden und zu den Jahren gekommen war;
+**1.** Und es geschah nach langer Zeit / nachdem daß der HErr Israel zur Ruhe gebracht hatte für allen ihren Feinden rings-umher / da Josua alt worden und zu den Jahren gekommen war;
 
 **2.** Da berief Josua das gantze Israel / ihre Aeltesten und ihre Häupter / und ihre Richter und ihre Amtleute / und sprach zu ihnen: Ich bin alt worden und zu den Jahren gekommen;
 
@@ -1326,7 +1326,7 @@
 
 **5.** Und der HErr euer GOtt der wird sie vor euch her ausstossen / und wird sie vor eurem Angesicht vertreiben / und ihr werdet ihr Land erblich besitzen / gleichwie euch der HErr euer GOtt geredt hat.
 
-**6.** Darum so stärcket euch wol / daß ihr bewahret und thut alles was geschrieben stehet im Gesetz⸗Buch Moseh / daß ihr mitnichten davon weichet zur Rechten noch zur Lincken;
+**6.** Darum so stärcket euch wol / daß ihr bewahret und thut alles was geschrieben stehet im Gesetz-Buch Moseh / daß ihr mitnichten davon weichet zur Rechten noch zur Lincken;
 
 **7.** Daß ihr mitnichten unter diese Völcker kommet / diese nämlich die bey euch sind übrig geblieben; und ihr sollt an den Namen ihrer Götter nicht gedencken / noch dabey schwören noch ihnen dienen / noch euch vor ihnen bücken.
 
@@ -1350,7 +1350,7 @@
 
 ### Das XXIV. Capitel
 
-*Josuä nochmalige und letzte Ermahnungs⸗Rede an das Volck.*
+*Josuä nochmalige und letzte Ermahnungs-Rede an das Volck.*
 
 **1.** Und Josua versammlete alle Stämme Israels gen Sichem / und berief die Aeltesten von Israel / und dessen Häupter / und dessen Richter / und dessen Amtleute; und sie stellten sich vor das Angesicht GOttes.
 
@@ -1384,7 +1384,7 @@
 
 **16.** Da antwortete das Volck und sprach: Das sey ferne von uns / den HErrn zu verlassen / daß wir andern Göttern dienen sollten!
 
-**17.** Dann der HErr unser GOtt der ist es der uns und unsere Väter aus Egyptenland / aus dem Haus der Knechte / heraufgeführet hat / und der für unsern Augen solche grose Zeichen gethan hat / und uns behütet auf dem ganzen Wege / darauf wir gezogen sind / und unter allen Völckern durch deren Mitten wir hindurchgegangen sind.
+**17.** Dann der HErr unser GOtt der ist es der uns und unsere Väter aus Egyptenland / aus dem Haus der Knechte / heraufgeführet hat / und der für unsern Augen solche grose Zeichen gethan hat / und uns behütet auf dem gantzen Wege / darauf wir gezogen sind / und unter allen Völckern durch deren Mitten wir hindurchgegangen sind.
 
 **18.** Und der HErr trieb alle die Völcker und die Amoriter die im Lande wohneten / vor unserm Angesicht aus. So wollen wir auch dem HErrn dienen: Dann er ist unser GOtt.
 
@@ -1402,7 +1402,7 @@
 
 **25.** Also machte Josua an demselben Tage einen Bund mit dem Volck / und stellte ihm das zur Einsetzung und Recht zu Sichem.
 
-**26.** Und Josua schrieb diese Worte ins Gesetz⸗Buch GOttes / und nahm einen grosen Stein und richtete ihn auf daselbst unter der Eiche / die bey dem Heiligthum des HErrn war.
+**26.** Und Josua schrieb diese Worte ins Gesetz-Buch GOttes / und nahm einen grosen Stein und richtete ihn auf daselbst unter der Eiche / die bey dem Heiligthum des HErrn war.
 
 **27.** Und Josua sprach zu dem gantzen Volck: Siehe dieser Stein soll unter uns zum Zeugniß seyn! Dann derselbe hat gehöret alle Reden des HErrn die er mit uns geredt hat. Ja er soll unter euch zum Zeugniß seyn / daß ihr nicht etwa euren GOtt verläugnen möget.
 
@@ -1410,7 +1410,7 @@
 
 **29.** Und es begab sich nach diesen Geschichten / daß Josua / der Sohn Nun / der Knecht des HErrn / starb / da er hundert und zehen Jahre alt war.
 
-**30.** Und sie begruben ihn in der Grentze seines Erbtheils / zu Thimnath⸗Serah das auf dem Gebirge Ephraim ligt von Mitternacht her nach dem Berge Gaas.
+**30.** Und sie begruben ihn in der Grentze seines Erbtheils / zu Thimnath-Serah das auf dem Gebirge Ephraim ligt von Mitternacht her nach dem Berge Gaas.
 
 **31.** Und Israel dienete dem HErrn alle die Tage Josua / und alle die Tage der Aeltesten / welche die Tage verlängerten nach Josua / und welche all des HErrn Werck wußten / das er an Israel gethan hatte.
 
@@ -1442,17 +1442,17 @@
 
 **9.** Und darnach zogen die Kinder Juda herab zu streiten wider die Cananiter / die auf dem Gebirge und gegen Mittag und in den Gründen wohneten.
 
-**10.** Und Juda zog hin wider die Cananiter die zu Hebron wohneten; der Name aber von Hebron war zuvor Kiriath⸗Arba: und sie schlugen den Sesai und den Ahiman und den Thalmai.
+**10.** Und Juda zog hin wider die Cananiter die zu Hebron wohneten; der Name aber von Hebron war zuvor Kiriath-Arba: und sie schlugen den Sesai und den Ahiman und den Thalmai.
 
-**11.** Und er zog von dannen wider die Einwohner zu Debir: der Name aber von Debir war zuvor Kiriath⸗Sepher.
+**11.** Und er zog von dannen wider die Einwohner zu Debir: der Name aber von Debir war zuvor Kiriath-Sepher.
 
-**12.** Und Caleb sprach: Wer Kiriath⸗Sepher schlagen und sie gewinnen wird / dem will ich meine Tochter Achsa zum Weibe geben.
+**12.** Und Caleb sprach: Wer Kiriath-Sepher schlagen und sie gewinnen wird / dem will ich meine Tochter Achsa zum Weibe geben.
 
 **13.** Da gewann sie Othniel / der Sohn Kenas / des Bruders Calebs / der jünger als er war / und er gab ihm seine Tochter Achsa zum Weibe.
 
 **14.** Es geschah aber als sie einzog / da reitzte sie ihn an / ein Feld von ihrem Vater zu fordern und sie sprang herab von dem Esel. Da sprach Caleb zu ihr: Was ist dir?
 
-**15.** Und sie sprach zu ihm: Gib mir einen Segen! Dann du hast mir ein Mittags⸗Land gegeben / so wollest du mir auch Wasserquellen geben. Da gab ihr Caleb Quellen in der Höhe und Quellen unten.
+**15.** Und sie sprach zu ihm: Gib mir einen Segen! Dann du hast mir ein Mittags-Land gegeben / so wollest du mir auch Wasserquellen geben. Da gab ihr Caleb Quellen in der Höhe und Quellen unten.
 
 **16.** Und die Kinder des Keniters / Moseh Schwagers / zogen herauf aus der Palmen Stadt mit den Kindern Juda in die Wüsten Juda / die da ligt gegen Mittag von Arad: Dann er war hingezogen und wohnete unter dem Volck.
 
@@ -1488,7 +1488,7 @@
 
 **32.** Sondern die Aseriter wohneten unter den Cananitern die im Lande wohneten; dann sie vertrieben sie nicht.
 
-**33.** Naphthali vertrieb nicht die Einwohner zu Beth⸗Semes / noch die Einwohner zu Beth⸗Anath / sondern wohnete unter den Cananitern die im Lande wohneten: aber die Einwohner zu Beth⸗Semes und zu Beth⸗Anath wurden ihnen zinsbar.
+**33.** Naphthali vertrieb nicht die Einwohner zu Beth-Semes / noch die Einwohner zu Beth-Anath / sondern wohnete unter den Cananitern die im Lande wohneten: aber die Einwohner zu Beth-Semes und zu Beth-Anath wurden ihnen zinsbar.
 
 **34.** Und die Amoriter drungen die Kinder Dan aufs Gebirge: dann sie verstatteten ihnen nicht daß sie herunter in das Thal kämen.
 
@@ -1516,7 +1516,7 @@
 
 **8.** Da aber Josua / der Sohn Nun / der Knecht des HErrn / gestorben war / als er hundert und zehen Jahre alt war;
 
-**9.** Und sie ihn begraben hatten in die Grentze seines Erbtheils zu Thimnath⸗Heres auf dem Gebirge Ephraim / von Mitternacht her nach dem Berge Gaas:
+**9.** Und sie ihn begraben hatten in die Grentze seines Erbtheils zu Thimnath-Heres auf dem Gebirge Ephraim / von Mitternacht her nach dem Berge Gaas:
 
 **10.** Da auch alle dasselbe Geschlecht zu ihren Vätern versammlet war; da kam ein ander Geschlecht auf nach ihnen / die den HErrn nicht kannten / noch auch das Werck das er an Israel gethan hatte.
 
@@ -1554,7 +1554,7 @@
 
 **2.** Nur damit die Geschlechte der Kinder Israel es wissen mögten / daß er sie den Streit lehrete / wenigstens die so vorhin nichts davon gewußt haben:
 
-**3.** Nämlich fünff Fürsten der Philister / und alle Cananiter und die Zidonier und die Heviter die am Berge Libanon wohneten / von dem Berge Baal⸗Hermon an bis man kommet gen Hamath.
+**3.** Nämlich fünff Fürsten der Philister / und alle Cananiter und die Zidonier und die Heviter die am Berge Libanon wohneten / von dem Berge Baal-Hermon an bis man kommet gen Hamath.
 
 **4.** Sie waren aber / Israel durch dieselbe zu versuchen / daß es kund würde / ob sie den Geboten des HErrn gehorchen wollten / die er ihren Vätern geboten hatte durch den Dienst Moseh.
 
@@ -1574,7 +1574,7 @@
 
 **12.** Aber die Kinder Israel fuhren fort Böses zu thun in den Augen des HErrn: Da stärckte der HErr Eglon den König der Moabiter wider Israel / darum daß sie Böses thäten in den Augen des HErrn.
 
-**13.** Und er sammlete zu sich die Kinder Ammon und die Amalekiter / und zog hin und schlug Israel / und sie nahmen die Palmen⸗Stadt erblich ein.
+**13.** Und er sammlete zu sich die Kinder Ammon und die Amalekiter / und zog hin und schlug Israel / und sie nahmen die Palmen-Stadt erblich ein.
 
 **14.** Und die Kinder Israel dieneten dem Eglon / der Moabiter König / achtzehen Jahre.
 
@@ -1588,17 +1588,17 @@
 
 **19.** Er aber kehrte wieder um von den geschnitzten Bildern die bey Gilgal waren / und er sprach: Ich habe ein geheimes Wort an dich / o König! Da sprach er: Schweige! Und es giengen von ihm hinaus alle die bey ihm stunden.
 
-**20.** Und Ehud gieng zu ihm hinein: er aber saß in einem kühlen Ober⸗Saal / der für ihn allein war. Und Ehud sprach: Ich habe GOttes Wort an dich! Da stund er auf von dem Stul.
+**20.** Und Ehud gieng zu ihm hinein: er aber saß in einem kühlen Ober-Saal / der für ihn allein war. Und Ehud sprach: Ich habe GOttes Wort an dich! Da stund er auf von dem Stul.
 
 **21.** Ehud aber streckte seine lincke Hand aus / und nahm das Schwerdt von seiner rechten Hüffte / und stieß es ihm in den Bauch:
 
 **22.** Daß auch der Griff der Schneide nach hineinfuhr / und das Fett hinter der Schneiden sich zuschloß / weil er das Schwerdt nicht aus seinem Bauch zog; und es gieng zum Hintern aus.
 
-**23.** Ehud aber gieng zum Vorgemach hinaus / und verschloß die Thüren des Ober⸗Saals hinter ihm und riegelte zu.
+**23.** Ehud aber gieng zum Vorgemach hinaus / und verschloß die Thüren des Ober-Saals hinter ihm und riegelte zu.
 
-**24.** Da er nun hinausgegangen war / so kamen seine Knechte hinein: und als sie sahen / siehe da waren die Thüren des Ober⸗Saals zugeriegelt; und sie sprachen: Er bedeckt gewiß seine Füsse in der kühlen Kammer.
+**24.** Da er nun hinausgegangen war / so kamen seine Knechte hinein: und als sie sahen / siehe da waren die Thüren des Ober-Saals zugeriegelt; und sie sprachen: Er bedeckt gewiß seine Füsse in der kühlen Kammer.
 
-**25.** Da sie aber harreten bis sie sich schämeten / dann siehe er thät die Thüren des Ober⸗Saals nicht auf / so nahmen sie den Schlüssel und machten auf: und siehe ihr Herr lag todt auf der Erden.
+**25.** Da sie aber harreten bis sie sich schämeten / dann siehe er thät die Thüren des Ober-Saals nicht auf / so nahmen sie den Schlüssel und machten auf: und siehe ihr Herr lag todt auf der Erden.
 
 **26.** Ehud aber war entrunnen / indem sie verzogen / und er war für den geschnitzten Bildern vorbeygegangen / und entrann gen Seirath.
 
@@ -1610,7 +1610,7 @@
 
 **30.** Also wurden die Moabiter an demselben Tage gedemüthiget unter die Hand Israels / und das Land war still achtzig Jahre.
 
-**31.** Und nach ihm war Samgar / der Sohn Anath: der schlug von den Philistern sechshundert Mann mit einem Ochsen⸗Stecken. Also erlösete auch dieser Israel.
+**31.** Und nach ihm war Samgar / der Sohn Anath: der schlug von den Philistern sechshundert Mann mit einem Ochsen-Stecken. Also erlösete auch dieser Israel.
 
 ### Das IV. Capitel
 
@@ -1618,7 +1618,7 @@
 
 **1.** Aber die Kinder Israel fuhren fort Böses zu thun in den Augen des HErrn / da Ehud gestorben war.
 
-**2.** Und der HErr verkauffte sie in die Hand Jabins / der Cananiter Königs / der zu Hazor regirte; und sein Heers⸗Fürst war Sisera / und derselbe wohnete zu Haroseth der Heyden.
+**2.** Und der HErr verkauffte sie in die Hand Jabins / der Cananiter Königs / der zu Hazor regirte; und sein Heers-Fürst war Sisera / und derselbe wohnete zu Haroseth der Heyden.
 
 **3.** Und die Kinder Israel schryen zu dem HErrn: Dann er hatte neunhundert eiserne Wagen / und derselbe unterdrückte die Kinder Israel mit Gewalt zwantzig Jahre.
 
@@ -1628,7 +1628,7 @@
 
 **6.** Und sie sandte hin und ließ rufen Barak / dem Sohn Abinoam / von Kedes Naphthali / und sprach zu ihm: Hat nicht der HErr der GOtt Israels geboten; Gehe und ziehe dich auf den Berg Thabor hin / und nimm mit dir zehentausend Mann von den Kindern Naphthali und von den Kindern Sebulon?
 
-**7.** Dann ich will Sisera / den Heers⸗Fürsten Jabins / zu dir hin ziehen an den Bach Kison / mit seinen Wagen und mit seiner Menge / und will ihn in deine Hand geben.
+**7.** Dann ich will Sisera / den Heers-Fürsten Jabins / zu dir hin ziehen an den Bach Kison / mit seinen Wagen und mit seiner Menge / und will ihn in deine Hand geben.
 
 **8.** Und Barak sprach zu ihr: Wann du wirst mit mir ziehen / so will ich hinziehen. Wirst du aber nicht mit mir ziehen / so werde ich nicht hinziehen.
 
@@ -1652,7 +1652,7 @@
 
 **18.** Jael aber gieng heraus Sisera entgegen / und sprach zu ihm: Kehre ein mein Herr / kehre ein zu mir / fürchte dich nicht! Und er kehrte zu ihr ein in die Hütte / und sie deckte ihn zu mit einer Decke.
 
-**19.** Er aber sprach zu ihr: Gib mir doch ein wenig Wassers zu trincken! dann mich dürstet. Da thät sie auf einen Milch⸗Topff / und gab ihm zu trincken und deckte ihn zu.
+**19.** Er aber sprach zu ihr: Gib mir doch ein wenig Wassers zu trincken! dann mich dürstet. Da thät sie auf einen Milch-Topff / und gab ihm zu trincken und deckte ihn zu.
 
 **20.** Und er sprach zu ihr: Tritt in der Hütten Thür / und so es geschähe / daß iemand kommen und dich fragen wird und sprechen: Ist iemand hie? so sollst du sagen; Niemand.
 
@@ -1682,7 +1682,7 @@
 
 **7.** Es hatte aufgehört die Bauerschafft in Israel; sie hatte aufgehört / bis daß ich Debora bin aufgestanden / daß ich bin aufgestanden als eine Mutter in Israel.
 
-**8.** Da man neue Götter erwählte / dazumal bestriet er die Thore. Wurde auch wol ein Schild oder Spieß gesehen unter vierzig⸗tausenden in Israel?
+**8.** Da man neue Götter erwählte / dazumal bestriet er die Thore. Wurde auch wol ein Schild oder Spieß gesehen unter vierzig-tausenden in Israel?
 
 **9.** Mein Hertz ist für die Gesetzgeber Israels / die sich freywillig dargestellt haben unter dem Volck: Lobet den HErrn!
 
@@ -1694,7 +1694,7 @@
 
 **13.** Dazumal hat er unterworffen den der übergeblieben war denen Herrlichen im Volck: der HErr hat mir unterworffen den so von den Helden war.
 
-**14.** Von Ephraim an war ihre Wurtzel wider Amalek: hinter dir her war Benjamin unter deinen Völckern. Von Machir sind die Gesetzgeber herabgekommen / und von Sebulon die so den Schreib⸗Griffel führen.
+**14.** Von Ephraim an war ihre Wurtzel wider Amalek: hinter dir her war Benjamin unter deinen Völckern. Von Machir sind die Gesetzgeber herabgekommen / und von Sebulon die so den Schreib-Griffel führen.
 
 **15.** Auch waren die Fürsten in Isaschar mit Debora / und Isaschar wurde also wie Barak auf seinen Füssen in das Thalgesandt. In den Theilen Rubens waren die Einbildungen des Hertzens gros.
 
@@ -1704,13 +1704,13 @@
 
 **18.** Sebulon ist ein Volck gewesen / das seine Seele verschmähet hat zum Sterben zu: auch Naphthali / auf den Höhen des Feldes.
 
-**19.** Es kamen die Könige: sie stritten; dazumal stritten die Könige Canaans zu Thaanach am Wasser Megiddo: sie brachten keinen Gelt⸗Gewinnst davon.
+**19.** Es kamen die Könige: sie stritten; dazumal stritten die Könige Canaans zu Thaanach am Wasser Megiddo: sie brachten keinen Gelt-Gewinnst davon.
 
 **20.** Vom Himmel stritte man: die Sterne in ihren Läuffen stritten wider Sisera.
 
 **21.** Der Bach Kison schwemmte sie weg / der uralte Bach / der Bach Kison. Du hast / meine Seele / die Stärcke untertreten.
 
-**22.** Dazumal wurden die Pferds⸗Hufen zerschlagen von dem Rennen / dem Rennen seiner Mächtigen.
+**22.** Dazumal wurden die Pferds-Hufen zerschlagen von dem Rennen / dem Rennen seiner Mächtigen.
 
 **23.** Verfluchet Meros! sprach des HErrn Engel: verfluchet zum hefftigsten ihre Einwohner / dieweil sie nicht gekommen sind zur Hülffe des HErrn / zur Hülffe des HErrn / unter den Helden!
 
@@ -1718,7 +1718,7 @@
 
 **25.** Er forderte Wasser / da gab sie Milch: in einer herrlichen Schale brachte sie Butter dar.
 
-**26.** Es griffen zu / ihre eine Hand zum Nagel / und ihre Rechte zum Arbeits⸗Hammer / und sie schlug auf Sisera zu / sie zerquetschte sein Haupt / ja sie drung tief ein / und ließ es durch seine Schläfe herdurchgehen.
+**26.** Es griffen zu / ihre eine Hand zum Nagel / und ihre Rechte zum Arbeits-Hammer / und sie schlug auf Sisera zu / sie zerquetschte sein Haupt / ja sie drung tief ein / und ließ es durch seine Schläfe herdurchgehen.
 
 **27.** Zwischen ihren Füssen krümmete er sich / fiel dahin und lag da; zwischen ihren Füssen krümmete er sich und fiel dahin: Woselbst er sich krümmete / daselbst fiel er hin gantz darniedergeschlagen.
 
@@ -1754,7 +1754,7 @@
 
 **10.** Und sprach zu euch: Ich bin der HErr euer GOtt; Förchtet nicht der Amoriter Götter / in welcher Land ihr wohnet! Und ihr habt meiner Stimme nicht gehorchet.
 
-**11.** Und ein Engel des HErrn kam und setzte sich unter die Eiche die zu Ophra war / welche dem Joas / dem Abi⸗Esriter gehörte: und sein Sohn Gideon drasch Weitzen bey der Kelter / um es zu flüchten für den Midianitern.
+**11.** Und ein Engel des HErrn kam und setzte sich unter die Eiche die zu Ophra war / welche dem Joas / dem Abi-Esriter gehörte: und sein Sohn Gideon drasch Weitzen bey der Kelter / um es zu flüchten für den Midianitern.
 
 **12.** Und des HErrn Engel erschien ihm / und sprach zu ihm: Der HErr ist mit dir / du tapferer Held!
 
@@ -1768,9 +1768,9 @@
 
 **17.** Da sprach er zu ihm: Lieber hab ich Gnade gefunden in deinen Augen / so wollest du mir ein Zeichen machen / daß du es seyest der mit mir redet.
 
-**18.** Du wollest doch nicht von hinnen weichen bis daß ich zu dir komme / und bringe mein Speis⸗Opffer heraus / und setze es vor dein Angesicht. Und er sprach: Ich will bleiben bis daß du wiederkommest.
+**18.** Du wollest doch nicht von hinnen weichen bis daß ich zu dir komme / und bringe mein Speis-Opffer heraus / und setze es vor dein Angesicht. Und er sprach: Ich will bleiben bis daß du wiederkommest.
 
-**19.** Und Gideon kam und machte ein Ziegen⸗Böcklein zurecht / und von einem Epha Mähl ungesäurte Kuchen: das Fleisch legte er in den Korb / und die Brüh thät er in das Töpffen / und brachts zu ihm heraus unter die Eiche / und setzte es dar.
+**19.** Und Gideon kam und machte ein Ziegen-Böcklein zurecht / und von einem Epha Mähl ungesäurte Kuchen: das Fleisch legte er in den Korb / und die Brüh thät er in das Töpffen / und brachts zu ihm heraus unter die Eiche / und setzte es dar.
 
 **20.** Aber der Engel GOttes sprach zu ihm: Nimm das Fleisch und die ungesäurte Kuchen / und lege es auf diesen Felsen / und geuß die Brüh aus. Und er thät also.
 
@@ -1780,7 +1780,7 @@
 
 **23.** Und der HErr sprach zu ihm: Friede sey mit dir / förchte dich nicht / du wirst nicht sterben!
 
-**24.** Da bauete Gideon daselbst einen Altar dem HErrn / und der HErr hieß ihn: Friede. Bis auf diesen Tag ist noch derselbe zu Ophra des Abi⸗Esriters.
+**24.** Da bauete Gideon daselbst einen Altar dem HErrn / und der HErr hieß ihn: Friede. Bis auf diesen Tag ist noch derselbe zu Ophra des Abi-Esriters.
 
 **25.** Und es geschah in derselben Nacht / da sprach der HErr zu ihm: Nimm einen Farren unter den Ochsen die deinem Vater sind / nämlich den zweyten Farren der siebenjährig ist / und reiß nieder den Altar Baals der deinem Vater ist / und haue ab den Hayn der dabey stehet;
 
@@ -1838,7 +1838,7 @@
 
 **10.** Förchtest du dich aber hinabzugehen / so gehe du mit deinem Knaben Pura hinab nach dem Lager;
 
-**11.** Daß du hörest was sie reden: Darnach aber laß sich deine Hände stärcken / daß du hinabgehest in das Lager. Da gieng er mit seinem Knaben Pura hinab an das Aeusserste der Heers⸗Ordnungen / die im Lager waren.
+**11.** Daß du hörest was sie reden: Darnach aber laß sich deine Hände stärcken / daß du hinabgehest in das Lager. Da gieng er mit seinem Knaben Pura hinab an das Aeusserste der Heers-Ordnungen / die im Lager waren.
 
 **12.** Und die Midianiter und Amalekiter und alle die gegen Morgen lagen in dem Thal / wie die Heuschrecken in der Menge / und ihre Kamele waren nicht zu zählen / wie der Sand der am Ufer des Meers ist / in der Menge.
 
@@ -1874,7 +1874,7 @@
 
 **1.** Und die Männer von Ephraim sprachen zu ihm: Was ist das vor eine Sache / die du uns gethan hast / daß du uns nicht riefest / da du hinzogest zu streiten wider die Midianiter? Und sie zancten sich gewaltig mit ihm.
 
-**2.** Er aber sprach zu ihnen: Was hab ich jetzt gethan wie ihr? Ist nicht die Nachlese Ephraims besser dann die Weinlese AbiEsers?
+**2.** Er aber sprach zu ihnen: Was hab ich ietzt gethan wie ihr? Ist nicht die Nachlese Ephraims besser dann die Weinlese AbiEsers?
 
 **3.** GOtt hat die Fürsten der Midianiter / den Oreb und den Seeb / in eure Hand gegeben; und wie hätte ich vermogt zu thun wie ihr? Da ließ ihr Unmuth von ihm ab / als er diß Wort redete.
 
@@ -1890,7 +1890,7 @@
 
 **9.** Und er sprach auch zu den Männern zu Pnuel und sagte: Wann ich mit Frieden wiederkomme / will ich diesen Thurn abbrechen.
 
-**10.** Sebah aber und Zalmuna waren zu Karkor / und ihr Lager war bey ihnen bey fünffzehen⸗tausend / die alle überblieben waren vom gantzen Lager derer gegen Morgen. Dann hundert und zwantzig tausend Mann waren gefallen / die das Schwerdt auszogen.
+**10.** Sebah aber und Zalmuna waren zu Karkor / und ihr Lager war bey ihnen bey fünffzehen-tausend / die alle überblieben waren vom gantzen Lager derer gegen Morgen. Dann hundert und zwantzig tausend Mann waren gefallen / die das Schwerdt auszogen.
 
 **11.** Und Gideon zog hinauf des Weges nach denen die in Hütten wohneten / gegen Morgen von Nobah und Jogbeha / und schlug das Lager: dann das Lager war sicher.
 
@@ -1906,11 +1906,11 @@
 
 **17.** Und den Thurn zu Pnuel brach er ab / und erwürgete die Männer der Stadt.
 
-**18.** Und er sprach zu Sebah und zu Zalmuna: Wie waren die Männer die ihr erwürgetet zu Thabor? Und sie sprachen: Wie du bist so waren sie / ein ieglicher war nach der Gestallt von Königes⸗Kindern.
+**18.** Und er sprach zu Sebah und zu Zalmuna: Wie waren die Männer die ihr erwürgetet zu Thabor? Und sie sprachen: Wie du bist so waren sie / ein ieglicher war nach der Gestallt von Königes-Kindern.
 
 **19.** Er aber sprach: Sie sind meine Brüder / meiner Mutter Söhne / gewest. So wahr der HErr lebt / wo ihr sie hättet leben lassen / so wollte ich euch nicht erwürget haben!
 
-**20.** Und er sprach zu Jether / seinem Erstgebornen: Stehe auf und erwürge sie! Aber der Knabe zog sein Schwerdt nicht aus: dann er forchte sich / weil er noch ein Knabe war.
+**20.** Und er sprach zu Jether / seinem Erstgebohrnen: Stehe auf und erwürge sie! Aber der Knabe zog sein Schwerdt nicht aus: dann er forchte sich / weil er noch ein Knabe war.
 
 **21.** Da sprach Sebah und Zalmuna: Stehe du auf und mache dich an uns! Dann wie der Mann ist / so ist seine Krafft. Also stund Gideon auf und erwürgete den Sebah und den Zalmuna / und nahm die Spangen die an ihrer Kamelen Hälsen waren.
 
@@ -1918,11 +1918,11 @@
 
 **23.** Aber Gideon sprach zu ihnen: Ich will nicht über euch herrschen / und mein Sohn soll auch nicht über euch herrschen; der HErr soll über euch herrschen.
 
-**24.** Ferner sprach Gideon zu ihnen: Ich will eine Bitte von euch begehren / daß ihr mir gebet ein ieglicher ein Stirn⸗Band von seinem Raub. Dann sie hatten göldene Stirn⸗Bande / weil sie Ismaeliter waren.
+**24.** Ferner sprach Gideon zu ihnen: Ich will eine Bitte von euch begehren / daß ihr mir gebet ein ieglicher ein Stirn-Band von seinem Raub. Dann sie hatten göldene Stirn-Bande / weil sie Ismaeliter waren.
 
-**25.** Und sie sprachen: Wir wollen es gerne geben. Und sie breiteten ein Kleid aus / und warfen daselbsthin ein ieglicher ein Stirn⸗Band von seinem Raub.
+**25.** Und sie sprachen: Wir wollen es gerne geben. Und sie breiteten ein Kleid aus / und warfen daselbsthin ein ieglicher ein Stirn-Band von seinem Raub.
 
-**26.** Und es war das Gewicht der göldenen Stirn⸗Bande die er begehrt hatte tausend und siebenhundert Seckel Golds / ohne die Spangen und die Ketten und purperne Kleider die der Midianiter Könige trugen / und ohne die Halsbande die an ihrer Kamelen Hälsen waren.
+**26.** Und es war das Gewicht der göldenen Stirn-Bande die er begehrt hatte tausend und siebenhundert Seckel Golds / ohne die Spangen und die Ketten und purperne Kleider die der Midianiter Könige trugen / und ohne die Halsbande die an ihrer Kamelen Hälsen waren.
 
 **27.** Und Gideon machte einen Leibrock daraus / und legte ihn in seine Stadt zu Ophra: und gantz Israel hurete demselben nach daselbst / und es gerieth dem Gideon und seinem Hause zum Strick.
 
@@ -1958,7 +1958,7 @@
 
 **6.** Und es versammleten sich alle Bürger von Sichem / und das gantze Haus Millo / und sie giengen hin und machten Abimelech zum König / bey der Eichen des aufgerichteten Maals / das zu Sichem ist.
 
-**7.** Und sie sagtens an dem Jotham / und er gieng hin und trat auf die Höhe des Berges Gerissim / und hub auf seine Stime und rief / und sprach zu ihnen: Höret mir zu ihr Bürger zu Sichem / daß euch GOtt anhöre!
+**7.** Und sie sagtens an dem Jotham / und er gieng hin und trat auf die Höhe des Berges Gerissim / und hub auf seine Stimme und rief / und sprach zu ihnen: Höret mir zu ihr Bürger zu Sichem / daß euch GOtt anhöre!
 
 **8.** Die Bäume giengen einst hin / daß sie einen König über sich salbeten / und sprachen zum Oelbaum: Sey du König über uns!
 
@@ -1978,7 +1978,7 @@
 
 **16.** Und nun wo ihr in der Wahrheit und in der Aufrichtigkeit gehandelt / daß ihr Abimelech zum Könige gemacht habt; und wo ihr Gutes bewiesen habt an JerubBaal und an seinem Hause / und wo ihr nach dem Verdienst seiner Hände an ihm gethan habt:
 
-**17.** Daß mein Vater um euert willen gestritten hat / und hat seine Seele von sich dahin⸗geworfen daß er euch errettete aus der Hand der Midianiter:
+**17.** Daß mein Vater um euert willen gestritten hat / und hat seine Seele von sich dahin-geworfen daß er euch errettete aus der Hand der Midianiter:
 
 **18.** Und ihr seyt heute aufgestanden wider meines Vaters Haus / und habt seine Söhne erwürget / siebenzig Mann auf einem Stein / und habt Abimelech / seiner Magd Sohn / zum König gemacht über die Bürger zu Sichem / dieweil er euer Bruder ist:
 
@@ -1998,7 +1998,7 @@
 
 **26.** Es kam aber Gaal / der Sohn Ebed / und seine Brüder / und giengen nach Sichem über: und die Bürger zu Sichem verliessen sich auf ihn.
 
-**27.** Und sie zogen heraus aufs Feld / und lasen ihre Weinberge ab und kelterten / und machten Lob⸗Lieder / und giengen in ihres Gottes Haus / und assen und truncken und fluchten dem Abimelech.
+**27.** Und sie zogen heraus aufs Feld / und lasen ihre Weinberge ab und kelterten / und machten Lob-Lieder / und giengen in ihres Gottes Haus / und assen und truncken und fluchten dem Abimelech.
 
 **28.** Und Gaal der Sohn Ebed sprach: Wer ist Abimelech? und wer ist Sichem / daß wir ihm dienen sollten? Ist er nicht JerubBaals Sohn / und Sebul sein Befehlshaber? Dienet den Männern von Hemor / des Vaters Sichem! Dann warum sollten wir ihm dienen?
 
@@ -2020,7 +2020,7 @@
 
 **37.** Und Gaal redete noch ferner und sprach: Siehe es kommt Volck herab mitten aus dem Lande / und ein Hauffe kommt auf dem Wege von der Eiche der Tagewähler.
 
-**38.** Da sprach Sebul zu ihm: Wo ist nun hie dein Maul / das da sagte: Wer ist Abimelech / daß wir ihm dienen sollten? Ist das nicht das Volck das du verachtet hast? Zeuch doch jetzt aus / und streite mit ihm.
+**38.** Da sprach Sebul zu ihm: Wo ist nun hie dein Maul / das da sagte: Wer ist Abimelech / daß wir ihm dienen sollten? Ist das nicht das Volck das du verachtet hast? Zeuch doch ietzt aus / und streite mit ihm.
 
 **39.** Da zog Gaal aus vor den Bürgern zu Sichem her / und stritt wider Abimelech.
 
@@ -2070,7 +2070,7 @@
 
 **3.** Und nach ihm machte sich auf Jair / ein Gileaditer / und er richtete Israel zwey und zwantzig Jahre.
 
-**4.** Und er hatte dreyssig Söhne / die auf dreyssig Esel⸗Füllen ritten: und diese hatten dreyssig Städte / dieselbe hieß man die Dörfer Jair bis auf diesen Tag / welche im Lande Gilead sind.
+**4.** Und er hatte dreyssig Söhne / die auf dreyssig Esel-Füllen ritten: und diese hatten dreyssig Städte / dieselbe hieß man die Dörfer Jair bis auf diesen Tag / welche im Lande Gilead sind.
 
 **5.** Und Jair starb / und ward begraben zu Kamon.
 
@@ -2104,7 +2104,7 @@
 
 *Die Erlösung durch Jephtah.*
 
-**1.** Und Jephtah ein Gileaditer war ein tapferer Held / er war aber ein Huren⸗Kind: Gilead aber hatte Jephtah gezeuget.
+**1.** Und Jephtah ein Gileaditer war ein tapferer Held / er war aber ein Huren-Kind: Gilead aber hatte Jephtah gezeuget.
 
 **2.** Als nun Gileads Weib ihm Kinder gebahr / und des Weibs Kinder gros wurden; da stiessen sie Jephtah aus / und sprachen zu ihm: Du sollst nicht erben in unsers Vaters Haus; dann du bist eines andern Weibes Sohn.
 
@@ -2116,7 +2116,7 @@
 
 **6.** Und sie sprachen zu Jephtah: Komm und sey unser Obrister / daß wir streiten wider die Kinder Ammon.
 
-**7.** Aber Jephtah sprach zu den Aeltesten von Gilead: Seyt ihr es nicht die mich hassen / und mich aus meines Vaters Haus gestossen haben? Und warum kommt ihr iezt zu mir / nachdem euch angst ist?
+**7.** Aber Jephtah sprach zu den Aeltesten von Gilead: Seyt ihr es nicht die mich hassen / und mich aus meines Vaters Haus gestossen haben? Und warum kommt ihr ietzt zu mir / nachdem euch angst ist?
 
 **8.** Und die Aeltesten von Gilead sprachen zu Jephtah: Darum kommen wir ietzt wieder zu dir / daß du mit uns ziehest / und wider die Kinder Ammon streitest / und seyest unser Haupt / über alle die in Gilead wohnen.
 
@@ -2152,7 +2152,7 @@
 
 **24.** Würdest du nicht / was dein Gott Camos vor dir vertrieben / dasselbe erblich einnehmen? So auch alles / was der HErr unser GOtt vor uns vertrieben hat / dasselbe wollen wir erblich einnehmen.
 
-**25.** Und nun bist du viel besser dann Balak / der Sohn Zippor / der Moabiter König? Hat der auch ie eine Streit⸗Sache mit Israel gehabt / oder ie wider sie gekrieget?
+**25.** Und nun bist du viel besser dann Balak / der Sohn Zippor / der Moabiter König? Hat der auch ie eine Streit-Sache mit Israel gehabt / oder ie wider sie gekrieget?
 
 **26.** Indem Israel dreyhundert Jahre gewohnet hat in Heßbon und in ihren Töchtern / und in Aroer und in ihren Töchtern / und in allen den Städten die an den Seiten des Arnons liegen: Warum habt ihrs dann nicht innerhalb dieser Zeit errettet?
 
@@ -2188,9 +2188,9 @@
 
 *Jephtahs Handel mit den Ephraimiten / und drey nachfolgende Richter / Jbzan / Elon und Abdon.*
 
-**1.** Und die Männer von Ephraim wurden zusammen⸗berufen und zogen hinüber nach Mitternacht zu / und sprachen zu Jephtah: Warum bist du hinübergezogen zu streiten wider die Kinder Ammon / und hast uns nicht gerufen / daß wir mit dir gezogen wären? Wir wollen dein Haus über dir mit Feur verbrennen!
+**1.** Und die Männer von Ephraim wurden zusammen-berufen und zogen hinüber nach Mitternacht zu / und sprachen zu Jephtah: Warum bist du hinübergezogen zu streiten wider die Kinder Ammon / und hast uns nicht gerufen / daß wir mit dir gezogen wären? Wir wollen dein Haus über dir mit Feur verbrennen!
 
-**2.** Und Jephtah sprach zu ihnen: Ich und mein Volck hatten eine grose Streit⸗Sache mit den Kindern Ammon / und ich ließ euch berufen; aber ihr habt mich nicht aus ihrer Hand erlöset.
+**2.** Und Jephtah sprach zu ihnen: Ich und mein Volck hatten eine grose Streit-Sache mit den Kindern Ammon / und ich ließ euch berufen; aber ihr habt mich nicht aus ihrer Hand erlöset.
 
 **3.** Und als ich sahe / daß ihr mich nicht erlöstet; da stellte ich meine Seele in meine Hand / und zog hinüber wider die Kinder Ammon / und der HErr gab sie in meine Hand. Warum komt ihr dann diesen Tag zu mir herauf wider mich zu streiten?
 
@@ -2234,7 +2234,7 @@
 
 **6.** Da kam das Weib und sagte es ihrem Manne und sprach: Es kam ein Mann GOttes zu mir / und sein Ansehen war wie das Ansehen eines Engels GOttes / sehr erschröcklich / daß ich ihn nicht fragte / woher er wäre; er zeigte mir auch seinen Namen nicht an.
 
-**7.** Er sprach aber zu mir: Siehe du wirst schwanger werden und einen Sohn gebähren; so trincke nun keinen Wein noch starck Getränke / und iß gar nichts Unreines: Dann der Knabe soll ein Abgesonderter GOttes seyn von Mutterleibe an / bis an den Tag seines Todes.
+**7.** Er sprach aber zu mir: Siehe du wirst schwanger werden und einen Sohn gebähren; so trincke nun keinen Wein noch starck Geträncke / und iß gar nichts Unreines: Dann der Knabe soll ein Abgesonderter GOttes seyn von Mutterleibe an / bis an den Tag seines Todes.
 
 **8.** Da bat Manoah den HErrn und sprach: Ach HErr! laß doch den Mann GOttes / den du gesandt hast / nochmals zu uns kommen / daß er uns lehre / was wir dem Knaben thun sollen der gebohren soll werden.
 
@@ -2248,7 +2248,7 @@
 
 **13.** Und der Engel des HErrn sprach zu Manoah: Für allem das ich zu dem Weibe gesagt habe soll sie sich hüten.
 
-**14.** Sie soll nicht essen von allem was von dem Weinstock kommet / und soll keinen Wein noch starck Getränke trincken / und gar nichts unreines essen. Alles was ich ihr geboten habe soll sie halten.
+**14.** Sie soll nicht essen von allem was von dem Weinstock kommet / und soll keinen Wein noch starck Geträncke trincken / und gar nichts unreines essen. Alles was ich ihr geboten habe soll sie halten.
 
 **15.** Und Manoah sprach zum Engel des HErrn: Laß uns doch dich aufhalten; so wollen wir vor deinem Angesicht ein Ziegenböcklein zubereiten.
 
@@ -2292,15 +2292,15 @@
 
 **8.** Und nach etlichen Tagen kam er wieder / daß er sie nähme / und er wiech abseit / daß er das Aas des Löwen besähe; und siehe da war ein Bienenschwarm in des Löwen Körper / und Honig.
 
-**9.** Und er nahm davon heraus in seine Hände / und gieng immer fort und aß / und gieng zu seinem Vater und zu seiner Mutter / und gab ihnen daß sie aßen: er zeigte es ihnen aber nicht an / daß er aus des Löwen Körper den Honig herausgenommen hätte.
+**9.** Und er nahm davon heraus in seine Hände / und gieng immer fort und aß / und gieng zu seinem Vater und zu seiner Mutter / und gab ihnen daß sie assen: er zeigte es ihnen aber nicht an / daß er aus des Löwen Körper den Honig herausgenommen hätte.
 
 **10.** Und da sein Vater hinabkam zu dem Weibe / so machte Simson daselbst eine Mahlzeit: Dann also pflegten die Jünglinge zu thun.
 
 **11.** Und es geschah / als sie ihn sahen / da nahmen sie dreyssig Gesellen daß sie bey ihm seyn sollten.
 
-**12.** Simson aber sprach zu ihnen: Ich will euch doch ein Räthsel aufgeben; wann ihr mir dasselbe die sieben Tage der Mahlzeit recht anzeigen und es treffen werdet / so will ich euch dreyssig Ober⸗Hemder und dreyssig Feyr⸗Kleider geben.
+**12.** Simson aber sprach zu ihnen: Ich will euch doch ein Räthsel aufgeben; wann ihr mir dasselbe die sieben Tage der Mahlzeit recht anzeigen und es treffen werdet / so will ich euch dreyssig Ober-Hemder und dreyssig Feyr-Kleider geben.
 
-**13.** Werdet ihrs aber mir nicht können anzeigen / so sollt ihr mir dreyssig Ober⸗Hemder und dreyssig Feyr⸗Kleider geben. Und sie sprachen zu ihm: Gib uns dein Räthsel auf / so wollen wir es hören.
+**13.** Werdet ihrs aber mir nicht können anzeigen / so sollt ihr mir dreyssig Ober-Hemder und dreyssig Feyr-Kleider geben. Und sie sprachen zu ihm: Gib uns dein Räthsel auf / so wollen wir es hören.
 
 **14.** Und er sprach zu ihnen: Speise gieng von dem Fresser / und Süssigkeit gieng aus von dem Starcken. Und sie konten in dreyen Tagen das Räthsel nicht anzeigen.
 
@@ -2312,7 +2312,7 @@
 
 **18.** Da sprachen die Männer der Stadt zu ihm am siebenden Tage / ehe die Sonne untergieng: Was ist süsser dann Honig? und was ist stärcker dann ein Löwe? Aber er sprach zu ihnen: Wann ihr nicht hättet mit meinem Kalb gepflüget / ihr hättet mein Räthsel nicht getroffen.
 
-**19.** Und der Geist des HErrn gerieth über ihn / und er gieng hinab gen Askalon / und schlug dreyssig Mann von ihnen / und nahm ihre ausgezogene Kleider / und gab sie zu Feyr⸗Kleidern denen die das Räthsel angezeiget hatten: und sein Zorn entbrannt / und er gieng hinauf in seines Vaters Haus.
+**19.** Und der Geist des HErrn gerieth über ihn / und er gieng hinab gen Askalon / und schlug dreyssig Mann von ihnen / und nahm ihre ausgezogene Kleider / und gab sie zu Feyr-Kleidern denen die das Räthsel angezeiget hatten: und sein Zorn entbrannt / und er gieng hinauf in seines Vaters Haus.
 
 **20.** Aber Simsons Weib wurde zu theil seinem Gesellen / zu dem er sich gesellet hatte.
 
@@ -2320,7 +2320,7 @@
 
 *Die Wirckungen und Folgen von Simsons Heurath.*
 
-**1.** Es begab sich aber nach etlichen Tagen / zur Zeit der Weitzen⸗Erndte / daß Simson sein Weib besuchte mit einem Ziegenböcklein; und als er gedachte; ich will zu meinem Weibe eingehen in die Kammer: da ließ es ihm ihr Vater nicht zu einzugehen.
+**1.** Es begab sich aber nach etlichen Tagen / zur Zeit der Weitzen-Erndte / daß Simson sein Weib besuchte mit einem Ziegenböcklein; und als er gedachte; ich will zu meinem Weibe eingehen in die Kammer: da ließ es ihm ihr Vater nicht zu einzugehen.
 
 **2.** Und ihr Vater sprach: Ich hab gäntzlich gedacht / daß du ihr gantz wärest gram worden; darum habe ich sie deinem Gesellen gegeben. Ist nicht ihre jüngere Schwester schöner dann sie? die laß doch dein seyn an ihrer statt.
 
@@ -2330,7 +2330,7 @@
 
 **5.** Und er zündete die Fackeln an mit Feur / und ließ sie unter die stehende Frucht der Philister / und zündete also die Garben sowol als die stehende Frucht an / wie auch die Weinberge und Oelbäume.
 
-**6.** Da sprachen die Philister: Wer hat das gethan? Und sie sprachen: Simson / der Eydam des Thimniters / darum daß er sein Weib genommen und sie seinem Gesellen gegeben hat. Da zogen die Philister hinauf / und verbranten sie samt ihrem Vater mit Feur.
+**6.** Da sprachen die Philister: Wer hat das gethan? Und sie sprachen: Simson / der Eydam des Thimniters / darum daß er sein Weib genommen und sie seinem Gesellen gegeben hat. Da zogen die Philister hinauf / und verbrannten sie samt ihrem Vater mit Feur.
 
 **7.** Simson aber sprach zu ihnen: Ob ihr schon dergleichen gethan habt / so will ich mich doch an euch rächen / und darnach will ich aufhören.
 
@@ -2342,21 +2342,21 @@
 
 **11.** Da zogen dreytausend Mann von Juda hinab in die Steinklufft des Felsen Etham / und sprachen zu Simson: Weißst du nicht / daß die Philister über uns herrschen? und warum hast du uns das gethan? Und er sprach zu ihnen: Gleichwie sie mir gethan haben / also habe ich ihnen gethan.
 
-**12.** Und sie sprachen zu ihm: Wir sind herabgekommen dich zu binden / und dich in der Philister⸗Hand zu geben. Und Simson sprach zu ihnen: Schwöret mir / daß ihr nicht auf mich anfallen wollt.
+**12.** Und sie sprachen zu ihm: Wir sind herabgekommen dich zu binden / und dich in der Philister-Hand zu geben. Und Simson sprach zu ihnen: Schwöret mir / daß ihr nicht auf mich anfallen wollt.
 
 **13.** Da sprachen sie zu ihm und sagten: Nein / sondern wir wollen dich nur binden und dich in ihre Hand geben / und wollen dich mitnichten tödten. Und sie bunden ihn mit zween neuen Stricken / und führeten ihn aus dem Felsen herauf.
 
 **14.** Als er nun kam bis gen Lechi / da jauchzeten die Philister ihm entgegen. Aber der Geist des HERRN gerieth über ihn / und die Stricke / welche an seinen Armen waren / wurden wie flächsene Fäden / die in dem Feur brennen / und seine Bande zerschmoltzen von seinen Händen.
 
-**15.** Und er fand einen frischen Esels⸗Kinbacken; da streckte er seine Hand aus und nahm ihn / und schlug damit tausend Mann.
+**15.** Und er fand einen frischen Esels-Kinbacken; da streckte er seine Hand aus und nahm ihn / und schlug damit tausend Mann.
 
-**16.** Und Simson sprach: Mit einem Kinbacken eines Esels / eines Ausbunds von Eseln / mit einem Esels⸗Kinbacken hab ich tausend Mann geschlagen!
+**16.** Und Simson sprach: Mit einem Kinbacken eines Esels / eines Ausbunds von Eseln / mit einem Esels-Kinbacken hab ich tausend Mann geschlagen!
 
 **17.** Und es geschah / als er geendiget hatte zu reden / da warff er den Kinbacken aus seiner Hand / und hieß dieselbe Stätte RamathLechi.
 
 **18.** Und da ihn sehr dürstete / so rief er den HErrn an und sprach: Du hast dieses grose Heyl gegeben durch die Hand deines Knechts / nun aber muß ich für Durst sterben; so werde ich in die Hand der Unbeschnidtenen fallen.
 
-**19.** Da spaltete GOtt den holen Platz der in Lechi war / und es kam Wasser heraus / und er tranck / und sein Geist kam wieder und ward erquickt. Darum heisset man dessen Namen der Brunne des Anrufers / der zu Lechi ist / bis auf diesen Tag.
+**19.** Da spaltete GOtt den holen Platz der in Lechi war / und es kam Wasser heraus / und er tranck / und sein Geist kam wieder und ward erquicket. Darum heisset man dessen Namen der Brunne des Anrufers / der zu Lechi ist / bis auf diesen Tag.
 
 **20.** Und er richtete Israel zu der Philister Zeit zwantzig Jahre.
 
@@ -2402,9 +2402,9 @@
 
 **19.** Und sie ließ ihn einschlafen auf ihren Knien / und rief einem Mann / und ließ ihm die sieben Zöpffe seines Haupts abschären: und sie fieng an ihn zu schwächen / und seine Krafft wiech von ihm.
 
-**20.** Und sie sprach: Philister über dir Simson! Da er nun von seinem Schlaf erwachte / und gedachte; Ich will ausgehen / wie ein⸗ und abermal / und mich abschütteln: da wußte er nicht / daß der HErr von ihm gewichen war.
+**20.** Und sie sprach: Philister über dir Simson! Da er nun von seinem Schlaf erwachte / und gedachte; Ich will ausgehen / wie ein- und abermal / und mich abschütteln: da wußte er nicht / daß der HErr von ihm gewichen war.
 
-**21.** Und die Philister griefen ihn / und stachen ihm seine Augen aus / und führeten ihn hinab gen Gassa / und bunden ihn mit zwey ehernen Ketten / und er mußte mahlen im Gefangen⸗Haus.
+**21.** Und die Philister griefen ihn / und stachen ihm seine Augen aus / und führeten ihn hinab gen Gassa / und bunden ihn mit zwey ehernen Ketten / und er mußte mahlen im Gefangen-Haus.
 
 **22.** Aber das Haar seines Haupts fieng an zu wachsen / nachdem er beschoren war.
 
@@ -2412,7 +2412,7 @@
 
 **24.** Und als ihn das Volck sahe / da lobten sie ihren Gott. Dann sie sprachen: Unser Gott hat unsern Feind in unsere Hand gegeben / nämlich der unser Land verwüstete / und der der Erschlagenen unter uns viel machte!
 
-**25.** Und es geschah / als ihr Hertz guter Dinge war / da sprachen sie: Rufet dem Simson / daß er uns spiele! Da riefen sie dem Simson aus dem Gefangen⸗Haus / und er spielete vor ihrem Angesicht / und sie stellten ihn zwischen die Säulen.
+**25.** Und es geschah / als ihr Hertz guter Dinge war / da sprachen sie: Rufet dem Simson / daß er uns spiele! Da riefen sie dem Simson aus dem Gefangen-Haus / und er spielte vor ihrem Angesicht / und sie stellten ihn zwischen die Säulen.
 
 **26.** Simson aber sprach zu dem Knaben / der ihn bey der Hand hielt: Laß mich gehen / und mache daß ich die Säulen betaste / auf welchen das Haus bevestiget ist / daß ich mich daran lehne.
 
@@ -2428,7 +2428,7 @@
 
 ### Das XVII. Capitel
 
-*Vom Götzen⸗Dienst im Hause Micha.*
+*Vom Götzen-Dienst im Hause Micha.*
 
 **1.** Und es war ein Mann vom Gebirge Ephraim / und sein Namen war Micha:
 
@@ -2438,7 +2438,7 @@
 
 **4.** Aber er gab seiner Mutter das Gelt wieder. Da nahm seine Mutter zweyhundert Silberlinge / und gab sie dem Goldschmied / und er machte davon ein geschnitztes und gegossen Bild / und es war im Hause Micha.
 
-**5.** Und der Mann Micha hatte ein Gottes⸗Haus / und machte einen Leib⸗Rock und Götzen⸗Bilder / und füllete einem von seinen Söhnen die Hand / daß er sein Priester ward.
+**5.** Und der Mann Micha hatte ein Gottes-Haus / und machte einen Leib-Rock und Götzen-Bilder / und füllete einem von seinen Söhnen die Hand / daß er sein Priester ward.
 
 **6.** In denselbigen Tagen war kein König in Israel; ein ieglicher thät was recht war in seinen Augen.
 
@@ -2448,7 +2448,7 @@
 
 **9.** Da sprach Micha zu ihm: Wo kommst du her? Und er sprach zu ihm: Ich bin ein Levit von Bethlehem Juda / und ich gehe mich aufzuhalten wo ich es antreffen werde.
 
-**10.** Und Micha sprach zu ihm: Bleibe bey mir / und sey mein Vater und Priester; so will ich dir jährlich zehen Silberlinge und die verordnete Kleider und deinen Lebens⸗Unterhalt geben. Und der Levit gieng hin.
+**10.** Und Micha sprach zu ihm: Bleibe bey mir / und sey mein Vater und Priester; so will ich dir jährlich zehen Silberlinge und die verordnete Kleider und deinen Lebens-Unterhalt geben. Und der Levit gieng hin.
 
 **11.** Und der Levit willigte ein bey dem Mann zu bleiben / und er hielt den Jüngling wie einen von seinen Söhnen.
 
@@ -2480,7 +2480,7 @@
 
 **10.** Wann ihr kommet / werdet ihr zu einem sichern Volck kommen / und das Land ist weit genug: Dann GOtt hat es in eure Hand gegeben / einen Ort woselbst kein Mangel ist an einigem Ding das auf Erden ist.
 
-**11.** Da zogen von dannen aus dem Geschlecht der Daniter / von Zorah und von Esthaol / sechshundert Mann / umgürtet mit Kriegs⸗Waffen.
+**11.** Da zogen von dannen aus dem Geschlecht der Daniter / von Zorah und von Esthaol / sechshundert Mann / umgürtet mit Kriegs-Waffen.
 
 **12.** Und sie zogen hinauf und lagerten sich zu Kiriath Jearim in Juda. Daher nenneten sie dieselbe Stätte das Lager Dans bis auf diesen Tag. Siehe es ist hinter Kiriath Jearim.
 
@@ -2490,9 +2490,9 @@
 
 **15.** Und sie kehrten daselbst ein / und kamen zu dem Haus des Jünglings des Leviten / des Micha Haus / und fragten ihn um den Frieden.
 
-**16.** Aber die sechshundert Mann die mit ihren Kriegs⸗Waffen umgürtet waren / welche von den Kindern Dan waren / die stunden vor der Thür des Thors.
+**16.** Aber die sechshundert Mann die mit ihren Kriegs-Waffen umgürtet waren / welche von den Kindern Dan waren / die stunden vor der Thür des Thors.
 
-**17.** Also giengen die fünff Männer / die das Land zu erkunden hingezogen waren / hinauf; sie kamen daselbsthin / nahmen das geschnitzte Bild und den Leibrock und die Bilder und das gegossene Bild: Der Priester aber stund vor der Thür des Thors nebst den sechshundert Mann die mit Kriegs⸗Waffen umgürtet waren.
+**17.** Also giengen die fünff Männer / die das Land zu erkunden hingezogen waren / hinauf; sie kamen daselbsthin / nahmen das geschnitzte Bild und den Leibrock und die Bilder und das gegossene Bild: Der Priester aber stund vor der Thür des Thors nebst den sechshundert Mann die mit Kriegs-Waffen umgürtet waren.
 
 **18.** Da nun jene ins Haus Micha hineingegangen waren / und das geschnitzte Bild nebst dem Leibrock und die Bilder und das gegossene Bild genommen hatten / so sprach der Priester zu ihnen: Was macht ihr?
 
@@ -2592,7 +2592,7 @@
 
 **1.** Da zogen alle Kinder Israel aus / und die Gemeine versammlete sich wie ein einziger Mann / von Dan an und bis gen Berseba und dem Lande Gilead / zu dem HErrn gen Mizpa.
 
-**2.** Und es stelleten sich ein die Fürnehmsten des gantzen Volcks / alle die Stämme Israels / in der Versammlung des Volcks Gottes: nämlich vierhundert⸗tausend Mann zu Fuß die das Schwerdt auszogen.
+**2.** Und es stelleten sich ein die Fürnehmsten des gantzen Volcks / alle die Stämme Israels / in der Versammlung des Volcks Gottes: nämlich vierhundert-tausend Mann zu Fuß die das Schwerdt auszogen.
 
 **3.** Es hörten es aber die Kinder Benjamin / daß die Kinder Israel hinauf gen Mizpa gezogen waren. Und die Kinder Israel sprachen: Saget an / wie ist dieses Uebel zugegangen?
 
@@ -2608,7 +2608,7 @@
 
 **9.** Das ist dann ietzt die Sache / was wir an Gibea / durchs Loos wider sie / thun wollen.
 
-**10.** Nämlich wir wollen zehen Männer nehmen von hundert von allen Stämmen Israel / und hundert von tausend / und tausend von zehen⸗tausend / daß sie Zehrung nehmen für das Volck / daß sie thun mögen / wann sie nach Gibea Benjamin kommen / nach aller der Tohrheit / die sie gethan hat in Israel.
+**10.** Nämlich wir wollen zehen Männer nehmen von hundert von allen Stämmen Israel / und hundert von tausend / und tausend von zehen-tausend / daß sie Zehrung nehmen für das Volck / daß sie thun mögen / wann sie nach Gibea Benjamin kommen / nach aller der Tohrheit / die sie gethan hat in Israel.
 
 **11.** Also versammleten sich alle Männer Israels zu der Stadt; sie waren wie ein einziger Mann verbunden.
 
@@ -2638,7 +2638,7 @@
 
 **24.** Und da die Kinder Israel zu den Kindern Benjamins sich naheten am andern Tage /
 
-**25.** Da zogen die Benjaminiter heraus aus Gibea ihnen entgegen am andern Tage / und verderbten ferner von den Kindern Israel achtzehen⸗tausend Mann in den Grund hinein: Diese alle zogen das Schwerdt aus.
+**25.** Da zogen die Benjaminiter heraus aus Gibea ihnen entgegen am andern Tage / und verderbten ferner von den Kindern Israel achtzehen-tausend Mann in den Grund hinein: Diese alle zogen das Schwerdt aus.
 
 **26.** Da zogen alle Kinder Israel hinauf und alles Volck / und kamen zum Hause GOttes / und weyneten und blieben daselbst vor dem Angesicht des HErrn / und fasteten an demselben Tag bis an den Abend / und opfferten Brandopffer und Danckopffer vor dem Angesicht des HErrn.
 
@@ -2656,7 +2656,7 @@
 
 **33.** Da machten sich auf alle Mann von Israel aus ihrem Ort / und sie rüsteten sich zu Baal Thamar: und der Hinterhalt Israels brach herfür aus seinem Ort / nachdem Gibea sich entblöst hatte.
 
-**34.** Und es kamen gegen Gibea über zehen⸗tausend auserlesene Mann / aus gantz Israel / und der Streit ward schwer: sie wußten aber nicht / daß das Uebel an sie gelangen würde.
+**34.** Und es kamen gegen Gibea über zehen-tausend auserlesene Mann / aus gantz Israel / und der Streit ward schwer: sie wußten aber nicht / daß das Uebel an sie gelangen würde.
 
 **35.** Also schlug der HErr den Benjamin vor Israel her / daß die Kinder Israel von Benjamin verderbten an demselben Tage fünff und zwantzig tausend und hundert Mann: diese alle zogen das Schwerdt aus.
 
@@ -2678,17 +2678,17 @@
 
 **44.** Und es fielen von Benjamin achtzehen tausend Mann / welche alle tapffere Männer waren.
 
-**45.** Da wandten sie sich / und flohen in die Wüste zum Felsen Rimmon: aber sie hielten eine Nachlese von ihnen auf den gebahnten Strassen von fünff⸗tausend Mann; und sie blieben hinter ihnen her bis gen Gideom / und schlugen von ihnen zwey⸗tausend Mann.
+**45.** Da wandten sie sich / und flohen in die Wüste zum Felsen Rimmon: aber sie hielten eine Nachlese von ihnen auf den gebahnten Strassen von fünff-tausend Mann; und sie blieben hinter ihnen her bis gen Gideom / und schlugen von ihnen zwey-tausend Mann.
 
 **46.** Also waren aller derer die von Benjamin fielen an demselben Tage fünff und zwantzig tausend Mann die das Schwerdt auszogen / welche alle tapffere Männer waren.
 
-**47.** Und es wandten sich und flohen in die Wüste zum Felsen Rimmon sechs⸗hundert Mann / und blieben im Felsen Rimmon vier Monate.
+**47.** Und es wandten sich und flohen in die Wüste zum Felsen Rimmon sechs-hundert Mann / und blieben im Felsen Rimmon vier Monate.
 
 **48.** Und die Männer von Israel kehrten um zu den Kindern Benjamins / und schlugen sie mit der Schärfe des Schwerdts / sowol die Städte mit den Leuten als auch das Vieh / ja alles was angetroffen wurde; auch alle die Städte / so angetroffen wurden / setzten sie in Feuer.
 
 ### Das XXI. Capitel
 
-*Die Sorge Israels vor die Wieder⸗Aufrichtung des Stamms Benjamins.*
+*Die Sorge Israels vor die Wieder-Aufrichtung des Stamms Benjamins.*
 
 **1.** Es hatten aber die Männer von Israel zu Mizpa geschworen und gesagt: Niemand von uns soll seine Tochter den Benjaminitern zum Weibe geben.
 
@@ -2708,7 +2708,7 @@
 
 **9.** Dann das Volck wurde gezählet / und siehe da war kein Mann daselbst von den Einwohnern zu Jabes in Gilead.
 
-**10.** Da sandte die Gemeine daselbst hin zwölff⸗tausend Mann von tapfferen Männern / und geboten ihnen und sprachen: Gehet hin und schlaget die Einwohner zu Jabes in Gilead mit der Schärffe des Schwerdts / auch die Weiber und die Kinder.
+**10.** Da sandte die Gemeine daselbst hin zwölff-tausend Mann von tapfferen Männern / und geboten ihnen und sprachen: Gehet hin und schlaget die Einwohner zu Jabes in Gilead mit der Schärffe des Schwerdts / auch die Weiber und die Kinder.
 
 **11.** Und das ist die Sache die ihr thun sollt: Alles was männlich ist / und alle Weiber die eines Mannes Beyschlaf erkannt / sollt ihr verbannen.
 
@@ -2744,7 +2744,7 @@
 
 ### Das I. Capitel
 
-*Ruths Widwen⸗Stand und Reyse nach Canaan.*
+*Ruths Widwen-Stand und Reyse nach Canaan.*
 
 **1.** Und es geschah in den Tagen / da die Richter richteten / daß eine Theurung entstund in dem Lande. Und ein Mann von Bethlehem Juda zog hin / daß er sich aufhielte in der Moabiter Feld / er und sein Weib mit seinen zween Söhnen.
 
@@ -2788,11 +2788,11 @@
 
 **21.** Ich bin voll weggezogen / aber lär hat mich der HErr lassen umkehren: warum wolltet ihr mich Naomi heissen / da der HErr wider mich gezeuget / und der Allmächtige mir übels gethan hat?
 
-**22.** Also kam Naomi wieder / und ihre Schnur Ruth / die Moabitin / mit ihr / die aus der Moabiter Feld wiederkehrte: Sie kamen aber gen Bethlehem im Anfang der Gersten⸗Erndte.
+**22.** Also kam Naomi wieder / und ihre Schnur Ruth / die Moabitin / mit ihr / die aus der Moabiter Feld wiederkehrte: Sie kamen aber gen Bethlehem im Anfang der Gersten-Erndte.
 
 ### Das II. Capitel
 
-*Ruths Aehren⸗Lesen.*
+*Ruths Aehren-Lesen.*
 
 **1.** Es hatte aber Naomi einen Verwandten von ihrem Manne her / so ein Mann von gewaltigem Vermögen war / von dem Geschlechte EliMelech / und sein Name war Boas.
 
@@ -2820,7 +2820,7 @@
 
 **13.** Und sie sprach: Laß mich Gnade finden in deinen Augen / mein Herr! dieweil du mich getröstet hast / und dieweil du deiner Magd freundlich zugeredet hast / da ich nichts bin als eine von deinen Mägden.
 
-**14.** Und Boas sprach zu ihr / um die Essens⸗Zeit: Mache dich herzu / daß du von dem Brod essest / und deinen Bissen in den Essig tunckest. Und sie setzte sich zur Seiten der Schnitter: er aber reichte ihr gedorrete Aehren dar / und sie aß und wurde satt / und behielt übrig.
+**14.** Und Boas sprach zu ihr / um die Essens-Zeit: Mache dich herzu / daß du von dem Brod essest / und deinen Bissen in den Essig tunckest. Und sie setzte sich zur Seiten der Schnitter: er aber reichte ihr gedorrete Aehren dar / und sie aß und wurde satt / und behielt übrig.
 
 **15.** Und da sie aufstund aufzulesen / so gebot Boas seinen Knaben und sprach: Sie soll auch zwischen den Garben aufflesen / und ihr sollt sie nicht beschämen.
 
@@ -2838,7 +2838,7 @@
 
 **22.** Da sprach Naomi zu Ruth ihrer Schnur: Es ist gut / meine Tochter / daß du mit seinen Dirnen ausgehest; daß sie nicht auf dich anfallen auf einem andern Feld.
 
-**23.** Also hielte sie sich bey die Dirnen Boas aufzulesen / bis daß die Gersten⸗Erndte und die Weitzen⸗Erndte vollendet war / und sie blieb bey ihrer Schwiegermutter.
+**23.** Also hielte sie sich bey die Dirnen Boas aufzulesen / bis daß die Gersten-Erndte und die Weitzen-Erndte vollendet war / und sie blieb bey ihrer Schwiegermutter.
 
 ### Das III. Capitel
 
@@ -2856,7 +2856,7 @@
 
 **6.** Und sie gieng hinab zur Tenne / und thät nach allem / das ihr ihre Schwiegermutter geboten hatte.
 
-**7.** Und als Boas gegessen und getruncken hatte / da ward sein Hertz guter Dinge / und kam und legte sich an das Aeusserste von einem Korn⸗Haufen: und sie kam leise / und deckte auf zu seinen Füssen und legte sich nieder.
+**7.** Und als Boas gegessen und getruncken hatte / da ward sein Hertz guter Dinge / und kam und legte sich an das Aeusserste von einem Korn-Haufen: und sie kam leise / und deckte auf zu seinen Füssen und legte sich nieder.
 
 **8.** Es geschah aber zu Mitternacht / da erschrack der Mann und fuhr zusammen: und siehe es lag ein Weib zu seinen Füssen.
 
@@ -2958,11 +2958,11 @@
 
 **13.** Hanna aber die redete in ihrem Hertzen / ihre Lippen regeten sich nur allein / ihre Stimme aber wurde nicht gehöret. Da hielte sie Eli für eine Trunckene.
 
-**14.** Und Eli sprach zu ihr: Wie lang willst du dich trunken erzeigen? Laß deinen Wein von dir kommen.
+**14.** Und Eli sprach zu ihr: Wie lang willst du dich truncken erzeigen? Laß deinen Wein von dir kommen.
 
-**15.** Hanna aber antwortete und sprach: Nein mein Herr! ich bin ein schwermüthig Weib / und habe weder Wein noch starck Getränck getrunken / sondern ich habe meine Seele vor dem Angesicht des HErrn ausgeschüttet.
+**15.** Hanna aber antwortete und sprach: Nein mein Herr! ich bin ein schwermüthig Weib / und habe weder Wein noch starck Getränck getruncken / sondern ich habe meine Seele vor dem Angesicht des HErrn ausgeschüttet.
 
-**16.** Du wollest deine Magd nicht halten für eine Belials⸗Tochter! Dann ich habe für Vielheit meiner Bekümmerniß und meines Verdrusses gerede bis hieher.
+**16.** Du wollest deine Magd nicht halten für eine Belials-Tochter! Dann ich habe für Vielheit meiner Bekümmerniß und meines Verdrusses gerede bis hieher.
 
 **17.** Da antwortete Eli und sprach: Gehe hin im Frieden / und der GOtt Israels wird dir deine Bitte geben / die du von ihm gebeten hast.
 
@@ -3022,7 +3022,7 @@
 
 **15.** Desselbengleichen ehe sie das Fett anzündeten / so kam des Priesters Knabe und sprach zu demjenigen der da opfferte: Gib her das Fleisch zu braten für den Priester; dann er will kein gekocht Fleisch von dir annehmen / sondern rohes.
 
-**16.** Wann dann der Mann zu ihm sagte; Laß sie allerdings das Fett anzünden / wie sichs heute gebühret / und nimm für dich wie es deine Seele begehrt: so sprach er zu ihm; Du mußt es allerdings jetzt geben: Wo aber nicht / so nehme ichs mit Gewalt.
+**16.** Wann dann der Mann zu ihm sagte; Laß sie allerdings das Fett anzünden / wie sichs heute gebühret / und nimm für dich wie es deine Seele begehrt: so sprach er zu ihm; Du mußt es allerdings ietzt geben: Wo aber nicht / so nehme ichs mit Gewalt.
 
 **17.** Also war die Sünde der Knaben sehr gros vor dem Angesicht des HErrn: Dann die Männer verschmäheten das Speisopffer des HErrn.
 
@@ -3046,9 +3046,9 @@
 
 **27.** Und es kam ein Mann Gottes zu Eli / und sprach zu ihm: So spricht der HErr: Hab ich mich nicht klar geoffenbahret deines Vaters Hause / da sie in Egypten waren in Pharao Hause;
 
-**28.** Und habe ihn erwählet für allen Stämmen Israels mir zum Priester / daß er opffern sollte auf meinem Altar / das Rauchwerck anzuzünden / den Leibrock vor meinem Angesicht zu tragen? und ich habe deines Vaters Hause gegeben alle Feur⸗Opffer der Kinder Israel.
+**28.** Und habe ihn erwählet für allen Stämmen Israels mir zum Priester / daß er opffern sollte auf meinem Altar / das Rauchwerck anzuzünden / den Leibrock vor meinem Angesicht zu tragen? und ich habe deines Vaters Hause gegeben alle Feur-Opffer der Kinder Israel.
 
-**29.** Warum schlaget ihr dann hinten⸗aus wider mein Schlachtopffer und wider mein Speisopffer / das ich geboten habe in der Wohnung? Und du ehrest deine Söhne mehr dann mich / daß ihr euch mästet von dem Besten aller Speisopffer Israels meines Volcks!
+**29.** Warum schlaget ihr dann hinten-aus wider mein Schlachtopffer und wider mein Speisopffer / das ich geboten habe in der Wohnung? Und du ehrest deine Söhne mehr dann mich / daß ihr euch mästet von dem Besten aller Speisopffer Israels meines Volcks!
 
 **30.** Darum spricht der HErr der GOtt Israel: Ich habe allerdings gesprochen; dein Haus und deines Vaters Haus sollten stäts wandeln vor meinem Angesicht bis in Ewigkeit: Aber nun spricht der HErr: Es sey ferne von mir! sondern die mich ehren will ich ehren; aber die mich verachten sollen nichts geachtet werden.
 
@@ -3116,7 +3116,7 @@
 
 **1.** Und es ergieng das Wort Samuels an das gantze Israel: da zog Israel aus den Philistern entgegen in den Streit / und sie lagerten sich bey EbenEzer; die Philister aber hatten sich gelagert zu Aphek.
 
-**2.** Und die Philister stelleten sich in Schlacht⸗Ordnung gegen Israel: und der Streit breitete sich aus / und Israel wurde vor den Philistern geschlagen; sie schlugen aber in der Schlacht⸗Ordnung in dem Felde bey vier⸗tausend Mann.
+**2.** Und die Philister stellten sich in Schlacht-Ordnung gegen Israel: und der Streit breitete sich aus / und Israel wurde vor den Philistern geschlagen; sie schlugen aber in der Schlacht-Ordnung in dem Felde bey vier-tausend Mann.
 
 **3.** Und da das Volck in das Lager kam / so sprachen die Aeltesten Israels: Warum hat uns der HErr heute geschlagen vor den Philistern? Lasset uns zu uns nehmen von Silo die Lade des Bundes des HErrn / daß sie unter uns komme / und uns erlöse aus der Hand unserer Feinde.
 
@@ -3124,7 +3124,7 @@
 
 **5.** Und es geschah / als die Lade des Bundes des HErrn in das Lager kam / da jauchzete das gantze Israel mit grosem Jauchzen / daß die Erde erreget wurde.
 
-**6.** Da aber die Philister hörten die Stimme des Jauchzens / sprachen sie: Was ist das für eine Stimme solches grosen Jauchzens in der Hebräer Lager? Und sie erfuhren / daß die Lade des HErrn in das Lager gekommen wäre.
+**6.** Da aber die Philister höreten die Stimme des Jauchzens / sprachen sie: Was ist das für eine Stimme solches grosen Jauchzens in der Hebräer Lager? Und sie erfuhren / daß die Lade des HErrn in das Lager gekommen wäre.
 
 **7.** Da forchten sich die Philister: Dann sie sprachen; GOtt ist in das Lager gekommen. Ferner sprachen sie: Wehe uns! dann dergleichen ist weder gestern noch ehegestern geschehen.
 
@@ -3132,11 +3132,11 @@
 
 **9.** Stärcket euch und seyt Männer / ihr Philister! daß ihr nicht dienen müsset den Hebräern / gleichwie sie euch gedienet haben. Darum seyt Männer und streitet!
 
-**10.** Da stritten die Philister / und Israel ward geschlagen / und sie flohen / ein ieglicher zu seiner Hütte. Dann die Schlacht war sehr gros / daß von Israel fielen dreyßig⸗tausend zu Fuß.
+**10.** Da stritten die Philister / und Israel ward geschlagen / und sie flohen / ein ieglicher zu seiner Hütte. Dann die Schlacht war sehr gros / daß von Israel fielen dreyssig-tausend zu Fuß.
 
 **11.** Und die Lade GOttes ward genommen / und die zween Söhne Eli / Hophni und Pinehas / sturben.
 
-**12.** Da lief ein Mann von Benjamin aus der Schlacht⸗Ordnung / und kam gen Silo an demselben Tage / und seine Kleider waren zerrissen / und er hatte Erde auf seinem Haupt.
+**12.** Da lief ein Mann von Benjamin aus der Schlacht-Ordnung / und kam gen Silo an demselben Tage / und seine Kleider waren zerrissen / und er hatte Erde auf seinem Haupt.
 
 **13.** Und als er hinein kam / siehe da saß Eli auf dem Stul / zur Seiten des Wegs / und sahe sich um. Dann sein Hertz zitterte wegen der Lade GOttes. Und als der Mann kam / daß ers in der Stadt anzeigete / da schrye die gantze Stadt.
 
@@ -3144,15 +3144,15 @@
 
 **15.** Eli aber war acht und neunzig Jahr alt / und seine Augen waren erstarret / daß er nicht sehen konte.
 
-**16.** Und der Mann sprach zu Eli: Ich bin der so aus der Schlacht⸗Ordnung gekommen / ja ich bin heute aus der Schlacht⸗Ordnung geflohen. Er aber sprach: Was ist geschehen mein Sohn?
+**16.** Und der Mann sprach zu Eli: Ich bin der so aus der Schlacht-Ordnung gekommen / ja ich bin heute aus der Schlacht-Ordnung geflohen. Er aber sprach: Was ist geschehen mein Sohn?
 
 **17.** Da antwortete der so es verkündigte und sprach: Israel ist geflohen vor den Philistern / so ist auch eine grose Schlacht unter dem Volck geschehen / und es sind auch deine zween Söhne Hophni und Pinehas gestorben / darzu ist die Lade GOttes genommen.
 
 **18.** Es geschah aber als er der Lade GOttes gedachte / da fiel er von dem Stul zurück an der Seite des Thors / und sein Genick wurde zerbrochen / daß er starb: Dann er war ein alter und schwerer Mann. Er hatte aber Israel gerichtet vierzig Jahre.
 
-**19.** Und seine Schnur / Pinehas Weib / war schwanger / daß sie gebähren sollte: Da sie das Gerüchte hörete / daß die Lade GOttes genommen / und ihr Schwiegervater und ihr Mann todt wäre; da krümmete sie sich / und gebahr: dann ihre Wehen verstellten sich in ihr.
+**19.** Und seine Schnur / Pinehas Weib / war schwanger / daß sie gebähren sollte: Da sie das Gerücht hörete / daß die Lade GOttes genommen / und ihr Schwiegervater und ihr Mann todt wäre; da krümmete sie sich / und gebahr: dann ihre Wehen verstellten sich in ihr.
 
-**20.** Und da sie iezt sterben wollte / sprachen die Weiber die bey ihr stunden: Förchte dich nicht / dann du hast einen Sohn gebohren! Aber sie antwortete nichts / und nahm sichs nicht zu Hertzen.
+**20.** Und da sie ietzt sterben wollte / sprachen die Weiber die bey ihr stunden: Förchte dich nicht / dann du hast einen Sohn gebohren! Aber sie antwortete nichts / und nahm sichs nicht zu Hertzen.
 
 **21.** Und sie hieß den Knaben Icabod / und sprach; Die Herrlichkeit ist von Israel weggewandert: weil die Lade GOttes genommen war / und wegen ihres Schwiegervaters und wegen ihres Mannes.
 
@@ -3160,7 +3160,7 @@
 
 ### Das V. Capitel
 
-*Plagen der Philister wegen der genommenen Bunds⸗Lade.*
+*Plagen der Philister wegen der genommenen Bunds-Lade.*
 
 **1.** Die Philister aber nahmen die Lade GOttes / und brachten sie von EbenEzer gen Asdod.
 
@@ -3206,7 +3206,7 @@
 
 **8.** Und nehmet die Lade des HErrn / und leget sie auf den Wagen; und die göldene Geräthe / die ihr für sie zum Schuldopffer gebracht habt / die leget in ein Kästlein zu ihrer Seiten / und sendet sie weg / daß sie hinziehe.
 
-**9.** Und so ihr sehen werdet / daß sie des Wegs zu ihrer Grentze gen Beth⸗Semes wird hinaufgehen; so hat er uns diß grose Uebel gethan. Wo aber nicht / so werden wir erfahren / daß nicht seine Hand uns gerühret hat / es ist dasselbe so ein Zufall bey uns gewesen.
+**9.** Und so ihr sehen werdet / daß sie des Wegs zu ihrer Grentze gen Beth-Semes wird hinaufgehen; so hat er uns diß grose Uebel gethan. Wo aber nicht / so werden wir erfahren / daß nicht seine Hand uns gerühret hat / es ist dasselbe so ein Zufall bey uns gewesen.
 
 **10.** Und die Leute thäten also / und nahmen zwo säugende Kühe / und spanneten sie an den Wagen / und versperreten ihre Kälber zu Hause /
 
@@ -3214,19 +3214,19 @@
 
 **12.** Und die Kühe giengen strackes Weges auf dem Weg nach BethSemes; auf der einen Strasse giengen sie immer fort und blöcketen / und wiechen nicht weder zur Rechten noch zur Linken: und die Fürsten der Philister giengen hinter ihnen her / bis an die Grentze von BethSemes.
 
-**13.** Und die von BethSemes schnitten an der Weitzen⸗Erndte in dem Thal; und da sie ihre Augen aufhuben / sahen sie die Lade / und freueten sich sie zu sehen.
+**13.** Und die von BethSemes schnitten an der Weitzen-Erndte in dem Thal; und da sie ihre Augen aufhuben / sahen sie die Lade / und freueten sich sie zu sehen.
 
 **14.** Der Wagen aber kam auf den Acker Josua des BethSemiters / und stund daselbst stille. Und es war ein groser Stein daselbst / und sie spalteten das Holz vom Wagen / die Kühe aber opfferten sie zum Brandopffer dem HErrn.
 
 **15.** Und die Leviten huben die Lade des HErrn herab / und das Kästlein das darbey war / worinnen die göldenen Geräthe waren / und setzten sie auf den grosen Stein. Und die Leute zu BethSemes opfferten Brandopffer und schlachteten Schlachtopffer an demselben Tage dem HErrn.
 
-**16.** Da das die fünff Fürsten der Philister sahen / so kehreten sie wiederum gen Ekron an demselben Tage.
+**16.** Da das die fünff Fürsten der Philister sahen / so kehrten sie wiederum gen Ekron an demselben Tage.
 
 **17.** Diß sind aber die göldene Hintern / die die Philister dem HErrn zum Schuldopffer brachten: vor Asdod einen / vor Gassa einen / vor Askelon einen / vor Gath einen / vor Ekron einen.
 
 **18.** Und die göldenen Mäuse / nach der Zahl aller Städte der Philister von den fünff Fürsten / von den vesten Städten bis zu der Bauren Dörffern zu / und das bis nach dem grosen Abel / wobey sie die Lade des HErrn niedergelassen hatten bis auf diesen Tag / auf dem Acker Josua des BethSemiters.
 
-**19.** Und er schlug von den Leuten zu BethSemes / dieweil sie in die Lade des HErrn gesehen hatten: nämlich er schlug von dem Volck siebenzig Mann / ja fünffzig⸗tausend Mann. Da trug das Volck Leyd / daß der HErr eine so grose Schlacht im Volck gethan hatte.
+**19.** Und er schlug von den Leuten zu BethSemes / dieweil sie in die Lade des HErrn gesehen hatten: nämlich er schlug von dem Volck siebenzig Mann / ja fünffzig-tausend Mann. Da trug das Volck Leyd / daß der HErr eine so grose Schlacht im Volck gethan hatte.
 
 **20.** Und die Leute zu BethSemes sprachen: Wer kan bestehen vor dem HErrn / diesem so heiligen GOtt? und zu wem sollte er von uns hinaufziehen?
 
@@ -3236,7 +3236,7 @@
 
 *Samuels Thaten.*
 
-**1.** Da kamen die Leute von Kiriath⸗Jearim / und holeten die Lade des HErrn hinauf / und brachten sie in das Haus Abinadab auf dem Hügel / und seinen Sohn Eleazar heiligten sie / daß er die Lade des HErrn bewahrete.
+**1.** Da kamen die Leute von Kiriath-Jearim / und holeten die Lade des HErrn hinauf / und brachten sie in das Haus Abinadab auf dem Hügel / und seinen Sohn Eleazar heiligten sie / daß er die Lade des HErrn bewahrete.
 
 **2.** Und es geschah von dem Tage an / da die Lade zu Kiriath Jearim blieb / da der Tage viel wurden / so daß es zwantzig Jahre wurden / da schickte das gantze Haus Israel eine Wehklage nach dem HErrn.
 
@@ -3252,7 +3252,7 @@
 
 **8.** Und die Kinder Israel sprachen zu Samuel: Du wollest nicht schweigen unsertwegen zu dem HErrn unserm GOtt zu schreyen / daß er uns erlöse aus der Hand der Philister.
 
-**9.** Da nahm Samuel ein Milch⸗Lämmlein / und opfferte es gantz dem HErrn zum Brandopffer; und Samuel schrye zu dem HErrn für Israel / und der HErr erhörete ihn.
+**9.** Da nahm Samuel ein Milch-Lämmlein / und opfferte es gantz dem HErrn zum Brandopffer; und Samuel schrye zu dem HErrn für Israel / und der HErr erhörete ihn.
 
 **10.** Und es geschah / als Samuel das Brandopffer opfferte / da kamen die Philister herzu zum Streit wider Israel. Aber der HErr ließ donnern mit grosen Donnerschlägen an demselben Tage über die Philister / und erschröckte sie / daß sie vor dem Angesicht Israels geschlagen wurden.
 
@@ -3296,7 +3296,7 @@
 
 **11.** Und er sprach: Das wird des Königs Weise seyn / der über euch regiren wird; Eure Söhne wird er nehmen / und sie für sich bestellen zu seinen Wagen und zu seinen Reutern / daß sie vor seinem Wagen herlaufen:
 
-**12.** Und daß er sie für sich bestelle zu Obersten über tausend und zu Obersten über fünffzig; und daß sie seinen Acker bauen / und seine Erndte schneiden; und daß sie seine Kriegs⸗Waffen und seine Wagen⸗Rüstung machen.
+**12.** Und daß er sie für sich bestelle zu Obersten über tausend und zu Obersten über fünffzig; und daß sie seinen Acker bauen / und seine Erndte schneiden; und daß sie seine Kriegs-Waffen und seine Wagen-Rüstung machen.
 
 **13.** Eure Töchter aber wird er nehmen zu Apotheckerinnen und zu Köchinnen und zu Beckerinnen.
 
@@ -3380,7 +3380,7 @@
 
 *Sauls geheime Salbung und öffentliche Einsetzung zum König.*
 
-**1.** Da nahm Samuel einen Oel⸗Krug und goß auf sein Haupt / und küssete ihn und sprach: Ist ihm nicht so / daß dich der HErr zum Fürsten über sein Erbtheil gesalbet hat?
+**1.** Da nahm Samuel einen Oel-Krug und goß auf sein Haupt / und küssete ihn und sprach: Ist ihm nicht so / daß dich der HErr zum Fürsten über sein Erbtheil gesalbet hat?
 
 **2.** Wann du heute von mir gehest / so wirst du zwey Männer antreffen bey dem Grabe Rahels / in der Grentze Benjamins zu Zelzah; und sie werden zu dir sagen: Die Eselinnen sind gefunden / die du zu suchen bist hingegangen; und siehe dein Vater hat die Sache wegen der Eselinnen fahren lassen / und ist um euch bekümmert / und spricht: Was soll ich um meinen Sohn thun?
 
@@ -3452,7 +3452,7 @@
 
 **7.** Und er nahm ein paar Rinder und zerstückte sie / und sandte hin in alle Grentze Israels durch den Dienst der Boten / und ließ sagen: Wer nicht hinter Saul und hinter Samuel her ausziehet / deß Rindern soll also geschehen! Da fiel ein Schrecken vom HErrn auf das Volck / daß sie auszogen gleich als ein einiger Mann.
 
-**8.** Und er musterte sie zu Besek / und der Kinder Israel waren dreyhundert⸗tausend / und der Männer Juda dreyssig⸗tausend.
+**8.** Und er musterte sie zu Besek / und der Kinder Israel waren dreyhundert-tausend / und der Männer Juda dreyssig-tausend.
 
 **9.** Und sie sagten den Boten die gekommen waren: Also sagt den Männern zu Jabes in Gilead; Morgen soll euch Hülffe geschehen / wann die Sonne heiß scheinet. Da kamen die Boten und zeigten es den Männern zu Jabes an / und sie freuten sich.
 
@@ -3466,7 +3466,7 @@
 
 **14.** Und Samuel sprach zu dem Volck: Kommt und lasset uns gen Gilgal gehen / und das Königreich daselbst erneuern.
 
-**15.** Da gieng alles Volck gen Gilgal / und machten daselbst Saul zum Könige vor dem Angesicht des HErrn zu Gilgal / und opfferten daselbst Danck⸗Opffer vor dem Angesicht des HErrn. Und Saul samt allen Männern von Israel freueten sich daselbst gar sehr.
+**15.** Da gieng alles Volck gen Gilgal / und machten daselbst Saul zum Könige vor dem Angesicht des HErrn zu Gilgal / und opfferten daselbst Danck-Opffer vor dem Angesicht des HErrn. Und Saul samt allen Männern von Israel freueten sich daselbst gar sehr.
 
 ### Das XII. Capitel
 
@@ -3488,11 +3488,11 @@
 
 **8.** Als Jacob in Egypten kommen war / da schryen eure Väter zu dem HErrn / und der HErr sandte den Moseh und den Aharon / daß sie eure Väter aus Egypten herausführeten / und machten daß sie an diesem Ort wohneten.
 
-**9.** Aber da sie des HErrn ihres Gottes vergassen / so verkauffte er sie unter die Hand Sissera des Heers⸗Fürsten zu Hazor / und unter die Hand der Philister / und unter die Hand des Königs der Moabiter / und sie stritten wider sie.
+**9.** Aber da sie des HErrn ihres Gottes vergassen / so verkauffte er sie unter die Hand Sissera des Heers-Fürsten zu Hazor / und unter die Hand der Philister / und unter die Hand des Königs der Moabiter / und sie stritten wider sie.
 
 **10.** Da schryen sie zum HErrn und sprachen: Wir haben gesündiget / daß wir den HErrn verlassen / und den Baalim und den Astharoth gedienet haben. Nun aber errette uns aus der Hand unserer Feinde / so wollen wir dir dienen!
 
-**11.** Und der HErr sandte den Jerub⸗Baal / und den Bedan / und den Jephthah / und den Samuel / und errettete euch aus der Hand eurer Feinde umher / daß ihr sicher wohnetet.
+**11.** Und der HErr sandte den Jerub-Baal / und den Bedan / und den Jephthah / und den Samuel / und errettete euch aus der Hand eurer Feinde umher / daß ihr sicher wohnetet.
 
 **12.** Da ihr aber sahet / daß Nahas / der König der Kinder Ammon / wider euch kam; so spracht ihr zu mir: Mitnichten / sondern ein König soll über uns regieren! da doch der HErr euer GOtt euer König ist.
 
@@ -3528,13 +3528,13 @@
 
 **1.** Es war ein Jahr als Saul war König geworden / und im zweyten Jahr regirte er über Israel.
 
-**2.** Und es erwählte sich Saul dreytausend aus Israel / also daß zwey⸗tausend bey Saul waren zu Michmas und auf dem Gebirge Bethel / und tausend waren bey Jonathan zu Gibea Benjamins. Das übrige Volck aber ließ er gehen / einen ieglichen zu seinen Hütten.
+**2.** Und es erwählte sich Saul dreytausend aus Israel / also daß zwey-tausend bey Saul waren zu Michmas und auf dem Gebirge Bethel / und tausend waren bey Jonathan zu Gibea Benjamins. Das übrige Volck aber ließ er gehen / einen ieglichen zu seinen Hütten.
 
 **3.** Jonathan aber schlug die Besatzung der Philister die zu Gibea war / und es hörtens die Philister. Und Saul ließ die Posaunen blasen in dem gantzen Land / und sagen: Das sollen die Hebräer hören!
 
 **4.** Und gantz Israel hörete sagen; Saul hat die Besatzung der Philister geschlagen: So war auch Israel stinkend worden bey den Philistern; und das Volck wurde zusammen berufen Saul nachzufolgen gen Gilgal.
 
-**5.** Da versammleten sich die Philister zu streiten wider Israel / dreyssig⸗tausend Wagen und sechs⸗tausend Reuter / und des Volcks war so viel wie der Sand der am Rand des Meers ist: und sie zogen herauf und lagerten sich zu Michmas gegen Morgen von Beth⸗Aven.
+**5.** Da versammleten sich die Philister zu streiten wider Israel / dreyssig-tausend Wagen und sechs-tausend Reuter / und des Volcks war so viel wie der Sand der am Rand des Meers ist: und sie zogen herauf und lagerten sich zu Michmas gegen Morgen von Beth-Aven.
 
 **6.** Da nun die Männer Israels sahen daß sie in Nöthen waren / dann das Volck wurde gedränget / da versteckte sich das Volck in den Hölen / und in den Hecken / und in den Felsen / und in den Vestungen / und in den Gruben.
 
@@ -3546,7 +3546,7 @@
 
 **10.** Und es geschah / als er das Brandopffer zu opffern vollendet hatte / siehe da kam Samuel: Und Saul gieng hinaus ihm entgegen / ihn zu segnen.
 
-**11.** Samuel aber sprach: Was hast du gethan? Da sprach Saul: Weil ich sahe / daß das Volck sich von mir zerstreuete / und du kamest nicht auf die bestimmte Zeit der Tage / und die Philister sich zu Michmas versamlet hatten;
+**11.** Samuel aber sprach: Was hast du gethan? Da sprach Saul: Weil ich sahe / daß das Volck sich von mir zerstreuete / und du kamest nicht auf die bestimmte Zeit der Tage / und die Philister sich zu Michmas versammlet hatten;
 
 **12.** Da sprach ich: Nun werden die Philister zu mir herabkommen gen Gilgal / und ich habe das Angesicht des HErrn nicht erbehten! Und da ich mich enthalten / opfferte ich endlich das Brandopffer.
 
@@ -3554,7 +3554,7 @@
 
 **14.** Nun aber wird dein Königreich nicht bestehen. Der HErr hat ihm einen Mann ausgesucht nach seinem Hertzen / und der HErr hat ihm geboten ein Fürst zu seyn über sein Volck: Dann du hast nicht bewahret das was dir der HErr geboten hat.
 
-**15.** Und Samuel machte sich auf / und gieng von Gilgal hinauf gen Gibea Benjamins: und Saul musterte das Volck das sich bey ihm eingefunden hatte / bey sechs⸗hundert Mann.
+**15.** Und Samuel machte sich auf / und gieng von Gilgal hinauf gen Gibea Benjamins: und Saul musterte das Volck das sich bey ihm eingefunden hatte / bey sechs-hundert Mann.
 
 **16.** Saul aber und sein Sohn Jonathan / und das Volck das sich bey ihnen eingefunden hatte / blieben zu Gibea Benjamins: Die Philister aber hatten sich gelagert zu Michmas.
 
@@ -3578,7 +3578,7 @@
 
 **1.** Und es begab sich eines Tags / daß Jonathan / der Sohn Sauls / sprach zu dem Knaben der sein Waffenträger war: Komm und laß uns hinüber gehen zu dem Lager der Philister / das auf jener Seite ist. Er zeigte es aber seinem Vater nicht an.
 
-**2.** Und Saul blieb am Aeussersten von Gibea unter dem Granatenbaum der zu Migron ist; und des Volcks / das bey ihm war / war bey sechs⸗hundert Mann.
+**2.** Und Saul blieb am Aeussersten von Gibea unter dem Granatenbaum der zu Migron ist; und des Volcks / das bey ihm war / war bey sechs-hundert Mann.
 
 **3.** Und Ahia / der Sohn Ahitobs / ein Bruder Icabods / des Sohns Pinehas / des Sohns Eli / war Priester des HErrn zu Silo / der den Leibrock trug. Auch wußte es das Volck nicht / daß Jonathan hingegangen war.
 
@@ -3586,7 +3586,7 @@
 
 **5.** Die eine Spitze war gelegen nach Mitternacht gegen Michmas über / und die andere nach Mittag gegen Geba über.
 
-**6.** Und Jonathan sprach zu dem Knaben der sein Waffen⸗Träger war: Komm und laß uns hinübergehen zu dem Lager dieser Unbeschnittenen / vielleicht will der HErr was für uns ausrichten. Dann es steht dem HErrn nichts entgegen / durch viele oder durch wenige zu erlösen.
+**6.** Und Jonathan sprach zu dem Knaben der sein Waffen-Träger war: Komm und laß uns hinübergehen zu dem Lager dieser Unbeschnittenen / vielleicht will der HErr was für uns ausrichten. Dann es steht dem HErrn nichts entgegen / durch viele oder durch wenige zu erlösen.
 
 **7.** Da sprach sein Waffenträger zu ihm: Thue alles was in deinem Herzen ist / wende dich hin / siehe ich bin mit dir wie dein Hertz will!
 
@@ -3616,7 +3616,7 @@
 
 **20.** Und Saul nebst allem Volck das bey ihm war wurde zusammen berufen / daß sie in den Streit kämen: und siehe da war eines ieglichen Schwerdt wider den andern; es war ein sehr groser Tumult.
 
-**21.** Es waren auch von den Hebräern den Philistern zugethan / wie von gestern und vorgestern her / die mit ihnen rings⸗umher ins Heer hinaufgezogen waren: aber auch diese thäten sich zu Israel / welches bey Saul und Jonathan war.
+**21.** Es waren auch von den Hebräern den Philistern zugethan / wie von gestern und vorgestern her / die mit ihnen rings-umher ins Heer hinaufgezogen waren: aber auch diese thäten sich zu Israel / welches bey Saul und Jonathan war.
 
 **22.** Und alle Männer Israels die sich auf dem Gebirge Ephraim versteckt hatten höreten es / daß die Philister geflohen waren / und es hängten sich auch dieselben hinter ihnen an in dem Streit.
 
@@ -3626,7 +3626,7 @@
 
 **25.** Und das gantze Land kam in den Wald: und es war Honig auf dem Felde.
 
-**26.** Und da das Volck hinein kam in den Wald / siehe da war ein Honig⸗Fluß: es war aber niemand der seine Hand zu seinem Mund brachte; dann das Volck forchte sich für dem Eyde.
+**26.** Und da das Volck hinein kam in den Wald / siehe da war ein Honig-Fluß: es war aber niemand der seine Hand zu seinem Mund brachte; dann das Volck forchte sich für dem Eyde.
 
 **27.** Jonathan aber hatte es nicht gehöret / als sein Vater das Volck beschworen hatte; und er streckte das Aeusserste des Stabs aus den er in seiner Hand hatte / und tunckete es in den Honigseim / und brachte seine Hand wieder zu seinem Munde: Da wurden seine Augen helle.
 
@@ -3674,7 +3674,7 @@
 
 **49.** Und die Söhne Sauls waren / Jonathan und Jisvi und Malchisua. Der Name aber seiner zwey Töchter war / der Name der Erstgebohrnen Merab / und der Name der jüngsten Michal.
 
-**50.** Und der Name des Weibs Sauls war Ahinoam / der Tochter Ahimaaz: und der Name seines Heer⸗Fürsten war Abiner / des Sohns Ner / des Vetters Sauls.
+**50.** Und der Name des Weibs Sauls war Ahinoam / der Tochter Ahimaaz: und der Name seines Heer-Fürsten war Abiner / des Sohns Ner / des Vetters Sauls.
 
 **51.** Kis aber war Sauls Vater / und Ner der Vater Abners / ein Sohn Abiels.
 
@@ -3690,7 +3690,7 @@
 
 **3.** So zeuch nun hin und schlage die Amalekiter / und verbannet alles was sie haben / und schone seiner nicht / sondern tödte sie / von den Männern bis zun Weibern zu / von den Kindern bis zun Säuglingen zu / von den Ochsen bis zun Schaafen zu / von den Kamelen bis zun Eseln zu.
 
-**4.** Und Saul ließ es dem Volck zu Ohren kommen / und er zählete sie zu Thelaim / zwey⸗hundert⸗tausend Fuß⸗Volcks / und zehen⸗tausend von den Männern Juda.
+**4.** Und Saul ließ es dem Volck zu Ohren kommen / und er zählete sie zu Thelaim / zwey-hundert-tausend Fuß-Volcks / und zehen-tausend von den Männern Juda.
 
 **5.** Und als Saul kam zu der Amalekiter Stadt / da machte er einen Hinterhalt in dem Thal.
 
@@ -3706,7 +3706,7 @@
 
 **11.** Es reuet mich daß ich Saul zum König gemacht habe. Dann er hat sich hinter mir abgewandt / und meine Worte nicht bestätiget. Da ward Samuel unmuthig / und schrye zu dem HErrn die gantze Nacht.
 
-**12.** Und Samuel machte sich früh auf / daß er Saul am Morgen begegnete. Und es ward Samuel angesagt / daß man sprach: Saul ist gen Carmel gekommen / und siehe er hat ihm ein Siegs⸗Zeichen aufgerichtet; darnach hat er sich gewendet / und ist vorbeygezogen und gen Gilgal hinabgezogen.
+**12.** Und Samuel machte sich früh auf / daß er Saul am Morgen begegnete. Und es ward Samuel angesagt / daß man sprach: Saul ist gen Carmel gekommen / und siehe er hat ihm ein Siegs-Zeichen aufgerichtet; darnach hat er sich gewendet / und ist vorbeygezogen und gen Gilgal hinabgezogen.
 
 **13.** Als nun Samuel zu Saul kam / da sprach Saul zu ihm: Gesegnet seyst du dem HErrn / ich habe des HErrn Wort bestätiget.
 
@@ -3728,7 +3728,7 @@
 
 **22.** Da sprach Samuel: Hat dann der HErr Lust an Brandopffern und Schlachtopffern / wie am Gehorchen der Stimme des HErrn? Siehe Gehorchen ist besser dann das Opffer / und das Aufmercken besser dann das Fett von den Widdern.
 
-**23.** Dann Ungehorsam ist eine Zauberey⸗Sünde / und Widerstreben ist ein ungerechter Götzen⸗Dienst. Weil du des HErrn Wort verworffen hast / so hat er dich auch verworffen daß du nicht König seyest.
+**23.** Dann Ungehorsam ist eine Zauberey-Sünde / und Widerstreben ist ein ungerechter Götzen-Dienst. Weil du des HErrn Wort verworffen hast / so hat er dich auch verworfen daß du nicht König seyest.
 
 **24.** Da sprach Saul zu Samuel: Ich habe gesündiget / daß ich des HErrn Befehl und deine Worte übergangen habe; dann ich forchte das Volck / und gehorchte ihrer Stimme.
 
@@ -3770,7 +3770,7 @@
 
 **6.** Es geschah aber da sie hinein kamen / so sahe er den Eliab an und sprach: Gewiß ist der vor dem HErrn sein Gesalbter!
 
-**7.** Aber der HErr sprach zu Samuel: Schaue nicht auf seine Gestallt / noch auf seine hohe Leibes⸗Gröse; sintemal ich ihn verworffen habe. Dann das ists nicht was der Mensch siehet: dann der Mensch siehet auf das was vor Augen ist / der HErr aber siehet auf das Hertz.
+**7.** Aber der HErr sprach zu Samuel: Schaue nicht auf seine Gestallt / noch auf seine hohe Leibes-Gröse; sintemal ich ihn verworffen habe. Dann das ists nicht was der Mensch siehet: dann der Mensch siehet auf das was vor Augen ist / der HErr aber siehet auf das Hertz.
 
 **8.** Da rief Isai dem Abinadab / und ließ ihn vor Samuel vorbeygehen. Und er sprach: Auch diesen hat der HErr nicht erwählet.
 
@@ -3782,7 +3782,7 @@
 
 **12.** Da sandte er hin und ließ ihn herkommen; und er war röthlich / mit schönen Augen und von gutem Ansehen. Und der HErr sprach: Mache dich auf und salbe ihn! dann dieser ist es.
 
-**13.** Da nahm Samuel das Oel⸗Horn / und salbete ihn mitten unter seinen Brüdern: und der Geist des HErrn gerieth über David von demselben Tage an und förter. Samuel aber machte sich auf und gieng gen Ramah.
+**13.** Da nahm Samuel das Oel-Horn / und salbete ihn mitten unter seinen Brüdern: und der Geist des HErrn gerieth über David von demselben Tage an und förter. Samuel aber machte sich auf und gieng gen Ramah.
 
 **14.** Und der Geist des HErrn wiech von Saul / und ein böser Geist vom HErrn machte ihn unruhig.
 
@@ -3810,19 +3810,19 @@
 
 **1.** Und die Philister sammleten ihr Heer zum Streit / und sie versammleten sich zu Socho / welches in Juda ist / und sie lagerten sich zwischen Socho und zwischen Aseka / am Ende von Dammim.
 
-**2.** Saul aber und die Männer Israel versammelten sich und lagerten sich im Eich⸗Thal / und sie rüsteten sich zum Streit den Philistern entgegen.
+**2.** Saul aber und die Männer Israel versammelten sich und lagerten sich im Eich-Thal / und sie rüsteten sich zum Streit den Philistern entgegen.
 
 **3.** Und die Philister stunden auf dem Berge jenseits / und die Israeliten stunden auf dem Berge disseits / und das Thal war zwischen ihnen.
 
 **4.** Da trat herfür ein Kämpffer aus dem Lager der Philister: sein Name war Goliath von Gath; seine Höhe war sechs Ehlen und eine Spanne.
 
-**5.** Und er hatte einen ehernen Helm auf seinem Haupt / und er war angethan mit einem schuppichten Pantzer / und das Gewicht des Pantzers war fünff⸗tausend Seckel Ertzes.
+**5.** Und er hatte einen ehernen Helm auf seinem Haupt / und er war angethan mit einem schuppichten Pantzer / und das Gewicht des Pantzers war fünff-tausend Seckel Ertzes.
 
-**6.** Und hatte eherne Bein⸗Harnisch an seinen Füssen / und eine eherne Lantze zwischen seinen Schultern.
+**6.** Und hatte eherne Bein-Harnisch an seinen Füssen / und eine eherne Lantze zwischen seinen Schultern.
 
-**7.** Und der Schafft seines Spiesses war wie ein Weberbaum / und das blinckende Eisen seines Spiesses hatte sechs⸗hundert Seckel Eisens / und ein Schild⸗Träger gieng vor ihm her.
+**7.** Und der Schafft seines Spiesses war wie ein Weberbaum / und das blinckende Eisen seines Spiesses hatte sechs-hundert Seckel Eisens / und ein Schild-Träger gieng vor ihm her.
 
-**8.** Und er stund und rief den Schlacht⸗Ordnungen Israels zu / und sprach zu ihnen: Warum wollt ihr ausziehen euch zum Streit zu rüsten? Bin ich nicht der Philister / und ihr seyt Sauls Knechte? Erwählet euch einen Mann / daß er zu mir herabkomme!
+**8.** Und er stund und rief den Schlacht-Ordnungen Israels zu / und sprach zu ihnen: Warum wollt ihr ausziehen euch zum Streit zu rüsten? Bin ich nicht der Philister / und ihr seyt Sauls Knechte? Erwählet euch einen Mann / daß er zu mir herabkomme!
 
 **9.** Wird er vermögen mit mir zu streiten / und mich schlagen; so wollen wir eure Knechte seyn. Werde ich ihn aber übermögen und ihn schlagen / so sollt ihr unsere Knechte seyn / daß ihr uns dienet.
 
@@ -3842,23 +3842,23 @@
 
 **17.** Isai aber sprach zu seinem Sohn David: Nimm doch für deine Brüder ein Epha dieser gerösteten Aehren / und diese zehen Brode / und brings geschwind in das Lager zu deinen Brüdern.
 
-**18.** Und diese zehen Milch⸗Käse bringe dem Obersten über tausend / und besuche deine Brüder / obs ihnen wolgehe / und nimm ein Merckmaal von ihnen mit.
+**18.** Und diese zehen Milch-Käse bringe dem Obersten über tausend / und besuche deine Brüder / obs ihnen wolgehe / und nimm ein Merckmaal von ihnen mit.
 
 **19.** Saul aber und sie und alle Männer Israel waren im Eichthal / und stritten wider die Philister.
 
-**20.** Da machte sich David an dem Morgen früh auf / und überließ die Schaafe einem Hüter / und er luds auf und gieng hin / gleichwie ihm Isai geboten hatte; und er kam zur Wagenburg: das Heer aber war ausgezogen zu der Schlacht⸗Ordnung / und sie machten ein Feldgeschrey in dem Streit.
+**20.** Da machte sich David an dem Morgen früh auf / und überließ die Schaafe einem Hüter / und er luds auf und gieng hin / gleichwie ihm Isai geboten hatte; und er kam zur Wagenburg: das Heer aber war ausgezogen zu der Schlacht-Ordnung / und sie machten ein Feldgeschrey in dem Streit.
 
-**21.** Dann Israel und die Philister hatten sich gerüstet; es war eine Schlacht⸗Ordnung gegen der andern über.
+**21.** Dann Israel und die Philister hatten sich gerüstet; es war eine Schlacht-Ordnung gegen der andern über.
 
-**22.** Da thät David die Gefässe von sich / unter die Hand des Hüters der Gefässe / und lief zu der Schlacht⸗Ordnung: und als er hinzukam / fragte er seine Brüder um den Wolstand.
+**22.** Da thät David die Gefässe von sich / unter die Hand des Hüters der Gefässe / und lief zu der Schlacht-Ordnung: und als er hinzukam / fragte er seine Brüder um den Wolstand.
 
-**23.** Und als er mit ihnen redete / siehe da kam der Kämpffer / dessen Namen war Goliath / der Philister von Gath / aus der Philister Schlacht⸗Ordnung herauf / und redete nach eben denselben Worten / und David hörete es.
+**23.** Und als er mit ihnen redete / siehe da kam der Kämpffer / dessen Namen war Goliath / der Philister von Gath / aus der Philister Schlacht-Ordnung herauf / und redete nach eben denselben Worten / und David hörete es.
 
 **24.** Aber iederman in Israel / wann sie den Mann sahen / so flohen sie vor ihm / und forchten sich sehr.
 
 **25.** Und iederman in Israel sprach: Habt ihr diesen Mann gesehen heraufkommen? Dann er ist heraufgekommen Israel Hohn zu sprechen; und es soll geschehen / welcher Mann ihn schlagen wird / den will der König mit grosem Reichthum bereichern / und ihm seine Tochter geben / und will seines Vaters Haus frey machen in Israel.
 
-**26.** Da sprach David zu den Männern die bey ihm stunden und sagte: Was soll dem Mann geschehen / der diesen Philister schlagen / und die Schmach von Israel wenden wird? Dann wer ist dieser unbeschnittene Philister / daß er sollte der Schlacht⸗Ordnung des lebendigen GOttes Hohn sprechen.
+**26.** Da sprach David zu den Männern die bey ihm stunden und sagte: Was soll dem Mann geschehen / der diesen Philister schlagen / und die Schmach von Israel wenden wird? Dann wer ist dieser unbeschnittene Philister / daß er sollte der Schlacht-Ordnung des lebendigen GOttes Hohn sprechen.
 
 **27.** Da sagte ihm das Volck nach eben demselben Wort und sprach: So soll dem Mann geschehen / der ihn schlagen wird.
 
@@ -3872,13 +3872,13 @@
 
 **32.** Und David sprach zu Saul: Es entfalle keinem Menschen das Hertz seinetwegen! Dein Knecht soll hingehen und mit diesem Philister streiten.
 
-**33.** Saul aber sprach zu David: Du wirst nicht vermögen hinzugehen zu diesem Philister mit ihm zu streiten; dann du bist ein Knabe / dieser aber ist ein Kriegs⸗Mann von seiner Jugend auf.
+**33.** Saul aber sprach zu David: Du wirst nicht vermögen hinzugehen zu diesem Philister mit ihm zu streiten; dann du bist ein Knabe / dieser aber ist ein Kriegs-Mann von seiner Jugend auf.
 
 **34.** David aber sprach zu Saul: Dein Knecht hütete die Schaafe seines Vaters / und es kam ein Löw samt einem Bären / und trug ein Schaaf weg von der Heerde.
 
 **35.** Und ich gieng hervor hinter ihm her / und schlug ihn und errettete es aus seinem Rachen. Dann als er wider mich aufstund / so ergriff ich ihn bey dem Bart / und schlug ihn und tödtete ihn.
 
-**36.** Dein Knecht hat so wol den Löwen als auch den Bären geschlagen; und es soll der Philister / dieser Unbeschnittene / seyn wie einer von diesen: Dann er hat die Schlacht⸗Ordnung des lebendigen GOttes gehöhnet.
+**36.** Dein Knecht hat so wol den Löwen als auch den Bären geschlagen; und es soll der Philister / dieser Unbeschnittene / seyn wie einer von diesen: Dann er hat die Schlacht-Ordnung des lebendigen GOttes gehöhnet.
 
 **37.** Ferner sprach David: Der HErr / der mich aus der Gewalt des Löwen und aus der Gewalt des Bären errettet hat / der wird mich erretten aus der Hand dieses Philisters. Und Saul sprach zu David: Gehe hin / und der HErr wolle mit dir seyn!
 
@@ -3886,7 +3886,7 @@
 
 **39.** Und David gürtete sein Schwerdt über seine Kleider / und unterstund sich zu gehen; dann er hatte es nie versucht. Da sprach David zu Saul: Ich kan darin nicht gehen; dann ich habe es nie versucht. Und David legte diese Dinge von sich weg.
 
-**40.** Und er nahm seinen Stab in seine Hand / und erwählte sich fünff glatte Steine aus dem Bach / und thät sie in die Hirten⸗Tasche / die er hatte / und in den Sack / und hatte seine Schleuder in seiner Hand / und nahete zu dem Philister hinzu.
+**40.** Und er nahm seinen Stab in seine Hand / und erwählte sich fünff glatte Steine aus dem Bach / und thät sie in die Hirten-Tasche / die er hatte / und in den Sack / und hatte seine Schleuder in seiner Hand / und nahete zu dem Philister hinzu.
 
 **41.** Es gieng auch der Philister hin / und kam immer näher zu David; und der Mann der den Schild trug war vor ihm her.
 
@@ -3896,13 +3896,13 @@
 
 **44.** Und der Philister sprach zu David: Komm her zu mir / so will ich dein Fleisch geben den Vögeln des Himmels und den Thieren des Feldes.
 
-**45.** David aber sprach zu dem Philister: Du kommest zu mir mit Schwerdt / und mit Spieß und mit Lantzen; ich aber komme zu dir im Namen des HErrn der Heerschaaren / des GOttes der Schlacht⸗Ordnung Israels / die du gehöhnet hast.
+**45.** David aber sprach zu dem Philister: Du kommest zu mir mit Schwerdt / und mit Spieß und mit Lantzen; ich aber komme zu dir im Namen des HErrn der Heerschaaren / des GOttes der Schlacht-Ordnung Israels / die du gehöhnet hast.
 
 **46.** An diesem Tage wird dich der HErr in meine Hand übergeben / daß ich dich schlage / und dein Haupt von dir wegnehme / und den Leichnam des Lagers der Philister noch diesen Tag gebe den Vögeln des Himmels und den wilden Thieren der Erden; daß alles Land erfahre / daß Israel einen GOtt hat!
 
 **47.** Und daß diese gantze Versammlung erfahre / daß der HErr nicht durch Schwerdt noch durch Spieß helffe. Dann der Streit ist des HErrn / und er wird euch in unsere Hand geben!
 
-**48.** Und es geschah / als der Philister sich aufmachte / und immer näher dem David entgegen kam / da eilete David / und lief zur Schlacht⸗Ordnung dem Philister entgegen.
+**48.** Und es geschah / als der Philister sich aufmachte / und immer näher dem David entgegen kam / da eilete David / und lief zur Schlacht-Ordnung dem Philister entgegen.
 
 **49.** Und David thät seine Hand in die Tasche / und nahm daraus einen Stein und schleuderte / und traff den Philister an seine Stirn / daß der Stein in seine Stirn hineinsanck / und er fiel auf sein Angesicht zur Erden.
 
@@ -3936,13 +3936,13 @@
 
 **4.** Und Jonathan zog den Oberrock aus / den er anhatte / und gab ihn David / dazu seine Kleider / und bis zu seinem Schwerdt und seinem Bogen / ja bis zu seinem Gürtel zu.
 
-**5.** Und David zog aus / überall wo ihn Saul hinsandte / handelte er klüglich: und Saul setzte ihn über die Kriegs⸗Leute / und er war angenehm in den Augen des gantzen Volcks / und auch in den Augen der Knechte Sauls.
+**5.** Und David zog aus / überall wo ihn Saul hinsandte / handelte er klüglich: und Saul setzte ihn über die Kriegs-Leute / und er war angenehm in den Augen des gantzen Volcks / und auch in den Augen der Knechte Sauls.
 
 **6.** Es begab sich aber / als sie einzogen / da David wiederkam von der Schlacht des Philisters / da waren die Weiber aus allen Städten Israels herausgegangen zu singen / und zwar im Reigen / dem König Saul entgegen / mit Paucken und mit Freuden / und mit musicalischen Instrumenten.
 
-**7.** Und die Weiber sungen gegen einander / und spieleten und sprachen: Saul hat seine Tausend geschlagen / aber David seine Zehen⸗Tausend.
+**7.** Und die Weiber sungen gegen einander / und spieleten und sprachen: Saul hat seine Tausend geschlagen / aber David seine Zehen-Tausend.
 
-**8.** Da entbrannte Saul sehr / und es gefiel ihm das Wort übel in seinen Augen / und sprach: Sie haben David zehen⸗tausend gegeben / und mir haben sie tausend gegeben; ja es will noch gewiß das Königreich sein werden.
+**8.** Da entbrannte Saul sehr / und es gefiel ihm das Wort übel in seinen Augen / und sprach: Sie haben David zehen-tausend gegeben / und mir haben sie tausend gegeben; ja es will noch gewiß das Königreich sein werden.
 
 **9.** Und Saul hatte ein Auge auf David / von diesem Tage an / und fortan.
 
@@ -3980,7 +3980,7 @@
 
 **26.** Da zeigten seine Knechte dem David solche Worte an / und die Sache war recht in den Augen Davids / daß er des Königs Eydam würde: es waren aber die Tage noch nicht erfüllet;
 
-**27.** Da machte sich David auf und zog hin / er und seine Männer / und schlug von den Philistern zwey⸗hundert Mann: und David brachte ihre Vorhäute; und man lieferte sie dem König völlig / daß er des Königs Eydam würde. Da gab ihm Saul seine Tochter Michal zum Weibe.
+**27.** Da machte sich David auf und zog hin / er und seine Männer / und schlug von den Philistern zwey-hundert Mann: und David brachte ihre Vorhäute; und man lieferte sie dem König völlig / daß er des Königs Eydam würde. Da gab ihm Saul seine Tochter Michal zum Weibe.
 
 **28.** Und Saul sahe und merckte / daß der HErr mit David war: und Michal / Sauls Tochter / hatte ihn lieb.
 
@@ -4016,13 +4016,13 @@
 
 **12.** Da ließ Michal den David durchs Fenster hernieder / und er gieng weg und entflohe und entrann.
 
-**13.** Und Michal nahm ein Bild / und legte es in das Bett / und legte ein Küssen von Ziegen⸗Fell zu seinen Haupten / und deckte es mit einem Kleid zu.
+**13.** Und Michal nahm ein Bild / und legte es in das Bett / und legte ein Küssen von Ziegen-Fell zu seinen Haupten / und deckte es mit einem Kleid zu.
 
 **14.** Da sandte Saul Boten / daß sie David holeten. Sie aber sprach: Er ist kranck.
 
 **15.** Da sandte Saul die Boten den David zu besehen / und sprach: Bringet ihn herauf zu mir mit dem Bette / daß wir ihn tödten.
 
-**16.** Da nun die Boten kamen / siehe da lag das Bild in dem Bette / und ein Küssen von Ziegen⸗Fell zu seinen Haupten.
+**16.** Da nun die Boten kamen / siehe da lag das Bild in dem Bette / und ein Küssen von Ziegen-Fell zu seinen Haupten.
 
 **17.** Da sprach Saul zu Michal: Warum hast du mich so betrogen / und meinen Feind gehen lassen / daß er entrunnen ist? Michal aber sprach zu Saul: Er sprach zu mir; Laß mich gehen! warum soll ich dich tödten?
 
@@ -4150,11 +4150,11 @@
 
 **8.** Und David sprach zu Achimelech: Ist nicht etwan hie unter deiner Hand ein Spieß oder Schwerdt? Dann ich habe weder mein Schwerdt noch auch meine Waffen in meine Hand genommen: Dann die Sache des Königs war eilend.
 
-**9.** Und der Priester sprach: Das Schwerdt Goliaths des Philisters / den du schlugest im Eich⸗Thal / siehe dasselbe ist hie gewickelt in einem Gewand hinter dem Leibrock. Willst du dasselbige zu dir nehmen / so nimms hin: dann es ist kein anders ausser dem allhier. Und David sprach: Es ist seines gleichen nicht / gib es mir.
+**9.** Und der Priester sprach: Das Schwerdt Goliaths des Philisters / den du schlugest im Eich-Thal / siehe dasselbe ist hie gewickelt in einem Gewand hinter dem Leibrock. Willst du dasselbige zu dir nehmen / so nimms hin: dann es ist kein anders ausser dem allhier. Und David sprach: Es ist seines gleichen nicht / gib es mir.
 
 **10.** Und David machte sich auf und flohe an demselben Tage vor Saul / und kam zu Achis / dem Könige zu Gath.
 
-**11.** Aber die Knechte Achis sprachen zu ihm: Ist dieses nicht David / des Landes König? Haben sie nicht von diesem gesungen in den Reigen / und gesprochen: Saul hat seine Tausend geschlagen / David aber seine Zehen⸗tausend?
+**11.** Aber die Knechte Achis sprachen zu ihm: Ist dieses nicht David / des Landes König? Haben sie nicht von diesem gesungen in den Reigen / und gesprochen: Saul hat seine Tausend geschlagen / David aber seine Zehen-tausend?
 
 **12.** Und David nahm sich diese Reden zu Hertzen / und forchte sich sehr vor Achis / dem Könige zu Gath.
 
@@ -4166,7 +4166,7 @@
 
 ### Das XXII. Capitel
 
-*Davids anhaltende Flucht und Sauls barbarischer Priester⸗Mord.*
+*Davids anhaltende Flucht und Sauls barbarischer Priester-Mord.*
 
 **1.** Und David gieng von dannen / und entrann in die Höle Adullam. Da das seine Brüder höreten und das gantze Haus seines Vaters / so kamen sie zu ihm daselbst hinab.
 
@@ -4282,7 +4282,7 @@
 
 **2.** Und es geschah / als Saul wiederkam vom Nachjagen der Philister / da zeigten sie ihm an und sprachen: Siehe David ist in der Wüsten EnGedi.
 
-**3.** Und Saul nahm drey⸗tausend auserlesene Mann aus gantz Israel / und zog hin David samt seinen Männern zu suchen / oben auf den Felsen der Gemsen.
+**3.** Und Saul nahm drey-tausend auserlesene Mann aus gantz Israel / und zog hin David samt seinen Männern zu suchen / oben auf den Felsen der Gemsen.
 
 **4.** Und er kam zu den Schafshürden am Wege / und es war daselbst eine Höle / und Saul gieng hinein seine Füsse zu decken; David aber und seine Männer sassen an den Seiten der Höle.
 
@@ -4296,11 +4296,11 @@
 
 **9.** Und David machte sich darnach auf / und gieng aus der Höle heraus / und rief Saul hintennach und sprach: Mein Herr König! Und Saul schaute hinter sich. Da neigete sich David mit dem Angesicht zur Erden und bückte sich.
 
-**10.** Und David sprach zu Saul: Warum gehorchest du Menschen⸗Worten / die da sagen: Siehe David suchet dein Unglück?
+**10.** Und David sprach zu Saul: Warum gehorchest du Menschen-Worten / die da sagen: Siehe David suchet dein Unglück?
 
 **11.** Siehe an diesem Tage haben deine Augen gesehen / wie dich der HErr hat heute in meine Hand gegeben in der Höle! Und man sprach / daß ich dich erwürgen sollte: aber man hat dein verschonet. Denn ich sprach: Ich will meine Hand nicht an meinen Herrn legen / dann er ist der Gesalbte des HErrn.
 
-**12.** So sehe nun mein Vater / ja sehe den Zipffel von deinem Ober⸗Rock in meiner Hand! Dann da ich den Zipffel deines Ober⸗Rocks abschnidt / so hab ich dich nicht erwürget. Erkenne und sehe / daß kein Böses noch Uebertretung in meiner Hand ist / und daß ich an dir nicht gesündiget habe: und du jagest meine Seele / daß du sie wegnehmest.
+**12.** So sehe nun mein Vater / ja sehe den Zipffel von deinem Ober-Rock in meiner Hand! Dann da ich den Zipffel deines Ober-Rocks abschnidt / so hab ich dich nicht erwürget. Erkenne und sehe / daß kein Böses noch Uebertretung in meiner Hand ist / und daß ich an dir nicht gesündiget habe: und du jagest meine Seele / daß du sie wegnehmest.
 
 **13.** Der HErr wird richten zwischen mir und zwischen dir / und der HErr wird mich an dir rächen! aber meine Hand soll nicht wider dich seyn.
 
@@ -4308,7 +4308,7 @@
 
 **15.** Hinter wem ist der König von Israel her ausgezogen? Hinter wem jagst du her? Hinter einem todten Hund / hinter einem einigen Floh!
 
-**16.** Der HErr aber wird Richter seyn und richten zwischen mir und zwischen dir / und er wird drein sehen / und meine Streit⸗Sache ausführen / und mir Recht verschaffen von deiner Hand.
+**16.** Der HErr aber wird Richter seyn und richten zwischen mir und zwischen dir / und er wird drein sehen / und meine Streit-Sache ausführen / und mir Recht verschaffen von deiner Hand.
 
 **17.** Und es geschah / als David diese Worte zu Saul ausgeredt hatte / da sprach Saul: Ist das nicht deine Stimme / mein Sohn David? Und Saul hub seine Stimme auf und weynete /
 
@@ -4330,7 +4330,7 @@
 
 **1.** Und Samuel starb / und gantz Israel versammlete sich / und beklagten ihn / und begruben ihn in seinem Hause zu Rama. David aber machte sich auf / und zog hinab in die Wüste Paran.
 
-**2.** Und es war ein Mann zu Mahon / und sein Geschäffte war zu Carmel / und der Mann war sehr gros / und hatte drey⸗tausend Schafe und tausend Ziegen: Und es begab sich / daß er seine Schafe beschur zu Carmel.
+**2.** Und es war ein Mann zu Mahon / und sein Geschäffte war zu Carmel / und der Mann war sehr gros / und hatte drey-tausend Schafe und tausend Ziegen: Und es begab sich / daß er seine Schafe beschur zu Carmel.
 
 **3.** Und der Mann hieß Nabal / und sein Weib hieß Abigail: und das Weib war von gutem Verstand und schön von Gestallt; der Mann aber war hart und boshafftig in seinem Thun / und er war einer von Caleb.
 
@@ -4352,7 +4352,7 @@
 
 **12.** Da kehreten sich die Jünglinge Davids auf ihren Weg; und da sie wiederkamen / so zeigten sie es ihm an nach allen diesen Worten.
 
-**13.** Da sprach David zu seinen Männern: Gürtet ein ieglicher sein Schwerdt an! Und ein ieglicher gürtete sein Schwerdt an / und David gürtete auch sein Schwerdt an / und sie zogen David nach hinauf bey vier⸗hundert Mann / und zwey⸗hundert blieben bey dem Geräthe.
+**13.** Da sprach David zu seinen Männern: Gürtet ein ieglicher sein Schwerdt an! Und ein ieglicher gürtete sein Schwerdt an / und David gürtete auch sein Schwerdt an / und sie zogen David nach hinauf bey vier-hundert Mann / und zwey-hundert blieben bey dem Geräthe.
 
 **14.** Ein Jüngling aber von denen Jünglingen zeigte es der Abigail / Nabals Weib / an / und sprach: Siehe David hat Boten gesandt aus der Wüsten / unsern Herrn zu segnen; er aber hat sie angefahren!
 
@@ -4360,7 +4360,7 @@
 
 **16.** Sie sind eine Maur um uns gewesen / sowol bey Nacht als auch bey Tage / alle die Tage die wir bey ihnen gewesen / und die Schafe gehütet haben.
 
-**17.** So mercke nun und siehe zu was du thust! Denn es ist ein Unglück beschlossen über unsern Herrn und über sein gantzes Haus / und er ist ein Belials⸗Kind / daß man nicht zu ihm reden darff.
+**17.** So mercke nun und siehe zu was du thust! Denn es ist ein Unglück beschlossen über unsern Herrn und über sein gantzes Haus / und er ist ein Belials-Kind / daß man nicht zu ihm reden darff.
 
 **18.** Da eilete Abigail / und nahm zweyhundert Brode / und zwey Schläuche Weins und fünff zubereitete Schafe / und fünff Scheffel gedörrte Aehren / und hundert Klumpen Rosinen / und zweyhundert Klumpen Feigen / und legte es auf die Esel.
 
@@ -4378,7 +4378,7 @@
 
 **25.** Mein Herr richte doch nicht sein Hertz auf diesen Mann Belials / auf den Nabal! Denn wie sein Name ist / so ist er. Nabal ist sein Name / und Narrheit ist bey ihm. Ich aber / deine Magd / habe die Jünglinge meines Herrn nicht gesehen / die du gesandt hast.
 
-**26.** Und nun / mein Herr / so wahr der HErr lebet / und so wahr deine Seele lebet / der HErr hat dich gewißlich verhindert / daß du nicht kämest mit Blut⸗Vergiessen / daß dir deine Hand geholffen hätte! So müssen nun werden wie Nabal deine Feinde / und die über meinen Herrn Unglück suchen!
+**26.** Und nun / mein Herr / so wahr der HErr lebet / und so wahr deine Seele lebet / der HErr hat dich gewißlich verhindert / daß du nicht kämest mit Blut-Vergiessen / daß dir deine Hand geholffen hätte! So müssen nun werden wie Nabal deine Feinde / und die über meinen Herrn Unglück suchen!
 
 **27.** Und nun diß ist der Segen / den deine Magd meinem Herrn hergebracht hat / daß er den Jünglingen gegeben werde / die meinem Herrn auf dem Fuß nachwandeln.
 
@@ -4392,13 +4392,13 @@
 
 **32.** Da sprach David zu Abigail: Gelobet sey der HErr / der GOtt Israel / der dich diesen Tag mir entgegen gesandt hat!
 
-**33.** Und gesegnet sey deine Meynung / und gesegnet seyst du / daß du mich diesen Tag zurückgehalten hast / daß ich nicht mit Blut⸗vergiessen gekommen bin / und meine Hand mir geholffen habe!
+**33.** Und gesegnet sey deine Meynung / und gesegnet seyst du / daß du mich diesen Tag zurückgehalten hast / daß ich nicht mit Blut-vergiessen gekommen bin / und meine Hand mir geholffen habe!
 
 **34.** Doch aber / so wahr der HErr / der GOtt Israel / lebet / der mich verhindert hat / daß ich nicht übel an dir gethan / wann du nicht würdest geeilet haben und mir entgegengekommen seyn / so wäre gewißlich dem Nabal bis an den lichten Morgen niemand überblieben der an die Wand pisset.
 
 **35.** Also nahm David von ihrer Hand was sie ihm gebracht hatte / und sprach zu ihr: Zeuch im Frieden hinauf nach deinem Haus; siehe ich habe deiner Stimme gehorchet / und dich angesehen.
 
-**36.** Da aber Abigail zu Nabal kam / siehe da hatte er eine Mahlzeit in seinem Hause / wie eines Königs Mahlzeit / und Nabals Hertz war guter Dinge in ihm / und er war über die massen trunken: Sie aber zeigte ihm nichts an / weder klein noch gros / bis an den lichten Morgen.
+**36.** Da aber Abigail zu Nabal kam / siehe da hatte er eine Mahlzeit in seinem Hause / wie eines Königs Mahlzeit / und Nabals Hertz war guter Dinge in ihm / und er war über die massen truncken: Sie aber zeigte ihm nichts an / weder klein noch gros / bis an den lichten Morgen.
 
 **37.** Es geschah aber am Morgen / da der Wein von Nabal weggegangen war / so zeigte ihm sein Weib diese Dinge an. Da erstarb sein Hertz in seinem Inwendigen / daß er wie ein Stein wurde.
 
@@ -4422,15 +4422,15 @@
 
 **1.** Und es kamen die Siphiter zu Saul gen Gibea / und sprachen: Hat sich nicht David verborgen auf dem Hügel Hachila vor der Wildniß?
 
-**2.** Da machte sich Saul auf / und zog hinab zur Wüsten Siph / und mit ihm drey⸗tausend Mann von den Auserlesensten in Israel / daß er David suchte in der Wüsten Siph.
+**2.** Da machte sich Saul auf / und zog hinab zur Wüsten Siph / und mit ihm drey-tausend Mann von den Auserlesensten in Israel / daß er David suchte in der Wüsten Siph.
 
 **3.** Und Saul lagerte sich auf dem Hügel Hachila / der vor der Wüsten ist an dem Wege: David aber blieb in der Wüsten. Und da er sahe daß Saul hinter ihm her kam in die Wüsten;
 
 **4.** Da sandte David Kundschaffter aus / und erfuhr / daß Saul gewißlich kommen wäre.
 
-**5.** Und David machte sich auf / und kam an den Ort woselbst sich Saul gelagert hatte: und David sahe die Stätte woselbst Saul lag mit Abner / dem Sohn Ner / seinem Heers⸗Obersten. Dann Saul lag in der Wagenburg / und das Volck hatte sich um ihn her gelagert.
+**5.** Und David machte sich auf / und kam an den Ort woselbst sich Saul gelagert hatte: und David sahe die Stätte woselbst Saul lag mit Abner / dem Sohn Ner / seinem Heers-Obersten. Dann Saul lag in der Wagenburg / und das Volck hatte sich um ihn her gelagert.
 
-**6.** Da fieng David an und sprach zu Achimelech dem Hethiter / und zu Abisai dem Sohn Zeruja / dem Bruder Joabs / und sprach: Wer will mit mir hinabgehen zu Saul ins Heer⸗Lager? Und Abisai sprach: Ich will mit dir hinabgehen.
+**6.** Da fieng David an und sprach zu Achimelech dem Hethiter / und zu Abisai dem Sohn Zeruja / dem Bruder Joabs / und sprach: Wer will mit mir hinabgehen zu Saul ins Heer-Lager? Und Abisai sprach: Ich will mit dir hinabgehen.
 
 **7.** Also kam David und Abisai zu dem Volck des nachts / und siehe Saul lag und schlief in der Wagenburg / und sein Spieß stack in der Erden zu seinen Haupten / Abner aber und das Volck die lagen um ihn her.
 
@@ -4440,9 +4440,9 @@
 
 **10.** Weiter sprach David: So wahr der HErr lebet / wo der HErr ihn nicht wird schlagen / oder sein Tag wird kommen / daß er stirbet; oder er in den Streit wird ziehen / daß er umkommet:
 
-**11.** So laß der HErr ferne von mir seyn / daß ich meine Hand sollte an den Gesalbten des HErrn legen! So nim doch ietzt den Spieß der zu seinen Haupten ist / und den Wasser⸗Krug / und laß uns gehen.
+**11.** So laß der HErr ferne von mir seyn / daß ich meine Hand sollte an den Gesalbten des HErrn legen! So nim doch ietzt den Spieß der zu seinen Haupten ist / und den Wasser-Krug / und laß uns gehen.
 
-**12.** Also nahm David den Spieß und den Wasser⸗Krug zun Haupten Sauls / und sie giengen hin / und war niemand der es sahe / noch der es merckete / noch der erwachte / sondern sie schliefen alle: denn es war ein tiefer Schlaf vom HErrn auf sie gefallen.
+**12.** Also nahm David den Spieß und den Wasser-Krug zun Haupten Sauls / und sie giengen hin / und war niemand der es sahe / noch der es merckete / noch der erwachte / sondern sie schliefen alle: denn es war ein tiefer Schlaf vom HErrn auf sie gefallen.
 
 **13.** Da nun David hinüber auf jenseit gekommen war / so trat er auf des Berges Spitze von ferne / daß ein weiter Raum zwischen ihnen war.
 
@@ -4450,7 +4450,7 @@
 
 **15.** Und David sprach zu Abner: Bist du nicht ein Mann? Und wer ist deines gleichen in Israel? Warum hast du denn nicht deinen Herrn / den König / bewahret? Denn es ist einer vom Volck hineingekommen / deinen Herrn / den König / zu verderben.
 
-**16.** Diese Sache ist nicht fein / die du gethan hast. So wahr der HErr lebt / ihr seyt gewißlich Kinder des Todes / daß ihr nicht euren Herrn / den Gesalbten des HErrn / bewahret habt! Und nun siehe / wo ist der Spieß des Königes / und der Wasser⸗Krug / die zu seinen Haupten waren?
+**16.** Diese Sache ist nicht fein / die du gethan hast. So wahr der HErr lebt / ihr seyt gewißlich Kinder des Todes / daß ihr nicht euren Herrn / den Gesalbten des HErrn / bewahret habt! Und nun siehe / wo ist der Spieß des Königes / und der Wasser-Krug / die zu seinen Haupten waren?
 
 **17.** Da erkennte Saul die Stimme Davids / und sprach: Ist diß nicht deine Stimme / mein Sohn David? Und David sprach: Es ist meine Stimme / mein Herr König!
 
@@ -4500,7 +4500,7 @@
 
 ### Das XXVIII. Capitel
 
-*Sauls Rath⸗fragen bey der Zauberin zu Endor.*
+*Sauls Rath-fragen bey der Zauberin zu Endor.*
 
 **1.** Und es geschah in denselben Tagen daß die Philister ihre Heerläger versammleten zum Streit / Krieg zu führen wider Israel; und Achis sprach zu David: Du sollst allerdings wissen / daß du mit mir ausziehen sollst ins Heerlager / du und deine Männer.
 
@@ -4510,13 +4510,13 @@
 
 **4.** Und es versammleten sich die Philister / und kamen und lagerten sich zu Sunem: und Saul versammlete das gantze Israel / und sie lagerten sich zu Gilboa.
 
-**5.** Da aber Saul der Philister Heer⸗Lager sahe / so forchte er sich / und sein Hertz erzitterte sehr.
+**5.** Da aber Saul der Philister Heer-Lager sahe / so forchte er sich / und sein Hertz erzitterte sehr.
 
 **6.** Und Saul fragte den HErrn; aber der HErr antwortete ihm nicht / weder durch Träume / noch durch das Urim / noch durch die Profeten.
 
-**7.** Da sprach Saul zu seinen Knechten: Suchet mir ein Weib die einen Zauber⸗Geist hat / daß ich zu ihr hingehe und durch sie frage. Und seine Knechte sprachen zu ihm: Siehe zu Endor ist ein Weib die einen Zauber⸗Geist hat.
+**7.** Da sprach Saul zu seinen Knechten: Suchet mir ein Weib die einen Zauber-Geist hat / daß ich zu ihr hingehe und durch sie frage. Und seine Knechte sprachen zu ihm: Siehe zu Endor ist ein Weib die einen Zauber-Geist hat.
 
-**8.** Und Saul verstellte sich und zog andere Kleider an / und gieng hin / er und zween Männer mit ihm / und sie kamen des nachts zu dem Weibe / und er sprach: Wahrsage mir doch durch den Zauber⸗Geist / und bringe mir herauf den ich dir sage.
+**8.** Und Saul verstellte sich und zog andere Kleider an / und gieng hin / er und zween Männer mit ihm / und sie kamen des nachts zu dem Weibe / und er sprach: Wahrsage mir doch durch den Zauber-Geist / und bringe mir herauf den ich dir sage.
 
 **9.** Und das Weib sprach zu ihm: Siehe du weissest / was Saul gethan hat / wie er die Zauberer und Wahrsager ausgerottet hat aus dem Lande! Warum stellest du dich dann wider meine Seele zum Fallstrick / mich zu tödten?
 
@@ -4528,7 +4528,7 @@
 
 **13.** Und der König sprach zu ihr: Förchte dich nicht; aber was siehest du? Und das Weib sprach zu Saul: Ich sehe Götter heraufsteigen aus der Erden.
 
-**14.** Und er sprach zu ihr: Wie ist seine Gestalt? Und sie sprach: Es kommt ein alter Mann herauf / und derselbe ist angethan mit einem Ober⸗Rock. Da vernahm Saul daß es Samuel war / und neigete sich mit dem Angesicht zur Erden und bückte sich.
+**14.** Und er sprach zu ihr: Wie ist seine Gestalt? Und sie sprach: Es kommt ein alter Mann herauf / und derselbe ist angethan mit einem Ober-Rock. Da vernahm Saul daß es Samuel war / und neigete sich mit dem Angesicht zur Erden und bückte sich.
 
 **15.** Samuel aber sprach zu Saul: Warum hast du mich unruhig gemacht / daß du mich heraufbringen lässest? Und Saul sprach: Es ist mir sehr angst! Dann die Philister streiten wider mich / und GOtt ist von mir gewichen / und antwortet mir nicht mehr / weder durch den Dienst der Profeten noch durch Träume. Darum hab ich dich lassen rufen / daß du mir kund thätest was ich thun solle.
 
@@ -4538,7 +4538,7 @@
 
 **18.** Gleichwie du der Stimme des HErrn nicht gehorchet / und den Grimm seines Zorns nicht ausgerichtet hast an Amalek: darum hat dir der HErr solches an diesem Tage gethan.
 
-**19.** Darzu wird der HErr auch Israel mit dir geben in der Philister Hand / und morgen wirst du und deine Söhne bey mir seyn. Auch wird der HErr das Heer⸗Lager Israel in der Philister Hand geben.
+**19.** Darzu wird der HErr auch Israel mit dir geben in der Philister Hand / und morgen wirst du und deine Söhne bey mir seyn. Auch wird der HErr das Heer-Lager Israel in der Philister Hand geben.
 
 **20.** Da fiel Saul eilends zur Erden so lang er war / und forchte sich sehr für den Worten Samuels / es war auch keine Krafft mehr in ihm: Dann er hatte kein Brod gegessen den gantzen Tag und die gantze Nacht.
 
@@ -4580,7 +4580,7 @@
 
 ### Das XXX. Capitel
 
-*Ziklags Plünderung von den Amalekitern / und Davids Wieder⸗Eroberung der abgejagten Beute.*
+*Ziklags Plünderung von den Amalekitern / und Davids Wieder-Eroberung der abgejagten Beute.*
 
 **1.** Und es geschah als David mit seinen Männern am dritten Tag nach Ziklag kam / da waren die Amalekiter eingefallen gegen Mittag und gegen Ziklag / und hatten Ziklag geschlagen / und es mit Feuer verbrannt.
 
@@ -4596,7 +4596,7 @@
 
 **7.** Und David sprach zu Abjathar dem Priester / Achimelechs Sohn: Bringe mir doch den Leibrock her! Und Abjathar brachte den Leibrock zu David.
 
-**8.** Da fragte David den HErrn / und sprach: Soll ich hinter diesem Kriegs⸗Truppen her nachjagen / und werde ich ihn erreichen? Und er sprach zu ihm: Jage nach; dann du wirst ihn gewiß erreichen / und sie allerdings erretten.
+**8.** Da fragte David den HErrn / und sprach: Soll ich hinter diesem Kriegs-Truppen her nachjagen / und werde ich ihn erreichen? Und er sprach zu ihm: Jage nach; dann du wirst ihn gewiß erreichen / und sie allerdings erretten.
 
 **9.** Da zog David hin / er und die sechshundert Mann die bey ihm waren: und sie kamen an den Bach Besor / und die übrigen blieben stehen.
 
@@ -4610,11 +4610,11 @@
 
 **14.** Wir sind eingefallen gegen Mittag von Crethi / und gegen das so nach Juda gehört und gegen Mittag von Caleb: Ziklag aber haben wir mit Feur verbrannt.
 
-**15.** Da sprach David zu ihm: Willst du mich zu diesem Kriegs⸗Truppen hinabführen? Und er sprach: Schwöre mir bey GOtt daß du mich nicht willst tödten / noch in meines Herrn Hand überantworten; so will ich dich zu diesem Kriegs⸗Truppen hinabführen.
+**15.** Da sprach David zu ihm: Willst du mich zu diesem Kriegs-Truppen hinabführen? Und er sprach: Schwöre mir bey GOtt daß du mich nicht willst tödten / noch in meines Herrn Hand überantworten; so will ich dich zu diesem Kriegs-Truppen hinabführen.
 
 **16.** Und er führte ihn hinab; und siehe sie lagen zerstreuet auf der gantzen Erden / assen und truncken und hielten ein Fest / über alle dem grosen Raub / den sie genommen hatten aus dem Lande der Philister und aus dem Lande Juda.
 
-**17.** Und David schlug sie von der Morgen⸗Demmerung an bis an den Abend ihres andern Tages / und es entrann kein Mann von ihnen / ohne vierhundert junge Männer / die sich auf Kamele setzten und flohen.
+**17.** Und David schlug sie von der Morgen-Demmerung an bis an den Abend ihres andern Tages / und es entrann kein Mann von ihnen / ohne vierhundert junge Männer / die sich auf Kamele setzten und flohen.
 
 **18.** Also errettete David alles was die Amalekiter genommen hatten; auch seine zwey Weiber errettete David.
 
@@ -4624,9 +4624,9 @@
 
 **21.** Und David kam zu den zweyhundert Männern die zu müde gewest waren dem David nachzufolgen / und die sie am Bach Besor hatten sitzen lassen: und sie giengen heraus David entgegen / und dem Volck das bey ihm war entgegen. Da trat David zum Volck hinzu / und grüssete sie freundlich.
 
-**22.** Und es fiengen an alle die so böse und Belials⸗Leute waren / von den Männern die mit David gezogen waren / und sprachen: Dieweil sie nicht mit uns gezogen sind / wollen wir ihnen nichts geben von dem Raub den wir errettet haben; als nur einem ieglichen sein Weib und seine Kinder: die mögen sie wegführen und hingehen.
+**22.** Und es fiengen an alle die so böse und Belials-Leute waren / von den Männern die mit David gezogen waren / und sprachen: Dieweil sie nicht mit uns gezogen sind / wollen wir ihnen nichts geben von dem Raub den wir errettet haben; als nur einem ieglichen sein Weib und seine Kinder: die mögen sie wegführen und hingehen.
 
-**23.** Da sprach David: Ihr sollt nicht so thun meine Brüder / mit dem das uns der HErr gegeben hat / und hat uns behütet / und diesen Kriegs⸗Truppen / der wider uns kommen war / in unsere Hand gegeben.
+**23.** Da sprach David: Ihr sollt nicht so thun meine Brüder / mit dem das uns der HErr gegeben hat / und hat uns behütet / und diesen Kriegs-Truppen / der wider uns kommen war / in unsere Hand gegeben.
 
 **24.** Und wer sollte euch in dieser Sach gehorchen? Sondern wie das Theil derjenigen ist die in Streit hinabgezogen sind / so soll auch seyn das Theil derjenigen die bey dem Geräth geblieben sind; sie sollen zugleich theilen.
 
@@ -4640,7 +4640,7 @@
 
 **29.** Und denen zu Rachal / und denen in den Städten der Jerahmeeliter / und denen in den Städten der Keniter.
 
-**30.** Und denen zu Horma / und denen zu Chor⸗Asan / und denen zu Atach.
+**30.** Und denen zu Horma / und denen zu Chor-Asan / und denen zu Atach.
 
 **31.** Und denen zu Hebron / und nach allen Oertern woselbst David gewandelt hatte / er und seine Männer.
 
@@ -4682,9 +4682,9 @@
 
 **1.** Und es geschah nach dem Tode Sauls / da David von der Amalekiter Schlacht wiederkommen / und David zween Tage zu Ziklag geblieben war:
 
-**2.** Da geschah es am dritten Tage / und siehe ein Mann kam aus dem Heer⸗Lager von Saul / und seine Kleider waren zerrissen / und hatte Erden auf seinem Haupt: und es geschah da er zu David kam / so fiel er zur Erden und bückte sich.
+**2.** Da geschah es am dritten Tage / und siehe ein Mann kam aus dem Heer-Lager von Saul / und seine Kleider waren zerrissen / und hatte Erden auf seinem Haupt: und es geschah da er zu David kam / so fiel er zur Erden und bückte sich.
 
-**3.** David aber sprach zu ihm: Von wannen kommest du her? Und er sprach zu ihm: Ich bin aus dem Heer⸗Lager Israels entrunnen.
+**3.** David aber sprach zu ihm: Von wannen kommest du her? Und er sprach zu ihm: Ich bin aus dem Heer-Lager Israels entrunnen.
 
 **4.** Und David sprach zu ihm: Zeige mir doch an / wie ist die Sache zugangen? Und er sprach: daß das Volck geflohen sey aus dem Streit; so seyen auch viel von dem Volck gefallen und gestorben: daß auch Saul und sein Sohn Jonathan todt wären.
 
@@ -4712,7 +4712,7 @@
 
 **16.** Da sprach David zu ihm: Dein Blut sey auf deinem Kopff! Dann dein Mund hat wider dich gezeuget und gesprochen: Ich habe den Gesalbten des HErrn getödtet.
 
-**17.** Und David machte diß Klag⸗Lied über Saul und über Jonathan seinen Sohn.
+**17.** Und David machte diß Klag-Lied über Saul und über Jonathan seinen Sohn.
 
 **18.** Und er sprach: man sollte die Kinder Juda den Bogen lehren. Siehe es ist geschrieben im Buch des Aufrichtigen!
 
@@ -4730,7 +4730,7 @@
 
 **25.** Wie sind die Helden gefallen mitten im Streit! Jonathan ist auf deinen Höhen erschlagen!
 
-**26.** Es ist mir angst um dich mein Bruder Jonathan! Du bist mir sehr anmuthig gewesen! Deine Liebe ist mir sonderbarer gewesen dann Weiber⸗Liebe!
+**26.** Es ist mir angst um dich mein Bruder Jonathan! Du bist mir sehr anmuthig gewesen! Deine Liebe ist mir sonderbarer gewesen dann Weiber-Liebe!
 
 **27.** Wie sind die Helden gefallen / und die Kriegs Waffen verlohren gegangen!
 
@@ -4740,7 +4740,7 @@
 
 **1.** Und es geschah nach diesem da fragte David den HErrn und sprach: Soll ich in eine von den Städten Juda hinaufziehen? Und der HErr sprach zu ihm: Zeuch hinauf. Und David sprach: Wohinauf soll ich ziehen? Und er sprach: Gen Hebron.
 
-**2.** Also zog David daselbst⸗hinauf / wie auch seine zwey Weiber / Ahinoam die Jisreelitin / und Abigail / Nabals des Carmeliten Weib.
+**2.** Also zog David daselbst-hinauf / wie auch seine zwey Weiber / Ahinoam die Jisreelitin / und Abigail / Nabals des Carmeliten Weib.
 
 **3.** Darzu seine Männer / die bey ihm waren / führete David hinauf / einen ieglichen mit seinem Hause / und sie wohneten in den Städten von Hebron.
 
@@ -4752,7 +4752,7 @@
 
 **7.** So lasset nun eure Hände starck seyn / und seyt tapffer / dieweil euer Herr Saul todt ist! Es hat mich aber auch das Haus Juda zum Könige über sich gesalbet.
 
-**8.** Abner aber / der Sohn Ners / der Heers⸗Fürst den Saul gehabt hatte / nahm Iß Boseth Sauls Sohn / und führte ihn hinüber gen Mahanajim.
+**8.** Abner aber / der Sohn Ners / der Heers-Fürst den Saul gehabt hatte / nahm Iß Boseth Sauls Sohn / und führte ihn hinüber gen Mahanajim.
 
 **9.** Und er machte ihn zum Könige über Gilead / und über Asuri / und über Jisreel / und über Ephraim / und über Benjamin und über das gantze Israel.
 
@@ -4768,13 +4768,13 @@
 
 **15.** Da machten sich auf und giengen hinüber an der Zahl zwölff von Benjamin / nämlich von Iß Boseth / Sauls Sohn / und zwölff von den Knechten Davids.
 
-**16.** Und ein ieglicher ergrief den andern bey dem Kopff / und stieß sein Schwerdt in des andern Seiten / und fielen mit einander. Daher nennte man denselben Ort Helkath⸗Hazurim / der zu Gibeon ist.
+**16.** Und ein ieglicher ergrief den andern bey dem Kopff / und stieß sein Schwerdt in des andern Seiten / und fielen mit einander. Daher nennte man denselben Ort Helkath-Hazurim / der zu Gibeon ist.
 
 **17.** Und es erhub sich ein über die massen harter Streit an demselben Tage: Abner aber und die Männer Israel wurden geschlagen vor den Knechten Davids.
 
 **18.** Es waren aber daselbst drey Söhne Zeruja / Joab und Abisai und Asahel: und Asahel war schnell auf seinen Füssen / wie eins von den Rehen / das auf dem Felde ist.
 
-**19.** Und Asahel jagte hinter Abner her / und wich nicht weder zur Rechten noch zur Lincken / hinter Abner wegzugehen.
+**19.** Und Asahel jagte hinter Abner her / und wiech nicht weder zur Rechten noch zur Lincken / hinter Abner wegzugehen.
 
 **20.** Da wandte sich Abner hinter sich / und sprach: Bist du es Asahel? Und er sprach: Ich bins.
 
@@ -4820,7 +4820,7 @@
 
 **7.** Und Saul hatte ein Kebsweib / deren Namen war Rizpa / eine Tochter Ajah. Und (Iß Boseth) sprach zu Abner: Warum bist du zu meines Vaters Kebsweib eingegangen?
 
-**8.** Da entbrannte Abner sehr über die Worte Iß Boseths / und sprach: Bin ich dann ein Hunds⸗Kopff / daß ich wider Juda bin? Sollte ich heute Gutthätigkeit bewiesen haben an dem Hause Sauls deines Vaters / an seinen Brüdern und an seinen Freunden / daß ich dich nicht in Davids Hand überliefert habe / und du wolltest mich heute um einer Missethat an einem Weibe heimsuchen!
+**8.** Da entbrannte Abner sehr über die Worte Iß Boseths / und sprach: Bin ich dann ein Hunds-Kopff / daß ich wider Juda bin? Sollte ich heute Gutthätigkeit bewiesen haben an dem Hause Sauls deines Vaters / an seinen Brüdern und an seinen Freunden / daß ich dich nicht in Davids Hand überliefert habe / und du wolltest mich heute um einer Missethat an einem Weibe heimsuchen!
 
 **9.** Also müsse GOtt Abner thun / und also müsse er gegen ihn fortfahren / ich will gantz gewiß gleichwie der HErr David geschworen hat / also an ihm thun!
 
@@ -4848,7 +4848,7 @@
 
 **21.** Und Abner sprach zu David: Ich will mich aufmachen und hingehen / und das gantze Israel zu meinem Herrn dem König versammlen / daß sie einen Bund mit dir machen / aufdaß du König seyest überall wie es deine Seele begehret. Also ließ David den Abner von sich / daß er hingienge im Frieden.
 
-**22.** Und siehe die Knechte Davids und Joabs kamen von einem Kriegs⸗Truppen / und brachten mit sich einen grosen Raub: Abner aber war nicht mehr bey David zu Hebron / sondern er hatte ihn von sich gelassen / daß er im Frieden weggegangen war.
+**22.** Und siehe die Knechte Davids und Joabs kamen von einem Kriegs-Truppen / und brachten mit sich einen grosen Raub: Abner aber war nicht mehr bey David zu Hebron / sondern er hatte ihn von sich gelassen / daß er im Frieden weggegangen war.
 
 **23.** Da aber Joab / und das gantze Heer das mit ihm war / angekommen / so zeigten sie Joab an und sprachen: Abner / der Sohn Ner / ist zum Könige gekommen / und er hat ihn von sich gelassen / daß er im Frieden weggegangen ist.
 
@@ -4890,7 +4890,7 @@
 
 **1.** Als nun der Sohn Sauls hörete / daß Abner zu Hebron todt wäre; da wurden seine Hände laß / und gantz Israel erschrack.
 
-**2.** Es hatte aber Sauls Sohn zween Männer die Obersten über Kriegs⸗Truppen waren. Der Namen des einen war Baena / und der Namen des andern Rechab / so Söhne Rimmons des Beerothiters waren von den Kindern Benjamins. Dann auch Beeroth ward zu Benjamin gerechnet.
+**2.** Es hatte aber Sauls Sohn zween Männer die Obersten über Kriegs-Truppen waren. Der Namen des einen war Baena / und der Namen des andern Rechab / so Söhne Rimmons des Beerothiters waren von den Kindern Benjamins. Dann auch Beeroth ward zu Benjamin gerechnet.
 
 **3.** Und die Beerothiter waren gen Gitthaim geflohen und waren daselbst Fremdlinge bis auf diesen Tag.
 
@@ -4902,11 +4902,11 @@
 
 **7.** Da sie aber ins Haus gekommen waren / da lag er auf seinem Bette in seiner Schlafkammer / und sie schlugen ihn und tödteten ihn / und hieben ihm den Kopff ab: und sie nahmen seinen Kopff / und giengen hin des Wegs auf dem flachen Felde die gantze Nacht.
 
-**8.** Und sie brachten das Haupt Iß⸗Boseths zu David gen Hebron / und sprachen zum Könige: Siehe da ist das Haupt Iß Boseths / Sauls Sohns / deines Feindes / der nach deiner Seelen stunde! Also hat der HErr meinem Herrn dem König diesen Tag Rache verschafft / an Saul und an seinem Samen.
+**8.** Und sie brachten das Haupt Iß-Boseths zu David gen Hebron / und sprachen zum Könige: Siehe da ist das Haupt Iß Boseths / Sauls Sohns / deines Feindes / der nach deiner Seelen stunde! Also hat der HErr meinem Herrn dem König diesen Tag Rache verschafft / an Saul und an seinem Samen.
 
 **9.** Da antwortete David dem Rechab und dem Baena seinem Bruder / den Söhnen Rimmons des Beerothiters / und sprach zu ihnen: So wahr der HErr lebet / der meine Seele aus aller Angst erlöset hat;
 
-**10.** Dieweil ich den der mir anzeigte / und sprach: Siehe Saul ist todt! da er in seinen Augen war als einer / der eine gute Botschafft brächte; dennoch ergriffen / und ihn erwürget zu Ziklag / da ich ihm sollte einen Boten⸗Lohn geben:
+**10.** Dieweil ich den der mir anzeigte / und sprach: Siehe Saul ist todt! da er in seinen Augen war als einer / der eine gute Botschafft brächte; dennoch ergriffen / und ihn erwürget zu Ziklag / da ich ihm sollte einen Boten-Lohn geben:
 
 **11.** Wievielmehr da gottlose Leute einen gerechten Mann in seinem Hause auf seinem Lager erwürget haben! Sollt ich nun sein Blut nicht fordern von eurer Hand / und euch von der Erden hinwegthun?
 
@@ -4918,7 +4918,7 @@
 
 **1.** Und es kamen alle Stämme Israels zu David gen Hebron / und sie sprachen / sagende: Siehe / wir sind deines Gebeins und deines Fleisches!
 
-**2.** So auch von gestern und vorgestern her / da Saul König über uns war / hast du Israel aus⸗ und eingeführet; und der HErr hat zu dir gesprochen: Du sollst mein Volck Israel weyden / und du sollst der Fürst seyn über Israel.
+**2.** So auch von gestern und vorgestern her / da Saul König über uns war / hast du Israel aus- und eingeführet; und der HErr hat zu dir gesprochen: Du sollst mein Volck Israel weyden / und du sollst der Fürst seyn über Israel.
 
 **3.** Und es kamen alle Aeltesten Israels zum Könige gen Hebron; und der König David machte mit ihnen einen Bund zu Hebron vor dem Angesicht des HErrn: und sie salbten David zum König über Israel.
 
@@ -4932,7 +4932,7 @@
 
 **8.** Es sprach aber David an demselben Tage: Wer nur die Jebusiter schlagen / und an den Wasserguß gelangen mögte / und das bey den Lahmen und bey den Blinden / die der Seelen Davids verhaßt sind! Derowegen spricht man: Es soll kein Blinder und Lahmer in das Haus hineinkommen.
 
-**9.** Also wohnete David in der Vestung / und nennete sie Davids Stadt. Und David bauete rings⸗umher / an den Vestungs⸗Wercken und von innenwärts.
+**9.** Also wohnete David in der Vestung / und nennete sie Davids Stadt. Und David bauete rings-umher / an den Vestungs-Wercken und von innenwärts.
 
 **10.** Und David fuhr fort und wurde immer gröser / und der HERR / der GOtt der Heerschaaren / war mit ihm.
 
@@ -4968,9 +4968,9 @@
 
 ### Das VI. Capitel
 
-*Versetzung der Bunds⸗Lade in die Stadt Davids.*
+*Versetzung der Bunds-Lade in die Stadt Davids.*
 
-**1.** Und David versammlete abermal alle Auserlesene in Israel / dreysig⸗tausend.
+**1.** Und David versammlete abermal alle Auserlesene in Israel / dreysig-tausend.
 
 **2.** Und David machte sich auf und gieng hin mit allem Volck das bey ihm war / von Baalim in Juda / daß er die Lade GOttes von dannen heraufbrächte / bey welcher der Name angerufen wurde / der Name des HErrn der Heerschaaren / der da wohnet zwischen den Cherubim.
 
@@ -4978,27 +4978,27 @@
 
 **4.** Und da sie denselben aus dem Hause Abinadabs / das auf dem Hügel war / mit der Lade Gottes weggenommen hatten; so gieng Ahio vor der Laden her.
 
-**5.** Und David und das gantze Haus Israel spieleten vor dem Angesicht des HErrn her mit allerley Tannen⸗Zweigen / mit Harfen und mit Lauten und mit Paucken / und mit klingenden Instrumenten und mit Cymbeln.
+**5.** Und David und das gantze Haus Israel spieleten vor dem Angesicht des HErrn her mit allerley Tannen-Zweigen / mit Harfen und mit Lauten und mit Paucken / und mit klingenden Instrumenten und mit Cymbeln.
 
 **6.** Und da sie kamen zur Tennen Nachon / da grieff Ussa zur Lade GOttes daß er sie hielte: Dann die Rinder glitschten aus.
 
 **7.** Da entbrannte der Zorn des HErrn über Ussa / und GOtt schlug ihn daselbst um des Fehlers willen / daß er daselbst starb bey der Lade Gottes.
 
-**8.** Da ward David unmuthig / daß der HErr einen solchen Riß an Ussa thät / und hieß dieselbe Stätte Perez⸗Ussa bis auf diesen Tag.
+**8.** Da ward David unmuthig / daß der HErr einen solchen Riß an Ussa thät / und hieß dieselbe Stätte Perez-Ussa bis auf diesen Tag.
 
 **9.** Und David forchte sich vor dem HErrn an demselben Tage / und sprach: Wie soll die Lade des HErrn zu mir kommen?
 
-**10.** Und David wollte die Lade des HErrn nicht zu sich lassen einkehren in die Stadt Davids: sondern David ließ sie abseit bringen in das Haus Obed⸗Edoms des Gitthiters.
+**10.** Und David wollte die Lade des HErrn nicht zu sich lassen einkehren in die Stadt Davids: sondern David ließ sie abseit bringen in das Haus Obed-Edoms des Gitthiters.
 
-**11.** Also blieb die Lade des HErrn drey Monden im Hause Obed⸗Edoms des Gitthiters / und der HErr segnete den Obed⸗Edom und sein gantzes Haus.
+**11.** Also blieb die Lade des HErrn drey Monden im Hause Obed-Edoms des Gitthiters / und der HErr segnete den Obed-Edom und sein gantzes Haus.
 
-**12.** Und es ward dem König David angezeigt / daß man sprach: Der HErr hat das Haus Obed⸗Edoms und alles was er hat gesegnet / um der Lade Gottes willen. Da gieng David hin / und brachte die Lade Gottes herauf aus dem Hause Obed⸗Edoms in die Stadt Davids mit Freuden.
+**12.** Und es ward dem König David angezeigt / daß man sprach: Der HErr hat das Haus Obed-Edoms und alles was er hat gesegnet / um der Lade Gottes willen. Da gieng David hin / und brachte die Lade Gottes herauf aus dem Hause Obed-Edoms in die Stadt Davids mit Freuden.
 
 **13.** Und es geschah / da die so die Lade des HErrn trugen sechs Schritte fortgegangen waren / so opfferte man Ochsen und gemästet Vieh.
 
 **14.** Und David hüpffte mit aller Macht vor dem Angesicht des HErrn / und David war umgürtet mit einem leinenen Leibrock.
 
-**15.** Und David samt dem gantzen Haus Israel brachten die Lade des HErrn herauf / mit Jauchzen und mit Posaunen⸗Schall.
+**15.** Und David samt dem gantzen Haus Israel brachten die Lade des HErrn herauf / mit Jauchzen und mit Posaunen-Schall.
 
 **16.** Und es geschah / als die Lade des HErrn in die Stadt Davids kam / da guckte Michal / die Tochter Sauls / durchs Fenster / und sahe den König David mit aller Macht hüpffen vor dem Angesicht des HErrn. Da verachtete sie ihn in ihrem Hertzen.
 
@@ -5018,7 +5018,7 @@
 
 ### Das VII. Capitel
 
-*Davids Vorsatz zu einem Tempel⸗Bau und von GOtt erhaltene herrliche Verheissungen.*
+*Davids Vorsatz zu einem Tempel-Bau und von GOtt erhaltene herrliche Verheissungen.*
 
 **1.** Und es geschah / als der König in seinem Hause saß / und der HErr ihm Ruhe gegeben hatte ringsumher von allen seinen Feinden;
 
@@ -5034,7 +5034,7 @@
 
 **7.** Ueberall wo ich mit allen Kindern Israel hingewandelt bin. Hab ich auch ie ein Wort geredt zu einem von den Stämmen Israels / dem ich befohlen habe mein Volck Israel zu weyden / und gesagt: Warum bauet ihr mir nicht ein cedern Haus?
 
-**8.** So sollst du nun also sagen meinem Knecht dem David; Also spricht der HErr der Heerschaaren: Ich habe dich genommen von den Schaf⸗Hürden hinter den Schafen weg / daß du seyn solltest ein Fürst über mein Volck / über Israel;
+**8.** So sollst du nun also sagen meinem Knecht dem David; Also spricht der HErr der Heerschaaren: Ich habe dich genommen von den Schaf-Hürden hinter den Schafen weg / daß du seyn solltest ein Fürst über mein Volck / über Israel;
 
 **9.** Und ich bin mit dir gewesen überall wo du hingegangen bist / und habe alle deine Feinde vor dir her ausgerottet / und habe dir einen grosen Namen gemacht / wie der Name der Grosen die auf der Erden sind.
 
@@ -5046,7 +5046,7 @@
 
 **13.** Derselbe soll meinem Namen ein Haus bauen / und ich will den Stul seines Königreichs bevestigen bis in Ewigkeit.
 
-**14.** Ich will sein Vater seyn / und er soll mein Sohn seyn: welcher wann er unrecht thut / so will ich ihn mit Menschen⸗Ruthen und mit Menschenkinder Schlägen bestrafen;
+**14.** Ich will sein Vater seyn / und er soll mein Sohn seyn: welcher wann er unrecht thut / so will ich ihn mit Menschen-Ruthen und mit Menschenkinder Schlägen bestrafen;
 
 **15.** Aber meine Gütigkeit soll nicht von ihm weichen / gleichwie ich sie von Saul weggenommen habe / den ich vor dir weggenommen habe.
 
@@ -5076,21 +5076,21 @@
 
 **28.** Und nun HErr HErr / du bist derjenige GOtt / und deine Worte werden Wahrheit seyn / und du hast solches Gute zu deinem Knecht geredet.
 
-**29.** So nimm dir nun vor und segne das Haus deines Knechts / daß es in Ewigkeit vor deinem Angesicht sey! Dann du HErr HErr hast es geredet / und von deinem Segen wird deines Knechts Haus gesegnet werden in Ewigkeit.
+**29.** So nimm dir nun vor und segne das Haus deines Knechts / daß es in Ewigkeit vor deinem Angesicht sey! Dann du HErr HErr hast es geredt / und von deinem Segen wird deines Knechts Haus gesegnet werden in Ewigkeit.
 
 ### Das VIII. Capitel
 
 *Die Erweiterung des Reichs Davids durch herrliche Siege.*
 
-**1.** Und es begab sich darnach / daß David die Philister schlug und demüthigte sie / und David nahm den Dienst⸗Zaum aus der Hand der Philister.
+**1.** Und es begab sich darnach / daß David die Philister schlug und demüthigte sie / und David nahm den Dienst-Zaum aus der Hand der Philister.
 
 **2.** Und er schlug die Moabiter / und maß sie mit einer Schnur ab / daß sie sich mußten auf die Erde legen: und zwey Schnüre maß er ab zu tödten / und eine volle Schnur beym Leben zu lassen. Also wurden die Moabiter David zu Knechten / die Geschencke brachten.
 
 **3.** Und David schlug den Hadadeser / den Sohn Rehobs / den König zu Zoba / da er hinzog seine Hand zu wenden wider den Fluß Phrat.
 
-**4.** Und David fieng von ihm tausend und siebenhundert Reuter / und zwantzig⸗tausend Fußvolcks: und David verlähmte alle Wagen / und behielt von denselben übrig hundert Wagen.
+**4.** Und David fieng von ihm tausend und siebenhundert Reuter / und zwantzig-tausend Fußvolcks: und David verlähmte alle Wagen / und behielt von denselben übrig hundert Wagen.
 
-**5.** Es kamen aber die Syrer von Damasco / zu helffen Hadadeser / dem König zu Zoba: und David schlug von den Syrern zwey und zwantzig⸗tausend Mann.
+**5.** Es kamen aber die Syrer von Damasco / zu helffen Hadadeser / dem König zu Zoba: und David schlug von den Syrern zwey und zwantzig-tausend Mann.
 
 **6.** Und David legte Besatzung ins Damascenische Syrien: Also wurden die Syrer dem David zu Knechten / die Geschencke brachten. Dann der HErr halff dem David überall wo er hinzog.
 
@@ -5098,7 +5098,7 @@
 
 **8.** Und von Bethach und von Berothai / den Städten Hadadesers / nahm der König David sehr viel Ertzes.
 
-**9.** Da aber Thoi / der König zu Hamath / hörete / daß David die gantze Heers⸗Macht des Hadadesers geschlagen;
+**9.** Da aber Thoi / der König zu Hamath / hörete / daß David die gantze Heers-Macht des Hadadesers geschlagen;
 
 **10.** Da sandte Thoi seinen Sohn Joram zu dem König David / ihn freundlich zu grüssen und ihn zu segnen / deßwegen daß er wider Hadadeser gestritten und ihn geschlagen hatte; Dann Hadadeser führte stäts Krieg mit Thoi: und er hatte in seiner Hand silberne Gefässe und göldene Gefässe und eherne Gefässe.
 
@@ -5106,7 +5106,7 @@
 
 **12.** Von den Syrern und von den Moabitern / und von den Kindern Ammon / und von den Philistern und von den Amalekitern / und vom Raub Hadadesers / des Sohns Rehobs / des Königs zu Zoba.
 
-**13.** Auch machte ihm David einen Namen / da er wieder kam / nachdem er die Syrer geschlagen hatte / im Saltz⸗Thal / achtzehen⸗tausend.
+**13.** Auch machte ihm David einen Namen / da er wieder kam / nachdem er die Syrer geschlagen hatte / im Saltz-Thal / achtzehen-tausend.
 
 **14.** Und er legte Besatzung in Edom / in gantz Edom legte er Besatzung / und gantz Edom waren Davids Knechte; und der HErr halff dem David überall wo er hinzog.
 
@@ -5128,9 +5128,9 @@
 
 **3.** Und der König sprach: Ist niemand mehr da vom Hause Sauls / daß ich die Gutthätigkeit GOttes an ihm beweise? Und Ziba sprach zu dem König: Es ist noch da ein Sohn Jonathans / lahm an Füssen.
 
-**4.** Und der König sprach zu ihm: Wo ist er? Und Ziba sprach zu dem König: Siehe er ist im Hause Machirs / des Sohns Ammiels / zu Lo⸗Dabar.
+**4.** Und der König sprach zu ihm: Wo ist er? Und Ziba sprach zu dem König: Siehe er ist im Hause Machirs / des Sohns Ammiels / zu Lo-Dabar.
 
-**5.** Da sandte der König David hin / und ließ ihn holen aus dem Hause Machirs / des Sohns Ammiels / von Lo⸗Dabar.
+**5.** Da sandte der König David hin / und ließ ihn holen aus dem Hause Machirs / des Sohns Ammiels / von Lo-Dabar.
 
 **6.** Als nun Mephiboseth / der Sohn Jonathans / des Sohns Sauls zu David kam / da fiel er auf sein Angesicht und bückte sich. David aber sprach: Mephiboseth! Und er sprach: Siehe hie ist dein Knecht.
 
@@ -5162,11 +5162,11 @@
 
 **5.** Als sie es nun David anzeigten / da sandte er ihnen entgegen; dann die Männer waren sehr beschämet: und der König sprach; Bleibet zu Jericho bis euer Bart wird gewachsen seyn / so kommet dann wieder.
 
-**6.** Da aber die Kinder Ammon sahen / daß sie bey David waren stinckend worden; so sandten die Kinder Ammon hin und dingeten die Syrer des Hauses Rehob / und die Syrer von Zoba / zwantzig⸗tausend zu Fuß / und von dem Könige Maacha tausend Mann und von Iß⸗Tob zwölff⸗tausend Mann.
+**6.** Da aber die Kinder Ammon sahen / daß sie bey David waren stinckend worden; so sandten die Kinder Ammon hin und dingeten die Syrer des Hauses Rehob / und die Syrer von Zoba / zwantzig-tausend zu Fuß / und von dem Könige Maacha tausend Mann und von Iß-Tob zwölff-tausend Mann.
 
 **7.** Da das David hörete / so sandte er den Joab hin mit dem gantzen Heer der Helden.
 
-**8.** Und die Kinder Ammon zogen aus / und ordneten den Streit vor der Thür des Thors. Die Syrer aber von Zoba und von Rehob / und von Iß⸗Tob und Maacha / die waren allein im Felde.
+**8.** Und die Kinder Ammon zogen aus / und ordneten den Streit vor der Thür des Thors. Die Syrer aber von Zoba und von Rehob / und von Iß-Tob und Maacha / die waren allein im Felde.
 
 **9.** Und als Joab sahe daß der Streit auf ihn gerichtet war / von vornen und von hinten; da erwählte er aus allen Auserlesenen in Israel / und rüstete sich den Syrern entgegen.
 
@@ -5186,7 +5186,7 @@
 
 **17.** Und als es David angezeigt wurde / da versammlete er das gantze Israel / und zog über den Jordan / und kam gen Helam: und die Syrer rüsteten sich David entgegen / und stritten wider ihn.
 
-**18.** Aber die Syrer flohen vor Israel / und David erwürgete von den Syrern siebenhundert Wagen und vierzig⸗tausend Reuter. Darzu schlug er den Sobach / den Obersten ihres Heers / daß er daselbst starb.
+**18.** Aber die Syrer flohen vor Israel / und David erwürgete von den Syrern siebenhundert Wagen und vierzig-tausend Reuter. Darzu schlug er den Sobach / den Obersten ihres Heers / daß er daselbst starb.
 
 **19.** Und als alle Könige / Hadaresers Knechte / sahen / daß sie vor Israel geschlagen waren; so machten sie Friede mit Israel / und dieneten ihnen: und die Syrer forchten sich den Kindern Ammon mehr zu helffen.
 
@@ -5258,7 +5258,7 @@
 
 **3.** Aber der Arme hatte gantz nichts / als nur ein einiges kleines Schaflamm das er gekaufft hatte; und er ernährete es daß es gros wurde bey ihm und bey seinen Kindern zugleich: Es aß von seinem Bissen und tranck aus seinem Becher und lag in seinem Schoos / und es war bey ihm wie eine Tochter.
 
-**4.** Als aber dem reichen⸗Mann ein Reysender kam / da verschonete er zu nehmen von seinen Schafen und von seinen Rindern / daß er dem Wandersmann zurichtete der zu ihm gekommen war / und nahm das Schaflamm des armen Manns / und richtete es zu dem Mann der zu ihm gekommen war.
+**4.** Als aber dem reichen-Mann ein Reysender kam / da verschonete er zu nehmen von seinen Schafen und von seinen Rindern / daß er dem Wandersmann zurichtete der zu ihm gekommen war / und nahm das Schaflamm des armen Manns / und richtete es zu dem Mann der zu ihm gekommen war.
 
 **5.** Da entbrannte Davids Zorn sehr wider den Mann / und sprach zu Nathan: Sowahr der HErr lebet / der Mann ist gewißlich ein Kind des Todes / der diß gethan hat!
 
@@ -5280,7 +5280,7 @@
 
 **14.** Allein weil du die Feinde des HErrn durch diese Sache sehr hast lästern gemacht / so wird auch der Sohn der dir gebohren ist gewißlich sterben.
 
-**15.** Und Nathan gieng nach seinem Hause: und der HErr schlug das Kind / das Urijas Weib dem David gebohren hatte / daß es todt⸗kranck ward.
+**15.** Und Nathan gieng nach seinem Hause: und der HErr schlug das Kind / das Urijas Weib dem David gebohren hatte / daß es todt-kranck ward.
 
 **16.** Und David ersuchte GOtt um das Knäblein und David hielt eine Fasten / und gieng hinein und blieb übernacht und lag auf der Erden.
 
@@ -5304,7 +5304,7 @@
 
 **26.** So stritt nun Joab wider Rabba der Kinder Ammon / und gewann die königliche Stadt.
 
-**27.** Und Joab sandte Boten zu David / und ließ sagen: Ich habe gestritten wider Rabba / und habe auch gewonnen die Wasser⸗Stadt.
+**27.** Und Joab sandte Boten zu David / und ließ sagen: Ich habe gestritten wider Rabba / und habe auch gewonnen die Wasser-Stadt.
 
 **28.** So versammle nun das übrige Volck / und belagere die Stadt / und gewinne sie / daß nicht etwa ich die Stadt gewinne / und mein Name darüber genennet werde.
 
@@ -5312,7 +5312,7 @@
 
 **30.** Und er nahm die Crone ihres Königs von seinem Haupt / und ihr Gewicht war ein Centner Golds mit den Edelgesteinen / und kam aufs Haupt Davids: und er führete sehr viel Raubs aus der Stadt.
 
-**31.** Aber das Volck das darinnen war führte er heraus / und legte sie unter Sägen und eiserne Zacken und eiserne Käule / und ließ sie durch den Ziegel⸗Ofen hindurchgehen: und also thät er allen Städten der Kinder Ammon. Da kehrete David und alles Volck wieder gen Jerusalem.
+**31.** Aber das Volck das darinnen war führte er heraus / und legte sie unter Sägen und eiserne Zacken und eiserne Käule / und ließ sie durch den Ziegel-Ofen hindurchgehen: und also thät er allen Städten der Kinder Ammon. Da kehrete David und alles Volck wieder gen Jerusalem.
 
 ### Das XIII. Capitel
 
@@ -5324,7 +5324,7 @@
 
 **3.** Amnon aber hatte einen Freund / dessen Namen war Jonadab / ein Sohn Simea / Davids Bruders / und Jonadab war ein sehr weiser Mann.
 
-**4.** Und er sprach zu ihm: Warum bist du so mager alle Morgen / du Königs⸗Sohn? Magst du mirs nicht anzeigen? Da sprach Amnon zu ihm: Ich habe Thamar / meines Bruders Absaloms Schwester / lieb.
+**4.** Und er sprach zu ihm: Warum bist du so mager alle Morgen / du Königs-Sohn? Magst du mirs nicht anzeigen? Da sprach Amnon zu ihm: Ich habe Thamar / meines Bruders Absaloms Schwester / lieb.
 
 **5.** Und Jonadab sprach zu ihm: Lege dich auf dein Bett und stelle dich kranck. Wann dann dein Vater kommt dich zu sehen / so sollst du zu ihm sprechen: Laß doch meine Schwester Thamar kommen / daß sie mir das Brod zu essen gebe / und das Essen vor meinen Augen zubereite / damit ich zusehen möge / und von ihrer Hand es esse.
 
@@ -5362,9 +5362,9 @@
 
 **22.** Aber Absalom redete nicht mit Amnon / weder Böses noch Gutes. Dann Absalom haßte den Amnon / darum daß er seine Schwester Thamar geschwächet hatte.
 
-**23.** Und es geschah nach zweyen völligen Jahren / da hatte Absalom Schaf⸗schärer zu Baal⸗Hazor / welches bey Ephraim ligt; und Absalom lud alle Kinder des Königs.
+**23.** Und es geschah nach zweyen völligen Jahren / da hatte Absalom Schaf-schärer zu Baal-Hazor / welches bey Ephraim ligt; und Absalom lud alle Kinder des Königs.
 
-**24.** Und Absalom gieng zu dem König hinein und sprach: Siehe doch / dein Knecht hat Schaf⸗schärer / so gehe doch der König samt seinen Knechten mit deinem Knecht.
+**24.** Und Absalom gieng zu dem König hinein und sprach: Siehe doch / dein Knecht hat Schaf-schärer / so gehe doch der König samt seinen Knechten mit deinem Knecht.
 
 **25.** Der König aber sprach zu Absalom: Nicht so mein Sohn / laß uns doch nicht alle hingehen / daß wir dir nicht beschwerlich seyen. Und da er ihn nöthigte / wollte er nicht hingehen / sondern segnete ihn.
 
@@ -5402,7 +5402,7 @@
 
 **1.** Joab aber / der Sohn Zeruja / merckte / daß des Königs Hertz zu Absalom gieng.
 
-**2.** Da sandte Joab hin gen Thekoa und ließ von dannen ein weises Weib holen / und sprach zu ihr: Stelle dich doch traurig an / und zeuch doch Traur⸗Kleider an und salbe dich nicht mit Oele / daß du seyest wie ein Weib das schon viele Tage Leyd getragen über einen Todten.
+**2.** Da sandte Joab hin gen Thekoa und ließ von dannen ein weises Weib holen / und sprach zu ihr: Stelle dich doch traurig an / und zeuch doch Traur-Kleider an und salbe dich nicht mit Oele / daß du seyest wie ein Weib das schon viele Tage Leyd getragen über einen Todten.
 
 **3.** Und gehe zum König hinein / und rede zu ihm dergleichen Worte. Und Joab legte ihr die Worte in den Mund.
 
@@ -5450,7 +5450,7 @@
 
 **25.** Es war aber in gantz Israel kein Mann so schön als Absalom / der so sehr zu preisen war: von seiner Fußsolen an bis auf seinen Scheitel war nicht ein Fehl an ihm.
 
-**26.** Und wann er sein Haupt schären ließ / so zu eines ieden Jahrs Ende geschah daß er es schären ließ / dann es war ihm zu schwer / und mußte es schären lassen / da wog sein Haupt⸗Haar zweyhundert Seckel / nach des Königs Gewicht.
+**26.** Und wann er sein Haupt schären ließ / so zu eines ieden Jahrs Ende geschah daß er es schären ließ / dann es war ihm zu schwer / und mußte es schären lassen / da wog sein Haupt-Haar zweyhundert Seckel / nach des Königs Gewicht.
 
 **27.** Und es wurden dem Absalom drey Söhne gebohren / und eine Tochter deren Namen war Thamar / die war ein Weib von schönem Ansehen.
 
@@ -5494,7 +5494,7 @@
 
 **12.** Und Absalom sandte nach Achitofel dem Giloniten / Davids Rath / in seine Stadt nach Gilo / indem er die Schlachtopffer verrichtete. Und die Verbindniß wurde starck / und das Volck vermehrete sich immerfort bey Absalom.
 
-**13.** Da kam einer der es anzeigete bey David und sprach: Jedermanns Hertz in Israel folget Absalom nach.
+**13.** Da kam einer der es anzeigte bey David und sprach: Jedermanns Hertz in Israel folget Absalom nach.
 
 **14.** Da sprach David zu allen seinen Knechten die bey ihm waren zu Jerusalem: Macht euch auf und lasset uns fliehen! dann da wird für uns kein Entrinnen seyn vor Absalom. Gehet eilends / daß er nicht etwa in der Eil uns erreiche / und das Unglück auf uns treibe / und die Stadt mit der Schärfe des Schwerdts schlage!
 
@@ -5548,9 +5548,9 @@
 
 *Ziba schalckhafftig / Simei boshafftig / Husai glaubhafftig / und Absalom lasterhafftig.*
 
-**1.** Und als David ein wenig von der Höhe fortgegangen war / siehe da begegnete ihm Ziba / Mephiboseths Knecht / mit ein paar gesatelten Eseln / und es waren darauf zweyhundert Brode / und hundert Klumpen Rosinen / und hundert Stück Somer⸗Obst / und ein Schlauch mit Wein.
+**1.** Und als David ein wenig von der Höhe fortgegangen war / siehe da begegnete ihm Ziba / Mephiboseths Knecht / mit ein paar gesatelten Eseln / und es waren darauf zweyhundert Brode / und hundert Klumpen Rosinen / und hundert Stück Somer-Obst / und ein Schlauch mit Wein.
 
-**2.** Und der König sprach zu Ziba: Wozu soll dir dieses? Da sprach Ziba: Die Esel sollen für das Haus des Königs / darauf zu reuten / und das Brod und das Sommer⸗Obst für die Knaben zu essen / und der Wein daß die so matt werden in der Wüsten trincken.
+**2.** Und der König sprach zu Ziba: Wozu soll dir dieses? Da sprach Ziba: Die Esel sollen für das Haus des Königs / darauf zu reuten / und das Brod und das Sommer-Obst für die Knaben zu essen / und der Wein daß die so matt werden in der Wüsten trincken.
 
 **3.** Und der König sprach: Wo ist aber der Sohn deines Herrn? Und Ziba sprach zu dem König: Siehe er blieb zu Jerusalem; dann er sprach: Heute wird mir das Haus Israel meines Vaters Königreich wiedergeben.
 
@@ -5560,9 +5560,9 @@
 
 **6.** Und er warf den David mit Steinen / und alle Knechte des Königes Davids. Dann alles Volck und alle die Helden waren zu seiner Rechten und zu seiner Lincken.
 
-**7.** Und es sprach Simei also da er fluchte: Hinaus / hinaus / du Blut⸗Mann und du Belials⸗Mann!
+**7.** Und es sprach Simei also da er fluchte: Hinaus / hinaus / du Blut-Mann und du Belials-Mann!
 
-**8.** Der HErr hat wieder über dich gebracht alles Blut des Hauses Sauls / an dessen statt du bist König worden; und der HErr hat das Königreich gegeben in die Hand deines Sohns Absalom: und siehe da bist du in deinem Unglück; dann du bist ein Blut⸗Mann!
+**8.** Der HErr hat wieder über dich gebracht alles Blut des Hauses Sauls / an dessen statt du bist König worden; und der HErr hat das Königreich gegeben in die Hand deines Sohns Absalom: und siehe da bist du in deinem Unglück; dann du bist ein Blut-Mann!
 
 **9.** Und Abisai / der Sohn Zerujah / sprach zu dem Könige: Warum soll dieser todte Hund meinem Herrn dem König fluchen? Laß mich doch hinübergehen und ihm den Kopff abreissen!
 
@@ -5596,9 +5596,9 @@
 
 ### Das XVII. Capitel
 
-*Absaloms Kriegs⸗Rath / Achitofels Ende / und Davids Erhaltung auf der Flucht.*
+*Absaloms Kriegs-Rath / Achitofels Ende / und Davids Erhaltung auf der Flucht.*
 
-**1.** Und Achitofel sprach zu Absalom: Laß mich doch zwölff⸗tausend Mann auslesen / so will ich mich aufmachen / und David diese Nacht nachjagen.
+**1.** Und Achitofel sprach zu Absalom: Laß mich doch zwölff-tausend Mann auslesen / so will ich mich aufmachen / und David diese Nacht nachjagen.
 
 **2.** So werde ich über ihn kommen da er matt ist und lasse Hände hat / und werde ihn erschröcken / daß alles Volck so bey ihm ist fliehe; und will dann den König allein schlagen.
 
@@ -5632,7 +5632,7 @@
 
 **17.** Jonathan aber und Achimaaz stunden bey dem Brunnen Rogel / und eine Magd gieng hin und zeigte es ihnen an: sie aber giengen hin und zeigtens dem König David an. Dann sie dorfften sich nicht sehen lassen / daß sie in die Stadt kämen.
 
-**18.** Es sahe sie aber ein Knabe / und zeigte es Absalom an. Aber die beyde giengen eilend hin / und kamen in eines Manns Haus zu Bachurim / der hatte einen Brunnen in seinem Hofe / und sie stiegen daselbst⸗hinein.
+**18.** Es sahe sie aber ein Knabe / und zeigte es Absalom an. Aber die beyde giengen eilend hin / und kamen in eines Manns Haus zu Bachurim / der hatte einen Brunnen in seinem Hofe / und sie stiegen daselbst-hinein.
 
 **19.** Und das Weib nahm und breitete eine Decke oben über den Brunnen / und breitete Grütze darüber aus / daß die Sache nicht kund würde.
 
@@ -5650,7 +5650,7 @@
 
 **26.** Israel aber und Absalom lagerten sich im Lande Gilead.
 
-**27.** Und es geschah als David gen Machanajim kommen war daß Sobi / der Sohn Nahas / von Rabbath der Kinder Ammon / und Machir / der Sohn Ammiels / von Lo⸗Dabar / und Barsillai der Gileaditer von Roglim /
+**27.** Und es geschah als David gen Machanajim kommen war daß Sobi / der Sohn Nahas / von Rabbath der Kinder Ammon / und Machir / der Sohn Ammiels / von Lo-Dabar / und Barsillai der Gileaditer von Roglim /
 
 **28.** Bettwerck / und Schaalen / und irdene Gefässe / und Weitzen / und Gersten / und Mahl / und gedörrte Aehren / und Bohnen / und Linsen / und dürr Obst /
 
@@ -5664,7 +5664,7 @@
 
 **2.** Und David sandte von dem Volck aus den dritten Theil unter der Hand Joabs / und den dritten Theil unter der Hand Abisai / des Sohns Zeruja / Joabs Bruders / und den dritten Theil unter der Hand Itthai des Gitthiters; und der König sprach zu dem Volck: Ich will auch allerdings mit euch ausziehen.
 
-**3.** Aber das Volck sprach: Du sollst nicht ausziehen! Dann ob wir gleich immerhin fliehen müßten / so werden sie auf uns keine Acht haben: Oder wann unser die Hälffte sterben würde / so werden sie auf uns keine Acht haben. Dann du bist ietzt als unser zehen⸗tausend. So ists nun besser / daß du uns aus der Stadt her mögest Hülffe thun.
+**3.** Aber das Volck sprach: Du sollst nicht ausziehen! Dann ob wir gleich immerhin fliehen müßten / so werden sie auf uns keine Acht haben: Oder wann unser die Hälffte sterben würde / so werden sie auf uns keine Acht haben. Dann du bist ietzt als unser zehen-tausend. So ists nun besser / daß du uns aus der Stadt her mögest Hülffe thun.
 
 **4.** Und der König sprach zu ihnen: Was euch in euren Augen gefallen wird das will ich thun. Und der König trat zur Seite des Thors / und alles Volck zog hinaus / bey hunderten und bey tausenden.
 
@@ -5672,7 +5672,7 @@
 
 **6.** Und als das Volck hinauskam aufs Feld Israel entgegen / da erhub sich der Streit im Walde Ephraim.
 
-**7.** Und das Volck Israel ward daselbst geschlagen vor den Knechten Davids / daß an demselben Tage eine grose Schlacht daselbst geschahe / von zwanzig⸗tausend.
+**7.** Und das Volck Israel ward daselbst geschlagen vor den Knechten Davids / daß an demselben Tage eine grose Schlacht daselbst geschahe / von zwanzig-tausend.
 
 **8.** Und der Streit zerstreuete sich daselbst auf dem gantzen Lande: und der Wald fraß vielmehr Volcks dann das Schwerdt fraß an demselben Tage.
 
@@ -5694,7 +5694,7 @@
 
 **17.** Und sie nahmen den Absalom und wurffen ihn in dem Wald in eine grose Grube / und richteten einen sehr grosen Haufen Steine über ihm auf: und das gantze Israel flohe / ein ieglicher zu seiner Hütte.
 
-**18.** Absalom aber hatte eine Säule genommen und sie ihm in seinem Leben aufgerichtet / die war im Königs⸗Thal. Dann er sprach: Ich habe keinen Sohn; aufdaß ich meines Namens Gedächtniß stifften möge: und hieß die Säule nach seinem Namen / und sie wurde geheissen Absaloms Zeichen bis auf diesen Tag.
+**18.** Absalom aber hatte eine Säule genommen und sie ihm in seinem Leben aufgerichtet / die war im Königs-Thal. Dann er sprach: Ich habe keinen Sohn; aufdaß ich meines Namens Gedächtniß stifften möge: und hieß die Säule nach seinem Namen / und sie wurde geheissen Absaloms Zeichen bis auf diesen Tag.
 
 **19.** Und Achimaaz / der Sohn Zadoks / sprach: Laß mich doch laufen / und dem König die gute Zeitung bringen / daß der HErr ihm Recht verschafft hat von der Hand seiner Feinde!
 
@@ -5754,7 +5754,7 @@
 
 **12.** Ihr seyt meine Brüder / mein Bein und mein Fleisch seyt ihr: Warum wollt ihr dann die letzten seyn / den König wieder zu holen?
 
-**13.** Und zu Amasa sollt ihr sagen: Bist du nicht mein Bein und mein Fleisch? Also müsse mir GOtt thun und so fortfahren / wo du nicht sollst Heers⸗Oberster vor mir seyn alle die Tage an Joabs statt.
+**13.** Und zu Amasa sollt ihr sagen: Bist du nicht mein Bein und mein Fleisch? Also müsse mir GOtt thun und so fortfahren / wo du nicht sollst Heers-Oberster vor mir seyn alle die Tage an Joabs statt.
 
 **14.** Und er neigete das Hertz aller Männer Juda wie eines Mannes; und sie sandten hin zum Könige: Kehre wieder / du und alle deine Knechte.
 
@@ -5796,7 +5796,7 @@
 
 **33.** Und der König sprach zu Barsillai: Du sollst mit mir hinüberziehen; dann ich will dich bey mir zu Jerusalem versorgen.
 
-**34.** Aber Barsillai sprach zum Könige: Wieviel mögen noch der Tage meiner Lebens⸗Jahre seyn / daß ich mit dem Könige sollt hinauf gen Jerusalem ziehen?
+**34.** Aber Barsillai sprach zum Könige: Wieviel mögen noch der Tage meiner Lebens-Jahre seyn / daß ich mit dem Könige sollt hinauf gen Jerusalem ziehen?
 
 **35.** Ich bin heut achtzig Jahre alt / wie sollt ich erkennen können zwischen dem was gut und bös ist? Sollte dein Knecht schmäcken können was ich essen oder was ich trincken werde? Sollt ich noch hören können die Stimme der Sänger und Sängerinnen? Und warum sollte dein Knecht meinem Herrn dem König zur Last seyn?
 
@@ -5820,7 +5820,7 @@
 
 *Die Aufruhr Seba / und des Amasa Ermordung.*
 
-**1.** Und es war daselbst von ungefähr ein Belials⸗Mann / und sein Namen war Seba ein Sohn Bichri eines Manns von Jemini / und er blies die Posaunen / und sprach: Wir haben kein Theil an David / auch haben wir kein Erbe am Sohn Isai; ein ieglicher mache sich zu seinen Hütten / o Israel!
+**1.** Und es war daselbst von ungefähr ein Belials-Mann / und sein Namen war Seba ein Sohn Bichri eines Manns von Jemini / und er blies die Posaunen / und sprach: Wir haben kein Theil an David / auch haben wir kein Erbe am Sohn Isai; ein ieglicher mache sich zu seinen Hütten / o Israel!
 
 **2.** Da zog iedermann in Israel herauf von David ab hinter Seba dem Sohn Bichri her: aber die Männer Juda hiengen an ihrem Könige / vom Jordan an und bis gen Jerusalem.
 
@@ -5876,7 +5876,7 @@
 
 *Versöhnung der Gibeoniter / und vier Kriege mit den Philistern.*
 
-**1.** Und es entstund eine Theurung in den Tagen Davids drey Jahre ein Jahr nach dem andern: und David suchte das Angesicht des HErrn; und der HErr sprach: Um Sauls willen / und um des Blut⸗Hauses willen / darum daß er die Gibeoniter getödtet hat.
+**1.** Und es entstund eine Theurung in den Tagen Davids drey Jahre ein Jahr nach dem andern: und David suchte das Angesicht des HErrn; und der HErr sprach: Um Sauls willen / und um des Blut-Hauses willen / darum daß er die Gibeoniter getödtet hat.
 
 **2.** Da ließ der König den Gibeonitern rufen / und sprach zu ihnen: (Die Gibeoniter aber dieselbe waren nicht von den Kindern Israel / sondern von den übergebliebenen Amöritern: und die Kinder Israel hatten ihnen geschworen; Saul aber suchte sie zu schlagen da er eiferte für die Kinder Israel und Juda.)
 
@@ -5892,7 +5892,7 @@
 
 **8.** Und der König nahm die zween Söhne Rizpa der Tochter Ajjah / die sie dem Saul gebohren hatte / Armoni und Mephiboseth; darzu die fünff Söhne Michal / der Tochter Sauls / die sie gebohren hatte dem Adriel / dem Sohn Barsillai des Meholathiters.
 
-**9.** Und er gab sie in die Hand der Gibeoniter / und sie hiengen sie auf auf dem Berge vor dem Angesicht des HErrn. Also fielen die sieben zugleich / und sie wurden getödtet in den ersteren Erndte⸗Tagen im Anfang der Gersten⸗Erndte.
+**9.** Und er gab sie in die Hand der Gibeoniter / und sie hiengen sie auf auf dem Berge vor dem Angesicht des HErrn. Also fielen die sieben zugleich / und sie wurden getödtet in den ersteren Erndte-Tagen im Anfang der Gersten-Erndte.
 
 **10.** Da nahm Rizpa / die Tochter Ajjah / einen Sack / und breitete ihn vor sich aus auf dem Felsen vom Anfang der Erndte an bis das Wasser über sie von dem Himmel abtroff / und ließ des tages die Vögel des Himmels nicht auf ihnen ruhen / noch des nachts die Thiere des Feldes.
 
@@ -5912,7 +5912,7 @@
 
 **18.** Und es geschah nach diesem / da erhub sich abermal der Krieg zu Gob wider die Philister. Damals schlug Sibechai der Husathiter den Saph / welcher von des Riesen Söhnen war.
 
-**19.** Und es erhub sich noch ein Krieg zu Gob wider die Philister: Da schlug Elhanan / der Sohn Jaere⸗Orgim / ein Bethlehemiter / den Goliath den Gatthiter; und seines Spieses Stange war wie ein Weberbaum.
+**19.** Und es erhub sich noch ein Krieg zu Gob wider die Philister: Da schlug Elhanan / der Sohn Jaere-Orgim / ein Bethlehemiter / den Goliath den Gatthiter; und seines Spieses Stange war wie ein Weberbaum.
 
 **20.** Und es erhub sich noch ein Krieg zu Gath: Da war ein sehr langer Mann / und er hatte ie sechs Finger an seinen Händen und sechs Zehen an seinen Füssen / nämlich vier und zwantzig an der Zahl / und der war auch von dem Riesen gebohren.
 
@@ -5922,7 +5922,7 @@
 
 ### Das XXII. Capitel
 
-*Ein Danck⸗Lied Davids.*
+*Ein Danck-Lied Davids.*
 
 **1.** Und David redete zum HErrn die Worte dieses Lieds / an dem Tage da ihn der HErr errettet hatte aus der Hand aller seiner Feinde / und aus der Hand Sauls;
 
@@ -5954,7 +5954,7 @@
 
 **15.** Und er sandte Pfeile aus / und zerstreuete sie; und er erschröckte sie mit Blitzen.
 
-**16.** Da wurden die tiefen Gruben des Meers gesehen / des Erdbodens Grund⸗Vesten wurden aufgedeckt / durch das Schelten des HErrn / von dem Athem des Schnaubens seiner Nasen.
+**16.** Da wurden die tiefen Gruben des Meers gesehen / des Erdbodens Grund-Vesten wurden aufgedeckt / durch das Schelten des HErrn / von dem Athem des Schnaubens seiner Nasen.
 
 **17.** Er schickte aus der Höhe und holte mich / er zog mich aus grosen Wassern.
 
@@ -5982,7 +5982,7 @@
 
 **29.** Dann du HErr bist meine Lampe / und der HErr machet meine Finsterniß gläntzen.
 
-**30.** Dann mit dir kan ich durch einen Kriegs⸗Truppen laufen; mit meinem GOtt kan ich über eine Maur springen.
+**30.** Dann mit dir kan ich durch einen Kriegs-Truppen laufen; mit meinem GOtt kan ich über eine Maur springen.
 
 **31.** GOttes Weg ist vollkommen; des HErrn Rede ist durchläutert; er ist ein Schild allen die zu ihm ihre Zuflucht nehmen.
 
@@ -6068,7 +6068,7 @@
 
 **19.** Er war gewißlich von den dreyen der Herrlichste / und war ihr Oberster; aber er kam nicht an jene drey.
 
-**20.** Und Benaja / der Sohn Jehojada / eines tapffern Manns Sohn / gros von Thaten / von Kabzeel / der schlug zween Helden der Moabiter / und derselbe gieng hinab und schlug einen Löwen mitten in einer Grube zur Schnee⸗Zeit.
+**20.** Und Benaja / der Sohn Jehojada / eines tapffern Manns Sohn / gros von Thaten / von Kabzeel / der schlug zween Helden der Moabiter / und derselbe gieng hinab und schlug einen Löwen mitten in einer Grube zur Schnee-Zeit.
 
 **21.** Und er schlug auch einen Egyptischen Mann / einen ansehnlichen Mann / und der Egypter hatte einen Spieß in der Hand: Er aber gieng zu ihm hinab mit einem Stecken / und rieß dem Egypter den Spieß aus der Hand / und erwürgete ihn mit seinem Spieß.
 
@@ -6090,7 +6090,7 @@
 
 **30.** Benaja der Pirhathoniter: Hidai von den Bächen Gaas.
 
-**31.** Abi⸗Albon der Arbathiter: Asmaveth der Barhumiter.
+**31.** Abi-Albon der Arbathiter: Asmaveth der Barhumiter.
 
 **32.** Eljahba der Saalboniter: Von den Söhnen Jasens Jonathan.
 
@@ -6114,7 +6114,7 @@
 
 **1.** Und der Zorn des HErrn entbrannte abermal wider Israel und reitzte David wider sie / daß er sprach: Gehe hin zähle Israel und Juda.
 
-**2.** Und der König sprach zu Joab dem Heers⸗Obersten der bey ihm war: Gehe doch umher in allen Stämmen Israels / von Dan und bis gen Beer⸗Seba / und zählet das Volck / daß ich wissen möge die Anzahl des Volcks.
+**2.** Und der König sprach zu Joab dem Heers-Obersten der bey ihm war: Gehe doch umher in allen Stämmen Israels / von Dan und bis gen Beer-Seba / und zählet das Volck / daß ich wissen möge die Anzahl des Volcks.
 
 **3.** Und Joab sprach zu dem König: Ja der HErr dein GOtt wolle zu dem Volck / wie sie auch ietzt sind / hundertmal so viel hinzu thun / daß es meines Herrn Königs Augen ansehen! aber warum hat mein Herr König Wolgefallen an dieser Sache?
 
@@ -6124,11 +6124,11 @@
 
 **6.** Und sie kamen gen Gilead / und ins niedere Land Hodsi / und kamen gen Dan Jaan und rings um Zidon her.
 
-**7.** Und sie kamen zu der Vestung Tyrus / und allen Städten der Heviter und der Cananiter / und kamen hinaus gegen den Mittag von Juda / gen Beer⸗Seba.
+**7.** Und sie kamen zu der Vestung Tyrus / und allen Städten der Heviter und der Cananiter / und kamen hinaus gegen den Mittag von Juda / gen Beer-Seba.
 
 **8.** Und sie zogen im gantzen Land umher / und kamen nach neun Monaten und zwantzig Tagen gen Jerusalem.
 
-**9.** Und Joab übergab dem König die Anzahl des gezählten Volcks / und es waren in Israel achtmal hundert⸗tausend die das Schwerdt auszogen / und der Männer Juda fünffhunderttausend Mann.
+**9.** Und Joab übergab dem König die Anzahl des gezählten Volcks / und es waren in Israel achtmal hundert-tausend die das Schwerdt auszogen / und der Männer Juda fünffhunderttausend Mann.
 
 **10.** Und Davids Hertz schlug ihn / nachdem er das Volck gezählet hatte. Und David sprach zum HErrn: Ich habe sehr gesündiget / mit dem was ich gethan habe! Und nun HErr nimm doch weg die Missethat deines Knechts! dann ich habe sehr töhrlich gethan.
 
@@ -6140,7 +6140,7 @@
 
 **14.** Und David sprach zu Gad: Es ist mir sehr angst! Laßt uns doch in die Hand des HErrn fallen / dann seine Barmhertzigkeit ist gros / daß ich nicht in die Hand der Menschen fallen müsse!
 
-**15.** Also gab der HErr Pestilentz in Israel / von Morgen an bis zu der Zeit die bestimmt war: und es starb von dem Volck / von Dan und bis gen Beer⸗Seba / siebenzig tausend Mann.
+**15.** Also gab der HErr Pestilentz in Israel / von Morgen an bis zu der Zeit die bestimmt war: und es starb von dem Volck / von Dan und bis gen Beer-Seba / siebenzig tausend Mann.
 
 **16.** Und es streckte der Engel seine Hand aus über Jerusalem daß er sie verderbte; aber es reuete den HErrn des Uebels / und er sprach zu dem Engel der das Volck verderbete: Es ist genug; laß ietzt deine Hand ab! Und der Engel des HErrn war bey der Tennen Arafna des Jebusiters.
 
@@ -6204,7 +6204,7 @@
 
 **18.** Nun aber siehe Adonija ist König worden / und nun mein Herr König du weißst es nicht.
 
-**19.** So hat er Ochsen und gemästet Vieh und Schafe in der Menge geschlachtet / und alle Söhne des Königs geladen / darzu Abjathar den Priester / und Joab den Heers⸗Obersten: aber deinen Knecht Salomo hat er nicht geladen.
+**19.** So hat er Ochsen und gemästet Vieh und Schafe in der Menge geschlachtet / und alle Söhne des Königs geladen / darzu Abjathar den Priester / und Joab den Heers-Obersten: aber deinen Knecht Salomo hat er nicht geladen.
 
 **20.** Du bists aber / mein Herr König! die Augen des gantzen Israels sehen auf dich / daß du ihnen anzeigest / wer auf dem Stul meines Herrn des Königs nach ihm sitzen soll.
 
@@ -6244,7 +6244,7 @@
 
 **38.** Da giengen hinab der Priester Zadok und der Profet Nathan / und Benaja der Sohn Jojada / und die Crethi und die Plethi / und setzten den Salomo auf das Maulthier des Königs Davids / und führeten ihn gen Gihon.
 
-**39.** Und der Priester Zadok nahm das Oel⸗Horn aus der Hütten / und salbete Salomo; und sie bliesen mit der Posaune / und alles Volck sprach: Es lebe der König Salomo!
+**39.** Und der Priester Zadok nahm das Oel-Horn aus der Hütten / und salbete Salomo; und sie bliesen mit der Posaune / und alles Volck sprach: Es lebe der König Salomo!
 
 **40.** Und alles Volck zog hinter ihm her herauf / und das Volck spielte auf Pfeiffen und freute sich gar sehr / daß die Erde durch ihr Gethön zerschellt wurde.
 
@@ -6276,7 +6276,7 @@
 
 ### Das II. Capitel
 
-*Davids letzte Rede zu Salomo vor seinem Ende / und Salomons Regierungs⸗Anfang.*
+*Davids letzte Rede zu Salomo vor seinem Ende / und Salomons Regierungs-Anfang.*
 
 **1.** Als nun die Tage Davids herannaheten daß er sterben sollte / da gebot er seinem Sohn Salomo und sprach:
 
@@ -6286,7 +6286,7 @@
 
 **4.** Aufdaß der HErr sein Wort bestätige / das er über mich geredt hat und gesprochen: Werden deine Kinder ihren Weg behüten / daß sie vor meinem Angesicht in der Wahrheit einhergehen mit ihrem gantzen Hertzen und mit ihrer gantzen Seelen; so soll / sagte er / kein Mann von dir ausgerottet werden von dem Stul Israels.
 
-**5.** So weißst du auch wol / was mir gethan hat Joab der Sohn Zeruja / was er gethan hat den zween Heers⸗Obersten Israels / Abner dem Sohn Ner und Amasa dem Sohn Jether / da er sie erwürget hat / und hat Kriegs⸗Blut vergossen im Frieden / und hat Kriegs⸗Blut an seinen Gürtel gethan der an seinen Lenden war / und an seine Schuhe die an seinen Füssen waren.
+**5.** So weißst du auch wol / was mir gethan hat Joab der Sohn Zeruja / was er gethan hat den zween Heers-Obersten Israels / Abner dem Sohn Ner und Amasa dem Sohn Jether / da er sie erwürget hat / und hat Kriegs-Blut vergossen im Frieden / und hat Kriegs-Blut an seinen Gürtel gethan der an seinen Lenden war / und an seine Schuhe die an seinen Füssen waren.
 
 **6.** Darum sollst du thun nach deiner Weißheit / daß du seine graue Haare nicht lassest im Frieden hinunter in die Hölle fahren.
 
@@ -6340,7 +6340,7 @@
 
 **31.** Und der König sprach zu ihm: Thue gleichwie er geredt hat und schlage ihn und begrabe ihn / daß du das Blut / das Joab umsonst vergossen hat / von mir wegthust / und von meines Vaters Hause.
 
-**32.** So wird der HErr sein Blut auf seinen Kopff wiederkehren lassen / daß er zween Männer geschlagen hat die gerechter und besser waren dann er / und hat sie mit dem Schwerdt erwürget / daß es mein Vater David nicht wußte: nämlich Abner / den Sohn Ner / den Heers⸗Obersten über Israel; und Amasa / den Sohn Jether / den Heers⸗Obersten über Juda:
+**32.** So wird der HErr sein Blut auf seinen Kopff wiederkehren lassen / daß er zween Männer geschlagen hat die gerechter und besser waren dann er / und hat sie mit dem Schwerdt erwürget / daß es mein Vater David nicht wußte: nämlich Abner / den Sohn Ner / den Heers-Obersten über Israel; und Amasa / den Sohn Jether / den Heers-Obersten über Juda:
 
 **33.** Daß ihr Blut wiederkehre auf den Kopff Joabs / und auf den Kopff seines Samens in Ewigkeit! David aber und sein Same / und sein Haus und sein Stul / müsse Frieden haben bis in Ewigkeit von dem HErrn!
 
@@ -6348,7 +6348,7 @@
 
 **35.** Und der König setzte Benaja / den Sohn Jojada / an seine Statt über das Heer; und Zadok den Priester setzte der König an Abjathars Statt.
 
-**36.** Und der König sandte hin und ließ Simei rufen / und sprach zu ihm: Baue dir ein Haus zu Jerusalem / und wohne daselbst / und gehe von dannen nicht heraus weder hie⸗ noch dahin.
+**36.** Und der König sandte hin und ließ Simei rufen / und sprach zu ihm: Baue dir ein Haus zu Jerusalem / und wohne daselbst / und gehe von dannen nicht heraus weder hie- noch dahin.
 
 **37.** Und es soll geschehen / an dem Tage da du wirst hinausgehen / und über den Bach Kidron gehen / so sollst du gewiß wissen / daß du allerdings sterben mußst: dein Blut müsse auf deinem Kopff seyn!
 
@@ -6360,7 +6360,7 @@
 
 **41.** Und es ward Salomo angezeigt / daß Simei von Jerusalem gen Gath gezogen und wiederkommen wäre.
 
-**42.** Da sandte der König hin und ließ dem Simei rufen / und sprach zu ihm: Hab ich dich nicht beschworen bey dem HErrn / und dir bezeuget und gesprochen; An dem Tage / da du wirst ausziehen und hie⸗ oder dahin gehen / so sollst du gewiß wissen / daß du allerdings sterben mußst? Und du sprachest zu mir: Das Wort ist gut / das ich gehöret habe.
+**42.** Da sandte der König hin und ließ dem Simei rufen / und sprach zu ihm: Hab ich dich nicht beschworen bey dem HErrn / und dir bezeuget und gesprochen; An dem Tage / da du wirst ausziehen und hie- oder dahin gehen / so sollst du gewiß wissen / daß du allerdings sterben mußst? Und du sprachest zu mir: Das Wort ist gut / das ich gehöret habe.
 
 **43.** Warum hast du dann nicht gehalten den Eydschwur des HErrn / und das Gebot das ich dir geboten habe?
 
@@ -6386,7 +6386,7 @@
 
 **6.** Da sprach Salomo: Du hast an deinem Knecht David meinem Vater / grose Gutthätigkeit bewiesen / gleichwie er vor deinem Angesicht einhergegangen ist in Wahrheit und in Gerechtigkeit / und in Aufrichtigkeit des Hertzens gegen dich; und hast ihm diese grose Gutthätigkeit gehalten / und ihm einen Sohn gegeben / der auf seinem Stul sitzet / wie es an diesem Tage ist.
 
-**7.** Und nun HErr mein GOtt! du hast deinen Knecht zum Könige gemacht an meines Vaters Davids statt. So bin ich ein kleiner Knabe / ich weiß weder aus⸗ noch einzugehen.
+**7.** Und nun HErr mein GOtt! du hast deinen Knecht zum Könige gemacht an meines Vaters Davids statt. So bin ich ein kleiner Knabe / ich weiß weder aus- noch einzugehen.
 
 **8.** Und dein Knecht ist unter deinem Volck das du erwählet hast / einem grosen Volck / das nicht kan gezählet noch gerechnet werden für der Menge.
 
@@ -6404,7 +6404,7 @@
 
 **15.** Und da Salomo erwachte / siehe da war es ein Traum; und er kam gen Jerusalem / und trat vor die Lade des Bundes des HErrn / und opfferte Brandopffer und bereitete Danckopffer zu / und machte eine Mahlzeit allen seinen Knechten.
 
-**16.** Dazumal kamen zwey Huren⸗Weiber zu dem König / und traten vor ihn.
+**16.** Dazumal kamen zwey Huren-Weiber zu dem König / und traten vor ihn.
 
 **17.** Und das eine Weib sprach: Ach mein Herr! ich und dieses Weib wohneten in einem Hause / und ich gebahr nebst ihr in dem Hause.
 
@@ -6450,13 +6450,13 @@
 
 **8.** Und dieses waren ihre Namen: Der Sohn Hur auf dem Gebirge Ephraim.
 
-**9.** Der Sohn Deker zu Makaz und zu Saalbim / und zu Bethsemes / und zu Elon Beth⸗Hanan.
+**9.** Der Sohn Deker zu Makaz und zu Saalbim / und zu Bethsemes / und zu Elon Beth-Hanan.
 
 **10.** Der Sohn Hesed zu Arübboth / der hatte Socho und das gantze Land Hepher.
 
 **11.** Der Sohn Abinadab die gantze Landschafft Dor. Dieser hatte Taphath Salomons Tochter zum Weibe.
 
-**12.** Baena / der Sohn Ahilud / zu Thaenach und Megiddo / und über gantz Bethsean / welches liegt neben Zarthana unter Jisreel hin / von Bethsean bis gen Abel⸗Mehola / bis jenseit Jokmeam hin.
+**12.** Baena / der Sohn Ahilud / zu Thaenach und Megiddo / und über gantz Bethsean / welches liegt neben Zarthana unter Jisreel hin / von Bethsean bis gen Abel-Mehola / bis jenseit Jokmeam hin.
 
 **13.** Der Sohn Geber zu Ramoth in Gilead: der hatte die Dörffer Jairs des Sohns Manasseh die in Gilead sind / er hatte den Landstrich Argob der in Basan liegt / sechzig grose Städte / mit Mauren und ehernen Riegeln.
 
@@ -6476,15 +6476,15 @@
 
 **21.** Also war Salomo ein Regent über alle die Königreiche / von dem Fluß des Landes der Philister / und bis an die Grentze der Egypter / die Geschencke herzubrachten / und Salomo dieneten alle die Tage seines Lebens.
 
-**22.** Es war aber Salomons Speise für einen Tag dreyssig Cor Semmel⸗Mähl und sechzig Cor ander Mähl.
+**22.** Es war aber Salomons Speise für einen Tag dreyssig Cor Semmel-Mähl und sechzig Cor ander Mähl.
 
-**23.** Zehen fette Rinder / und zwanzig Weyde⸗Rinder / und hundert Schafe / ohne die Hirsche und Rehe und Dann⸗Hirsche / und gemästet Feder⸗Vieh.
+**23.** Zehen fette Rinder / und zwanzig Weyde-Rinder / und hundert Schafe / ohne die Hirsche und Rehe und Dann-Hirsche / und gemästet Feder-Vieh.
 
 **24.** Dann er herrschete überall auf disseit des Flusses / von Tiphsah und bis gen Gasa / über alle Könige auf disseit des Flusses / und er hatte Frieden von allen seinen Seiten ringsumher.
 
-**25.** Daß Juda und Israel sicher wohneten / ein ieglicher unter seinem Weinstock und unter seinem Feigenbaum / von Dan und bis gen Beer⸗Seba / alle die Tage Salomo.
+**25.** Daß Juda und Israel sicher wohneten / ein ieglicher unter seinem Weinstock und unter seinem Feigenbaum / von Dan und bis gen Beer-Seba / alle die Tage Salomo.
 
-**26.** Und Salomo hatte vierzig tausend Pferde⸗Ställe für seine Wagen / und zwölff⸗tausend Reuter.
+**26.** Und Salomo hatte vierzig tausend Pferde-Ställe für seine Wagen / und zwölff-tausend Reuter.
 
 **27.** Und diese Vorsteher versorgten den König Salomo / und alle die zum Tisch des Königs Salomo hinzunaheten ein ieglicher in seinem Monat: sie liessens an keinem Dinge fehlen.
 
@@ -6504,7 +6504,7 @@
 
 ### Das V. Capitel
 
-*Anstallten zum Tempel⸗Bau.*
+*Anstallten zum Tempel-Bau.*
 
 **1.** Und Hiram / der König zu Tyrus / sandte seine Knechte zu Salomo; dann er hatte gehöret / daß sie ihn zum Könige gesalbet hatten an seines Vaters statt: Dann Hiram liebte David alle die Tage.
 
@@ -6520,19 +6520,19 @@
 
 **7.** Und es geschah / als Hiram die Worte Salomo hörte / so freuete er sich sehr und sprach: Gelobet sey der HErr heute / der dem David einen weisen Sohn gegeben hat über diß grose Volck!
 
-**8.** Und Hiram sandte zu Salomo und ließ sagen: Ich habe gehöret weßwegen du zu mir gesandt hast; ich will thun nach alle deinem Wolgefallen / mit Cedern⸗Holtz und mit Tännen⸗Holtz.
+**8.** Und Hiram sandte zu Salomo und ließ sagen: Ich habe gehöret weßwegen du zu mir gesandt hast; ich will thun nach alle deinem Wolgefallen / mit Cedern-Holtz und mit Tännen-Holtz.
 
 **9.** Meine Knechte sollen sie von dem Libanon hinabbringen ans Meer / und ich will sie zu Flössen legen lassen auf dem Meer / bis an den Ort dahin du zu mir schicken wirst / und will sie daselbst von einander machen lassen / daß du sie wegholest. Und so wollest du meinen Gefallen thun / daß du meinem Hause Speise gebest.
 
 **10.** Also gab Hiram dem Salomo Cedernholz und Tännenholtz nach alle seinem Wolgefallen.
 
-**11.** Salomo aber gab dem Hiram zwantzig⸗tausend Cor Weitzen zur Speise für sein Haus / und zwantzig Cor gestossenen Oels: Also gab es Salomo dem Hiram von Jahr zu Jahr.
+**11.** Salomo aber gab dem Hiram zwantzig-tausend Cor Weitzen zur Speise für sein Haus / und zwantzig Cor gestossenen Oels: Also gab es Salomo dem Hiram von Jahr zu Jahr.
 
 **12.** Und der HErr gab Salomo Weißheit / gleichwie er ihm geredt hatte: und war Friede zwischen Hiram und zwischen Salomo / und sie machten beyde einen Bund mit einander.
 
 **13.** Und der König Salomo ließ einen Ausschuß nehmen aus gantz Israel / und der Ausschuß war dreyssigtausend Mann.
 
-**14.** Und er sandte sie auf den Libanon / zehen⸗tausend in einem Monat wechsel⸗weise; einen Monat waren sie auf dem Libanon / und zween Monat in ihrem Hause: und Adoniram war über den Ausschuß.
+**14.** Und er sandte sie auf den Libanon / zehen-tausend in einem Monat wechsel-weise; einen Monat waren sie auf dem Libanon / und zween Monat in ihrem Hause: und Adoniram war über den Ausschuß.
 
 **15.** Und Salomo hatte siebenzigtausend die da Last trugen und achtzigtausend die da zimmerten auf dem Berge.
 
@@ -6554,13 +6554,13 @@
 
 **4.** Und er machte an das Haus Fenster / von engen Aussichten.
 
-**5.** Und er bauete an die Wand des Hauses einen gepflasterten Gang rings⸗umher / nämlich an die Wände des Hauses rings⸗umher / an dem Tempel und an dem Chor / und machte Seiten⸗Balcken umher.
+**5.** Und er bauete an die Wand des Hauses einen gepflasterten Gang rings-umher / nämlich an die Wände des Hauses rings-umher / an dem Tempel und an dem Chor / und machte Seiten-Balcken umher.
 
 **6.** Des untersten Gangs seine Breite war fünff Ehlen / und des mittleren seine Breite war sechs Ehlen / und des dritten seine Breite war sieben Ehlen Dann er machte Absätze aussen am Hause umher / daß sie sich nicht an den Wänden des Hauses hielten.
 
 **7.** Das Haus aber / da es gebauet wurde / ward von gantz zubereiteten Steinen / die herbeygeführet waren / erbauet: und es wurden keine Hämmer noch Beile / noch irgend ein eisern Werckzeug / am Hause gehöret da es gebauet wurde.
 
-**8.** Die Thür zum mittlern Seiten⸗Gebäu war an der rechten Seite des Hauses / und man gieng auf Windel⸗Treppen hinauf auf den mittlern Gang / und von dem mittleren auf den dritten.
+**8.** Die Thür zum mittlern Seiten-Gebäu war an der rechten Seite des Hauses / und man gieng auf Windel-Treppen hinauf auf den mittlern Gang / und von dem mittleren auf den dritten.
 
 **9.** Also bauete er das Haus und vollendete es / und er bedeckte das Haus mit getäfelten Gewolben und Balcken von Cedern.
 
@@ -6590,7 +6590,7 @@
 
 **22.** Also überzog er das gantze Haus mit Golde / bis daß das gantze Haus vollendet war: Darzu auch den gantzen Altar der vor dem Chor war überzog er mit Golde.
 
-**23.** Er machte auch in dem Chor zween Cherubim von Oliven⸗Bäumen: Zehen Ehlen war eines ieden Höhe.
+**23.** Er machte auch in dem Chor zween Cherubim von Oliven-Bäumen: Zehen Ehlen war eines ieden Höhe.
 
 **24.** Und fünff Ehlen hatte der Flügel des einen Cherubs und fünff Ehlen der Flügel des andern Cherubs: es waren zehen Ehlen von dem Aeussersten seines einen Flügels bis zu dem Aeussersten seines andern Flügels.
 
@@ -6602,19 +6602,19 @@
 
 **28.** Und er überzog die Cherubim mit Golde.
 
-**29.** Und alle Wände des Hauses ließ er um und um ausschnitzen mit ausgegrabenem Schnitzwerck von Cherubim und Palm⸗Bäumen und aufgegangenen Blumen / von innenwärts und auswärts.
+**29.** Und alle Wände des Hauses ließ er um und um ausschnitzen mit ausgegrabenem Schnitzwerck von Cherubim und Palm-Bäumen und aufgegangenen Blumen / von innenwärts und auswärts.
 
 **30.** Auch überzog er den Boden des Hauses mit Gold / innwärts und auswärts.
 
-**31.** Und zur Thür des Chors machte er die Flügel von Oliven⸗Bäumen: die Thür⸗Schwelle von den Pfosten war der fünffte Theil.
+**31.** Und zur Thür des Chors machte er die Flügel von Oliven-Bäumen: die Thür-Schwelle von den Pfosten war der fünffte Theil.
 
-**32.** Und die zwey Flügel waren von Oliven⸗Bäumen / und er ließ Schnitzwerck auf dieselben machen von Cherubim und Palm⸗Bäumen und aufgegangenen Blumen / und überzog sie mit Gold / und er breitete das Gold über die Cherubim und über die Palm⸗Bäume her.
+**32.** Und die zwey Flügel waren von Oliven-Bäumen / und er ließ Schnitzwerck auf dieselben machen von Cherubim und Palm-Bäumen und aufgegangenen Blumen / und überzog sie mit Gold / und er breitete das Gold über die Cherubim und über die Palm-Bäume her.
 
-**33.** Also machte er auch an der Thür des Tempels Pfosten von Oliven⸗Bäumen / aus dem vierten Theil.
+**33.** Also machte er auch an der Thür des Tempels Pfosten von Oliven-Bäumen / aus dem vierten Theil.
 
-**34.** Und die zwey Flügel von Tännenholtz: zwey Leisten waren an dem einen Flügel die sich umdreheten; und zwey Thür⸗Blätter hatte der andere Flügel / die sich umdreheten.
+**34.** Und die zwey Flügel von Tännenholtz: zwey Leisten waren an dem einen Flügel die sich umdreheten; und zwey Thür-Blätter hatte der andere Flügel / die sich umdreheten.
 
-**35.** Und er schnitzte sie aus mit Cherubim und Palm⸗Bäumen und aufgegangenen Blumen / und überzog sie mit Golde / so nach dem Eingegrabenen eingerichtet war.
+**35.** Und er schnitzte sie aus mit Cherubim und Palm-Bäumen und aufgegangenen Blumen / und überzog sie mit Golde / so nach dem Eingegrabenen eingerichtet war.
 
 **36.** Und er bauete den innern Vorhoff von drey Reihen gehauenen Steinen / und von einer Reihe geschnidtener cederner Bohlen.
 
@@ -6642,11 +6642,11 @@
 
 **8.** Und sein Haus woselbst er wohnte hatte einen andern Vorhoff innerhalb des Vorgebäus / der war nach dieser Arbeit. Auch machte er ein Haus der Tochter Pharao / die Salomo genommen hatte / gleich diesem Vorgebäu.
 
-**9.** Solches alles waren köstliche Steine / nach dem Winckel⸗Eisen gehauen / mit der Säge gesäget von innen und von aussen / und das von den Grundsteinen an bis zu denen die einer Hand breit waren / darzu auch haussen / bis zum grosen Vorhoff zu.
+**9.** Solches alles waren köstliche Steine / nach dem Winckel-Eisen gehauen / mit der Säge gesäget von innen und von aussen / und das von den Grundsteinen an bis zu denen die einer Hand breit waren / darzu auch haussen / bis zum grosen Vorhoff zu.
 
 **10.** Die Grundveste aber war von köstlichen Steinen / nämlich grosen Steinen / Steinen von zehen Ehlen und Steinen von acht Ehlen.
 
-**11.** Und oben darauf köstliche Steine nach den Winckel⸗Eisen gehauen / und Cedern.
+**11.** Und oben darauf köstliche Steine nach den Winckel-Eisen gehauen / und Cedern.
 
 **12.** Und der grose Vorhoff umher hatte drey Reihen gehauener Steine / und eine Reihe von cedernen Bohlen. Also auch an dem innern Vorhoff des Hauses des HErrn / und an dem Vorgebäu des Hauses.
 
@@ -6676,7 +6676,7 @@
 
 **25.** Es stund auf zwölff Rindern. Drey wanden sich gegen Mitternacht / und drey wanden sich gegen Abend / und drey wanden sich gegen Mittag / und drey wanden sich gegen Aufgang / und das Meer war über denselben oben drauf / daß alle ihre Hintertheile innwärts waren.
 
-**26.** Und seine Dicke war einer Hand breit / und sein Rand war gemacht wie der Rand eines Bechers / wie eine Lilien⸗Blühte: Es giengen zwey tausend Bath darein.
+**26.** Und seine Dicke war einer Hand breit / und sein Rand war gemacht wie der Rand eines Bechers / wie eine Lilien-Blühte: Es giengen zwey tausend Bath darein.
 
 **27.** Er machte auch zehen kupfferne Gestelle: Vier Ehlen war die Länge eines Gestells und vier Ehlen dessen Breite / und drey Ehlen dessen Höhe.
 
@@ -6690,7 +6690,7 @@
 
 **32.** Die vier Räder aber waren unter den Leisten / und die Achsen der Räder waren an dem Gestell / und die Höhe eines ieglichen Rads war anderhalb Ehlen.
 
-**33.** Und die Arbeit der Räder war wie ein Wagen⸗Rad gemacht: ihre Achsen und ihre Felgen und ihre Speichen und ihre Naben / das war alles gegossen.
+**33.** Und die Arbeit der Räder war wie ein Wagen-Rad gemacht: ihre Achsen und ihre Felgen und ihre Speichen und ihre Naben / das war alles gegossen.
 
 **34.** Und was die vier Achsen auf den vier Ecken eines ieglichen Gestells betrifft / so waren desselben Achsen am Gestelle dran.
 
@@ -6704,17 +6704,17 @@
 
 **39.** Und er setzte die Gestelle fünff an die Seite des Hauses zur Rechten / und fünff an die Seite des Hauses zu dessen Lincken: aber das Meer setzte er zur rechten Seite des Hauses morgenwärts gegen dem Mittag über.
 
-**40.** Also machte Hiram die Waschfässer und die Schaufeln und die Spreng⸗Becken: und Hiram vollendete also zu machen alle Wercke / die er dem König Salomo machte am Hause des HErrn.
+**40.** Also machte Hiram die Waschfässer und die Schaufeln und die Spreng-Becken: und Hiram vollendete also zu machen alle Wercke / die er dem König Salomo machte am Hause des HErrn.
 
 **41.** Nämlich die zwey Säulen / und die Knäufe der Kronen die oben auf den zwey Säulen waren / und die zwey Netze zu bedecken die zwey Knäufe der Kronen die oben auf den Säulen waren.
 
-**42.** Und die vierhundert Granat⸗Aepffel an den zwey Netzen / ie zwey Reihen Granat⸗Aepffel an einem Netze / zu bedecken die zwey Knäufe der Kronen / die oben auf den Säulen waren.
+**42.** Und die vierhundert Granat-Aepffel an den zwey Netzen / ie zwey Reihen Granat-Aepffel an einem Netze / zu bedecken die zwey Knäufe der Kronen / die oben auf den Säulen waren.
 
 **43.** Darzu die zehen Gestelle / und die zehen Waschfässer auf den Gestellen.
 
 **44.** Und das eine Meer und die zwölff Rinder unter dem Meer.
 
-**45.** Und die Töpffen und die Schaufeln und die Spreng⸗Becken. Und alle diese Gefässe / die Hiram dem König Salomo machte zum Hause des HErrn / waren von polirtem Kupffer.
+**45.** Und die Töpffen und die Schaufeln und die Spreng-Becken. Und alle diese Gefässe / die Hiram dem König Salomo machte zum Hause des HErrn / waren von polirtem Kupffer.
 
 **46.** In der Gegend am Jordan ließ sie der König giessen in dicker Erden / zwischen Suchoth und zwischen Zarthan.
 
@@ -6722,9 +6722,9 @@
 
 **48.** Auch ließ Salomo alle die Gefässe machen die zum Hause des HErrn gehörten: nämlich den göldenen Altar / und den Tisch / darauf die Schaubrode waren / von Gold.
 
-**49.** Und fünff Leuchter zur Rechten / und fünff zur Lincken / vor dem Chor her / von lauterm Golde; und die Blumen / und die Lampen und die Licht⸗Butzen / von Golde.
+**49.** Und fünff Leuchter zur Rechten / und fünff zur Lincken / vor dem Chor her / von lauterm Golde; und die Blumen / und die Lampen und die Licht-Butzen / von Golde.
 
-**50.** Darzu die Becken / und die Messer / und die Spreng⸗Becken / und die Schaalen / und die Kohlpfannen / von lauterm Golde. Auch waren die Angeln an den Thüren des inneren Hauses am Allerheiligsten und an den Thüren des Hauses am Tempel von Golde.
+**50.** Darzu die Becken / und die Messer / und die Spreng-Becken / und die Schaalen / und die Kohlpfannen / von lauterm Golde. Auch waren die Angeln an den Thüren des inneren Hauses am Allerheiligsten und an den Thüren des Hauses am Tempel von Golde.
 
 **51.** Also ward vollendet alles Werck / das der König Salomo machen ließ am Hause des HErrn: und Salomo brachte hinein was sein Vater David geheiliget hatte; das Silber und das Gold und die Gefässe legte er in die Schätze des Hauses des HErrn.
 
@@ -6804,7 +6804,7 @@
 
 **36.** So wollest du hören im Himmel / und gnädig seyn der Sünde deiner Knechte und deines Volcks Israels / daß du ihnen den guten Weg weisest / darinnen sie einhergehen sollen / und einen Regen geben in deinem Lande / das du deinem Volck zum Erbtheil gegeben hast.
 
-**37.** Wann eine Theurung seyn wird in dem Lande; wann Pestilentz seyn wird; wann Brand⸗korn / Mähl⸗thau / Heuschrecken / Raupen / seyn werden; wann sein Feind es belagern wird im Lande seiner Thore / oder irgend eine Plage oder einige Kranckheit seyn wird:
+**37.** Wann eine Theurung seyn wird in dem Lande; wann Pestilentz seyn wird; wann Brand-korn / Mähl-thau / Heuschrecken / Raupen / seyn werden; wann sein Feind es belagern wird im Lande seiner Thore / oder irgend eine Plage oder einige Kranckheit seyn wird:
 
 **38.** Alles Gebeht / alles Flehen / das von irgend einem Menschen geschehen wird unter deinem gantzen Volck Israel / die erkennen werden ein ieglicher die Plage seines Hertzens / so er seine Hände ausbreiten wird zu diesem Hause:
 
@@ -6856,7 +6856,7 @@
 
 **62.** Und der König und gantz Israel mit ihm opfferten Schlachtopffer vor dem Angesicht des HErrn.
 
-**63.** Und Salomo opfferte das Danckopffer das er dem HErrn geopffert hatte / zwey und zwantzig⸗tausend Rinder / und hundert und zwantzig⸗tausend Schaafe. Also weiheten sie das Haus des HErrn ein / der König und alle Kinder Israel.
+**63.** Und Salomo opfferte das Danckopffer das er dem HErrn geopffert hatte / zwey und zwantzig-tausend Rinder / und hundert und zwantzig-tausend Schaafe. Also weiheten sie das Haus des HErrn ein / der König und alle Kinder Israel.
 
 **64.** An demselben Tage heiligte der König das innere Theil des Vorhoffs / der vor dem Hause des HErrn war. Dann er verrichtete daselbst das Brandopffer und das Speisopffer und das Fett der Danckopffer. Dann der eherne Altar / der vor dem HErrn war / war zu klein das Brandopffer und das Speisopffer und das Fett der Dancopffer zu fassen.
 
@@ -6866,7 +6866,7 @@
 
 ### Das IX. Capitel
 
-*GOttes zweyte Erscheinung an Salomo / und dessen mancherley Bau⸗Wesen.*
+*GOttes zweyte Erscheinung an Salomo / und dessen mancherley Bau-Wesen.*
 
 **1.** Und es geschah / als Salomo vollendet hatte des HErrn Haus zu bauen / und des Königs Haus / ja alles was Salomo begehrte / was ihn gelüstete zu machen:
 
@@ -6904,7 +6904,7 @@
 
 **18.** Und Baelath / und Thadmor in der Wüste im Lande.
 
-**19.** Und alle Proviant⸗Städte die Salomo hatte / und die Städte für die Wagen / und die Städte für die Reuter / und worzu Salomo Lust hatte das ihn gelüstete zu bauen zu Jerusalem / und auf dem Libanon / und im gantzen Lande seiner Herrschafft.
+**19.** Und alle Proviant-Städte die Salomo hatte / und die Städte für die Wagen / und die Städte für die Reuter / und worzu Salomo Lust hatte das ihn gelüstete zu bauen zu Jerusalem / und auf dem Libanon / und im gantzen Lande seiner Herrschafft.
 
 **20.** Das gantze Volck das übrig war von den Amoritern / den Hethitern / den Pheresitern / den Hevitern und den Jebusitern / die nicht von den Kindern Israel waren /
 
@@ -6920,9 +6920,9 @@
 
 **26.** Und der König Salomo ließ auch Schiffe machen zu Ezion Geber / die bey Eloth ligt / am Ufer des Schilffmeers / im Lande der Edomiter.
 
-**27.** Und Hiram sandte seine Knechte mit Schiffen / die Schiff⸗Leute und auf dem Meer erfahren waren / mit den Knechten Salomo.
+**27.** Und Hiram sandte seine Knechte mit Schiffen / die Schiff-Leute und auf dem Meer erfahren waren / mit den Knechten Salomo.
 
-**28.** Und sie kamen gen Ophir / und holeten von dannen vier⸗hundert und zwantzig Centner Golds / und brachtens zu dem König Salomo.
+**28.** Und sie kamen gen Ophir / und holeten von dannen vier-hundert und zwantzig Centner Golds / und brachtens zu dem König Salomo.
 
 ### Das X. Capitel
 
@@ -6940,7 +6940,7 @@
 
 **6.** Hernach sprach sie zu dem König: Die Sache ist wahr gewesen / die ich in meinem Lande gehöret habe von deinem Wesen und von deiner Weißheit;
 
-**7.** Und ich habe die Sachen nicht geglaubet / bis daß ich kommen bin / und meine Augen es gesehen haben: und siehe es ist mir nicht die Hälffte angezeigt worden! Du hast mit Weißheit und Gutem übertroffen das Gerücht das ich gehöret habe.
+**7.** Und ich habe die Sachen nicht geglaubet / bis daß ich kommen bin / und meine Augen es gesehen haben: und siehe es ist mir nicht die Hälffte angezeigt worden! Du hast mit Weißheit und Gutem übertroffen das Gerücht das ich gehört habe.
 
 **8.** Selig sind deine Leute / selig sind diese deine Knechte / die stäts vor deinem Angesicht stehen / die deine Weißheit hören!
 
@@ -6964,13 +6964,13 @@
 
 **18.** Und der König ließ einen grosen Stul machen von Elffenbein / und ließ ihn mit dem feinsten Golde überziehen.
 
-**19.** Der Stul hatte sechs Stuffen / und das Haupt an dem Stul von hinten her war rund / und waren Lehnen auf dies⸗ und auf jenseit an dem Ort da der Sitz war / und zwey Löwinnen stunden bey den Lehnen.
+**19.** Der Stul hatte sechs Stuffen / und das Haupt an dem Stul von hinten her war rund / und waren Lehnen auf dies- und auf jenseit an dem Ort da der Sitz war / und zwey Löwinnen stunden bey den Lehnen.
 
-**20.** Und zwölff Löwen stunden daselbst auf den sechs Stuffen / auf dies⸗ und auf jenseit. Es ist deßgleichen nie gemacht worden in allen Königreichen.
+**20.** Und zwölff Löwen stunden daselbst auf den sechs Stuffen / auf dies- und auf jenseit. Es ist deßgleichen nie gemacht worden in allen Königreichen.
 
 **21.** Und alle Trinckgefässe des Königs Salomo waren gülden / und alle Gefässe im Hause des Walds Libanon waren von lauterm Golde. Nichts war von Silber / das war nicht im geringsten geachtet in den Tagen Salomo.
 
-**22.** Dann der König hatte eine Schiff⸗Flotte nach Tarsis auf der See / mit der Schiff⸗Flotte Hirams: Es kam die Schiff⸗Flotte von Tarsis in drey Jahren einmal / und brachte Gold und Silber / Elffenbein und Affen und Pfauen.
+**22.** Dann der König hatte eine Schiff-Flotte nach Tarsis auf der See / mit der Schiff-Flotte Hirams: Es kam die Schiff-Flotte von Tarsis in drey Jahren einmal / und brachte Gold und Silber / Elffenbein und Affen und Pfauen.
 
 **23.** Also ward der König Salomo gröser dann alle Könige auf Erden / an Reichthum und an Weißheit.
 
@@ -6978,23 +6978,23 @@
 
 **25.** Und sie brachten herzu ein ieglicher sein Geschencke / silberne Gefässe und göldene Gefässe / und Kleidung und Harnisch und Gewürtze / Pferde und Maulesel; iedwedes von Jahr zu Jahr.
 
-**26.** Und Salomo brachte zuhauf Wagen und Reuter / daß er hatte tausend und vierhundert Wagen / und zwölfftausend Reuter: und er legte sie in die Wagen⸗Städte und bey dem König zu Jerusalem.
+**26.** Und Salomo brachte zuhauf Wagen und Reuter / daß er hatte tausend und vierhundert Wagen / und zwölfftausend Reuter: und er legte sie in die Wagen-Städte und bey dem König zu Jerusalem.
 
 **27.** Und der König machte des Silbers zu Jerusalem wie die Steine / und der Cedern machte er in der Menge / wie die wilden Feigenbäume die in den Gründen sind.
 
 **28.** Und die Pferde die Salomo hatte kamen aus Egypten heraus: und was anlangt das leinen Garn / so holten die Kauffleute des Königs das leinen Garn vor Gelt.
 
-**29.** Und es kam ein Wagen / der aus Egypten herauskam / auf sechs⸗hundert Silberlinge / und ein Pferd auf hundert und fünffzig. Also brachte man sie auch heraus allen Königen der Hethiter und den Königen zu Syrien durch ihre Hand.
+**29.** Und es kam ein Wagen / der aus Egypten herauskam / auf sechs-hundert Silberlinge / und ein Pferd auf hundert und fünffzig. Also brachte man sie auch heraus allen Königen der Hethiter und den Königen zu Syrien durch ihre Hand.
 
 ### Das XI. Capitel
 
-*Salomons Weiber⸗Liebe und Abgötterey / nebst den Folgen.*
+*Salomons Weiber-Liebe und Abgötterey / nebst den Folgen.*
 
 **1.** Und der König Salomo liebte viel ausländische Weiber / und das neben der Tochter Pharao / Moabitische / Ammonitische / Edomitische / Zidonitische / Hethitische.
 
 **2.** Von denen Völckern / davon der HErr gesagt hatte zu den Kindern Israel: Gehet nicht zu ihnen ein / und laßt sie nicht zu euch eingehen; sie werden gewiß euer Hertz nach ihren Göttern neigen. An diesen hieng Salomo mit Liebe.
 
-**3.** Und er hatte zu Weibern sieben⸗hundert Fürstinnen / und dreyhundert Kebsweiber / und seine Weiber neigeten sein Hertz.
+**3.** Und er hatte zu Weibern sieben-hundert Fürstinnen / und dreyhundert Kebsweiber / und seine Weiber neigeten sein Hertz.
 
 **4.** Und es geschah zur Zeit des Alters Salomo / neigeten seine Weiber sein Hertz andern Göttern nach / daß sein Hertz nicht vollkommen war mit dem HErrn seinem GOtt / wie das Hertz seines Vaters Davids.
 
@@ -7018,7 +7018,7 @@
 
 **14.** Und der HErr erweckte einen Widersacher dem Salomo / Hadad den Edomiter; derselbe war vom königlichen Samen in Edom.
 
-**15.** Es geschah aber da David in Edom war / als Joab der Heers⸗Oberste hinaufzog die Erschlagenen zu begraben / da schlug er alle Mannsbilder in Edom.
+**15.** Es geschah aber da David in Edom war / als Joab der Heers-Oberste hinaufzog die Erschlagenen zu begraben / da schlug er alle Mannsbilder in Edom.
 
 **16.** Dann Joab war daselbst sechs Monat geblieben und das gantze Israel / bis daß er alle Mannsbilder in Edom ausgerottet hatte.
 
@@ -7030,7 +7030,7 @@
 
 **20.** Und Thahpenes Schwester gebahr ihm den Genubath seinen Sohn / Thahpenes aber entwöhnete ihn im Hause Pharao drinnen; also war Genubath im Hause Pharao mitten unter den Söhnen Pharao.
 
-**21.** Als nun Hadad hörete in Egypten / daß David entschlafen war mit seinen Vätern / und daß Joab der Heers⸗Oberste todt war; da sprach Hadad zu Pharao: Laß mich / daß ich in mein Land ziehe.
+**21.** Als nun Hadad hörete in Egypten / daß David entschlafen war mit seinen Vätern / und daß Joab der Heers-Oberste todt war; da sprach Hadad zu Pharao: Laß mich / daß ich in mein Land ziehe.
 
 **22.** Pharao aber sprach zu ihm: Woran mangelts dir dann bey mir? Dann siehe / du suchest in dein Land zu ziehen. Er aber sprach: An nichts; dennoch aber wollest du mich allerdings ziehen lassen.
 
@@ -7196,7 +7196,7 @@
 
 **23.** Und es geschah nachdem er Brod gegessen und nachdem er getruncken hatte / da sattelte man ihm den Esel / dem Profeten den er wieder gebracht hatte.
 
-**24.** Und er zog hin / und es fand ihn ein Löwe auf dem Wege und tödtete ihn: und sein Leichnam lag geworffen auf dem Wege / und der Esel stund neben ihm / und der Löw stund neben dem Leichnam.
+**24.** Und er zog hin / und es fand ihn ein Löwe auf dem Wege und tödtete ihn: und sein Leichnam lag geworfen auf dem Wege / und der Esel stund neben ihm / und der Löw stund neben dem Leichnam.
 
 **25.** Und siehe es giengen Leute fürüber / und sahen den Leichnam auf den Weg geworffen / und den Löwen bey dem Leichnam stehen: und sie kamen und redeten es in der Stadt / darinnen der alte Profet wohnete.
 
@@ -7220,7 +7220,7 @@
 
 ### Das XIV. Capitel
 
-*Jerobeams letzte Zufälle / und Rehabeams kurtz⸗verfaßtes Regiment.*
+*Jerobeams letzte Zufälle / und Rehabeams kurtz-verfaßtes Regiment.*
 
 **1.** Zu derselben Zeit war Abia / der Sohn Jerobeams / kranck.
 
@@ -7236,7 +7236,7 @@
 
 **7.** Gehe hin / sage Jerobeam; Also spricht der HErr der GOtt Israel: Darum daß ich dich mitten aus dem Volck erhaben habe / und dich zum Fürsten über mein Volck Israel gesetzt;
 
-**8.** Und habe das Königreich von Davids Hause gerissen / und es dir gegeben : Du aber bist nicht gewesen wie mein Knecht David / der meine Gebote hielt / und der mir nachgieng von seinem gantzen Hertzen / daß er thät was nur recht in meinen Augen war;
+**8.** Und habe das Königreich von Davids Hause gerissen / und es dir gegeben: Du aber bist nicht gewesen wie mein Knecht David / der meine Gebote hielt / und der mir nachgieng von seinem gantzen Hertzen / daß er thät was nur recht in meinen Augen war;
 
 **9.** Und hast mehr Böses gethan dann alle die vor dir gewesen sind / und bist hingegangen und hast dir andere Götter gemacht / und gegossene Bilder / mich zum Zorn zu reitzen / und hast mich hinter deinen Rücken geworffen:
 
@@ -7250,7 +7250,7 @@
 
 **14.** Der HErr aber wird ihm einen König über Israel / welcher das Haus Jerobeams ausrotten wird / an eben diesem Tage erwecken: und wie es auch ietzt schon ist.
 
-**15.** Und der HErr wird Israel schlagen / gleichwie das Rohr im Wasser beweget wird / und wird Israel ausreissen von diesem guten Lande / das er ihren Vätern gegeben hat / und wird sie zerstreuen auf jenseit des Flusses: darum daß sie ihre Götzen⸗Wälder gemacht / und den HErrn zum Zorn gereitzet haben.
+**15.** Und der HErr wird Israel schlagen / gleichwie das Rohr im Wasser beweget wird / und wird Israel ausreissen von diesem guten Lande / das er ihren Vätern gegeben hat / und wird sie zerstreuen auf jenseit des Flusses: darum daß sie ihre Götzen-Wälder gemacht / und den HErrn zum Zorn gereitzet haben.
 
 **16.** Darum hat er Israel dahingegeben um der Sünden Jerobeams willen / womit er sich versündiget / und womit er Israel sündigen gemacht hat.
 
@@ -7258,7 +7258,7 @@
 
 **18.** Und sie begruben ihn / und gantz Israel führte eine Wehklage über ihn / nach dem Wort des HErrn das er geredt hatte durch den Dienst seines Knechts des Profeten Ahia.
 
-**19.** Das übrige aber von den Geschichten Jerobeams / wie er gestritten und wie er regiret hat / siehe das ist geschrieben im Buch der Jahr⸗Geschichte der Könige Israel.
+**19.** Das übrige aber von den Geschichten Jerobeams / wie er gestritten und wie er regiret hat / siehe das ist geschrieben im Buch der Jahr-Geschichte der Könige Israel.
 
 **20.** Die Tage aber die Jerobeam regirt hat sind zwey und zwantzig Jahre; und er entschlief mit seinen Vätern / und sein Sohn Nadab ward König an seine statt.
 
@@ -7276,9 +7276,9 @@
 
 **27.** Und der König Rehabeam ließ an deren statt eherne Schilde machen / und befahl sie in die Hand der Obersten von den Trabanten / die der Thür hüteten am Hause des Königs.
 
-**28.** Und es geschah sooff der König in das Haus des HErrn gieng / trugen sie die Trabanten / und brachten sie wieder in der Trabanten Kammer.
+**28.** Und es geschah soofft der König in das Haus des HErrn gieng / trugen sie die Trabanten / und brachten sie wieder in der Trabanten Kammer.
 
-**29.** Das übrige aber von den Geschichten Rehabeams / und alles was er gethan hat / ist nicht dasselbige geschrieben im Buch der Jahr⸗Geschichte der Könige Juda?
+**29.** Das übrige aber von den Geschichten Rehabeams / und alles was er gethan hat / ist nicht dasselbige geschrieben im Buch der Jahr-Geschichte der Könige Juda?
 
 **30.** Es war aber Krieg zwischen Rehabeam und zwischen Jerobeam alle die Tage.
 
@@ -7300,7 +7300,7 @@
 
 **6.** Es war aber ein Krieg zwischen Rehabeam und zwischen Jerobeam alle die Tage seines Lebens.
 
-**7.** Das übrige aber von den Geschichten Abiams / und alles was er gethan hat / ist nicht dasselbige geschrieben im Buch der Jahr⸗Geschichten der Könige Juda? Und es war Krieg zwischen Abiam und zwischen Jerobeam.
+**7.** Das übrige aber von den Geschichten Abiams / und alles was er gethan hat / ist nicht dasselbige geschrieben im Buch der Jahr-Geschichten der Könige Juda? Und es war Krieg zwischen Abiam und zwischen Jerobeam.
 
 **8.** Und Abiam entschlief mit seinen Vätern / und sie begruben ihn in der Stadt Davids: und Asa sein Sohn ward König an seine statt.
 
@@ -7310,7 +7310,7 @@
 
 **11.** Und Asa thät was recht war in den Augen des HErrn wie sein Vater David.
 
-**12.** Und er schaffte die schändlichen Hurer aus dem Lande / und thät weg alle die Dreck⸗Götzen die seine Väter gemacht hatten.
+**12.** Und er schaffte die schändlichen Hurer aus dem Lande / und thät weg alle die Dreck-Götzen die seine Väter gemacht hatten.
 
 **13.** Darzu setzte er auch seine Mutter Maecha ab daß sie nicht sollte Königin seyn / dieweil sie einen greßlichen Götzen gemacht hatte im Götzenwald / und Asa rottete ihren greßlichen Götzen aus und verbrannte ihn am Bach Kidron.
 
@@ -7320,7 +7320,7 @@
 
 **16.** Und es war Krieg zwischen Asa und zwischen Baesa dem Könige Israel alle ihre Tage.
 
-**17.** Baesa aber / der König Israel / zog herauf wider Juda / und bauete Rama / daß er keinem verstattete weder aus⸗ noch einzugehen zu Asa dem König in Juda.
+**17.** Baesa aber / der König Israel / zog herauf wider Juda / und bauete Rama / daß er keinem verstattete weder aus- noch einzugehen zu Asa dem König in Juda.
 
 **18.** Da nahm Asa alle das Silber und Gold / das übrig war in den Schätzen des Hauses des HErrn und den Schätzen des Hauses des Königs / und gab sie in die Hand seiner Knechte / und der König Asa sandte sie zu Benhadad / dem Sohn Tabrimmon / des Sohns Hesjon / dem König in Syrien / der zu Damascon wohnete / und ließ ihm sagen:
 
@@ -7332,7 +7332,7 @@
 
 **22.** Und der König Asa ließ ausrufen im gantzen Juda / es war niemand frey / daß sie die Steine von Rama und das Holtz davon / womit Baesa gebauet hatte / wegtragen sollten / und der König Asa bauete damit GebaBenjamins und Mizpa.
 
-**23.** Das übrige aber von allen Geschichten Asa / und alle seine Macht / und alles was er gethan hat / und die Städte die er gebauet hat / ist nicht dasselbe geschrieben im Buch der Jahr⸗Geschichte der Könige Juda? ohne daß er zur Zeit seines Alters kranck war an seinen Füssen.
+**23.** Das übrige aber von allen Geschichten Asa / und alle seine Macht / und alles was er gethan hat / und die Städte die er gebauet hat / ist nicht dasselbe geschrieben im Buch der Jahr-Geschichte der Könige Juda? ohne daß er zur Zeit seines Alters kranck war an seinen Füssen.
 
 **24.** Und Asa entschlief mit seinen Vätern / und ward begraben bey seine Väter in der Stadt Davids seines Vaters: und Josaphat sein Sohn ward König an seine Statt.
 
@@ -7348,7 +7348,7 @@
 
 **30.** Um der Sünden Jerobeams willen womit er sich versündiget / und womit er Israel hatte sündigen gemacht / mit seinem Reitzen / womit er den HErrn den GOtt Israel zu Zorn gereitzet hatte.
 
-**31.** Das übrige aber von den Geschichten Nadabs / und alles was er gethan hat / ist nicht dasselbe geschrieben in dem Buch der Jahr⸗Geschichte der Könige Israels?
+**31.** Das übrige aber von den Geschichten Nadabs / und alles was er gethan hat / ist nicht dasselbe geschrieben in dem Buch der Jahr-Geschichte der Könige Israels?
 
 **32.** Und es war Krieg zwischen Asa und zwischen Baesa dem Könige Israels alle ihre Tage.
 
@@ -7368,7 +7368,7 @@
 
 **4.** Wer von Baesa in der Stadt stirbt / den sollen die Hunde fressen: und wer von ihm auf dem Felde stirbt / den sollen die Vögel des Himmels fressen.
 
-**5.** Das übrige aber von den Geschichten Baesa / und was er gethan hat / und seine Macht; ist nicht dasselbe geschrieben in dem Buch der Jahr⸗Geschichten der Könige Israel?
+**5.** Das übrige aber von den Geschichten Baesa / und was er gethan hat / und seine Macht; ist nicht dasselbe geschrieben in dem Buch der Jahr-Geschichten der Könige Israel?
 
 **6.** Und Baesa entschlief mit seinen Vätern / und ward begraben zu Thirza / und sein Sohn Ela ward König an seine Statt.
 
@@ -7386,11 +7386,11 @@
 
 **13.** Um aller Sünden willen Baesa / und der Sünden seines Sohns Ela / womit sie sich versündigt / und womit sie Israel hatten sündigen gemacht / den HErrn den GOtt Israels zum Zorn zu reitzen mit ihren Eitelkeiten.
 
-**14.** Das übrige aber von den Geschichten Ela / und alles was er gethan hat / ist nicht dasselbe geschrieben in dem Buch der Jahr⸗Geschichten der Könige Israel?
+**14.** Das übrige aber von den Geschichten Ela / und alles was er gethan hat / ist nicht dasselbe geschrieben in dem Buch der Jahr-Geschichten der Könige Israel?
 
 **15.** Im sieben und zwantzigsten Jahr Asa / des Königs Juda / regirte Simri sieben Tage zu Thirza. Das Volck aber lag vor Gibbethon / so den Philistern gehörte.
 
-**16.** Als nun das Volck so sich gelagert hatte hörete / daß man sprach; Simri hat eine Zusammenschwörung gemacht / und auch den König erschlagen : da machte gantz Israel Omri den Heers⸗Obersten zum König über Israel an demselben Tage im Lager.
+**16.** Als nun das Volck so sich gelagert hatte hörete / daß man sprach; Simri hat eine Zusammenschwörung gemacht / und auch den König erschlagen: da machte gantz Israel Omri den Heers-Obersten zum König über Israel an demselben Tage im Lager.
 
 **17.** Und Omri zog herauf und gantz Israel mit ihm von Gibbethon / und belagerten Thirza.
 
@@ -7398,7 +7398,7 @@
 
 **19.** Um seiner Sünden willen womit er sich versündiget hatte / daß er gethan was böse war in den Augen des HErrn / daß er einhergegangen in dem Wege Jerobeams / und in seiner Sünde die er gethan / daß er Israel hatte sündigen gemacht.
 
-**20.** Das übrige aber von den Geschichten Simri / und seine Zusammenverschwörung / die er gemacht hat / ist nicht dasselbe geschrieben in dem Buch der Jahr⸗Geschichten der Könige Israels?
+**20.** Das übrige aber von den Geschichten Simri / und seine Zusammenverschwörung / die er gemacht hat / ist nicht dasselbe geschrieben in dem Buch der Jahr-Geschichten der Könige Israels?
 
 **21.** Dazumal theilete sich das Volck Israel in die Hälffte. Eine Hälffte des Volcks folgte Thibni / dem Sohn Ginath / nach / daß sie ihn zum Könige machten: die andere Hälffte aber folgte Omri nach.
 
@@ -7412,7 +7412,7 @@
 
 **26.** Und er gieng einher in allem Wege Jerobeams des Sohns Nebat / und in seinen Sünden womit er Israel hatte sündigen gemacht / daß sie den HErrn den GOtt Israels zum Zorn reitzten mit ihren Eitelkeiten.
 
-**27.** Das übrige aber von den Geschichten Omri / was er gethan hat / und seine Macht die er bewiesen hat / ist nicht dasselbe geschrieben im Buch der Jahr⸗Geschichten der Könige Israel?
+**27.** Das übrige aber von den Geschichten Omri / was er gethan hat / und seine Macht die er bewiesen hat / ist nicht dasselbe geschrieben im Buch der Jahr-Geschichten der Könige Israel?
 
 **28.** Und Omri entschlief mit seinen Vätern / und ward begraben zu Samaria; und Ahab sein Sohn ward König an seine statt.
 
@@ -7458,17 +7458,17 @@
 
 **13.** Und Elia sprach zu ihr: Förchte dich nicht / gehe hin / thue nach deinem Wort; doch mache für mich davon einen kleinen Kuchen zuerst / und bringe mirs heraus: für dich aber und für deinen Sohn sollst du es zuletzt machen.
 
-**14.** Dann also spricht der HErr der GOtt Israel: Der Cad mit Mähl soll nicht verzehret werden / und dem Oel⸗Krug soll nichts mangeln / bis auf den Tag da der HErr einen Regen geben wird auf der Erden.
+**14.** Dann also spricht der HErr der GOtt Israel: Der Cad mit Mähl soll nicht verzehret werden / und dem Oel-Krug soll nichts mangeln / bis auf den Tag da der HErr einen Regen geben wird auf der Erden.
 
 **15.** Und sie gieng hin und machte es nach dem Wort Elia; und sie aß / er und sie / und ihr Haus / viele Tage.
 
-**16.** Der Mähl⸗Cad ward nicht verzehret / und dem Oel⸗Krug mangelte nichts / nach dem Wort des HErrn das er geredt hatte durch den Dienst Elia.
+**16.** Der Mähl-Cad ward nicht verzehret / und dem Oel-Krug mangelte nichts / nach dem Wort des HErrn das er geredt hatte durch den Dienst Elia.
 
 **17.** Und es geschah nach diesen Geschichten / da ward der Sohn des Weibs / der Hausfrauen / kranck / und seine Kranckheit nahm sehr zu / bis daß kein Athem mehr in ihm übrig blieb.
 
 **18.** Und sie sprach zu Elia: Was hab ich mit dir zu schaffen du Mann Gottes! du bist zu mir hereingekommen / meine Missethat ins Gedächtniß zu bringen / und meinen Sohn zu tödten!
 
-**19.** Und er sprach zu ihr: Gib mir deinen Sohn her. Und er nahm ihn von ihrem Schoos / und brachte ihn hinauf auf den Ober⸗Saal / woselbst er wohnete / und legte ihn nieder auf sein Bette.
+**19.** Und er sprach zu ihr: Gib mir deinen Sohn her. Und er nahm ihn von ihrem Schoos / und brachte ihn hinauf auf den Ober-Saal / woselbst er wohnete / und legte ihn nieder auf sein Bette.
 
 **20.** Und er rief zum HErrn und sprach: HErr mein GOtt! hast du auch an der Widwe / bey der ich mich aufhalte / so übel gethan / daß du ihren Sohn getödtet?
 
@@ -7476,13 +7476,13 @@
 
 **22.** Und der HErr erhörete die Stimme Elia / und die Seele des Kindes kam wieder in sein Inwendiges / daß es lebendig wurde.
 
-**23.** Und Elia nahm das Kind / und brachte es vom Ober⸗Saal hinab ins Haus / und gab es seiner Mutter; und Elia sprach: Siehe da dein Sohn lebet!
+**23.** Und Elia nahm das Kind / und brachte es vom Ober-Saal hinab ins Haus / und gab es seiner Mutter; und Elia sprach: Siehe da dein Sohn lebet!
 
 **24.** Und das Weib sprach zu Elia: Nun erkenne ich hierin / daß du ein Mann Gottes bist / und des HErrn Wort in deinem Munde ist Wahrheit!
 
 ### Das XVIII. Capitel
 
-*Eliä und der Baals⸗Priester abgelegte Probe gegen einander.*
+*Eliä und der Baals-Priester abgelegte Probe gegen einander.*
 
 **1.** Und es geschah nach vielen Tagen / da geschah das Wort des HErrn zu Elia im dritten Jahr / und sprach: Gehe hin / zeige dich dem Ahab; dann ich will einen Regen geben auf der Erden.
 
@@ -7508,7 +7508,7 @@
 
 **12.** So es nun geschähe / daß ich von dir hingienge / und der Geist des HErrn würde dich wegnehmen / daß ich nicht wüßte wohin / und ich würde kommen es Ahab anzuzeigen / und er würde dich nicht finden; so würde er mich erwürgen. Aber ich dein Knecht förchte den HErrn von meiner Jugend auf.
 
-**13.** Ist es nicht meinem Herrn angezeigt worden / was ich gethan habe / da Isebel die Profeten des HErrn erwürgete? daß ich von den Profeten des HErrn hundert Mann versteckt habe / ie fünfftzig Mann in eine Höle / und versorge sie mit Brod und Wasser?
+**13.** Ist es nicht meinem Herrn angezeigt worden / was ich gethan habe / da Isebel die Profeten des HErrn erwürgete? daß ich von den Profeten des HErrn hundert Mann versteckt habe / ie fünffzig Mann in eine Höle / und versorge sie mit Brod und Wasser?
 
 **14.** Und nun sprichst du: Gehe hin / sage deinem Herrn; Siehe da ist Elia! daß er mich erwürge.
 
@@ -7520,13 +7520,13 @@
 
 **18.** Er aber sprach: Ich habe Israel nicht verwirret / sondern du und deines Vaters Haus / indem ihr die Gebote des HErrn verlassen habt / und du bist den Baalim nachgegangen.
 
-**19.** Und nun sende hin / versammle gantz Israel zu mir auf den Berg Carmel / und die vierhundert und fünfftzig Profeten Baals / auch die vierhundert Profeten des Götzen⸗Walds / die vom Tische Isebel essen.
+**19.** Und nun sende hin / versammle gantz Israel zu mir auf den Berg Carmel / und die vierhundert und fünffzig Profeten Baals / auch die vierhundert Profeten des Götzen-Walds / die vom Tische Isebel essen.
 
 **20.** Also sandte Ahab hin unter alle Kinder Israel / und versammlete die Profeten auf den Berg Carmel.
 
 **21.** Da trat Elia hin zu allem Volck und sprach: Wie lange hincket ihr auf zwey zweifelhafften Gedancken! Ist der HErr GOtt / so gehet ihm nach! Ists aber Baal / so gehet ihm nach! Und das Volck antwortete ihm nicht ein Wort.
 
-**22.** Da sprach Elia zu dem Volck: Ich bin allein überblieben ein Profet dem HErrn; aber der Profeten Baals sind vierhundert und fünfftzig Mann.
+**22.** Da sprach Elia zu dem Volck: Ich bin allein überblieben ein Profet dem HErrn; aber der Profeten Baals sind vierhundert und fünffzig Mann.
 
 **23.** So lasset sie uns nun zween Farren geben / daß sie ihnen den einen Farren erwählen / und ihn zerstücken und auf das Holtz legen; sie sollen aber kein Feur daran legen: und ich will den andern Farren zubereiten / und auf das Holtz legen / und will kein Feur daran legen.
 
@@ -7610,11 +7610,11 @@
 
 **15.** Aber der HErr sprach zu ihm: Gehe wiederum hin deines Wegs in die Wüste von Damascus / und wenn du hineinkommst / so sollst du Hasael zum König über Syrien salben.
 
-**16.** Und Jehu den Sohn Nimsi sollst du zum König über Israel salben / und Elisa den Sohn Saphat von Abel⸗Mehola sollst du zum Profeten an deine statt salben.
+**16.** Und Jehu den Sohn Nimsi sollst du zum König über Israel salben / und Elisa den Sohn Saphat von Abel-Mehola sollst du zum Profeten an deine statt salben.
 
 **17.** Und es soll geschehen / wer vor dem Schwerdt Hasael entrinnet / den soll Jehu tödten: und wer vor dem Schwerdt Jehu entrinnet / den soll Elisa tödten.
 
-**18.** Und ich habe lassen überbleiben von Israel sieben⸗tausend: nämlich alle die Knie die sich nicht gebeugt haben für dem Baal / und allen Mund der ihn nicht geküsset hat.
+**18.** Und ich habe lassen überbleiben von Israel sieben-tausend: nämlich alle die Knie die sich nicht gebeugt haben für dem Baal / und allen Mund der ihn nicht geküsset hat.
 
 **19.** Und er gieng von dannen / und fand Elisa den Sohn Saphat / da derselbe pflügete mit zwölff Jochen vor ihm her / und er war selbst bey dem zwölfften. Und Elia gieng hinüber zu ihm und warff seinen Mantel über ihn.
 
@@ -7626,41 +7626,41 @@
 
 *Ahabs Victorien.*
 
-**1.** Und Benhadad / der König in Syrien / versamlete alle seine Heers⸗Macht / und es waren zwey und dreyssig Könige mit ihm / und Pferde und Wagen / und zog herauf und belagerte Samarien / und stritt wider sie.
+**1.** Und Benhadad / der König in Syrien / versamlete alle seine Heers-Macht / und es waren zwey und dreyssig Könige mit ihm / und Pferde und Wagen / und zog herauf und belagerte Samarien / und stritt wider sie.
 
 **2.** Und er sandte Boten zu Ahab / dem König in Israel in die Stadt /
 
-**3.** Und ließ ihm sagen: So spricht Benhadad ; Dein Silber und dein Gold das ist mein / und deine Weiber und deine Kinder / die besten nämlich / die sind mein.
+**3.** Und ließ ihm sagen: So spricht Benhadad; Dein Silber und dein Gold das ist mein / und deine Weiber und deine Kinder / die besten nämlich / die sind mein.
 
-**4.** Und der König Israel antwortete und sprach : Es sey nach deinem Wort mein Herr König; ich bin dein und alles was ich habe.
+**4.** Und der König Israel antwortete und sprach: Es sey nach deinem Wort mein Herr König; ich bin dein und alles was ich habe.
 
-**5.** Und die Boten kamen wieder und sprachen : So spricht Benhadad und sagt; Ich habe zwar zu dir gesandt und sagen lassen : Dein Silber und dein Gold und deine Weiber und deine Kinder sollst du mir geben.
+**5.** Und die Boten kamen wieder und sprachen: So spricht Benhadad und sagt; Ich habe zwar zu dir gesandt und sagen lassen: Dein Silber und dein Gold und deine Weiber und deine Kinder sollst du mir geben.
 
-**6.** Ich will aber morgen um diese Zeit meine Knechte zu dir senden / daß sie dein Haus und deiner Knechte Häuser durchsuchen : und es soll geschehen / alles was deine Augen begehren sollen sie in ihre Hand legen und wegnehmen.
+**6.** Ich will aber morgen um diese Zeit meine Knechte zu dir senden / daß sie dein Haus und deiner Knechte Häuser durchsuchen: und es soll geschehen / alles was deine Augen begehren sollen sie in ihre Hand legen und wegnehmen.
 
-**7.** Da rief der König Israel allen Aeltesten des Landes und sprach : Merket doch und sehet / daß dieser nach Bösem trachtet! Dann er hat zu mir gesandt um meine Weiber und um meine Kinder / und um mein Silber und um mein Gold / und ich habs ihm nicht gewehret.
+**7.** Da rief der König Israel allen Aeltesten des Landes und sprach: Merket doch und sehet / daß dieser nach Bösem trachtet! Dann er hat zu mir gesandt um meine Weiber und um meine Kinder / und um mein Silber und um mein Gold / und ich habs ihm nicht gewehret.
 
 **8.** Da sprachen zu ihm alle Aeltesten und alles Volck: Du sollst nicht gehorchen noch einwilligen.
 
-**9.** Und er sprach zu den Boten Benhadads : Sprecht zu meinem Herrn dem Könige; Alles warum du am ersten zu deinem Knecht geschicket hast will ich thun / aber diese Sache kan ich nicht thun. Und die Boten giengen hin und brachten solches zur Antwort wieder.
+**9.** Und er sprach zu den Boten Benhadads: Sprecht zu meinem Herrn dem Könige; Alles warum du am ersten zu deinem Knecht geschicket hast will ich thun / aber diese Sache kan ich nicht thun. Und die Boten giengen hin und brachten solches zur Antwort wieder.
 
 **10.** Da sandte Benhadad zu ihm und ließ sagen: Also müssen mir die Götter thun und also fortfahren / wo der Staub Samaria genug seyn soll zu Handvollen für alle das Volck das mir folget!
 
-**11.** Und der König Israels antwortete und sprach: Sprechet ; Der sich gürtet soll sich nicht rühmen / wie der so sich abgürtet.
+**11.** Und der König Israels antwortete und sprach: Sprechet; Der sich gürtet soll sich nicht rühmen / wie der so sich abgürtet.
 
 **12.** Und es geschah / als er diese Antwort hörete / da er eben tranck mit den Königen in den Gezelten / da sprach er zu seinen Knechten: Leget an! Und sie legten an wider die Stadt.
 
 **13.** Und siehe ein Profet trat zu Ahab / dem König Israels / und sprach; So spricht der HErr: Hast du auch gesehen allen diesen grosen Haufen? Siehe ich will ihn heute in deine Hand geben / und du sollst erfahren daß ich der HErr sey.
 
-**14.** Und Ahab sprach: Durch wen? Und er sprach : So spricht der HErr; Durch die Knaben der Obersten der Landschafften. Und er sprach: Wer soll den Streit anspannen? Und er sprach: Du.
+**14.** Und Ahab sprach: Durch wen? Und er sprach: So spricht der HErr; Durch die Knaben der Obersten der Landschafften. Und er sprach: Wer soll den Streit anspannen? Und er sprach: Du.
 
-**15.** Da zählete er die Knaben der Obersten der Landschafften / und ihrer war zweyhundert und zwey und dreysig. Und nach ihnen zählete er das gantze Volck aller Kinder Israel / sieben⸗tausend.
+**15.** Da zählete er die Knaben der Obersten der Landschafften / und ihrer war zweyhundert und zwey und dreysig. Und nach ihnen zählete er das gantze Volck aller Kinder Israel / sieben-tausend.
 
 **16.** Und sie zogen aus im Mittage: Benhadad aber tranck und ward trunken in den Gezelten / er und die zwey und dreyssig Könige die ihm halffen.
 
 **17.** Und die Knaben der Obersten der Landschafften zogen am ersten aus. Benhadad aber sandte aus / und sie zeigten ihm an und sprachen: Es sind Männer aus Samaria herausgezogen.
 
-**18.** Da sprach er : Sie mogen um Friedens willen seyn ausgezogen / so greifet sie lebendig ; oder mogen um Streits willen ausgezogen seyn / so greifet sie lebendig!
+**18.** Da sprach er: Sie mogen um Friedens willen seyn ausgezogen / so greifet sie lebendig; oder mogen um Streits willen ausgezogen seyn / so greifet sie lebendig!
 
 **19.** Da aber diese aus der Stadt ausgezogen waren / nämlich die Knaben der Obersten der Landschafften / und das Heer das hinter ihnen her war;
 
@@ -7668,41 +7668,41 @@
 
 **21.** Und der König Israels zog aus und schlug die Pferde und die Wagen / daß er eine grose Schlacht unter den Syrern thät.
 
-**22.** Da trat der Profet zum Könige Israels / und sprach zu ihm: Gehe hin und stärcke dich / und mercke und siehe was du thun sollst! Dann der König in Syrien wird wider dich heraufziehen wann die Jahrs⸗Zeit wiederkomt.
+**22.** Da trat der Profet zum Könige Israels / und sprach zu ihm: Gehe hin und stärcke dich / und mercke und siehe was du thun sollst! Dann der König in Syrien wird wider dich heraufziehen wann die Jahrs-Zeit wiederkomt.
 
-**23.** Dann die Knechte des Königs in Syrien sprachen zu ihm: Ihre Götter sind Berg⸗Götter / darum sind sie uns zu starck gewesen. Doch aber laßt uns mit ihnen auf der Ebene streiten / ob wir nicht ihnen zu starck seyn werden.
+**23.** Dann die Knechte des Königs in Syrien sprachen zu ihm: Ihre Götter sind Berg-Götter / darum sind sie uns zu starck gewesen. Doch aber laßt uns mit ihnen auf der Ebene streiten / ob wir nicht ihnen zu starck seyn werden.
 
 **24.** Thue aber diese Sache; schaffe die Könige weg / einen ieglichen an seinen Ort / und stelle Befehlshaber an ihre Stätte.
 
 **25.** Du aber zähle dir ein Heer / wie das Heer war das von dir ist gefallen / und Pferde wie jene Pferde / und Wagen wie jene Wagen; so wollen wir wider sie streiten auf der Ebene: ob wir nicht ihnen zu starck seyn werden! Und er gehorchte ihrer Stimme und thät also.
 
-**26.** Und es geschah / als die Jahrs⸗Zeit wieder kam / da musterte Benhadad die Syrer / und zog herauf gen Aphek in den Streit wider Israel.
+**26.** Und es geschah / als die Jahrs-Zeit wieder kam / da musterte Benhadad die Syrer / und zog herauf gen Aphek in den Streit wider Israel.
 
 **27.** Und die Kinder Israel wurden gemustert und hielten sich zusammen / und zogen hin ihnen entgegen / und die Kinder Israel lagerten sich gegen sie über / wie ein paar kleine Heerden Ziegen: die Syrer aber fülleten das Land an.
 
-**28.** Und es trat ein Mann Gottes herzu und sprach zu dem Könige Israels und sagte ; Also spricht der HErr: Darum daß die Syrer gesagt haben; der HErr sey ein GOtt der Berge / und er sey nicht ein GOtt der Gründe : so will ich allen diesen grosen Haufen in deine Hand geben / und ihr sollt erfahren daß ich der HErr sey.
+**28.** Und es trat ein Mann Gottes herzu und sprach zu dem Könige Israels und sagte; Also spricht der HErr: Darum daß die Syrer gesagt haben; der HErr sey ein GOtt der Berge / und er sey nicht ein GOtt der Gründe: so will ich allen diesen grosen Haufen in deine Hand geben / und ihr sollt erfahren daß ich der HErr sey.
 
-**29.** Und diese lagerten sich gegen jene über sieben Tage : und es geschah am siebenden Tage da gieng der Streit an / und die Kinder Israel schlugen der Syrer hundert⸗tausend Fußvolcks an einem Tage.
+**29.** Und diese lagerten sich gegen jene über sieben Tage: und es geschah am siebenden Tage da gieng der Streit an / und die Kinder Israel schlugen der Syrer hundert-tausend Fußvolcks an einem Tage.
 
 **30.** Und die übrigen flohen hin gen Aphek in die Stadt / und die Maur fiel auf die übrigen sieben und zwantzig tausend Mann. Auch flohe Benhadad und kam in die Stadt / von einer Kammer in die ander.
 
-**31.** Da sprachen seine Knechte zu ihm: Siehe doch wir haben gehöret / daß die Könige des Hauses Israel gewißlich gütige Könige sind ; so laßt uns doch Säcke um unsere Lenden legen / und Stricke um unsere Häupter / und zum Könige Israels hinausgehen : vielleicht läßt er deine Seele leben.
+**31.** Da sprachen seine Knechte zu ihm: Siehe doch wir haben gehöret / daß die Könige des Hauses Israel gewißlich gütige Könige sind; so laßt uns doch Säcke um unsere Lenden legen / und Stricke um unsere Häupter / und zum Könige Israels hinausgehen: vielleicht läßt er deine Seele leben.
 
-**32.** Und sie gürteten Säcke um ihre Lenden / und Stricke um ihre Häupter / und kamen zum König Israels und sprachen : Benhadad dein Knecht läßt sagen ; Laß doch meine Seele leben! Da sprach er : Lebet er noch / so ist er mein Bruder.
+**32.** Und sie gürteten Säcke um ihre Lenden / und Stricke um ihre Häupter / und kamen zum König Israels und sprachen: Benhadad dein Knecht läßt sagen; Laß doch meine Seele leben! Da sprach er: Lebet er noch / so ist er mein Bruder.
 
-**33.** Und die Männer spüreten es eilends und faßten das von ihm auf und sprachen : Benhadad ist dein Bruder. Da sprach er : Kommt holet ihn. Da gieng Benhadad zu ihm heraus / und er ließ ihn auf den Wagen steigen.
+**33.** Und die Männer spüreten es eilends und faßten das von ihm auf und sprachen: Benhadad ist dein Bruder. Da sprach er: Kommt holet ihn. Da gieng Benhadad zu ihm heraus / und er ließ ihn auf den Wagen steigen.
 
 **34.** Und er sprach zu ihm: Die Städte die mein Vater von deinem Vater genomen hat will ich wieder geben / und du sollst dir Gassen machen zu Damasco gleichwie mein Vater zu Samaria gemacht hat. Darauf sprach jener: Ich will dich mit diesem Bund ziehen lassen. Also machte er einen Bund mit ihm und ließ ihn ziehen.
 
-**35.** Da sprach ein Mann von den Kindern der Profeten zu seinem Nächsten durch das Wort des HErrn : Schlage mich doch! Der Mann aber wegerte sich ihn zu schlagen.
+**35.** Da sprach ein Mann von den Kindern der Profeten zu seinem Nächsten durch das Wort des HErrn: Schlage mich doch! Der Mann aber wegerte sich ihn zu schlagen.
 
 **36.** Da sprach er zu ihm: Darum daß du der Stimme des HErrn nicht hast gehorchet / siehe wenn du von mir gehest so wird dich ein Löwe schlagen! Und als er von ihm abgegangen war / da fand ihn ein Löwe und schlug ihn.
 
-**37.** Und er fand einen andern Mann und sprach : Schlage mich doch! Und der Mann schlug ihn / er schlug ihn so / daß er ihn verwundete.
+**37.** Und er fand einen andern Mann und sprach: Schlage mich doch! Und der Mann schlug ihn / er schlug ihn so / daß er ihn verwundete.
 
 **38.** Da gieng der Profet hin / und trat zum König an den Weg / und verstellete sich mit Aschen über seinen Augen her.
 
-**39.** Und es geschah als der König fürüber zog / da schrye er den König an und sprach : Dein Knecht war ausgezogen mitten in den Streit / und siehe ein Mann war gewichen und brachte einen Mann zu mir und sprach: Verwahre diesen Mann! Wo er ja sollte vermißt werden / so soll deine Seele austatt seiner Seele seyn / oder sollst einen Centner Silbers darwägen.
+**39.** Und es geschah als der König fürüber zog / da schrye er den König an und sprach: Dein Knecht war ausgezogen mitten in den Streit / und siehe ein Mann war gewichen und brachte einen Mann zu mir und sprach: Verwahre diesen Mann! Wo er ja sollte vermißt werden / so soll deine Seele austatt seiner Seele seyn / oder sollst einen Centner Silbers darwägen.
 
 **40.** Und es geschah als dein Knecht hie und da zu thun hatte / so war jener nicht mehr da. Und der König Israels sprach zu ihm: Dein Urtheil ist recht / du hast es selbst gefället.
 
@@ -7716,29 +7716,29 @@
 
 *Ungerechtigkeit Ahabs und der Isebel an Naboth.*
 
-**1.** Und es begab sich nach diesen Geschichten ; Naboth der Jisreeliter hatte einen Weinberg der zu Jisreel war / bey dem Palast Ahabs / des Königs zu Samaria.
+**1.** Und es begab sich nach diesen Geschichten; Naboth der Jisreeliter hatte einen Weinberg der zu Jisreel war / bey dem Palast Ahabs / des Königs zu Samaria.
 
-**2.** Und Ahab redete zu Naboth und sprach: Gib mir deinen Weinberg / daß er mein Gemüß⸗Garten werde / weil er nahe ist bey meinem Hause ; so will ich dir einen bessern Weinberg dann der ist dafür geben. Ist es aber gut in deinen Augen / so will ich dir an Gelt desselben Werth geben.
+**2.** Und Ahab redete zu Naboth und sprach: Gib mir deinen Weinberg / daß er mein Gemüß-Garten werde / weil er nahe ist bey meinem Hause; so will ich dir einen bessern Weinberg dann der ist dafür geben. Ist es aber gut in deinen Augen / so will ich dir an Gelt desselben Werth geben.
 
 **3.** Naboth aber sprach zu Ahab: Das laß der HErr ferne von mir seyn / daß ich dir meiner Väter Erbtheil geben sollte!
 
-**4.** Da kam Ahab in sein Haus gantz ausser sich selbst und unmuthig / um des Worts willen / das Naboth der Jisreeliter zu ihm geredet hatte und gesprochen ; Ich will dir meiner Väter Erbtheil nicht geben : und er legte sich auf sein Bette / und wandte sein Angesicht herum und aß kein Brod.
+**4.** Da kam Ahab in sein Haus gantz ausser sich selbst und unmuthig / um des Worts willen / das Naboth der Jisreeliter zu ihm geredet hatte und gesprochen; Ich will dir meiner Väter Erbtheil nicht geben: und er legte sich auf sein Bette / und wandte sein Angesicht herum und aß kein Brod.
 
-**5.** Da kam sein Weib Isebel zu ihm hinein / und redete zu ihm : Warum ist dein Geist so ausser sich selbst / daß du kein Brod issest?
+**5.** Da kam sein Weib Isebel zu ihm hinein / und redete zu ihm: Warum ist dein Geist so ausser sich selbst / daß du kein Brod issest?
 
-**6.** Und er redete zu ihr : Dieweil ich zu Naboth dem Jisreeliten geredt und zu ihm gesprochen habe : Gib mir deinen Weinberg um Gelt ; oder / so du Lust hast / will ich dir einen andern Weinberg dafür geben. Er aber sprach: Ich will dir meinen Weinberg nicht geben.
+**6.** Und er redete zu ihr: Dieweil ich zu Naboth dem Jisreeliten geredt und zu ihm gesprochen habe: Gib mir deinen Weinberg um Gelt; oder / so du Lust hast / will ich dir einen andern Weinberg dafür geben. Er aber sprach: Ich will dir meinen Weinberg nicht geben.
 
-**7.** Da sprach Isebel sein Weib zu ihm : Du / du mußst ietzt die königliche Macht über Israel üben! Stehe auf / iß Brod / und laß dein Hertz guter Dinge seyn ; ich will dir den Weinberg Naboths des Jisreeliten verschaffen.
+**7.** Da sprach Isebel sein Weib zu ihm: Du / du mußst ietzt die königliche Macht über Israel üben! Stehe auf / iß Brod / und laß dein Hertz guter Dinge seyn; ich will dir den Weinberg Naboths des Jisreeliten verschaffen.
 
-**8.** Und sie schrieb Briefe in Ahabs Namen / und versigelte sie mit seinem Sigel⸗Ring / und sandte die Briefe zu den Aeltesten und zu den Edelen die in seiner Stadt waren / die bey Naboth wohneten.
+**8.** Und sie schrieb Briefe in Ahabs Namen / und versigelte sie mit seinem Sigel-Ring / und sandte die Briefe zu den Aeltesten und zu den Edelen die in seiner Stadt waren / die bey Naboth wohneten.
 
-**9.** Und sie schrieb in den Briefen und sprach: Rufet eine Fasten aus / und setzt Naboth oben⸗an im Volck!
+**9.** Und sie schrieb in den Briefen und sprach: Rufet eine Fasten aus / und setzt Naboth oben-an im Volck!
 
-**10.** Und setzet zween Männer / die Kinder Belials sind / gegen ihn über / daß sie gegen ihn zeugen und sprechen : Du hast GOtt und den König gesegnet! So führet ihn dann hinaus / und steiniget ihn daß er sterbe.
+**10.** Und setzet zween Männer / die Kinder Belials sind / gegen ihn über / daß sie gegen ihn zeugen und sprechen: Du hast GOtt und den König gesegnet! So führet ihn dann hinaus / und steiniget ihn daß er sterbe.
 
 **11.** Und die Männer seiner Stadt / und die Aeltesten und die Edlen die in seiner Stadt wohneten / thäten gleichwie Isebel zu ihnen geschickt hatte / gleichwie in den Briefen geschrieben war / die sie zu ihnen geschickt hatte.
 
-**12.** Sie riefen eine Fasten aus / und setzten den Naboth oben⸗an im Volck.
+**12.** Sie riefen eine Fasten aus / und setzten den Naboth oben-an im Volck.
 
 **13.** Da kamen die zween Männer hinein / die Kinder Belials waren / und setzten sich gegen ihn über / und die Männer Belials zeugeten wider ihn den Naboth vor dem Volck und sprachen: Naboth hat GOtt und den König gesegnet! Da führten sie ihn zur Stadt hinaus / und steinigten ihn daß er starb.
 
@@ -7752,7 +7752,7 @@
 
 **18.** Mache dich auf / gehe hinab Ahab dem Könige Israels entgegen / der zu Samaria ist. Siehe er ist im Weinberge Naboths / dahin er ist hinabgegangen daß er ihn erblich einnehme.
 
-**19.** Und du sollst zu ihm reden und sagen; So spricht der HErr: Hast du nicht todt geschlagen / und auch erblich eingenommen? Ferner sollst du zu ihm reden und sagen : Also spricht der HErr: An der Stätte da die Hunde das Blut Naboths geleckt haben / sollen die Hunde dein Blut lecken / eben das deine!
+**19.** Und du sollst zu ihm reden und sagen; So spricht der HErr: Hast du nicht todt geschlagen / und auch erblich eingenommen? Ferner sollst du zu ihm reden und sagen: Also spricht der HErr: An der Stätte da die Hunde das Blut Naboths geleckt haben / sollen die Hunde dein Blut lecken / eben das deine!
 
 **20.** Und Ahab sprach zu Elia: Hast du mich gefunden / du mein Feind? Er aber sprach: Ich habe dich gefunden / darum daß du dich selbsten verkaufft hast zu thun was böse ist in den Augen des HErrn!
 
@@ -7762,17 +7762,17 @@
 
 **23.** So auch wegen Isebel redete der HErr und sprach: Die Hunde sollen Isebel fressen an der Vormaur zu Jisreel.
 
-**24.** Wer von Ahab in der Stadt stirbt / den sollen die Hunde fressen : und wer auf dem Felde stirbt / den sollen die Vögel des Himmels fressen.
+**24.** Wer von Ahab in der Stadt stirbt / den sollen die Hunde fressen: und wer auf dem Felde stirbt / den sollen die Vögel des Himmels fressen.
 
 **25.** Doch aber war niemand wie Ahab / der sich selbst verkaufft gehabt zu thun was böse war in den Augen des HErrn / welchen sein Weib Isebel anhätzte.
 
-**26.** Und er gieng sehr gräulich den Dreck⸗Götzen nach / nach allem wie die Amoriter gethan hatten / die der HErr vor den Kindern Israel her vertrieben hatte.
+**26.** Und er gieng sehr gräulich den Dreck-Götzen nach / nach allem wie die Amoriter gethan hatten / die der HErr vor den Kindern Israel her vertrieben hatte.
 
 **27.** Und es geschah / als Ahab solche Worte hörete / da zerrieß er seine Kleider / und legte einen Sack an seinen Leib / und fastete / und legte sich nieder in dem Sack / und gieng leise einher.
 
 **28.** Und das Wort des HErrn geschah zu Elia dem Thisbiten und sprach:
 
-**29.** Hast du nicht gesehen / daß Ahab sich vor meinem Angesicht demüthiget? Darum daß er sich vor meinem Angesicht demüthiget / will ich das Unglück in seinen Tagen nicht einführen : in den Tagen seines Sohns will ich das Unglück über sein Haus bringen.
+**29.** Hast du nicht gesehen / daß Ahab sich vor meinem Angesicht demüthiget? Darum daß er sich vor meinem Angesicht demüthiget / will ich das Unglück in seinen Tagen nicht einführen: in den Tagen seines Sohns will ich das Unglück über sein Haus bringen.
 
 ### Das XXII. Capitel
 
@@ -7782,23 +7782,23 @@
 
 **2.** Es geschah aber im dritten Jahr / da zog Josaphat der König in Juda hinab zum Könige Israels.
 
-**3.** Und der König Israels sprach zu seinen Knechten : Wisset ihr nicht daß Ramoth in Gilead unser ist? und wir schweigen still daß wir sie nicht aus der Hand des Königs zu Syrien nehmen!
+**3.** Und der König Israels sprach zu seinen Knechten: Wisset ihr nicht daß Ramoth in Gilead unser ist? und wir schweigen still daß wir sie nicht aus der Hand des Königs zu Syrien nehmen!
 
 **4.** Und er sprach zu Josaphat: Willst du nicht mit mir ziehen in den Streit gen Ramoth in Gilead? Und Josaphat sprach zum Könige Israels: Ich will seyn wie du / und mein Volck soll seyn wie dein Volck / meine Rosse sollen seyn wie deine Rosse.
 
 **5.** Ferner sprach Josaphat zum Könige Israels: Frage doch als heute das Wort des HErrn.
 
-**6.** Da versammlete der König Israels die Profeten bey vierhundert Mann / und sprach zu ihnen : Soll ich wider Ramoth in Gilead in den Streit ziehen / oder soll ichs lassen anstehen? Und sie sprachen: Zeuch hinauf / dann der HErr hat sie in die Hand des Königs gegeben!
+**6.** Da versammlete der König Israels die Profeten bey vierhundert Mann / und sprach zu ihnen: Soll ich wider Ramoth in Gilead in den Streit ziehen / oder soll ichs lassen anstehen? Und sie sprachen: Zeuch hinauf / dann der HErr hat sie in die Hand des Königs gegeben!
 
 **7.** Da sprach Josaphat: Ist kein Prophet des HErrn mehr hier / daß wir von ihm fragen?
 
-**8.** Und der König Israels sprach zu Josaphat : Es ist noch ein Mann da / von demselben den HErrn zu fragen; aber ich hasse ihn / dann er weissaget über mich nichts Gutes / sondern nur Böses: Micha der Sohn Jimla. Und Josaphat sprach: Der König spreche nicht also.
+**8.** Und der König Israels sprach zu Josaphat: Es ist noch ein Mann da / von demselben den HErrn zu fragen; aber ich hasse ihn / dann er weissaget über mich nichts Gutes / sondern nur Böses: Micha der Sohn Jimla. Und Josaphat sprach: Der König spreche nicht also.
 
 **9.** Da rief der König Israels einem Kämmerer und sprach: Bringe eilend her Micha den Sohn Jimla!
 
 **10.** Der König Israels aber und Josaphat der König Juda sassen ein ieglicher auf seinem Stul / angezogen mit den Kleidern / auf dem Platz an der Thür des Thors von Samaria / und alle die Profeten weissageten in ihrer Gegenwart.
 
-**11.** Und Zidekija der Sohn Cnaena hatte ihm eiserne Hörner gemacht / und sprach; Also spricht der HErr : Mit diesen wirst du die Syrer stossen / bis du sie aufgerieben hast!
+**11.** Und Zidekija der Sohn Cnaena hatte ihm eiserne Hörner gemacht / und sprach; Also spricht der HErr: Mit diesen wirst du die Syrer stossen / bis du sie aufgerieben hast!
 
 **12.** Und alle die Profeten weissageten also und sprachen: Zeuch hinauf gen Ramoth in Gilead und fahre wol! dann der HErr wird sie in die Hand des Königs geben.
 
@@ -7810,7 +7810,7 @@
 
 **16.** Und der König sprach zu ihm: Wie soll ich dich so zu vielen malen beschwören / daß du zu mir nichts als Wahrheit reden sollst im Namen des HErrn!
 
-**17.** Da sprach er: Ich sahe gantz Israel zerstreuet auf den Bergen / wie die Schafe die keinen Hirten haben. Und der HErr sprach : Haben diese keinen Herrn? Ein ieglicher kehre wieder nach seinem Hause im Frieden!
+**17.** Da sprach er: Ich sahe gantz Israel zerstreuet auf den Bergen / wie die Schafe die keinen Hirten haben. Und der HErr sprach: Haben diese keinen Herrn? Ein ieglicher kehre wieder nach seinem Hause im Frieden!
 
 **18.** Und der König Israels sprach zu Josaphat: Hab ichs nicht zu dir gesagt; er wird über mich nichts Guts weissagen / sondern Böses?
 
@@ -7830,7 +7830,7 @@
 
 **26.** Und der König Israels sprach: Nimm Micha / und führe ihn zurück zu Amon dem Obersten der Stadt / und zu Joas dem Sohn des Königes;
 
-**27.** Und sprich: So spricht der König; Setzet diesen in das Gefangen⸗Haus / und speiset ihn mit Brod der Trübsal und mit Wasser der Trübsal / bis daß ich im Frieden heim komme.
+**27.** Und sprich: So spricht der König; Setzet diesen in das Gefangen-Haus / und speiset ihn mit Brod der Trübsal und mit Wasser der Trübsal / bis daß ich im Frieden heim komme.
 
 **28.** Und Micha sprach: Wirst du im Frieden allerdings wiederkehren / so hat der HErr nicht durch mich geredt! Ferner sprach er: Hörets ihr Völcker allesammt!
 
@@ -7844,17 +7844,17 @@
 
 **33.** Und es geschah als die Obersten der Wagen sahen / daß er nicht der König von Israel war / so kehrten sie sich von ihm hinten um.
 
-**34.** Es hatte aber ein Mann den Bogen gespannet in seiner Einfalt / und traff den König Israels zwischen den Augen und zwischen dem Pantzer ; und er sprach zu seinem Fuhrmann: Wende deine Hand und führe mich aus dem Heer⸗Lager heraus! dann ich bin verwundet.
+**34.** Es hatte aber ein Mann den Bogen gespannet in seiner Einfalt / und traff den König Israels zwischen den Augen und zwischen dem Pantzer; und er sprach zu seinem Fuhrmann: Wende deine Hand und führe mich aus dem Heer-Lager heraus! dann ich bin verwundet.
 
 **35.** Und der Streit nahm zu an demselben Tage / und der König wurde aufgehalten auf dem Wagen gegen den Syrern über / und er starb an dem Abend / und das Blut von der Wunde floß mitten in den Wagen.
 
-**36.** Da gieng das Geschrey fort durch das Heer⸗Lager / als die Sonne untergieng / daß man sprach: Ein ieglicher gehe in seine Stadt und in sein Land!
+**36.** Da gieng das Geschrey fort durch das Heer-Lager / als die Sonne untergieng / daß man sprach: Ein ieglicher gehe in seine Stadt und in sein Land!
 
 **37.** Also starb der König und kam gen Samaria / und sie begruben den König zu Samaria.
 
 **38.** Und man spülte den Wagen bey dem Teiche zu Samaria aus / und es leckten die Hunde sein Blut / da sie die Waffen wuschen / nach dem Wort des HErrn das er geredt hatte.
 
-**39.** Das übrige aber von den Geschichten Ahabs / und alles was er gethan hat / und das elffenbeinene Haus das er gebauet / und alle Städte die er gebauet hat / ist nicht dasselbe geschrieben in dem Buch der Jahr⸗Geschichte der Könige Israels?
+**39.** Das übrige aber von den Geschichten Ahabs / und alles was er gethan hat / und das elffenbeinene Haus das er gebauet / und alle Städte die er gebauet hat / ist nicht dasselbe geschrieben in dem Buch der Jahr-Geschichte der Könige Israels?
 
 **40.** Also entschlief Ahab mit seinen Vätern / und sein Sohn Ahasia ward König an seine Statt.
 
@@ -7868,13 +7868,13 @@
 
 **45.** Und Josaphat machte Frieden mit dem Könige Israels.
 
-**46.** Das übrige aber von den Geschichten Josaphats / und seine Macht die er bewiesen / und wie er gestritten hat / ist nicht dasselbe geschrieben in dem Buch der Jahr⸗Geschichten der Könige Juda?
+**46.** Das übrige aber von den Geschichten Josaphats / und seine Macht die er bewiesen / und wie er gestritten hat / ist nicht dasselbe geschrieben in dem Buch der Jahr-Geschichten der Könige Juda?
 
 **47.** Auch die übrige von den schändlichen Hurern / die in den Tagen seines Vaters Asa waren überblieben / fegte er aus dem Lande aus.
 
 **48.** Und es war kein König in Edom; ein Statthalter war König.
 
-**49.** Es hatte Josaphat Schiffe machen lassen nach Tharsis / daß sie nach Ophir des Golds wegen zögen: aber sie giengen nicht hin ; dann die Schiffe wurden zu EzjonGeber zerbrochen.
+**49.** Es hatte Josaphat Schiffe machen lassen nach Tharsis / daß sie nach Ophir des Golds wegen zögen: aber sie giengen nicht hin; dann die Schiffe wurden zu EzjonGeber zerbrochen.
 
 **50.** Dazumal sprach Ahasia der Sohn Ahabs zu Josaphat: Laß meine Knechte mit deinen Knechten mit den Schiffen hingehen. Josaphat aber willigte nicht ein.
 
@@ -7890,11 +7890,11 @@
 
 ### Das I. Capitel
 
-*Ahasia / Ahabs Sohn und Nachfolger: Eliä feurige Mundes⸗Krafft.*
+*Ahasia / Ahabs Sohn und Nachfolger: Eliä feurige Mundes-Krafft.*
 
 **1.** Und es fielen die Moabiter ab von Israel / nach dem Tode Ahabs.
 
-**2.** Und Ahasia fiel durchs Gegitter in seinem Ober⸗Saal der zu Samaria war / und ward kranck / und sandte Boten und sprach zu ihnen: Gehet hin / fraget bey Baal⸗Sebub dem Gott zu Ekron / ob ich von dieser Kranckheit genesen werde?
+**2.** Und Ahasia fiel durchs Gegitter in seinem Ober-Saal der zu Samaria war / und ward kranck / und sandte Boten und sprach zu ihnen: Gehet hin / fraget bey Baal-Sebub dem Gott zu Ekron / ob ich von dieser Kranckheit genesen werde?
 
 **3.** Aber der Engel des HErrn redete zu Elia dem Thisbiten: Mache dich auf / gehe hinauf den Boten des Königs zu Samaria entgegen / und rede zu ihnen; Ist es denn darum daß gar kein GOtt in Israel ist / daß ihr hingehet zu fragen bey BaalSebub dem Gott zu Ekron?
 
@@ -7926,7 +7926,7 @@
 
 **17.** Also starb er nach dem Wort des HErrn / das Elia geredt hatte: und Joram ward König an seine Statt / im andern Jahr Jorams des Sohns Josaphat / des Königs Juda; dann er hatte keinen Sohn.
 
-**18.** Das übrige aber von den Geschichten Ahasia / das er gethan hat / ist nicht dasselbe geschrieben in dem Buch der Jahr⸗Geschichte der Könige Israels?
+**18.** Das übrige aber von den Geschichten Ahasia / das er gethan hat / ist nicht dasselbe geschrieben in dem Buch der Jahr-Geschichte der Könige Israels?
 
 ### Das II. Capitel
 
@@ -7944,9 +7944,9 @@
 
 **6.** Und Elia sprach zu ihm: Bleibe doch hie; dann der HErr hat mich gesandt an den Jordan. Er aber sprach: So wahr der HErr lebet / und so wahr deine Seele lebt / ich werde dich nicht verlassen! Also giengen sie beyde hin.
 
-**7.** Es giengen auch fünffzig Mann von den Profeten⸗Kindern hin / und traten gegenüber von ferne: die beyde aber blieben an dem Jordan stehen.
+**7.** Es giengen auch fünffzig Mann von den Profeten-Kindern hin / und traten gegenüber von ferne: die beyde aber blieben an dem Jordan stehen.
 
-**8.** Da nahm Elia seinen Mantel / und wickelte ihn zusammen und schlug ins Wasser: und es theilete sich hier⸗ und dorthin / daß die beyde auf dem Trockenen hindurchgiengen.
+**8.** Da nahm Elia seinen Mantel / und wickelte ihn zusammen und schlug ins Wasser: und es theilete sich hier- und dorthin / daß die beyde auf dem Trockenen hindurchgiengen.
 
 **9.** Und es geschah als sie hindurchgiengen / da sprach Elia zu Elisa: Bitte was ich dir thun soll / ehe ich von dir genommen werde. Da sprach Elisa: So müssen doch zwey Theile von deinem Geist auf mich kommen.
 
@@ -7958,7 +7958,7 @@
 
 **13.** Und er hub den Mantel Elia auf / der von ihm gefallen war / und kehrte um und trat an das Ufer des Jordans.
 
-**14.** Da nahm er den Mantel Eliä der von ihm gefallen war / und schlug ins Wasser und sprach: Wo ist der HErr der GOtt Eliä? Also schlug auch er ins Wasser / und es theilete sich hier⸗ und dorthin / und Elisa gieng hindurch.
+**14.** Da nahm er den Mantel Eliä der von ihm gefallen war / und schlug ins Wasser und sprach: Wo ist der HErr der GOtt Eliä? Also schlug auch er ins Wasser / und es theilete sich hier- und dorthin / und Elisa gieng hindurch.
 
 **15.** Und da ihn der Profeten Kinder / die zu Jericho waren / gegenüber sahen / so sprachen sie: Der Geist Eliä ruhet auf Elisa! Und sie kamen ihm entgegen / und bückten sich vor ihm zur Erden.
 
@@ -7992,7 +7992,7 @@
 
 **3.** Doch klebte er an den Sünden Jerobeams des Sohns Nebat / der Israel hatte sündigen gemacht; er wiech nicht davon.
 
-**4.** Mesa aber der Moabiter König gieng mit der Viehzucht um / und brachte dem König Israels hundert⸗tausend Lämmer und hundert⸗tausend Widder in der Wolle ein.
+**4.** Mesa aber der Moabiter König gieng mit der Viehzucht um / und brachte dem König Israels hundert-tausend Lämmer und hundert-tausend Widder in der Wolle ein.
 
 **5.** Es geschah aber als Ahab todt war / da fiel der Moabiter König vom König Israels ab.
 
@@ -8014,7 +8014,7 @@
 
 **14.** Und Elisa sprach: So wahr der HErr der Heerschaaren lebet / vor dessen Angesicht ich stehe / gewißlich wo ich nicht die Person Josaphats des Königs Juda ansähe / ich wollte auf dich nicht schauen noch dich ansehen!
 
-**15.** So holet mir nun einen Spiel⸗Mann. Und es geschah als der Spiel⸗Mann auf den Sayten spielete / da kam die Hand des HErrn über ihn.
+**15.** So holet mir nun einen Spiel-Mann. Und es geschah als der Spiel-Mann auf den Sayten spielete / da kam die Hand des HErrn über ihn.
 
 **16.** Und er sprach: Also spricht der HErr; Machet hie und da Graben in diesem Thal.
 
@@ -8022,27 +8022,27 @@
 
 **18.** Darzu ist dieses ein Geringes in den Augen des HErrn; er wird auch die Moabiter in eure Hand geben.
 
-**19.** Daß ihr schlagen werdet alle veste Städte / und alle auserwählte Städte / und werdet fällen alle gute Bäume / und alle Wasser⸗Brunnen verstopffen / und werdet allen guten Acker mit Steinen verderben.
+**19.** Daß ihr schlagen werdet alle veste Städte / und alle auserwählte Städte / und werdet fällen alle gute Bäume / und alle Wasser-Brunnen verstopffen / und werdet allen guten Acker mit Steinen verderben.
 
 **20.** Und es geschah am Morgen / als man das Speisopffer opfferte / siehe da kam ein Gewässer des Weges her von Edom / und das Land ward von Wasser angefüllet.
 
 **21.** Da aber alle Moabiter höreten / daß die Könige heraufgezogen waren wider sie zu streiten / da wurden sie zusammen berufen von einem ieden an der den Gürtel angürtete und drüber / und traten an die Grentze.
 
-**22.** Und da sie sich am Morgen früh aufmachten / und die Sonne aufgieng auf das Gewässer / da sahen die Moabiter das Gewässer gegen⸗über an roth wie Blut.
+**22.** Und da sie sich am Morgen früh aufmachten / und die Sonne aufgieng auf das Gewässer / da sahen die Moabiter das Gewässer gegen-über an roth wie Blut.
 
 **23.** Und sie sprachen: Das ist Blut! Die Könige haben sich gäntzlich verheeret / und haben einer den andern geschlagen: und nun mache dich zur Beute Moab!
 
 **24.** Als sie nun zum Heerlager Israels kamen / da machte sich Israel auf und schlugen die Moabiter / daß sie vor ihnen her flohen. Also kamen sie hinein / und schlugen Moab.
 
-**25.** Und die Städte riessen sie nieder / und auf ieden guten Acker warfen sie ein ieglicher seinen Stein und fülleten ihn an / und verstopfften alle Wasser⸗Brunnen / und fälleten alle gute Bäume / bis auf Kir⸗Hareset / davon sie die Steine übrig liessen: es umgaben sie aber die Schläuderer und schlugen sie.
+**25.** Und die Städte riessen sie nieder / und auf ieden guten Acker warfen sie ein ieglicher seinen Stein und fülleten ihn an / und verstopfften alle Wasser-Brunnen / und fälleten alle gute Bäume / bis auf Kir-Hareset / davon sie die Steine übrig liessen: es umgaben sie aber die Schläuderer und schlugen sie.
 
-**26.** Da aber der Moabiter König sahe daß ihm der Streit zu starck war / so nahm er mit sich sieben⸗hundert Mann die das Schwerdt auszogen / zu dem König von Edom durchzubrechen: aber sie vermogtens nicht.
+**26.** Da aber der Moabiter König sahe daß ihm der Streit zu starck war / so nahm er mit sich sieben-hundert Mann die das Schwerdt auszogen / zu dem König von Edom durchzubrechen: aber sie vermogtens nicht.
 
 **27.** Da nahm er seinen erstgebohrnen Sohn / der an seine Statt sollte König werden / und opfferte ihn zum Brandopffer auf der Mauren; und es entstund eine grose Verbitterung wider Israel / daß sie von ihm abzogen / und wieder in ihr Land kehrten.
 
 ### Das IV. Capitel
 
-*Elisä Wunder⸗Krafft in verschiedenen Proben.*
+*Elisä Wunder-Krafft in verschiedenen Proben.*
 
 **1.** Und es schrye ein Weib von den Weibern der Kinder der Profeten zu Elisa und sprach: Dein Knecht mein Mann ist gestorben; und du weißst / daß dein Knecht den HErrn geförchtet hat: So kommet nun der Schuldherr / und will meine beyde Kinder ihm zu Knechten hinnehmen.
 
@@ -8074,9 +8074,9 @@
 
 **15.** Da sprach er: Rufe ihr. Und er rief ihr / und sie trat in die Thür.
 
-**16.** Da sprach er: Auf diese bestimmte Zeit / wann diese Jahrs⸗Zeit wiederkommt / so sollst du einen Sohn hertzen. Sie aber sprach: Nicht so / mein Herr du Mann Gottes / du wollest deine Magd nicht belügen!
+**16.** Da sprach er: Auf diese bestimmte Zeit / wann diese Jahrs-Zeit wiederkommt / so sollst du einen Sohn hertzen. Sie aber sprach: Nicht so / mein Herr du Mann Gottes / du wollest deine Magd nicht belügen!
 
-**17.** Und die Frau ward schwanger / und gebahr einen Sohn auf diese bestimmte Zeit als die Jahrs⸗Zeit wieder kam / davon Elisa zu ihr geredt hatte.
+**17.** Und die Frau ward schwanger / und gebahr einen Sohn auf diese bestimmte Zeit als die Jahrs-Zeit wieder kam / davon Elisa zu ihr geredt hatte.
 
 **18.** Und das Kind ward gros / und es begab sich eines Tags / daß es zu seinem Vater hinausgieng zu den Schnittern.
 
@@ -8092,7 +8092,7 @@
 
 **24.** Und sie sattelte die Eselin / und sprach zu ihrem Knaben: Führe hin und ziehe fort / halte mich nicht auf im Reuten / es sey dann daß ich dirs sage.
 
-**25.** Also zog sie hin und kam zu dem Mann Gottes auf den Berg Carmel. Und es geschah als der Mann Gottes sie gegen⸗über sahe / da sprach er zu seinem Knaben Gehasi: Siehe da ist die Sunamitin!
+**25.** Also zog sie hin und kam zu dem Mann Gottes auf den Berg Carmel. Und es geschah als der Mann Gottes sie gegen-über sahe / da sprach er zu seinem Knaben Gehasi: Siehe da ist die Sunamitin!
 
 **26.** So lauf ihr doch nun entgegen / und sprich zu ihr: Geht dirs wol? gehts deinem Mann wol? gehts dem Kind wol? Und sie sprach: Es gehet wol.
 
@@ -8120,13 +8120,13 @@
 
 **38.** Da aber Elisa wieder gen Gilgal kam / da war eine Theurung in dem Lande / und die Kinder der Profeten sassen vor seinem Angesicht. Und er sprach zu seinem Knaben: Setze das grose Töpffen bey / und koche ein Gemüsse für die Kinder der Profeten.
 
-**39.** Da gieng einer aufs Feld hinaus / daß er Gemüß⸗Kräuter aufläse; und er fand einen wilden Weinstock / und las davon wilde Coloquinten / sein Kleid voll: und da er kam / zerschnidt ers in das Gemüß⸗Töpffen; dann sie kanntens nicht.
+**39.** Da gieng einer aufs Feld hinaus / daß er Gemüß-Kräuter aufläse; und er fand einen wilden Weinstock / und las davon wilde Coloquinten / sein Kleid voll: und da er kam / zerschnidt ers in das Gemüß-Töpffen; dann sie kanntens nicht.
 
 **40.** Und sie schütteten es aus für die Männer zu essen / und es geschah als sie von dem Gemüsse assen / da schryen sie und sprachen: Der Tod ist in dem Töpffen / o du Mann Gottes! und sie kontens nicht essen.
 
 **41.** Er aber sprach: So holet Mähl her. Und er warffs in das Töpffen und sprach: Schütte es für das Volck aus / daß sie essen. Da war nichts böses in dem Töpffen.
 
-**42.** Es kam aber ein Mann von BaalSalisa und brachte dem Mann Gottes Brod von den Erstlingen nämlich zwantzig Gersten⸗Brode und neu Getreyde in seinen Hülsen. Er aber sprach: Gibs dem Volck daß sie essen.
+**42.** Es kam aber ein Mann von BaalSalisa und brachte dem Mann Gottes Brod von den Erstlingen nämlich zwantzig Gersten-Brode und neu Getreyde in seinen Hülsen. Er aber sprach: Gibs dem Volck daß sie essen.
 
 **43.** Und sein Diener sprach: Was soll ich an dem hundert Mann vorlegen? Er aber sprach: Gib dem Volck daß sie essen! Dann so spricht der HErr: Man wird essen und überbleiben lassen.
 
@@ -8144,7 +8144,7 @@
 
 **4.** Da gieng einer hinein und zeigte es seinem Herrn an und sprach: So und dergleichen hat die Dirne geredt die aus dem Lande Israel ist.
 
-**5.** Da sprach der König in Syrien: Zeuch hin und komm / dann ich will dem König Israel einen Brief zusenden. Und er zog hin / und nahm in seine Hand zehen Centner Silbers / und sechstausend Seckel Golds / und zehen Feyr⸗Kleider.
+**5.** Da sprach der König in Syrien: Zeuch hin und komm / dann ich will dem König Israel einen Brief zusenden. Und er zog hin / und nahm in seine Hand zehen Centner Silbers / und sechstausend Seckel Golds / und zehen Feyr-Kleider.
 
 **6.** Und er brachte den Brief zum König Israels / da er sagte: So bald als dieser Brief zu dir wird gekommen seyn / siehe so habe ich meinen Knecht Naeman zu dir gesandt / daß du seinen Aussatz von ihm wegnehmest.
 
@@ -8178,9 +8178,9 @@
 
 **21.** Also jagte Gehasi dem Naeman nach; und da Naeman sahe daß er ihm nachlief / so machte er sich von dem Wagen herab ihm zu begegnen / und sprach: Stehet es wol?
 
-**22.** Und er sprach: Es stehet wol. Mein Herr hat mich gesandt und läßt sagen: Siehe es sind eben ietzt zwey Knaben vom Gebirge Ephraim von den Kindern der Profeten zu mir gekommen / gib ihnen doch einen Centner Silbers und zwey Feyr⸗Kleider.
+**22.** Und er sprach: Es stehet wol. Mein Herr hat mich gesandt und läßt sagen: Siehe es sind eben ietzt zwey Knaben vom Gebirge Ephraim von den Kindern der Profeten zu mir gekommen / gib ihnen doch einen Centner Silbers und zwey Feyr-Kleider.
 
-**23.** Da sprach Naeman: Laß dirs gefallen / nimm zween Centner an. Und er hielte bey ihm an / und band zween Centner Silbers ein in zween Beutel und zwey Feyr⸗Kleider / und gab es seinen zween Knaben / daß sie es vor ihm her trügen.
+**23.** Da sprach Naeman: Laß dirs gefallen / nimm zween Centner an. Und er hielte bey ihm an / und band zween Centner Silbers ein in zween Beutel und zwey Feyr-Kleider / und gab es seinen zween Knaben / daß sie es vor ihm her trügen.
 
 **24.** Und als er auf den Hügel kam / da nahm ers von ihrer Hand und legte es beyseit im Hause / und ließ die Männer von sich / und sie giengen weg.
 
@@ -8220,9 +8220,9 @@
 
 **13.** Da sprach er: Gehet hin und sehet wo er ist / daß ich hinsende und ihn holen lasse. Und es wurde ihm angezeiget daß man sprach: Siehe er ist zu Dothan.
 
-**14.** Und er sandte daselbsthin Roß und Wagen und eine starcke Heers⸗Macht: und sie kamen bey der Nacht hin / und umgaben die Stadt.
+**14.** Und er sandte daselbsthin Roß und Wagen und eine starcke Heers-Macht: und sie kamen bey der Nacht hin / und umgaben die Stadt.
 
-**15.** Und der Diener des Manns Gottes stund früh auf daß er sich aufmachte / und da er hinausgieng siehe da umgab eine Heers⸗Macht die Stadt nebst Rossen und Wagen. Da sprach sein Knabe zu ihm: Ach mein Herr / wie wollen wirs machen!
+**15.** Und der Diener des Manns Gottes stund früh auf daß er sich aufmachte / und da er hinausgieng siehe da umgab eine Heers-Macht die Stadt nebst Rossen und Wagen. Da sprach sein Knabe zu ihm: Ach mein Herr / wie wollen wirs machen!
 
 **16.** Und er sprach: Förchte dich nicht! Dann derer ist mehr die bey uns sind / dann derer die bey ihnen sind.
 
@@ -8238,11 +8238,11 @@
 
 **22.** Und er sprach: Du sollst nicht schlagen! Schlägest du wol die so du durch dein Schwerdt und durch deinen Bogen gefangen geführet? Setze ihnen Brod und Wasser vor / daß sie essen und trincken / und zu ihrem Herrn hinziehen.
 
-**23.** Da richtete er ihnen eine grose Mahlzeit zu; und als sie gegessen und getruncken hatten / da ließ er sie gehen / daß sie zu ihrem Herrn hinzögen: und die Kriegs⸗Haufen der Syrer kamen forthin nicht mehr ins Land Israel.
+**23.** Da richtete er ihnen eine grose Mahlzeit zu; und als sie gegessen und getruncken hatten / da ließ er sie gehen / daß sie zu ihrem Herrn hinzögen: und die Kriegs-Haufen der Syrer kamen forthin nicht mehr ins Land Israel.
 
 **24.** Und es begab sich nach diesem / daß Benhadad der König in Syrien alle sein Heer versammlete / und zog herauf und belagerte Samaria.
 
-**25.** Und es ward eine grose Hungers⸗Noth zu Samaria: und siehe sie belagerten es / bis daß ein Eselskopff kam auf achtzig Silberling / und ein Viertel eines Kabs von Dauben⸗Mist auf fünff Silberlinge.
+**25.** Und es ward eine grose Hungers-Noth zu Samaria: und siehe sie belagerten es / bis daß ein Eselskopff kam auf achtzig Silberling / und ein Viertel eines Kabs von Dauben-Mist auf fünff Silberlinge.
 
 **26.** Und es geschah / als der König Israel auf der Maur fürüber gieng / da schrye ein Weib zu ihm und sprach: Hilff mein Herr König!
 
@@ -8262,7 +8262,7 @@
 
 ### Das VII. Capitel
 
-*Die von Elisa prophezeyte Wolfeile.*
+*Die von Elisa profezeyte Wolfeile.*
 
 **1.** Elisa aber sprach: Höret des HErrn Wort! So spricht der HErr: Morgen um diese Zeit wird ein Scheffel Semmelmähl einen Seckel gelten / und zween Scheffel Gersten einen Seckel / im Thor zu Samaria.
 
@@ -8270,11 +8270,11 @@
 
 **3.** Und es waren vier aussätzige Männer vor der Thür des Thors / und sie sprachen einer zum andern: Was sitzen wir hie bis wir sterben?
 
-**4.** Wann wir gleich gedächten / wir wollten in die Stadt hineingehen / so ist die Hungers⸗Noth in der Stadt / und müssen daselbst sterben. Bleiben wir aber hie / so müssen wir auch sterben. So kommt nun und laßt uns zum Heer⸗Lager der Syrer fallen! Werden sie uns leben lassen / so leben wir: Werden sie aber uns tödten / so sind wir todt.
+**4.** Wann wir gleich gedächten / wir wollten in die Stadt hineingehen / so ist die Hungers-Noth in der Stadt / und müssen daselbst sterben. Bleiben wir aber hie / so müssen wir auch sterben. So kommt nun und laßt uns zum Heer-Lager der Syrer fallen! Werden sie uns leben lassen / so leben wir: Werden sie aber uns tödten / so sind wir todt.
 
 **5.** Und sie machten sich auf in der Demmerung / daß sie ins Lager der Syrer kämen. Und als sie ans Ende des Lagers der Syrer kamen / siehe da war kein Mann daselbst.
 
-**6.** Dann der HErr hatte das Heer⸗Lager der Syrer hören lassen ein Geräusch von Wagen und ein Geschrey von Rossen / ein Geräusch von einer grosen Heers⸗Macht / also daß sie sprachen / einer zum andern: Siehe der König Israel hat wider uns gedinget die Könige der Hethiter und die Könige der Egypter / daß sie über uns kommen sollen.
+**6.** Dann der HErr hatte das Heer-Lager der Syrer hören lassen ein Geräusch von Wagen und ein Geschrey von Rossen / ein Geräusch von einer grosen Heers-Macht / also daß sie sprachen / einer zum andern: Siehe der König Israel hat wider uns gedinget die Könige der Hethiter und die Könige der Egypter / daß sie über uns kommen sollen.
 
 **7.** Also machten sie sich auf und flohen in der Demmerung / und verliessen ihre Zelten und ihre Rosse und ihre Esel / und das Lager wie es war / und flohen um ihr Leben davon.
 
@@ -8298,7 +8298,7 @@
 
 **17.** Der König aber hatte den Hauptmann / auf deß Hand er sich gelehnet hatte / bey das Thor bestellt: und das Volck zertrat ihn in dem Thor daß er starb / gleichwie der Mann Gottes geredt hatte / der das redete da der König zu ihm hinabkam.
 
-**18.** Und es geschah / wie der Mann Gottes zu dem König geredet hatte und gesprochen: Morgen um diese Zeit werden zween Scheffel Gersten um einen Seckel und ein Scheffel Semmel⸗Mähl um einen Seckel kommen im Thor zu Samaria!
+**18.** Und es geschah / wie der Mann Gottes zu dem König geredet hatte und gesprochen: Morgen um diese Zeit werden zween Scheffel Gersten um einen Seckel und ein Scheffel Semmel-Mähl um einen Seckel kommen im Thor zu Samaria!
 
 **19.** Und der Hauptmann dem Mann Gottes antwortete und sprach: Siehe wann der HERR Fenster am Himmel machte / könte es auch nach diesem Wort geschehen? er aber sprach: Siehe mit deinen Augen wirst du es sehen / und nicht davon essen!
 
@@ -8348,11 +8348,11 @@
 
 **20.** In seinen Tagen fielen die Edomiter ab / daß sie nicht mehr unter der Gewalt Juda waren / und machten einen König über sich.
 
-**21.** Dann Joram war hinüber⸗gezogen gen Zair / und alle Wagen mit ihm: und es geschah / als er sich des nachts aufmachte / und die Edomiter schlug die sich zu ihm gewendet hatten / darzu auch die Obersten über die Wagen / da flohe das Volck zu seinen Hütten.
+**21.** Dann Joram war hinüber-gezogen gen Zair / und alle Wagen mit ihm: und es geschah / als er sich des nachts aufmachte / und die Edomiter schlug die sich zu ihm gewendet hatten / darzu auch die Obersten über die Wagen / da flohe das Volck zu seinen Hütten.
 
 **22.** Also fielen die Edomiter ab / daß sie nicht mehr unter der Gewalt von Juda waren bis auf diesen Tag. Dazumal fiel Libna ab zur selben Zeit.
 
-**23.** Das übrige aber von den Geschichten Jorams / und alles was er gethan hat / ist nicht dasselbe geschrieben im Buch der Jahr⸗Geschichte der Könige Juda?
+**23.** Das übrige aber von den Geschichten Jorams / und alles was er gethan hat / ist nicht dasselbe geschrieben im Buch der Jahr-Geschichte der Könige Juda?
 
 **24.** Und Joram entschlief mit seinen Vätern / und ward begraben bey seine Väter in der Stadt David: und Ahasia sein Sohn ward König an seine statt.
 
@@ -8374,7 +8374,7 @@
 
 **2.** Und wann du dahin kommest / so sehe dich um daselbst nach Jehu dem Sohn Josaphat des Sohns Nimsi; und gehe hinein / und laß ihn aufstehen mitten unter seinen Brüdern / und führe ihn in die innerste Kammer:
 
-**3.** Und nimm den Oel⸗Krug und schütte auf sein Haupt und sprich: Also spricht der HErr; Ich habe dich zum König über Israel gesalbet. Darauf sollst du die Thür aufthun und fliehen und nicht warten.
+**3.** Und nimm den Oel-Krug und schütte auf sein Haupt und sprich: Also spricht der HErr; Ich habe dich zum König über Israel gesalbet. Darauf sollst du die Thür aufthun und fliehen und nicht warten.
 
 **4.** Und der Jüngling / des Profeten Knabe / gieng hin gen Ramoth in Gilead.
 
@@ -8490,7 +8490,7 @@
 
 **21.** Auch sandte Jehu in gantz Israel: da kamen alle die dem Baal dieneten / daß nicht einer übrig war der nicht gekommen wäre. Und sie giengen in das Haus Baals hinein / daß das Haus Baals voll war von einem Ende zum andern.
 
-**22.** Da sprach er zu dem der über das Kleider⸗Haus war: Bringe Kleider heraus für alle die dem Baal dienen! Und er brachte ihnen die Kleider heraus.
+**22.** Da sprach er zu dem der über das Kleider-Haus war: Bringe Kleider heraus für alle die dem Baal dienen! Und er brachte ihnen die Kleider heraus.
 
 **23.** Und Jehu gieng mit Jonadab dem Sohn Rechab in das Haus des Baals hinein / und sprach zu denen die dem Baal dieneten: Durchsuchet und sehet daß nicht etwan iemand hie bey euch sey von des HErrn Knechten / sondern daß die alleine seyen die dem Baal dienen!
 
@@ -8514,7 +8514,7 @@
 
 **33.** Vom Jordan an gegen der Sonnen Aufgang / das gantze Land Gilead / der Gaditer / und der Rubeniter und der Manassiter / von Aroer an die an dem Bach Arnon ligt / und Gilead und Basan.
 
-**34.** Das übrige aber von den Geschichten Jehu und alles was er gethan hat / und alle seine Macht / ist nicht dasselbe geschrieben in dem Buch der Jahr⸗Geschichte der Könige Israels?
+**34.** Das übrige aber von den Geschichten Jehu und alles was er gethan hat / und alle seine Macht / ist nicht dasselbe geschrieben in dem Buch der Jahr-Geschichte der Könige Israels?
 
 **35.** Und Jehu entschlief mit seinen Vätern / und sie begruben ihn zu Samaria: und Joahas sein Sohn ward König an seine statt.
 
@@ -8560,7 +8560,7 @@
 
 **18.** Darauf gieng alles Volck des Landes in das Haus des Baals und riessen es um / seine Altare und seine Bilder zerbrachen sie recht wol / und Matthan den Priester Baals erwürgeten sie vor den Altaren: der Priester aber bestellete die Aemter in dem Haus des HErrn.
 
-**19.** Und er nahm die Obersten über hundert / und die Hauptleute und die Trabanten und alles Volck des Landes / und sie führeten den König hinab aus dem Hause des HErrn / und kamen des Wegs durchs Trabanten⸗Thor ins Haus des Königs / und er setzte sich auf der Könige Stul.
+**19.** Und er nahm die Obersten über hundert / und die Hauptleute und die Trabanten und alles Volck des Landes / und sie führeten den König hinab aus dem Hause des HErrn / und kamen des Wegs durchs Trabanten-Thor ins Haus des Königs / und er setzte sich auf der Könige Stul.
 
 **20.** Und alles Volck des Landes war frölich / und die Stadt war ruhig. Athalia aber hatten sie getödtet mit dem Schwerdt beym Hause des Königs.
 
@@ -8570,7 +8570,7 @@
 
 *Joas in Juda.*
 
-**1.** Im siebenden Jahr Jehu ward Joas König / und regirte vierzig Jahre zu Jerusalem: und seiner Mutter Namen war Zibja von Beer⸗Seba.
+**1.** Im siebenden Jahr Jehu ward Joas König / und regirte vierzig Jahre zu Jerusalem: und seiner Mutter Namen war Zibja von Beer-Seba.
 
 **2.** Und Joas thät was recht war in den Augen des HErrn / alle seine Tage darinnen ihn der Priester Jojada unterwiese.
 
@@ -8594,19 +8594,19 @@
 
 **12.** Und den Mäurern und den Steinhauern / wie auch Holtz und gehauene Steine zu kauffen / daß sie das Baufällige am Hause des HErrn ausbesserten / und vor alles was man für das Haus ausgab es auszubessern.
 
-**13.** Doch wurden in das Haus des HErrn nicht gemacht silberne Schaalen / Messer / Spreng⸗Becken / Trompeten / noch irgend ein golden oder silbern Gefäß / von dem Gelt das in des HErrn Haus hineingebracht ward:
+**13.** Doch wurden in das Haus des HErrn nicht gemacht silberne Schaalen / Messer / Spreng-Becken / Trompeten / noch irgend ein golden oder silbern Gefäß / von dem Gelt das in des HErrn Haus hineingebracht ward:
 
 **14.** Sondern sie gaben es denen die am Werck arbeiteten / daß sie damit das Haus des HErrn ausbesserten.
 
 **15.** Sie hielten aber keine Rechnung mit den Männern / denen sie das Gelt in die Hand gaben / daß sie es denen gäben die am Werck arbeiteten; dann sie handelten auf Glauben.
 
-**16.** Das Gelt von den Schuld⸗Opffern und das Gelt von den Sünd⸗Opffern ward nicht ins Haus des HErrn hineingebracht; es war den Priestern.
+**16.** Das Gelt von den Schuld-Opffern und das Gelt von den Sünd-Opffern ward nicht ins Haus des HErrn hineingebracht; es war den Priestern.
 
 **17.** Damals zog Hasael der König in Syrien herauf / und stritt wider Gath und gewann sie. Hernach stellte Hasael sein Angesicht wider Jerusalem hinaufzuziehen.
 
 **18.** Da nahm Joas der König Juda alle das Geheiligte / das seine Väter / Josaphat und Joram und Ahasia / die Könige Juda / geheiliget hatten / und was er geheiliget hatte / darzu alles Gold / das in den Schätzen des Hauses des HErrn und des Königs Hause gefunden wurde / und schickte es Hasael dem König in Syrien. Da zog er von Jerusalem ab.
 
-**19.** Das übrige aber von den Geschichten Joas und alles was er gethan hat / ist nicht dasselbe geschrieben in dem Buch der Jahr⸗Geschichte der Könige Juda?
+**19.** Das übrige aber von den Geschichten Joas und alles was er gethan hat / ist nicht dasselbe geschrieben in dem Buch der Jahr-Geschichte der Könige Juda?
 
 **20.** Und seine Knechte stunden auf und machten eine Zusammenschwörung / und schlugen den Joas in der Vestung drinnen / da man auf dem gebahnten Weg hinabgehet.
 
@@ -8628,9 +8628,9 @@
 
 **6.** Doch wiechen sie nicht von den Sünden des Hauses Jerobeams / der Israel sündigen machte; darinnen gieng man einher. So blieb auch der Hayn stehen zu Samaria.
 
-**7.** Dann er hatte von Joahas nicht mehr Volcks überbleiben lassen als nur fünffzig Reuter und zehen Wagen / und zehen⸗tausend Fußvolcks. Dann der König in Syrien hatte sie umgebracht / und sie wie Staub gemacht / im Dreschen.
+**7.** Dann er hatte von Joahas nicht mehr Volcks überbleiben lassen als nur fünffzig Reuter und zehen Wagen / und zehen-tausend Fußvolcks. Dann der König in Syrien hatte sie umgebracht / und sie wie Staub gemacht / im Dreschen.
 
-**8.** Das übrige aber von den Geschichten Joahas / und alles was er gethan hat und seine Macht / ist nicht dasselbe geschrieben in dem Buch der Jahr⸗Geschichte der Könige Israels?
+**8.** Das übrige aber von den Geschichten Joahas / und alles was er gethan hat und seine Macht / ist nicht dasselbe geschrieben in dem Buch der Jahr-Geschichte der Könige Israels?
 
 **9.** Und Joahas entschlief mit seinen Vätern / und sie begruben ihn zu Samaria und sein Sohn Joas ward König an seine statt.
 
@@ -8638,7 +8638,7 @@
 
 **11.** Und er thät was böse war in den Augen des HErrn: er wiech nicht von allen den Sünden Jerobeams des Sohns Nebat / der Israel hatte sündigen gemacht; darinnen gieng er einher.
 
-**12.** Das übrige aber von den Geschichten Joas / und alles was er gethan hat und seine Macht / wie er mit Amazia dem König Juda gestritten hat; ist nicht dasselbe geschrieben in dem Buch der Jahr⸗Geschichten der Könige Israels?
+**12.** Das übrige aber von den Geschichten Joas / und alles was er gethan hat und seine Macht / wie er mit Amazia dem König Juda gestritten hat; ist nicht dasselbe geschrieben in dem Buch der Jahr-Geschichten der Könige Israels?
 
 **13.** Und Joas entschlief mit seinen Vätern / und Jerobeam setzte sich auf seinen Stul: Joas aber ward begraben zu Samaria bey die Könige Israels.
 
@@ -8652,11 +8652,11 @@
 
 **18.** Ferner sprach er; Nimm die Pfeile! Und er nahm sie. Da sprach er zum Könige Israel: Schlage gegen die Erde! Und er schlug dreymal und stund stille.
 
-**19.** Da ward der Mann Gottes zornig über ihn / und sprach: Du hättest fünff⸗ oder sechsmal schlagen sollen / alsdann würdest du die Syrer geschlagen haben bis zum Aufreiben zu; nun aber wirst du die Syrer dreymal schlagen.
+**19.** Da ward der Mann Gottes zornig über ihn / und sprach: Du hättest fünff- oder sechsmal schlagen sollen / alsdann würdest du die Syrer geschlagen haben bis zum Aufreiben zu; nun aber wirst du die Syrer dreymal schlagen.
 
-**20.** Und Elisa starb / und sie begruben ihn. Es kamen aber die Kriegs⸗Truppen der Moabiter in das Land zu Eingang des Jahrs.
+**20.** Und Elisa starb / und sie begruben ihn. Es kamen aber die Kriegs-Truppen der Moabiter in das Land zu Eingang des Jahrs.
 
-**21.** Und es begab sich / da sie einen Mann begruben / siehe da sahen sie einen Kriegs⸗Truppen! Und sie wurffen den Mann in Elisa Grab: und da er dahin kam / so rührte der Mann die Gebeine Elisa an / und er wurde lebendig und richtete sich auf seine Füsse.
+**21.** Und es begab sich / da sie einen Mann begruben / siehe da sahen sie einen Kriegs-Truppen! Und sie wurffen den Mann in Elisa Grab: und da er dahin kam / so rührte der Mann die Gebeine Elisa an / und er wurde lebendig und richtete sich auf seine Füsse.
 
 **22.** Hasael nun der König in Syrien unterdrückte Israel / alle die Tage von Joahas.
 
@@ -8682,7 +8682,7 @@
 
 **6.** Aber die Kinder der Todtschläger tödtete er nicht; wie es geschrieben stehet im Gesetzbuch Moseh / da der HErr geboten hat und gesagt: Die Väter sollen nicht um der Kinder willen getödtet werden / und die Kinder sollen nicht um der Väter willen getödtet werden; sondern ein ieglicher soll um seiner Sünde willen getödtet werden.
 
-**7.** Dieser schlug der Edomiter im Saltz⸗Thal zehen⸗tausend / und nahm Sela ein in dem Krieg / und nennte ihren Namen Joktheel bis auf diesen Tag.
+**7.** Dieser schlug der Edomiter im Saltz-Thal zehen-tausend / und nahm Sela ein in dem Krieg / und nennte ihren Namen Joktheel bis auf diesen Tag.
 
 **8.** Damals sandte Amazia Boten zu Joas dem Sohn Joahas des Sohns Jehu / dem König Israel / und ließ sagen: Komm / laß uns einander von Angesicht sehen!
 
@@ -8690,21 +8690,21 @@
 
 **10.** Du hast die Edomiter wacker geschlagen / darum erhebt dich dein Hertz. Habe den Ruhm und bleibe in deinem Hause! Und warum willst du dich zum Unglück in Streit begeben / daß du fallest / du und Juda mit dir?
 
-**11.** Aber Amazia gehorchte nicht. Da zog Joas der König Israel herauf / und sie sahen sich einander von Angesicht / er und Amazia der König Juda / zu Beth⸗Semes die in Juda liegt.
+**11.** Aber Amazia gehorchte nicht. Da zog Joas der König Israel herauf / und sie sahen sich einander von Angesicht / er und Amazia der König Juda / zu Beth-Semes die in Juda liegt.
 
 **12.** Aber Juda ward geschlagen vor Israel / daß sie flohen / ein ieglicher in seine Hütten.
 
-**13.** Und Joas der König Israel grief Amazia den König Juda / den Sohn Joas des Sohns Ahasia / zu Beth⸗Semes / und kam gen Jerusalem / und zerrieß die Maur Jerusalems / vom Thor Ephraim an bis an das Eckthor / vierhundert Ehlen lang.
+**13.** Und Joas der König Israel grief Amazia den König Juda / den Sohn Joas des Sohns Ahasia / zu Beth-Semes / und kam gen Jerusalem / und zerrieß die Maur Jerusalems / vom Thor Ephraim an bis an das Eckthor / vierhundert Ehlen lang.
 
-**14.** Und er nahm alle das Gold und das Silber und alle die Gefässe die im Hause des HErrn gefunden wurden / und in den Schätzen des Königs Hauses / darzu Geisseln / und kehrete wieder gen Samaria.
+**14.** Und er nahm alle das Gold und das Silber und alle die Gefässe die im Hause des HErrn gefunden wurden / und in den Schätzen des Königs Hauses / darzu Geisseln / und kehrte wieder gen Samaria.
 
-**15.** Das übrige aber von den Geschichten Joas was er gethan hat und seine Macht / und wie er mit Amazia dem König Juda gestritten hat / ist nicht dasselbe geschrieben in dem Buch der Jahr⸗Geschichte der Könige Israels?
+**15.** Das übrige aber von den Geschichten Joas was er gethan hat und seine Macht / und wie er mit Amazia dem König Juda gestritten hat / ist nicht dasselbe geschrieben in dem Buch der Jahr-Geschichte der Könige Israels?
 
 **16.** Und Joas entschlief mit seinen Vätern / und ward begraben zu Samaria bey die Könige Israels: und Jerobeam sein Sohn ward König an seine statt.
 
 **17.** Amazia aber der Sohn Joas des Königs Juda lebte nach dem Tod Joas des Sohns Joahas des Königs Israel fünffzehen Jahre.
 
-**18.** Das übrige aber von den Geschichten Amazia ist nicht dasselbe geschrieben in dem Buch der Jahr⸗Geschichte der Könige Juda?
+**18.** Das übrige aber von den Geschichten Amazia ist nicht dasselbe geschrieben in dem Buch der Jahr-Geschichte der Könige Juda?
 
 **19.** Und sie machten eine Zusammenschwörung wider ihn zu Jerusalem: er aber flohe gen Lachis: und sie sandten hinter ihm her gen Lachis / und tödteten ihn daselbst.
 
@@ -8718,13 +8718,13 @@
 
 **24.** Und er thät was böse war in den Augen des HErrn / er wiech nicht von allen Sünden Jerobeams des Sohns Nebat / der Israel hatte sündigen gemacht.
 
-**25.** Derselbe brachte wieder herzu die Grentze Israels / von dar an da man gen Hemath kommt bis ans Meer im flachen Felde / nach dem Wort des HErrn des GOttes Israel / das er geredt hatte durch den Dienst seines Knechts Jona des Sohns Amitthai des Profeten / der von Gath⸗Hepher war.
+**25.** Derselbe brachte wieder herzu die Grentze Israels / von dar an da man gen Hemath kommt bis ans Meer im flachen Felde / nach dem Wort des HErrn des GOttes Israel / das er geredt hatte durch den Dienst seines Knechts Jona des Sohns Amitthai des Profeten / der von Gath-Hepher war.
 
 **26.** Dann der HErr sahe an das Elend Israels / daß es sehr bitter war / daß auch der Verschlossene und der Verlassene nichts galt / und kein Helffer war in Israel.
 
 **27.** Und der HErr hatte nicht geredt daß er den Namen Israels wollte unter dem Himmel weg austilgen / und halff ihnen durch den Dienst Jerobeams des Sohns Joas.
 
-**28.** Das übrige aber von den Geschichten Jerobeams und alles was er gethan hat / und seine Macht wie er gestritten hat / und wie er Damascon und Hemath so zu Juda gehörte an Israel wiedergebracht hat / ist nicht dasselbe geschrieben in dem Buch der Jahr⸗Geschichten der Könige Israels?
+**28.** Das übrige aber von den Geschichten Jerobeams und alles was er gethan hat / und seine Macht wie er gestritten hat / und wie er Damascon und Hemath so zu Juda gehörte an Israel wiedergebracht hat / ist nicht dasselbe geschrieben in dem Buch der Jahr-Geschichten der Könige Israels?
 
 **29.** Und Jerobeam entschlief mit seinen Vätern / mit den Königen Israels: und Secharja sein Sohn ward König an seine statt.
 
@@ -8742,7 +8742,7 @@
 
 **5.** Der HErr aber plagte den König / daß er aussätzig war bis an den Tag seines Todes / und er wohnete in einem abgesonderten Hause. Jotham aber des Königs Sohn war über das Haus; er richtete das Volck im Lande.
 
-**6.** Das übrige aber von den Geschichten Asarja / und alles was er gethan hat / ist nicht dasselbe geschrieben in dem Buch der Jahr⸗Geschichten der Könige Juda?
+**6.** Das übrige aber von den Geschichten Asarja / und alles was er gethan hat / ist nicht dasselbe geschrieben in dem Buch der Jahr-Geschichten der Könige Juda?
 
 **7.** Und Asarja entschlief mit seinen Vätern / und sie begruben ihn bey seine Väter in der Stadt Davids; und Jotham sein Sohn ward König an seine statt.
 
@@ -8752,7 +8752,7 @@
 
 **10.** Und Sallum der Sohn Jabes machte eine Zusammenschwörung wider ihn / und schlug ihn vor dem Volck / und tödtete ihn / und ward König an seine statt.
 
-**11.** Das übrige aber von den Geschichten Sacharja siehe das ist geschrieben in dem Buch der Jahr⸗Geschichten der Könige Israels.
+**11.** Das übrige aber von den Geschichten Sacharja siehe das ist geschrieben in dem Buch der Jahr-Geschichten der Könige Israels.
 
 **12.** Das war das Wort des HErrn das er zu Jehu geredt hatte und gesprochen; es sollen von dir Kinder ins vierte Glied sitzen auf dem Stul Israel: und es geschah also.
 
@@ -8760,7 +8760,7 @@
 
 **14.** Dann Menahem der Sohn Gadi zog herauf von Thirza und kam gen Samaria / und schlug Sallum den Sohn Jabes zu Samaria und tödtete ihn / und ward König an seine statt.
 
-**15.** Das übrige aber von den Geschichten Sallums / und seine Zusammenschwörung die er gemacht hatte / siehe das ist geschrieben in dem Buch der Jahr⸗Geschichten der Könige Israels.
+**15.** Das übrige aber von den Geschichten Sallums / und seine Zusammenschwörung die er gemacht hatte / siehe das ist geschrieben in dem Buch der Jahr-Geschichten der Könige Israels.
 
 **16.** Dazumal schlug Menahem Tiphsah und alle die darinnen waren / und ihre Grentzen von Thirza an: Dieweil man ihm nicht hatte aufgemacht / darum schlug er sie; alle ihre schwangere Weiber zerspaltete er.
 
@@ -8772,7 +8772,7 @@
 
 **20.** Und Menahem brachte das Gelt heraus von Israel von allen den Wolvermögendsten / daß ers dem König von Assyrien gäbe / fünffzig Seckel Silbers auf einen Mann. Also kehrete der König von Assyrien wieder um / und blieb nicht daselbst in dem Lande.
 
-**21.** Das übrige aber von den Geschichten Menahems / und alles was er gethan hat / ist nicht dasselbe geschrieben in dem Buch der Jahr⸗Geschichten der Könige Israels?
+**21.** Das übrige aber von den Geschichten Menahems / und alles was er gethan hat / ist nicht dasselbe geschrieben in dem Buch der Jahr-Geschichten der Könige Israels?
 
 **22.** Und Menahem entschlief mit seinen Vätern / und Pekahja sein Sohn ward König an seine statt.
 
@@ -8782,17 +8782,17 @@
 
 **25.** Und es machte Pekah der Sohn Remalja seines Hauptmanns eine Zusammenverschwörung wider ihn / und schlug ihn zu Samaria im Palast des Königes Hause / mit Argob und mit Arjeh / und fünffzig Mann mit ihm von den Kindern der Gileaditer / und er tödtete ihn und ward König an seine statt.
 
-**26.** Das übrige aber von den Geschichten Pekahja und alles was er gethan hat / siehe das ist geschrieben in dem Buch der Jahr⸗Geschichten der Könige Israels.
+**26.** Das übrige aber von den Geschichten Pekahja und alles was er gethan hat / siehe das ist geschrieben in dem Buch der Jahr-Geschichten der Könige Israels.
 
 **27.** Im zwey und fünffzigsten Jahr Asarja des Königs Juda ward Pekah der Sohn Remalja König über Israel zu Samaria zwantzig Jahr.
 
 **28.** Und er thät was übel war in den Augen des HErrn; er wiech nicht von den Sünden Jerobeams des Sohns Nebat / der Israel hatte sündigen gemacht.
 
-**29.** In den Tagen Pekah des Königs Israel kam Thiglath⸗Pileser der König von Assyrien / und nahm Ijjon und Abel⸗Beth⸗Maecha und Janoha und Kedes und Hazor und Gilead und Galilea / das gantze Land Naphthali / und führte sie weg in Assyrien.
+**29.** In den Tagen Pekah des Königs Israel kam Thiglath-Pileser der König von Assyrien / und nahm Ijjon und Abel-Beth-Maecha und Janoha und Kedes und Hazor und Gilead und Galilea / das gantze Land Naphthali / und führte sie weg in Assyrien.
 
 **30.** Und Hosea der Sohn Ela machte eine Zusammenverschwörung wider Pekah den Sohn Remalja / und schlug ihn und tödtete ihn / und ward König an seine statt / im zwantzigsten Jahr Jothams des Sohns Ussijah.
 
-**31.** Das übrige aber von den Geschichten Pekah / und alles was er gethan hat / siehe das ist geschrieben im Buch der Jahr⸗Geschichte der Könige Israels.
+**31.** Das übrige aber von den Geschichten Pekah / und alles was er gethan hat / siehe das ist geschrieben im Buch der Jahr-Geschichte der Könige Israels.
 
 **32.** Im andern Jahr Pekah des Sohns Remalja des Königs Israel ward König Jotham der Sohn Ussijah des Königs Juda.
 
@@ -8802,7 +8802,7 @@
 
 **35.** Nur allein die Höhen kamen nicht ab; das Volck opfferte und räucherte noch auf den Höhen. Dieser bauete das hohe Thor am Hause des HErrn.
 
-**36.** Das übrige aber von den Geschichten Jothams / und alles was er gethan hat / ist nicht dasselbe geschrieben im Buch der Jahr⸗Geschichten der Könige Juda.
+**36.** Das übrige aber von den Geschichten Jothams / und alles was er gethan hat / ist nicht dasselbe geschrieben im Buch der Jahr-Geschichten der Könige Juda.
 
 **37.** In denselben Tagen hub der HErr an zu senden in Juda Rezin den König in Syrien / und Pekah den Sohn Remalja.
 
@@ -8824,13 +8824,13 @@
 
 **6.** Zu derselben Zeit brachte Rezin der König in Syrien Elath wieder an Syrien / und stieß die Juden aus Eloth: und die Syrer kamen gen Elath und wohneten daselbst bis auf diesen Tag.
 
-**7.** Aber Ahas sandte Boten zu Tiglath⸗Pileser dem König in Assyrien / und ließ sagen: Ich bin dein Knecht und dein Sohn / komm herauf und hilff mir aus der Hand des Königs in Syrien und aus der Hand des Königs Israel / die wider mich aufgestanden sind.
+**7.** Aber Ahas sandte Boten zu Tiglath-Pileser dem König in Assyrien / und ließ sagen: Ich bin dein Knecht und dein Sohn / komm herauf und hilff mir aus der Hand des Königs in Syrien und aus der Hand des Königs Israel / die wider mich aufgestanden sind.
 
 **8.** Und Ahas nahm das Silber und das Gold / das in dem Hause des HErrn und in den Schätzen des Königes Hause gefunden ward / und sandte dem König in Assyrien Geschencke.
 
 **9.** Und der König in Assyrien gehorchte ihm / und der König in Assyrien zog herauf wider Damascon / und nahm sie ein / und führete sie weg gen Kir / und tödtete Rezin.
 
-**10.** Und der König Ahas zog entgegen Tiglath⸗Pileser dem König in Assyrien gen Damascon: und als er den Altar sahe der zu Damascon war / da sandte der König Ahas zu dem Priester Urija das Ebenbild desselben Altars und dessen Muster / nach aller seiner Arbeit.
+**10.** Und der König Ahas zog entgegen Tiglath-Pileser dem König in Assyrien gen Damascon: und als er den Altar sahe der zu Damascon war / da sandte der König Ahas zu dem Priester Urija das Ebenbild desselben Altars und dessen Muster / nach aller seiner Arbeit.
 
 **11.** Und Urija der Priester bauete den Altar: nach allem wie der König Ahas zu ihm gesandt hatte von Damascon / also machte ihn Urija der Priester / bis der König Ahas von Damascon kam.
 
@@ -8848,7 +8848,7 @@
 
 **18.** Darzu die Decke des Sabbaths die sie in dem Hause gebauet hatten / und den Eingang des Königs haussen nahm er weg vom Hause des HErrn / von wegen des Königs in Assyrien.
 
-**19.** Das übrige aber von den Geschichten Ahas was er gethan hat ist nicht dasselbe geschrieben im Buch der Jahr⸗Geschichte der Könige Juda?
+**19.** Das übrige aber von den Geschichten Ahas was er gethan hat ist nicht dasselbe geschrieben im Buch der Jahr-Geschichte der Könige Juda?
 
 **20.** Und Ahas entschlief mit seinen Vätern / und ward begraben bey seine Väter in der Stadt Davids / und Hiskija sein Sohn ward König an seine statt.
 
@@ -8860,9 +8860,9 @@
 
 **2.** Und er thät was übel war in den Augen des HErrn / doch nicht wie die Könige Israel die vor ihm gewesen waren.
 
-**3.** Wider denselben zog herauf Salman⸗Eser der König in Assyrien / und Hosea ward sein Knecht / daß er ihm Geschencke ließ hinbringen.
+**3.** Wider denselben zog herauf Salman-Eser der König in Assyrien / und Hosea ward sein Knecht / daß er ihm Geschencke ließ hinbringen.
 
-**4.** Da aber der König in Assyrien an Hosea eine Zusammenverschwörung befand / daß er Boten zu So dem König in Egypten gesandt hatte / und kein Geschencke dem König in Assyrien wie von Jahr zu Jahr herauf brachte; da ließ ihn der König von Assyrien einschliessen / und ihn binden im Gefangen⸗Hause.
+**4.** Da aber der König in Assyrien an Hosea eine Zusammenverschwörung befand / daß er Boten zu So dem König in Egypten gesandt hatte / und kein Geschencke dem König in Assyrien wie von Jahr zu Jahr herauf brachte; da ließ ihn der König von Assyrien einschliessen / und ihn binden im Gefangen-Hause.
 
 **5.** Und der König in Assyrien zog herauf durchs gantze Land / und zog hinauf gen Samaria / und belagerte sie drey Jahre.
 
@@ -8872,13 +8872,13 @@
 
 **8.** Und einhergiengen in den Satzungen der Heyden / die der HErr vor den Kindern Israel her vertrieben hatte / und der Könige Israels die sie gemacht hatten.
 
-**9.** Und die Kinder Israel beschönten die Dinge die nicht recht waren gegen den HErrn ihren GOtt / daß sie ihnen Höhen baueten in allen ihren Städten / von den Wächter⸗Thürnen an bis zu den vesten Städten zu.
+**9.** Und die Kinder Israel beschönten die Dinge die nicht recht waren gegen den HErrn ihren GOtt / daß sie ihnen Höhen baueten in allen ihren Städten / von den Wächter-Thürnen an bis zu den vesten Städten zu.
 
 **10.** Und sie richteten ihnen Säulen auf und Hayne / auf allen hohen Hügeln und unter allen grünen Bäumen.
 
 **11.** Und sie räucherten daselbst auf allen Höhen / wie die Heyden die der HErr von ihnen weggeführet hatte / und thäten böse Dinge / den HErrn zum Zorn zu reitzen.
 
-**12.** Und sie dieneten den Dreck⸗Götzen / davon der HErr zu ihnen gesagt hatte; ihr sollt ein solches Ding nicht thun.
+**12.** Und sie dieneten den Dreck-Götzen / davon der HErr zu ihnen gesagt hatte; ihr sollt ein solches Ding nicht thun.
 
 **13.** Und der HErr ließ in Israel und in Juda bezeugen durch den Dienst aller Profeten / ja eines ieden Schauers / und ließ sagen: Bekehret euch von euren bösen Wegen / und bewahret meine Gebote und meine Satzungen / nach allem dem Gesetz das ich euren Vätern geboten habe / und weßwegen ich zu euch gesandt habe durch den Dienst meiner Knechte der Profeten.
 
@@ -8886,7 +8886,7 @@
 
 **15.** Darzu verwarffen sie seine Satzungen / und seinen Bund den er mit ihren Vätern gemacht hatte / und seine Zeugnisse die er unter ihnen bezeuget hatte; und giengen der Eitelkeit nach daß sie eitel wurden / und den Heyden nach die um sie her waren / von welchen ihnen der HErr geboten hatte / daß sie nicht wie sie thun sollten.
 
-**16.** Und sie verliessen alle Gebote des HErrn ihres GOttes / und machten ihnen gegossene Bilder / nämlich zwey Kälber; und machten Götzen⸗Wälder / und bückten sich vor allem Heer des Himmels / und dieneten dem Baal.
+**16.** Und sie verliessen alle Gebote des HErrn ihres GOttes / und machten ihnen gegossene Bilder / nämlich zwey Kälber; und machten Götzen-Wälder / und bückten sich vor allem Heer des Himmels / und dieneten dem Baal.
 
 **17.** Und sie liessen ihre Söhne und ihre Töchter durchs Feur gehen / und giengen mit Weissagen und Zauberreyen um / und verkaufften sich selbst zu thun was böse war in den Augen des HErrn / ihn zum Zorn zu reitzen.
 
@@ -8914,7 +8914,7 @@
 
 **29.** Aber ein iegliches Volck machte seine Götter / und stelleten sie in die Häuser der Höhen / die die Samariter gemacht hatten / ein ieglich Volck in ihren Städten / darin sie wohneten.
 
-**30.** Nämlich die Leute von Babel machten Succoth⸗Benoth / und die Leute von Chut machten Nergal / und die Leute von Hemath machten Asima.
+**30.** Nämlich die Leute von Babel machten Succoth-Benoth / und die Leute von Chut machten Nergal / und die Leute von Hemath machten Asima.
 
 **31.** Und die Avviter machten Nibhan und Tharthak: und die Sepharviter verbrannten ihre Söhne mit Feur dem Adrammelech und Anammelech / den Göttern von Sepharvaim.
 
@@ -8936,7 +8936,7 @@
 
 **40.** Aber sie gehorchten nicht / sondern sie thäten nach ihrer vorigen Weise.
 
-**41.** Also förchteten diese Heyden den HErrn / und dieneten auch ihren geschnitzten Bildern: sowol ihre Kinder als ihre Kinds⸗Kinder die thun gleich wie ihre Väter gethan haben / bis auf diesen Tag.
+**41.** Also förchteten diese Heyden den HErrn / und dieneten auch ihren geschnitzten Bildern: sowol ihre Kinder als ihre Kinds-Kinder die thun gleich wie ihre Väter gethan haben / bis auf diesen Tag.
 
 ### Das XVIII. Capitel
 
@@ -8956,7 +8956,7 @@
 
 **7.** Und der HErr war mit ihm; überall wo er auszog handelte er klüglich. Darzu ward er abtrünnig vom König in Assyrien / und war ihm nicht unterthan.
 
-**8.** Dieser schlug die Philister bis gen Gassa und an ihre Grentzen / von den Wächter⸗Thürnen an bis zu den vesten Städten zu.
+**8.** Dieser schlug die Philister bis gen Gassa und an ihre Grentzen / von den Wächter-Thürnen an bis zu den vesten Städten zu.
 
 **9.** Und es geschah im vierten Jahr des Königs Hiskija / das war das siebende Jahr Hosea des Sohns Ela des Königs Israel / da zog Salmaneser der König in Assyrien herauf wider Samaria / und belagerte sie.
 
@@ -8974,7 +8974,7 @@
 
 **16.** Zu derselben Zeit beschnidt Hiskija die Thüren am Tempel des HErrn und die Posten / die Hiskija der König Juda hatte überziehen lassen / und gab sie dem König in Assyrien.
 
-**17.** Und der König in Assyrien sandte Thartan und Rab Saris und Rabsakeh von Lachis zum König Hiskija mit groser Heers⸗Macht gen Jerusalem / und sie zogen herauf und kamen gen Jerusalem. Und als sie heraufgezogen und gekommen waren / so blieben sie stehen bey den Wasserröhren des obersten Teiches / der da liegt an der Strassen auf dem Acker des Walckers.
+**17.** Und der König in Assyrien sandte Thartan und Rab Saris und Rabsakeh von Lachis zum König Hiskija mit groser Heers-Macht gen Jerusalem / und sie zogen herauf und kamen gen Jerusalem. Und als sie heraufgezogen und gekommen waren / so blieben sie stehen bey den Wasserröhren des obersten Teiches / der da liegt an der Strassen auf dem Acker des Walckers.
 
 **18.** Und sie liessen dem König rufen. Es gieng aber hinaus zu ihnen Eljakim der Sohn Hilkija der über das Haus war; und Sebna der Schreiber / und Joah der Sohn Asaph der Cantzler.
 
@@ -8986,7 +8986,7 @@
 
 **22.** Wann ihr aber wolltet zu mir sagen: Wir verlassen uns auf den HErrn unsern GOtt! ists dann nicht der dessen Höhen und dessen Altäre Hiskija hat weggethan / und gesagt zu Juda und zu Jerusalem: vor diesem Altar sollt ihr anbeten zu Jerusalem?
 
-**23.** So wette doch nun mit meinem Herrn dem König in Assyrien: Nämlich ich will dir zwey⸗tausend Rosse geben / ob du vermagst bey dir Reuter daraufzusetzen.
+**23.** So wette doch nun mit meinem Herrn dem König in Assyrien: Nämlich ich will dir zwey-tausend Rosse geben / ob du vermagst bey dir Reuter daraufzusetzen.
 
 **24.** Wie willst du dann das Angesicht eines Fürsten von den geringsten Knechten meines Herrn zurückweisen? Und du verlässest dich auf Egypten / um der Wagen und Reuter willen!
 
@@ -9054,7 +9054,7 @@
 
 **17.** Fürwahr HErr / die Könige von Assyrien haben die Heyden mit ihrem Lande verwüstet!
 
-**18.** Und sie haben ihre Götter ins Feur geworffen: Dann sie waren nicht Götter / sondern Menschen⸗Hände⸗Werck / Holtz und Steine; darum haben sie sie umgebracht.
+**18.** Und sie haben ihre Götter ins Feur geworffen: Dann sie waren nicht Götter / sondern Menschen-Hände-Werck / Holtz und Steine; darum haben sie sie umgebracht.
 
 **19.** Nun aber HErr unser GOtt / hilff uns doch aus seiner Hand / daß alle Königreiche der Erden erkennen / daß du HErr GOtt es alleine bist.
 
@@ -9092,25 +9092,25 @@
 
 **36.** Also reysete Sanherib der König von Assyrien fort und zog weg und kehrte um / und blieb zu Nineve.
 
-**37.** Und es geschah als er sich bückte im Hause Nißroch seines Gottes / da schlugen ihn Adrammelech und Sarezer seine Söhne mit dem Schwerdt / und sie entflohen ins Land Ararat / und Esar⸗Haddon sein Sohn ward König an seine statt.
+**37.** Und es geschah als er sich bückte im Hause Nißroch seines Gottes / da schlugen ihn Adrammelech und Sarezer seine Söhne mit dem Schwerdt / und sie entflohen ins Land Ararat / und Esar-Haddon sein Sohn ward König an seine statt.
 
 ### Das XX. Capitel
 
-*Hiskiä Lebens⸗Verlängerung.*
+*Hiskiä Lebens-Verlängerung.*
 
 **1.** In denselben Tagen ward Hiskija kranck zum Sterben zu / und der Profet Jesaja der Sohn Amoz kam zu ihm und sprach zu ihm: So spricht der HErr; Befehle deinem Haus / dann du wirst sterben und nicht leben bleiben.
 
 **2.** Da wandte er sein Angesicht zu der Wand / und behtete zum HErrn und sprach:
 
-**3.** Ach HErr gedencke doch / wie ich stäts vor deinem Angesicht gewandelt habe in der Wahrheit und mit vollkommenem Hertzen / und habe gethan was gut ist in deinen Augen ! Und Hiskija weynete gar sehr.
+**3.** Ach HErr gedencke doch / wie ich stäts vor deinem Angesicht gewandelt habe in der Wahrheit und mit vollkommenem Hertzen / und habe gethan was gut ist in deinen Augen! Und Hiskija weynete gar sehr.
 
 **4.** Und es geschah als Jesaja noch nicht zum mittleren Vorhoff herausgegangen war / da kam des HErrn Wort zu ihm und sprach:
 
-**5.** Kehre um und sprich zu Hiskija dem Fürsten meines Volcks: So spricht der HErr der GOtt deines Vaters Davids; Ich habe dein Gebeht gehöret / ich habe deine Thränen angesehen: Siehe ich will dich gesund machen ! Am dritten Tage wirst du hinauf ins Haus des HErrn gehen.
+**5.** Kehre um und sprich zu Hiskija dem Fürsten meines Volcks: So spricht der HErr der GOtt deines Vaters Davids; Ich habe dein Gebeht gehöret / ich habe deine Thränen angesehen: Siehe ich will dich gesund machen! Am dritten Tage wirst du hinauf ins Haus des HErrn gehen.
 
 **6.** Und ich will zu deinen Tagen fünffzehen Jahre hinzuthun / und will dich und diese Stadt aus der Hand des Königs in Assyrien erretten / und will diese Stadt beschützen um meinet willen und um meines Knechts Davids willen.
 
-**7.** Und Jesaja sprach: Bringet her einen Klumpen Feigen ! Und sie brachten und legten sie auf das Geschwär / und er ward gesund.
+**7.** Und Jesaja sprach: Bringet her einen Klumpen Feigen! Und sie brachten und legten sie auf das Geschwär / und er ward gesund.
 
 **8.** Hiskija aber hatte zu Jesaja gesagt: Welches ist das Zeichen daß mich der HErr wird gesund machen / und daß ich am dritten Tage ins Haus des HErrn hinaufgehen werde?
 
@@ -9122,7 +9122,7 @@
 
 **12.** Zu derselben Zeit sandte Berodach Baladan der Sohn Baladans / König zu Babel / Briefe und Geschencke zu Hiskija: Dann er hatte gehört daß Hiskija war kranck gewesen.
 
-**13.** Und als Hiskija sie angehört hatte / da zeigete er ihnen das gantze Schatz⸗Haus / das Silber und das Gold und die Specereyen / und das gute Salböl / und sein gantzes Zeughaus / und alles was in seinen Schätzen gefunden ward: es war kein Ding das ihnen Hiskija nicht gezeiget hätte in seinem Hause und in seiner gantzen Herrschafft.
+**13.** Und als Hiskija sie angehört hatte / da zeigete er ihnen das gantze Schatz-Haus / das Silber und das Gold und die Specereyen / und das gute Salböl / und sein gantzes Zeughaus / und alles was in seinen Schätzen gefunden ward: es war kein Ding das ihnen Hiskija nicht gezeiget hätte in seinem Hause und in seiner gantzen Herrschafft.
 
 **14.** Da kam Jesaja der Profet zum König Hiskija und sprach zu ihm: Was haben diese Leute gesagt? und von wannen sind sie zu dir kommen? Und Hiskija sprach: Sie sind aus fernem Lande gekommen von Babel.
 
@@ -9136,7 +9136,7 @@
 
 **19.** Da sprach Hiskija zu Jesaja: Das Wort des HErrn ist gut das du geredt hast! Ferner sprach er: Ist ihm nicht so? sintemal Friede und Treue seyn wird in meinen Tagen.
 
-**20.** Das übrige aber von den Geschichten Hiskija und alle seine Macht / und was er hat machen lassen / den Teich und die Wasserröhren / da er das Wasser in die Stadt hineingebracht hat / ist nicht dasselbe geschrieben in dem Buch der Jahr⸗Geschichten der Könige Juda?
+**20.** Das übrige aber von den Geschichten Hiskija und alle seine Macht / und was er hat machen lassen / den Teich und die Wasserröhren / da er das Wasser in die Stadt hineingebracht hat / ist nicht dasselbe geschrieben in dem Buch der Jahr-Geschichten der Könige Juda?
 
 **21.** Und Hiskija entschlief mit seinen Vätern / und Manasseh sein Sohn ward König an seine statt.
 
@@ -9154,9 +9154,9 @@
 
 **5.** Und er bauete Altäre dem gantzen Heer des Himmels / in beyden Vorhöffen des Hauses des HErrn.
 
-**6.** Und er ließ seinen Sohn durchs Feur gehen / und war ein Tage⸗Wähler / und gieng mit Wahrsagerey um und hielt Zauberer und Zeichendeuter: er thät des viel das böse war in den Augen des HErrn / ihn zum Zorn zu reitzen.
+**6.** Und er ließ seinen Sohn durchs Feur gehen / und war ein Tage-Wähler / und gieng mit Wahrsagerey um und hielt Zauberer und Zeichendeuter: er thät des viel das böse war in den Augen des HErrn / ihn zum Zorn zu reitzen.
 
-**7.** Er setzte auch das gehauene Bild des Götzen⸗Walds das er hatte machen lassen in das Haus von welchem der HErr zu David und zu Salomo seinem Sohn gesagt hatte: In diesem Hause und in Jerusalem / die ich erwählet habe aus allen Stämmen Israels / will ich meinen Namen setzen in Ewigkeit!
+**7.** Er setzte auch das gehauene Bild des Götzen-Walds das er hatte machen lassen in das Haus von welchem der HErr zu David und zu Salomo seinem Sohn gesagt hatte: In diesem Hause und in Jerusalem / die ich erwählet habe aus allen Stämmen Israels / will ich meinen Namen setzen in Ewigkeit!
 
 **8.** Und ich will den Fuß Israels nicht mehr bewegen lassen aus dem Lande / das ich ihren Vätern gegeben habe: nur allein wann sie werden halten daß sie thun nach allem das ich ihnen geboten habe / und nach allem dem Gesetze das mein Knecht Moseh ihnen geboten hat.
 
@@ -9164,7 +9164,7 @@
 
 **10.** Da redete der HErr durch den Dienst seiner Knechte der Profeten und sprach:
 
-**11.** Darum daß Manasseh der König Juda hat diese Greuel gethan / da ers ärger gemacht hat als alles was die Amoriter gethan haben die vor ihm gewesen sind; und hat auch Juda sündigen gemacht mit seinen Dreck⸗Götzen.
+**11.** Darum daß Manasseh der König Juda hat diese Greuel gethan / da ers ärger gemacht hat als alles was die Amoriter gethan haben die vor ihm gewesen sind; und hat auch Juda sündigen gemacht mit seinen Dreck-Götzen.
 
 **12.** Darum spricht der HErr der GOtt Israel also: Siehe ich will Unglück über Jerusalem und Juda bringen / daß / wer es hören wird / dem sollen seine beyde Ohren klingen!
 
@@ -9176,15 +9176,15 @@
 
 **16.** So vergoß auch Manasseh sehr viel unschuldig Blut / bis daß er Jerusalem von einem Ende zum andern anfüllete / ohne seine Sünde damit er Juda sündigen machte / daß sie thäten was böse war in den Augen des HErrn.
 
-**17.** Das übrige aber von den Geschichten Manasseh / und alles was er gethan hat / und seine Sünde die er begangen / ist nicht dasselbe geschrieben im Buch der Jahr⸗Geschichten der Könige Juda?
+**17.** Das übrige aber von den Geschichten Manasseh / und alles was er gethan hat / und seine Sünde die er begangen / ist nicht dasselbe geschrieben im Buch der Jahr-Geschichten der Könige Juda?
 
 **18.** Und Manasseh entschlief mit seinen Vätern / und ward begraben im Garten an seinem Hause / nämlich im Garten Ussa; und Amon sein Sohn ward König an seine statt.
 
-**19.** Zwey und zwantzig Jahre alt war Amon da er König ward / und regirte zwey Jahr zu Jerusalem: und seiner Mutter Namen war Mesullemeth eine Tochter Haruz von Jotba.
+**19.** Zwey und zwantzig Jahr alt war Amon da er König ward / und regirte zwey Jahr zu Jerusalem: und seiner Mutter Namen war Mesullemeth eine Tochter Haruz von Jotba.
 
 **20.** Und er thät was böse war in den Augen des HErrn / gleichwie sein Vater Manasseh gethan hatte.
 
-**21.** Und er gieng einher in alle dem Wege darin sein Vater einhergegangen war / und dienete den Dreck⸗Götzen welchen sein Vater gedienet hatte / und bückte sich vor ihnen:
+**21.** Und er gieng einher in alle dem Wege darin sein Vater einhergegangen war / und dienete den Dreck-Götzen welchen sein Vater gedienet hatte / und bückte sich vor ihnen:
 
 **22.** Und verließ den HErrn seiner Väter GOtt / und gieng nicht einher im Wege des HErrn.
 
@@ -9192,15 +9192,15 @@
 
 **24.** Aber das Volck im Lande schlug alle / die die Zusammenverschwörung wider den König Amon gemacht hatten: und das Volck im Lande machte Josijah seinen Sohn zum König an seine statt.
 
-**25.** Das übrige aber von den Geschichten Amons was er gethan hat / ist nicht dasselbe geschrieben im Buch der Jahr⸗Geschichten der Könige Juda?
+**25.** Das übrige aber von den Geschichten Amons was er gethan hat / ist nicht dasselbe geschrieben im Buch der Jahr-Geschichten der Könige Juda?
 
 **26.** Und man begrub ihn in seinem Grabe im Garten Ussa; und Josijah sein Sohn ward König an seine statt.
 
 ### Das XXII. Capitel
 
-*Josiä schöner Regirungs⸗Anfang.*
+*Josiä schöner Regirungs-Anfang.*
 
-**1.** Acht Jahr alt war Josijah da er König ward / und regirte ein und dreyssig Jahr zu Jerusalem: und seiner Mutter Namen war Jedida eine Tochter Adaja von Bozkath.
+**1.** Acht Jahr alt war Josija da er König ward / und regirte ein und dreyssig Jahr zu Jerusalem: und seiner Mutter Namen war Jedida eine Tochter Adaja von Bozkath.
 
 **2.** Und er thät was recht war in den Augen des HErrn / und gieng einher in allem Wege seines Vaters Davids / und wiech nicht weder zur Rechten noch zur Lincken.
 
@@ -9242,7 +9242,7 @@
 
 ### Das XXIII. Capitel
 
-*Josiä Reformations⸗Eifer / und sein böser Nachfolger Joahas.*
+*Josiä Reformations-Eifer / und sein böser Nachfolger Joahas.*
 
 **1.** Und der König sandte hin / daß sie zu ihm versammleten alle Aeltesten in Juda und Jerusalem.
 
@@ -9250,27 +9250,27 @@
 
 **3.** Und der König trat bey die Säule / und machte einen Bund vor dem Angesicht des HErrn / daß sie wollten einhergehen dem HErrn nach / und bewahren seine Gebote und seine Zeugnisse und seine Satzungen / von gantzem Hertzen und von gantzer Seele / daß sie bestätigten die Worte dieses Bunds / die geschrieben stunden in diesem Buch: und alles Volck trat in den Bund.
 
-**4.** Und der König gebot Hilkijah dem Hohenpriester und den Priestern der andern Ordnung / und den Hütern der Schwelle / daß sie sollten aus dem Tempel des HErrn hinausthun alle die Geräthschafft / die dem Baal und dem Hayn und allem Heer des Himmels gemacht war / und sie verbrannten sie haussen für Jerusalem auf den Aeckern am Kidron / und er ließ den Staub davon gen Beth⸗El tragen.
+**4.** Und der König gebot Hilkijah dem Hohenpriester und den Priestern der andern Ordnung / und den Hütern der Schwelle / daß sie sollten aus dem Tempel des HErrn hinausthun alle die Geräthschafft / die dem Baal und dem Hayn und allem Heer des Himmels gemacht war / und sie verbrannten sie haussen für Jerusalem auf den Aeckern am Kidron / und er ließ den Staub davon gen Beth-El tragen.
 
-**5.** Und er schaffte die Götzen⸗Pfaffen ab / welche die Könige Juda eingesetzt hatten / daß man räucherte auf den Höhen / in den Städten Juda / und um Jerusalem her : auch die da räucherten dem Baal / der Sonne und dem Mond und den Planeten und allem Heer des Himmels.
+**5.** Und er schaffte die Götzen-Pfaffen ab / welche die Könige Juda eingesetzt hatten / daß man räucherte auf den Höhen / in den Städten Juda / und um Jerusalem her: auch die da räucherten dem Baal / der Sonne und dem Mond und den Planeten und allem Heer des Himmels.
 
-**6.** Und er ließ den Hayn⸗Götzen aus dem Hause des HErrn hinausbringen ausser Jerusalem an den Bach Kidron / und verbrante ihn am Bach Kidron / und zermalmete ihn zu Staub / und warff den Staub davon auf die Gräber der gemeinen Leute.
+**6.** Und er ließ den Hayn-Götzen aus dem Hause des HErrn hinausbringen ausser Jerusalem an den Bach Kidron / und verbrante ihn am Bach Kidron / und zermalmete ihn zu Staub / und warff den Staub davon auf die Gräber der gemeinen Leute.
 
-**7.** Und er brach ab die Häuser der schändlichen Hurer / die an dem Hause des HErrn waren / darinnen die Weiber Häuser für den Hayn⸗Götzen wirketen.
+**7.** Und er brach ab die Häuser der schändlichen Hurer / die an dem Hause des HErrn waren / darinnen die Weiber Häuser für den Hayn-Götzen wirketen.
 
-**8.** Und er ließ kommen alle Priester aus den Städten Juda und verunreinigte die Höhen / woselbst die Priester räucherten / von Geba an bis gen Berseba / und brach ab die Höhen in den Thoren / die an der Thür des Thors des Stadt⸗Obersten Josua waren / welches einem zur Lincken war am Thor der Stadt.
+**8.** Und er ließ kommen alle Priester aus den Städten Juda und verunreinigte die Höhen / woselbst die Priester räucherten / von Geba an bis gen Berseba / und brach ab die Höhen in den Thoren / die an der Thür des Thors des Stadt-Obersten Josua waren / welches einem zur Lincken war am Thor der Stadt.
 
 **9.** Doch opfferten die Priester der Höhen nicht auf dem Altar des HErrn zu Jerusalem / sondern assen nur ungesäurte Brode unter ihren Brüdern.
 
 **10.** Er verunreinigte auch das Thophet welches im Thal der Kinder Hinnom war / damit niemand sollte seinen Sohn oder seine Tochter dem Molech durchs Feur gehen lassen.
 
-**11.** Und er schaffte ab die Rosse / welche die Könige Juda der Sonnen gesetzt hatten im Eingang des HErrn Hauses / an die Kammer Nethan⸗Melech des Kämmerers / der zu Parvarim war / und die Wagen der Sonnen verbrannte er mit Feur.
+**11.** Und er schaffte ab die Rosse / welche die Könige Juda der Sonnen gesetzt hatten im Eingang des HErrn Hauses / an die Kammer Nethan-Melech des Kämmerers / der zu Parvarim war / und die Wagen der Sonnen verbrannte er mit Feur.
 
-**12.** Und die Altäre die auf dem Dach des Ober⸗Saals Ahas waren / die die Könige Juda gemacht hatten / und die Altäre die Manasseh gemacht hatte in den zween Vorhöfen des Hauses des HErrn / brach der König ab und zermalmte sie von dannen / und warff ihren Staub in den Bach Kidron.
+**12.** Und die Altäre die auf dem Dach des Ober-Saals Ahas waren / die die Könige Juda gemacht hatten / und die Altäre die Manasseh gemacht hatte in den zween Vorhöfen des Hauses des HErrn / brach der König ab und zermalmte sie von dannen / und warff ihren Staub in den Bach Kidron.
 
 **13.** Auch die Höhen die vor Jerusalem waren / die zur Rechten am Berge des Verderbens waren / die Salomo der König Israels gebauet hatte Asthoreth dem Scheusal der Zidonier / und Chamos dem Scheusal der Moabiter / und Milkom dem Gräuel der Kinder Ammon / verunreinigte der König.
 
-**14.** Und er zerbrach die Säulen / und rottete die Götzen⸗Wälder aus / und füllete ihre Stätte mit Menschen⸗Knochen.
+**14.** Und er zerbrach die Säulen / und rottete die Götzen-Wälder aus / und füllete ihre Stätte mit Menschen-Knochen.
 
 **15.** So auch den Altar der zu BethEl war / die Höhe die Jerobeam der Sohn Nebat gemacht hatte / der Israel hatte sündigen gemacht / auch denselben Altar und die Höhe brach er ab / und verbrannte die Höhe / er zermalmete sie zu Staub / und verbrannte den Hayn.
 
@@ -9282,7 +9282,7 @@
 
 **19.** So thät auch Josijah weg alle Häuser der Höhen / die in den Städten Samaria waren / welche die Könige Israels gemacht hatten / zum Zorn zu reitzen / und thät ihnen nach allen den Wercken die er zu BethEl gethan hatte.
 
-**20.** Und er schlachtete alle Priester der Höhen die daselbst waren auf den Altären / und verbrannte Menschen⸗Gebeine darauf / und kam wieder gen Jerusalem.
+**20.** Und er schlachtete alle Priester der Höhen die daselbst waren auf den Altären / und verbrannte Menschen-Gebeine darauf / und kam wieder gen Jerusalem.
 
 **21.** Und der König gebot dem gantzen Volck und sprach: Haltet dem HErrn eurem GOtt Passah / wie es geschrieben stehet im Buch dieses Bundes.
 
@@ -9290,7 +9290,7 @@
 
 **23.** Sondern im achtzehenden Jahr des Königes Josijah ward diß Passah gehalten dem HERRN zu Jerusalem.
 
-**24.** So fegete auch Josijah aus die Zauberer und die Zeichendeuter / und die Bilder und die Dreck⸗Götzen / und alle die Scheusale die im Lande Juda und zu Jerusalem gesehen wurden; aufdaß er bestätigte die Worte des Gesetzes die geschrieben stunden in dem Buch das Hilkijah der Priester im Hause des HErrn gefunden hatte.
+**24.** So fegete auch Josijah aus die Zauberer und die Zeichendeuter / und die Bilder und die Dreck-Götzen / und alle die Scheusale die im Lande Juda und zu Jerusalem gesehen wurden; aufdaß er bestätigte die Worte des Gesetzes die geschrieben stunden in dem Buch das Hilkijah der Priester im Hause des HErrn gefunden hatte.
 
 **25.** Also ist seines gleichen kein König vor ihm gewesen / der sich von seinem gantzen Hertzen und von seiner gantzen Seelen und von allen seinen Kräfften zum HErrn bekehret hätte / nach allem Gesetz Moseh; und nach ihm ist seines gleichen nicht aufgestanden.
 
@@ -9298,7 +9298,7 @@
 
 **27.** Und der HErr sprach: Ich will auch Juda von meinem Angesicht wegthun / gleichwie ich Israel weggethan habe / und will diese Stadt verwerffen / die ich erwählet hatte / nämlich Jerusalem / und das Haus davon ich gesagt habe: Mein Name soll daselbst seyn.
 
-**28.** Das übrige aber von den Geschichten Josijah / und alles was er gethan hat / ist nicht dasselbe geschrieben im Buch der Jahr⸗Geschichte der Könige Juda?
+**28.** Das übrige aber von den Geschichten Josijah / und alles was er gethan hat / ist nicht dasselbe geschrieben im Buch der Jahr-Geschichte der Könige Juda?
 
 **29.** In seinen Tagen zog Pharao Necho der König in Egypten herauf wider den König von Assyrien / an den Fluß Phrat: und der König Josijah zog ihm entgegen; aber er tödtete ihn zu Megiddo / als er ihn gesehen hatte.
 
@@ -9308,7 +9308,7 @@
 
 **32.** Und er thät was böse war in den Augen des HErrn / nach allem wie seine Väter gethan hatten.
 
-**33.** Aber Pharao Necho ließ ihn binden zu Riblah im Lande Hemath / daß er nicht regiren sollte zu Jerusalem / und legte eine Gelt⸗Strafe aufs Land / hundert Centner Silbers und einen Centner Golds.
+**33.** Aber Pharao Necho ließ ihn binden zu Riblah im Lande Hemath / daß er nicht regiren sollte zu Jerusalem / und legte eine Gelt-Strafe aufs Land / hundert Centner Silbers und einen Centner Golds.
 
 **34.** Und Pharao Necho machte zum König Eljakim den Sohn Josijah an statt seines Vaters Josijah / und wandte seinen Namen Jojakim: Joahas aber nahm er mit / und als er in Egypten kam so starb er daselbst.
 
@@ -9322,15 +9322,15 @@
 
 *Jojakim und Jojachin / und die unter ihnen erfolgte Gefangenschaft Juda.*
 
-**1.** In seinen Tagen zog herauf Nebucadnezar der König zu Babel / und Jojakim wurde sein Knecht drey Jahr : und er wandte sich und ward abtrünnig von ihm.
+**1.** In seinen Tagen zog herauf Nebucadnezar der König zu Babel / und Jojakim wurde sein Knecht drey Jahr: und er wandte sich und ward abtrünnig von ihm.
 
-**2.** Und der HErr schickte wider ihn die Kriegs⸗Truppen der Chaldäer / und die Kriegs⸗Truppen der Syrer und die Kriegs⸗Truppen der Moabiter / und die Kriegs⸗Truppen der Kinder Ammon / und er schickte sie in Juda / es zu verderben / nach dem Wort des HErrn das er geredt hatte durch den Dienst seiner Knechte der Profeten.
+**2.** Und der HErr schickte wider ihn die Kriegs-Truppen der Chaldäer / und die Kriegs-Truppen der Syrer und die Kriegs-Truppen der Moabiter / und die Kriegs-Truppen der Kinder Ammon / und er schickte sie in Juda / es zu verderben / nach dem Wort des HErrn das er geredt hatte durch den Dienst seiner Knechte der Profeten.
 
 **3.** Es geschah gewißlich nach dem Befehl des HErrn wider Juda / daß er sie von seinem Angesicht wegthät / um der Sünden willen Manasseh / nach allem was er gethan hatte.
 
 **4.** So auch um des unschuldigen Bluts willen das er vergossen / und also Jerusalem mit unschuldigem Blut erfüllet hatte / darum wollte der HErr nicht vergeben.
 
-**5.** Das übrige aber von den Geschichten Jojakims / und alles was er gethan hat / ist nicht dasselbe geschrieben im Buch der Jahr⸗Geschichten der Könige Juda?
+**5.** Das übrige aber von den Geschichten Jojakims / und alles was er gethan hat / ist nicht dasselbe geschrieben im Buch der Jahr-Geschichten der Könige Juda?
 
 **6.** Und Jojakim entschlief mit seinen Vätern / und Jojachin sein Sohn ward König an seine statt.
 
@@ -9344,47 +9344,47 @@
 
 **11.** Auch kam Nebucadnezar der König zu Babel wider die Stadt / da seine Knechte dieselbe belagerten.
 
-**12.** Aber Jojachin der König Juda gieng heraus zum König von Babel / er und seine Mutter und seine Knechte und seine Obersten und seine Kämmerer : und der König von Babel nahm ihn mit im achten Jahr seiner Regirung.
+**12.** Aber Jojachin der König Juda gieng heraus zum König von Babel / er und seine Mutter und seine Knechte und seine Obersten und seine Kämmerer: und der König von Babel nahm ihn mit im achten Jahr seiner Regirung.
 
 **13.** Und er nahm von dannen heraus alle Schätze im Hause des HErrn / und die Schätze im Hause des Königs / und zerschnitt alle göldene Gefässe die Salomo der König Israels gemacht hatte im Tempel des HErrn / gleichwie der HErr geredt hatte.
 
-**14.** Und er führte weg das gantze Jerusalem / und alle die Fürsten und alle tapffere Helden / zehen⸗tausend Gefangene / und alle Zimmerleute und die Schmiede. Es blieb nichts übrig ohne das geringe Volck des Landes.
+**14.** Und er führte weg das gantze Jerusalem / und alle die Fürsten und alle tapffere Helden / zehen-tausend Gefangene / und alle Zimmerleute und die Schmiede. Es blieb nichts übrig ohne das geringe Volck des Landes.
 
 **15.** Und er führte Jojachin weg gen Babel / und die Mutter des Königs / und die Weiber des Königs / und seine Kämmerer; darzu führte er die Mächtigen im Lande von Jerusalem gefangen weg gen Babel.
 
-**16.** Und alle die vermögendsten Leute sieben⸗tausend / und der Zimmerleute und der Schmiede tausend. Alle diese waren Helden / so im Krieg geübt waren : und der König von Babel brachte sie gefangen gen Babel.
+**16.** Und alle die vermögendsten Leute sieben-tausend / und der Zimmerleute und der Schmiede tausend. Alle diese waren Helden / so im Krieg geübt waren: und der König von Babel brachte sie gefangen gen Babel.
 
 **17.** Und der König von Babel machte Matthanja seinen Vetter zum König an seine statt / und wandte seinen Namen Zidekijah.
 
-**18.** Ein und zwantzig Jahr alt war Zidekijah da er König ward / und regirte eilff Jahr zu Jerusalem : und seiner Mutter Namen war Hamutal eine Tochter Jeremia von Libna.
+**18.** Ein und zwantzig Jahr alt war Zidekijah da er König ward / und regirte eilff Jahr zu Jerusalem: und seiner Mutter Namen war Hamutal eine Tochter Jeremia von Libna.
 
 **19.** Und er thät was böse war in den Augen des HErrn / nach allem wie Jojakim gethan hatte.
 
-**20.** Dann es geschah also mit Jerusalem und mit Juda wegen des Zorns des HErrn / bis daß er sie von seinem Angesicht wegwarff : und Zidekijah ward abtrünnig vom König zu Babel.
+**20.** Dann es geschah also mit Jerusalem und mit Juda wegen des Zorns des HErrn / bis daß er sie von seinem Angesicht wegwarff: und Zidekijah ward abtrünnig vom König zu Babel.
 
 ### Das XXV. Capitel
 
 *Garaus des Jüdischen Königreichs / nebst Zerstörung Jerusalems und des Tempels / unter dem letzten König Zidekijah.*
 
-**1.** Und es begab sich im neunten Jahr seiner Regirung / im zehenden Monat / am zehenden des Monats / da kam Nebucadnezar der König zu Babel / er und seine gantze Heers⸗Macht / wider Jerusalem / und lagerte sich wider sie / und sie baueten Bollwercke wider dieselbe rings⸗umher.
+**1.** Und es begab sich im neunten Jahr seiner Regirung / im zehenden Monat / am zehenden des Monats / da kam Nebucadnezar der König zu Babel / er und seine gantze Heers-Macht / wider Jerusalem / und lagerte sich wider sie / und sie baueten Bollwercke wider dieselbe rings-umher.
 
 **2.** Also wurde die Stadt belagert bis ins eilffte Jahr des Königs Zidekijah.
 
 **3.** Am neunten des Monats da ward der Hunger starck in der Stadt / daß das Volck des Landes kein Brod hatte.
 
-**4.** Da wurde in die Stadt eingebrochen / und alle Kriegsmänner begaben sich des nachts auf den Weg nach dem Thor zwischen den zweyen Mauren / das bey des Königs Garten ist; die Chaldäer aber waren um die Stadt rings⸗umher: und man zog des Weges nach dem flachen Felde zu.
+**4.** Da wurde in die Stadt eingebrochen / und alle Kriegsmänner begaben sich des nachts auf den Weg nach dem Thor zwischen den zweyen Mauren / das bey des Königs Garten ist; die Chaldäer aber waren um die Stadt rings-umher: und man zog des Weges nach dem flachen Felde zu.
 
 **5.** Und das Heer der Chaldäer jagte hinter dem König her / und sie erreichten ihn in den flachen Feldern von Jericho / und sein gantzes Heer zerstreuete sich von ihm.
 
-**6.** Und sie griefen den König / und führten ihn hinauf zum König von Babel gen Riblah : da sprachen sie ein Urtheil über ihn.
+**6.** Und sie griefen den König / und führten ihn hinauf zum König von Babel gen Riblah: da sprachen sie ein Urtheil über ihn.
 
 **7.** Und sie schlachteten die Söhne Zidekijah für seinen Augen / und man verblendete dem Zidekijah die Augen / und er ließ ihn mit zwey ehernen Ketten binden / und sie brachten ihn gen Babel.
 
 **8.** Und im fünfften Monat / am siebenden des Monats / das war das neunzehende Jahr des Königs / Nebucadnezars des Königs zu Babel / da kam Nebusar Adan der Oberste der Trabanten / des Königs zu Babel Knecht / gen Jerusalem.
 
-**9.** Und er verbrannte das Haus des HErrn und das Haus des Königs / und alle Häuser zu Jerusalem ; und zwar alle grose Häuser verbrannte er mit Feur.
+**9.** Und er verbrannte das Haus des HErrn und das Haus des Königs / und alle Häuser zu Jerusalem; und zwar alle grose Häuser verbrannte er mit Feur.
 
-**10.** Und die Mauren Jerusalems rings⸗umher zerbrach die gantze Heers⸗Macht der Chaldäer die mit dem Obersten der Trabanten war.
+**10.** Und die Mauren Jerusalems rings-umher zerbrach die gantze Heers-Macht der Chaldäer die mit dem Obersten der Trabanten war.
 
 **11.** Das übrige Volck aber das in der Stadt war übrig geblieben / und die Ueberläuffer die zum König von Babel gefallen waren / und die übrige Menge / die führte Nebusar Adan der Trabanten Oberster gefangen weg.
 
@@ -9394,35 +9394,35 @@
 
 **14.** Und die Töpffen und die Schaufeln und die Messer und die Schaalen und alle eherne Gefässe / damit man dienete / nahmen sie weg.
 
-**15.** Darzu nahm der Trabanten Oberster die Pfannen und die Spreng⸗Becken / was gantz gülden und was gantz silbern war / hinweg.
+**15.** Darzu nahm der Trabanten Oberster die Pfannen und die Spreng-Becken / was gantz gülden und was gantz silbern war / hinweg.
 
-**16.** Die zwo Säulen / das eine Meer / und die Gestelle / die Salomo hatte machen lassen zum Hause des HErrn : Es war nicht zu wägen das Ertz aller dieser Gefässe.
+**16.** Die zwo Säulen / das eine Meer / und die Gestelle / die Salomo hatte machen lassen zum Hause des HErrn: Es war nicht zu wägen das Ertz aller dieser Gefässe.
 
-**17.** Achtzehen Ehlen war die Höhe der einen Säule / und der Krantz darauf war ehern / und die Höhe des Krantzes war drey Ehlen / und das Netz und die Granatäpffel an dem Krantz umher das war alles ehern : und deßgleichen hatte die andere Säule nebst dem Netz.
+**17.** Achtzehen Ehlen war die Höhe der einen Säule / und der Krantz darauf war ehern / und die Höhe des Krantzes war drey Ehlen / und das Netz und die Granatäpffel an dem Krantz umher das war alles ehern: und deßgleichen hatte die andere Säule nebst dem Netz.
 
 **18.** Und der Trabanten Oberster nahm Seraja den obersten Priester / und Zephanja den andern Priester / und drey Hüter der Schwellen.
 
-**19.** Auch nahm er aus der Stadt einen Kämmerer / der über die Kriegsleute gestellt war / und fünff Männer von denen die des Königs Angesicht sahen / die in der Stadt gefunden wurden : darzu den Schreiber des Heers⸗Obersten / der das Volck im Lande zum Krieg aufschrieb / und sechzig Mann vom Landvolck / die in der Stadt gefunden wurden.
+**19.** Auch nahm er aus der Stadt einen Kämmerer / der über die Kriegsleute gestellt war / und fünff Männer von denen die des Königs Angesicht sahen / die in der Stadt gefunden wurden: darzu den Schreiber des Heers-Obersten / der das Volck im Lande zum Krieg aufschrieb / und sechzig Mann vom Landvolck / die in der Stadt gefunden wurden.
 
 **20.** Und Nebusar Adan der Trabanten Oberster nahm sie weg / und führte sie zum König von Babel gen Riblah.
 
 **21.** Und der König von Babel schlug sie und tödtete sie zu Riblah im Lande Hemath. Also mußte Juda aus seinem Lande davon ziehen.
 
-**22.** Was aber das Volck anlangt das im Lande Juda übrig blieb / welches Nebucadnezar der König von Babel hatte übrig gelassen ; da bestellte er über dasselbe Gedalja den Sohn Ahikam des Sohns Saphans.
+**22.** Was aber das Volck anlangt das im Lande Juda übrig blieb / welches Nebucadnezar der König von Babel hatte übrig gelassen; da bestellte er über dasselbe Gedalja den Sohn Ahikam des Sohns Saphans.
 
 **23.** Als nun alle Obersten der Heere / sie nebst den Männern / es höreten / daß der König von Babel den Gedalja bestellt hatte / da kamen sie zu Gedalja gen Mizpa: nämlich Ismael der Sohn Nethanja / und Johanan der Sohn Kareah / und Seraja der Sohn Thanhumeth der Nethophatiter / und Jaasanja der Sohn des Maachatiters / sie nebst ihren Männern.
 
-**24.** Und Gedalja schwur ihnen und ihren Männern / und sprach zu ihnen: Förchtet euch nicht der Chaldäer Knechte zu seyn ! bleibet in dem Lande und dienet dem König von Babel / so wirds euch wolgeben!
+**24.** Und Gedalja schwur ihnen und ihren Männern / und sprach zu ihnen: Förchtet euch nicht der Chaldäer Knechte zu seyn! bleibet in dem Lande und dienet dem König von Babel / so wirds euch wolgeben!
 
 **25.** Es geschah aber im siebenden Monat da kam Ismael der Sohn Nethanja des Sohns Elisama / vom königlichen Samen / und zehen Männer mit ihm / und schlugen den Gedalja daß er starb; darzu die Juden und die Chaldäer die bey ihm waren zu Mizpa.
 
-**26.** Da machte sich das gantze Volck auf / vom Kleinsten und bis zum Grösten / und die Obersten der Heere / und kamen in Egypten : Dann sie forchten sich vor den Chaldäern.
+**26.** Da machte sich das gantze Volck auf / vom Kleinsten und bis zum Grösten / und die Obersten der Heere / und kamen in Egypten: Dann sie forchten sich vor den Chaldäern.
 
-**27.** Und es geschah im sieben und dreyßigsten Jahr der Wegführung Jojachins des Königs Juda im zwölfften Monat / am sieben und zwantzigsten des Monats / da erhub Evil Merodach der König zu Babel / in dem Jahr da er König wurde / das Haupt Jojachins des Königs Juda aus dem Gefangen⸗Hause.
+**27.** Und es geschah im sieben und dreyssigsten Jahr der Wegführung Jojachins des Königs Juda im zwölfften Monat / am sieben und zwantzigsten des Monats / da erhub Evil Merodach der König zu Babel / in dem Jahr da er König wurde / das Haupt Jojachins des Königs Juda aus dem Gefangen-Hause.
 
 **28.** Und er redete freundlich mit ihm / und setzte seinen Stul über die Stüle der Könige die bey ihm zu Babel waren.
 
-**29.** Und er veränderte die Kleider seines Gefängnisses : daß er stäts das Brod vor seinem Angesicht aß alle die Tage seines Lebens.
+**29.** Und er veränderte die Kleider seines Gefängnisses: daß er stäts das Brod vor seinem Angesicht aß alle die Tage seines Lebens.
 
 **30.** Und was seinen Unterhalt betrifft / so ward ihm ein stäter Unterhalt vom König gegeben / was auf ieden Tag beschieden war / alle die Tage seines Lebens.
 
@@ -9430,7 +9430,7 @@
 
 ### Das I. Capitel
 
-*Geschlecht⸗Register der Patriarchen.*
+*Geschlecht-Register der Patriarchen.*
 
 **1.** Adam / Seth / Enos.
 
@@ -9542,7 +9542,7 @@
 
 ### Das II. Capitel
 
-*Geschlecht⸗Register Juda.*
+*Geschlecht-Register Juda.*
 
 **1.** Diß waren die Söhne Israels: Ruben / Simeon / Levi und Juda / Isaschar und Sebulon /
 
@@ -9586,11 +9586,11 @@
 
 **21.** Darnach aber gieng Hezron zu der Tochter Machir des Vaters Gilead ein / und er nahm sie da er sechzig Jahr alt war / und sie gebahr ihm den Segub.
 
-**22.** Segub aber zeugete den Jair / und der hatte drey und zwanzig Städte im Lande Gilead.
+**22.** Segub aber zeugete den Jair / und der hatte drey und zwantzig Städte im Lande Gilead.
 
 **23.** Und er nahm von den Gesuritern und Syrern die Dörffer Jairs / nebst Kenath und ihren Töchtern / sechzig Städte. Alle diese waren Söhne Machirs des Vaters Gilead.
 
-**24.** Und nach dem Tod Hezrons zu Caleb⸗Ephrata da gebahr Hezrons Weib Abia ihm auch den Ashur den Vater Thekoa.
+**24.** Und nach dem Tod Hezrons zu Caleb-Ephrata da gebahr Hezrons Weib Abia ihm auch den Ashur den Vater Thekoa.
 
 **25.** Und es waren die Söhne Jerahmeels des Erstgebohrnen von Hezron / der Erstgebohrne Ram / hernach Buna und Oren und Ozem / von Ahija.
 
@@ -9632,7 +9632,7 @@
 
 **44.** Und Sema zeugete den Raham den Vater Jorkeams / und Rekem zeugete den Sammai.
 
-**45.** Und Sammai Sohn war Maon / und Maon war der Vater von Beth⸗Zur.
+**45.** Und Sammai Sohn war Maon / und Maon war der Vater von Beth-Zur.
 
 **46.** Und Epha das Kebsweib Calebs gebahr den Haran und den Moza und den Gases: Haran aber zeugete den Gases.
 
@@ -9642,21 +9642,21 @@
 
 **49.** Sie gebahr auch Saaph den Vater Madmanna / den Seva den Vater Machbena und den Vater Gibea. Die Tochter Calebs aber war Achsa.
 
-**50.** Diß waren die Söhne Calebs / des Sohns Hur des Erstgebohrnen von Ephrata / Sobal der Vater von Kiriath⸗Jearim.
+**50.** Diß waren die Söhne Calebs / des Sohns Hur des Erstgebohrnen von Ephrata / Sobal der Vater von Kiriath-Jearim.
 
-**51.** Salma der Vater von Beth⸗Lehem / Hareph der Vater von Beth⸗Geder.
+**51.** Salma der Vater von Beth-Lehem / Hareph der Vater von Beth-Geder.
 
-**52.** Und Sobal der Vater von Kiriath⸗Jearim hatte zu Söhnen Haroeh / Chazi⸗Hammenuchoth.
+**52.** Und Sobal der Vater von Kiriath-Jearim hatte zu Söhnen Haroeh / Chazi-Hammenuchoth.
 
-**53.** Und die Geschlechter von Kiriath⸗Jearim waren die Jethriter und die Puthiter und die Sumathiter und die Misrahiter. Von diesen sind herkommen die Zaregathiter und die Esthauliter.
+**53.** Und die Geschlechter von Kiriath-Jearim waren die Jethriter und die Puthiter und die Sumathiter und die Misrahiter. Von diesen sind herkommen die Zaregathiter und die Esthauliter.
 
-**54.** Die Söhne von Salma waren Bethlehem und die Netophathiter / Atrot / Beth⸗Joab / und die Chazi⸗Hammanathiter / die Zorhiter.
+**54.** Die Söhne von Salma waren Bethlehem und die Netophathiter / Atrot / Beth-Joab / und die Chazi-Hammanathiter / die Zorhiter.
 
 **55.** Und die Geschlechter der Schreiber die zu Jabbez wohneten waren die Thirhathiter / Simchathiter / Suchathiter. Dieses waren die Kiniter / die gekommen sind von Hammath dem Vater des Hauses Rechab.
 
 ### Das III. Capitel
 
-*Davids Familie und Geschlecht⸗Register.*
+*Davids Familie und Geschlecht-Register.*
 
 **1.** Und diß waren die Söhne Davids die ihm zu Hebron gebohren sind: Der Erstgebohrne Amnon von Ahinoam der Jisreelitin; der ander Daniel von Abigail der Carmelitin:
 
@@ -9666,7 +9666,7 @@
 
 **4.** Sechs wurden ihm gebohren zu Hebron: und er regirte daselbst sieben Jahr und sechs Monat; und drey und dreyssig Jahre regirte er zu Jerusalem.
 
-**5.** Und diese wurden ihm gebohren zu Jerusalem; Simea und Sobab und Nathan und Salomo / die viere: von Bath⸗Sua der Tochter Ammiels.
+**5.** Und diese wurden ihm gebohren zu Jerusalem; Simea und Sobab und Nathan und Salomo / die viere: von Bath-Sua der Tochter Ammiels.
 
 **6.** Und Jibhar und Elisama und Eliphelet /
 
@@ -9696,7 +9696,7 @@
 
 **19.** Und die Söhne Pedaja waren Zerubbabel und Simei: und die Söhne Zerubbabels waren Mesullam und Hananja / und ihre Schwester war Selomith.
 
-**20.** Darzu Hasuba und Ohel und Berechja und Hasadja / Jusab⸗Hesed / die fünffe.
+**20.** Darzu Hasuba und Ohel und Berechja und Hasadja / Jusab-Hesed / die fünffe.
 
 **21.** Und die Söhne Hananja waren Pelatja und Jesaja / die Söhne Rephaja / die Söhne Arnans / die Söhne Obadja / die Söhne Sechanja.
 
@@ -9708,7 +9708,7 @@
 
 ### Das IV. Capitel
 
-*Noch mehr besondere Familien des Stamms Juda / ausser der Linie Christi: und das Geschlecht⸗Register Simeons mit ihren Wohnungen.*
+*Noch mehr besondere Familien des Stamms Juda / ausser der Linie Christi: und das Geschlecht-Register Simeons mit ihren Wohnungen.*
 
 **1.** Die Söhne Juda waren Perez / Hezron und Charmi und Hur und Sobal.
 
@@ -9732,7 +9732,7 @@
 
 **11.** Chelub aber der Bruder Suha zeugete den Mehir / der war der Vater Esthon.
 
-**12.** Und Esthon zeugete den Beth⸗Rapha und den Paseha / und den Tehinna den Vater von Ir⸗Nahas. Diß sind die Männer von Recha.
+**12.** Und Esthon zeugete den Beth-Rapha und den Paseha / und den Tehinna den Vater von Ir-Nahas. Diß sind die Männer von Recha.
 
 **13.** Und die Söhne Kenas waren Othniel und Serahja: Die Söhne Othniels aber waren Hathath.
 
@@ -9748,7 +9748,7 @@
 
 **19.** Und die Söhne des Jüdischen Weibes / der Schwester Naham / waren / der Vater Kegila der Garmiter / und Esthemoha der Maechathiter.
 
-**20.** Und die Söhne Simons waren Ammon und Rinna / Ben⸗Hanan und Thilon. Und die Söhne Jishi waren Soheth und BenSoheth.
+**20.** Und die Söhne Simons waren Ammon und Rinna / Ben-Hanan und Thilon. Und die Söhne Jishi waren Soheth und BenSoheth.
 
 **21.** Die Söhne Sela des Sohns Juda waren / Er der Vater Lecha / und Laeda der Vater Maresa / und die Geschlechter des Hauses derer so das feine Linnen arbeiteten im Hause Asbea.
 
@@ -9764,17 +9764,17 @@
 
 **27.** Simei aber hatte sechzehen Söhne und sechs Töchter; seine Brüder aber hatten nicht viel Söhne; und ihr gantzes Geschlecht vermehrete sich nicht wie die Kinder Juda.
 
-**28.** Und sie wohneten zu Beer⸗Seba und Molada und Hazar⸗Sual;
+**28.** Und sie wohneten zu Beer-Seba und Molada und Hazar-Sual;
 
 **29.** Und zu Bilha und zu Ezem und zu Tholad;
 
 **30.** Und zu Bethuel und zu Horma und zu Ziklag;
 
-**31.** Und zu Beth⸗Markaboth und zu Hazar⸗Susim und zu Beth⸗Biri und zu Saaraim. Diß waren ihre Städte / bis daß David König wurde.
+**31.** Und zu Beth-Markaboth und zu Hazar-Susim und zu Beth-Biri und zu Saaraim. Diß waren ihre Städte / bis daß David König wurde.
 
 **32.** Und ihre Dörffer waren Etam und Ajin / Rimmon und Thochen und Asan; fünff Städte.
 
-**33.** Und alle ihre Dörffer / die um diese Städte her waren bis gen Baal. Diß waren ihre Wohnungen und ihre Geschlechts⸗Register unter ihnen.
+**33.** Und alle ihre Dörffer / die um diese Städte her waren bis gen Baal. Diß waren ihre Wohnungen und ihre Geschlechts-Register unter ihnen.
 
 **34.** Und Mesobab und Jamlech und Josa der Sohn Amazia;
 
@@ -9784,7 +9784,7 @@
 
 **37.** Und Sisa der Sohn Siphei des Sohns Allons des Sohns Jedaja des Sohns Simri des Sohns Semaja.
 
-**38.** Diese wurden berühmt als Fürsten in ihren Geschlechten / und ihrer Väter⸗Haus brach aus in die Menge.
+**38.** Diese wurden berühmt als Fürsten in ihren Geschlechten / und ihrer Väter-Haus brach aus in die Menge.
 
 **39.** Und sie zogen hin da man gen Gedor geht / bis gegen Aufgang des Thals / daß sie Weyde suchten für ihre Schafe.
 
@@ -9798,9 +9798,9 @@
 
 ### Das V. Capitel
 
-*Geschlecht⸗Register und Wohnungen Rubens / Gads / und des halben Stamms Manasseh.*
+*Geschlecht-Register und Wohnungen Rubens / Gads / und des halben Stamms Manasseh.*
 
-**1.** Und die Söhne Rubens / des Erstgebohrnen Israels / (dann er war der Erstgebohrne; aber da er seines Vaters Bett entheiliget hatte / ward seine erste Gebuhrt gegeben den Söhnen Josephs des Sohns Israel / aber nicht daß sie im Geschlecht⸗Register zur Erstgebuhrt gerechnet würden:
+**1.** Und die Söhne Rubens / des Erstgebohrnen Israels / (dann er war der Erstgebohrne; aber da er seines Vaters Bett entheiliget hatte / ward seine erste Gebuhrt gegeben den Söhnen Josephs des Sohns Israel / aber nicht daß sie im Geschlecht-Register zur Erstgebuhrt gerechnet würden:
 
 **2.** Dann Juda wurde mächtig unter seinen Brüdern / und zum Fürsten für jenem; die Erstgebuhrt aber wurde dem Joseph:)
 
@@ -9810,11 +9810,11 @@
 
 **5.** Micha dessen Sohn / Reaja dessen Sohn / Baal dessen Sohn /
 
-**6.** Beera dessen Sohn / welchen Thilgath⸗Pilneser der König von Assyrien gefangen weggeführete. Derselbe war ein Fürst unter den Rubenitern.
+**6.** Beera dessen Sohn / welchen Thilgath-Pilneser der König von Assyrien gefangen weggeführete. Derselbe war ein Fürst unter den Rubenitern.
 
-**7.** Aber was anlangt seine Brüder unter seinen Geschlechten / da sie im Geschlecht⸗Register nach ihren Gebuhrten gerechnet wurden / waren die Häupter Jegiel und Secharia.
+**7.** Aber was anlangt seine Brüder unter seinen Geschlechten / da sie im Geschlecht-Register nach ihren Gebuhrten gerechnet wurden / waren die Häupter Jegiel und Secharia.
 
-**8.** Und Bela der Sohn Asas des Sohns Sema des Sohns Joel / derselbe wohnete zu Aroer / und bis gen Nebo und Baal⸗Meon.
+**8.** Und Bela der Sohn Asas des Sohns Sema des Sohns Joel / derselbe wohnete zu Aroer / und bis gen Nebo und Baal-Meon.
 
 **9.** Gegen dem Aufgang aber wohnete er bis man kommt an die Wüste / vom Fluß Phrat an. Dann ihres Viehes war viel im Lande Gilead.
 
@@ -9832,29 +9832,29 @@
 
 **16.** Und sie wohneten in Gilead / in Basan / und in ihren Töchtern / und in allen Vorstädten von Saron / nach ihren Ausgängen.
 
-**17.** Diese alle wurden im Geschlecht⸗Register gerechnet in den Tagen Jothams des Königs Juda / und in den Tagen Jerobeams des Königs Israel.
+**17.** Diese alle wurden im Geschlecht-Register gerechnet in den Tagen Jothams des Königs Juda / und in den Tagen Jerobeams des Königs Israel.
 
-**18.** Der Söhne Rubens und der Gaditer und des halben Stamms Manasseh / von den Tapffersten / der Männer die Schild und Schwerdt führeten / und den Bogen spannen konten / und im Krieg erfahren waren / der waren vier und viertzig tausend und sieben⸗hundert und sechzig / die ins Heer auszogen.
+**18.** Der Söhne Rubens und der Gaditer und des halben Stamms Manasseh / von den Tapffersten / der Männer die Schild und Schwerdt führeten / und den Bogen spannen konten / und im Krieg erfahren waren / der waren vier und viertzig tausend und sieben-hundert und sechzig / die ins Heer auszogen.
 
-**19.** Und sie führeten Krieg mit den Hagaritern / nebst Jetur und Naphis und Nodab.
+**19.** Und sie führten Krieg mit den Hagaritern / nebst Jetur und Naphis und Nodab.
 
 **20.** Und es ward ihnen geholffen wider sie / und die Hagariter wurden in ihre Hand gegeben / und alle die mit ihnen waren. Dann sie schryen zu GOtt in dem Streit / und er ließ sich von ihnen erbitten: Dann sie vertraueten auf ihn.
 
-**21.** Und sie führeten ihr Vieh weg: von ihren Camelen fünffzig⸗tausend / und von Schaafen zweyhundert und fünffzig⸗tausend / und von Eseln zwey⸗tausend / und von Menschen⸗Seelen hundert⸗tausend.
+**21.** Und sie führeten ihr Vieh weg: von ihren Camelen fünffzig-tausend / und von Schaafen zweyhundert und fünffzig-tausend / und von Eseln zwey-tausend / und von Menschen-Seelen hundert-tausend.
 
 **22.** Dann es fielen viel Verwundete / dieweil der Streit von GOtt war: und sie wohneten an ihrer statt / bis zu der Gefangenschafft zu.
 
-**23.** Und die Söhne vom halben Stamm Manasseh die wohneten in dem Lande. Es vermehrten sich dieselben von Basan an bis gen Baal⸗Hermon / und Senir / und den Berg Hermon.
+**23.** Und die Söhne vom halben Stamm Manasseh die wohneten in dem Lande. Es vermehrten sich dieselben von Basan an bis gen Baal-Hermon / und Senir / und den Berg Hermon.
 
 **24.** Und dieses waren die Häupter des Hauses ihrer Väter; nämlich Epher und Jishi und Eliel und Asriel und Jeremia und Hodavja und Jachdiel: Männer so tapffere Helden und berühmte Leute waren / die Häupter im Hause ihrer Väter.
 
 **25.** Und sie handelten untreu an dem GOtt ihrer Väter / und hureten den Götzen der Völcker im Lande nach / die GOtt vor ihnen her vertilget hatte.
 
-**26.** Da erweckte der GOtt Israels den Geist Phuls des Königs in Assyrien / und den Geist Thilgath⸗Pilnesers des Königs in Asshyrien / und führte sie gefangen weg die Rubeniter und die Gaditer und den halben Stamm Manasseh / und brachte sie gen Helah und Habor und Hara / und an den Fluß Gosan / bis auf diesen Tag.
+**26.** Da erweckte der GOtt Israels den Geist Phuls des Königs in Assyrien / und den Geist Thilgath-Pilnesers des Königs in Assyrien / und führte sie gefangen weg die Rubeniter und die Gaditer und den halben Stamm Manasseh / und brachte sie gen Helah und Habor und Hara / und an den Fluß Gosan / bis auf diesen Tag.
 
 ### Das VI. Capitel
 
-*Geschlecht⸗Register des Stamms Levi / nebst der Leviten Verrichtungen und Wohnungen.*
+*Geschlecht-Register des Stamms Levi / nebst der Leviten Verrichtungen und Wohnungen.*
 
 **1.** Die Söhne Levi waren / Gerson / Kahath und Merari.
 
@@ -9874,7 +9874,7 @@
 
 **9.** Und Ahimaaz zeugete den Asarja / und Asarja zeugete den Johanan.
 
-**10.** Und Johanan zeugete den Asarja: Dieser ists der das Priester⸗Amt verwaltete in dem Hause das Salomo bauete zu Jerusalem.
+**10.** Und Johanan zeugete den Asarja: Dieser ists der das Priester-Amt verwaltete in dem Hause das Salomo bauete zu Jerusalem.
 
 **11.** Und Asarja zeugete den Amarja / und Amarja zeugete den Ahitub.
 
@@ -9952,7 +9952,7 @@
 
 **48.** Ihre Brüder aber die Leviten waren gegeben zu allerley Dienst an der Wohnung des Hauses GOttes.
 
-**49.** Aharon aber und seine Söhne räucherten auf dem Brandopffers⸗Altar und auf dem Rauch⸗Altar / bey allem Geschäffte im Allerheiligsten / und Israel zu versöhnen / nach allem wie Moseh der Knecht GOttes geboten hatte.
+**49.** Aharon aber und seine Söhne räucherten auf dem Brandopffers-Altar und auf dem Rauch-Altar / bey allem Geschäffte im Allerheiligsten / und Israel zu versöhnen / nach allem wie Moseh der Knecht GOttes geboten hatte.
 
 **50.** Und diß sind die Söhne Aharons: Eleasar sein Sohn / Pinehas dessen Sohn / Abisua dessen Sohn /
 
@@ -9972,7 +9972,7 @@
 
 **58.** Und Hilen mit dessen Vorstädten / Debir mit dessen Vorstädten;
 
-**59.** Und Asan mit dessen Vorstädten / und Beth⸗Semes mit dessen Vorstädten;
+**59.** Und Asan mit dessen Vorstädten / und Beth-Semes mit dessen Vorstädten;
 
 **60.** Und vom Stamm Benjamin Geba mit dessen Vorstädten / und Alemeth mit dessen Vorstädten / und Anathot mit dessen Vorstädten. Aller ihrer Städte waren dreyzehen Städte in ihren Geschlechten.
 
@@ -9992,7 +9992,7 @@
 
 **68.** Und Jokmeam mit dessen Vorstädten / und Bethhoron mit dessen Vorstädten;
 
-**69.** Und Ajjalon mit dessen Vorstädten / und Gath⸗Rimmon mit dessen Vorstädten.
+**69.** Und Ajjalon mit dessen Vorstädten / und Gath-Rimmon mit dessen Vorstädten.
 
 **70.** Darzu von dem halben Stamm Manasseh Aner mit dessen Vorstädten / und Bileam mit dessen Vorstädten / dem Geschlecht der Söhne Kahaths / die da übrig waren.
 
@@ -10020,7 +10020,7 @@
 
 ### Das VII. Capitel
 
-*Geschlecht⸗Register von den 6 übrigen Stämmen / mit ihrer Wohnung und Anzahl.*
+*Geschlecht-Register von den 6 übrigen Stämmen / mit ihrer Wohnung und Anzahl.*
 
 **1.** Und die Söhne Isaschar waren Thola und Phua / Jasub und Simron / die viere.
 
@@ -10028,21 +10028,21 @@
 
 **3.** Und die Söhne Ussi waren Jisrahja; und die Söhne Jisrahja waren Michael und Obadja und Joel / Jissijah: Diese alle waren fünff Häupter.
 
-**4.** Und mit ihnen waren nach ihren Geschlechten im Hause ihrer Väter die Truppen des Kriegs⸗Heers / sechs und dreyssig tausend. Dann sie hatten viel Weiber und Söhne.
+**4.** Und mit ihnen waren nach ihren Geschlechten im Hause ihrer Väter die Truppen des Kriegs-Heers / sechs und dreyssig tausend. Dann sie hatten viel Weiber und Söhne.
 
-**5.** Und ihrer Brüder in allen Geschlechten Isaschar / die sehr tapffere Helden waren / waren sieben und achtzig tausend / die alle nach dem Geschlecht⸗Register gerechnet wurden.
+**5.** Und ihrer Brüder in allen Geschlechten Isaschar / die sehr tapffere Helden waren / waren sieben und achtzig tausend / die alle nach dem Geschlecht-Register gerechnet wurden.
 
 **6.** Von Benjamin waren Bela und Becher und Jedihael / die drey.
 
-**7.** Und die Söhne Bela waren Ezbon und Ussi und Ussiel und Jerimoth und Iri / die fünffe / die Häupter im Hause der Väter und sehr tapffere Helden waren: und sie wurden nach dem Geschlecht⸗Register gerechnet zwey und zwantzig⸗tausend und vier und dreyssig.
+**7.** Und die Söhne Bela waren Ezbon und Ussi und Ussiel und Jerimoth und Iri / die fünffe / die Häupter im Hause der Väter und sehr tapffere Helden waren: und sie wurden nach dem Geschlecht-Register gerechnet zwey und zwantzig-tausend und vier und dreyssig.
 
 **8.** Und die Söhne Bechers waren Semira und Joas und Elieser und Elioenai und Omri und Jeremoth und Abijah und Anathoth und Alemeth: Alle diese waren die Söhne Bechers.
 
-**9.** Und sie wurden nach dem Geschlecht⸗Register gerechnet in ihren Geschlechten / die Häupter im Hause ihrer Väter / so tapffere Helden waren / zwantzig⸗tausend und zweyhundert.
+**9.** Und sie wurden nach dem Geschlecht-Register gerechnet in ihren Geschlechten / die Häupter im Hause ihrer Väter / so tapffere Helden waren / zwantzig-tausend und zweyhundert.
 
 **10.** Und die Söhne Jedihaels waren Bilhan; und die Söhne Bilhans Jeus und Benjamin und Ehud und Kenaena und Sethan und Tharsis und Ahisahar.
 
-**11.** Diese alle waren Söhne Jedihaels / so Häupter der Väter und sehr tapffere Helden waren / siebenzehen⸗tausend und zweyhundert / die ins Heer auszogen in den Streit.
+**11.** Diese alle waren Söhne Jedihaels / so Häupter der Väter und sehr tapffere Helden waren / siebenzehen-tausend und zweyhundert / die ins Heer auszogen in den Streit.
 
 **12.** Und Suppim und Huppim waren Söhne von Ir / Hussim von den Söhnen Ahers.
 
@@ -10068,7 +10068,7 @@
 
 **23.** Und er gieng zu seinem Weibe ein / und sie ward schwanger / und gebahr einen Sohn / und er nennte seinen Namen Beria: Dann sie war unglücklich in seinem Hause.
 
-**24.** Seine Tochter aber war Seera / und sie bauete das niedere und das obere Bethhoron und Ussen⸗Seera.
+**24.** Seine Tochter aber war Seera / und sie bauete das niedere und das obere Bethhoron und Ussen-Seera.
 
 **25.** Es war auch Rephah dessen Sohn / und Reseph und Thelah dessen Söhne / und Thaban dessen Sohn /
 
@@ -10076,9 +10076,9 @@
 
 **27.** Non dessen Sohn / Josua dessen Sohn.
 
-**28.** Und ihre Besitzung und ihre Wohnungen waren Beth⸗El und ihre Töchter / und gegen dem Aufgang Naeran / und gegen Abend Geser und ihre Töchter / und Sechem und ihre Töchter / bis gen Assa und ihre Töchter.
+**28.** Und ihre Besitzung und ihre Wohnungen waren Beth-El und ihre Töchter / und gegen dem Aufgang Naeran / und gegen Abend Geser und ihre Töchter / und Sechem und ihre Töchter / bis gen Assa und ihre Töchter.
 
-**29.** Und an der Seite der Kinder Manasseh Beth⸗Sean und ihre Töchter / Thaenach und ihre Töchter / Megiddo und ihre Töchter / Dor und ihre Töchter. In diesen wohneten die Kinder Josephs des Sohns Israel.
+**29.** Und an der Seite der Kinder Manasseh Beth-Sean und ihre Töchter / Thaenach und ihre Töchter / Megiddo und ihre Töchter / Dor und ihre Töchter. In diesen wohneten die Kinder Josephs des Sohns Israel.
 
 **30.** Die Söhne Asers waren Jimna und Jisva und Jisvi und Beria / und Serah war ihre Schwester.
 
@@ -10100,11 +10100,11 @@
 
 **39.** Und die Söhne Ulla waren Arah und Hanniel und Rizja.
 
-**40.** Alle diese Söhne Asers waren Häupter im Hause der Väter / auserlesene sehr tapffere Helden / die Fürnehmsten von den Fürsten: und sie wurden nach dem Geschlecht⸗Register gerechnet zum Heer in den Streit; da waren der Männer nach ihrer Zahl sechs und zwantzig⸗tausend.
+**40.** Alle diese Söhne Asers waren Häupter im Hause der Väter / auserlesene sehr tapffere Helden / die Fürnehmsten von den Fürsten: und sie wurden nach dem Geschlecht-Register gerechnet zum Heer in den Streit; da waren der Männer nach ihrer Zahl sechs und zwantzig-tausend.
 
 ### Das VIII. Capitel
 
-*Ausführlicheres Geschlecht⸗Register Benjamins um Sauls willen.*
+*Ausführlicheres Geschlecht-Register Benjamins um Sauls willen.*
 
 **1.** Und Benjamin zeugete den Bela seinen Erstgebohrnen / Asbel den andern / und Ahrah den dritten;
 
@@ -10170,9 +10170,9 @@
 
 **32.** Mikloth aber zeugete den Simea / und es wohneten auch diese gegen ihren Brüdern über zu Jerusalem bey ihren Brüdern.
 
-**33.** Und Ner zeugete den Kis / und Kis zeugete den Saul / und Saul zeugete den Jonathan und den Malchi⸗Sua und den Abinadab und den Esbaal.
+**33.** Und Ner zeugete den Kis / und Kis zeugete den Saul / und Saul zeugete den Jonathan und den Malchi-Sua und den Abinadab und den Esbaal.
 
-**34.** Und der Sohn Jonathans war Merib⸗Baal / und Merib⸗Baal zeugete den Micha.
+**34.** Und der Sohn Jonathans war Merib-Baal / und Merib-Baal zeugete den Micha.
 
 **35.** Und die Söhne Micha waren Pithon und Melech und Thaerea und Ahas.
 
@@ -10184,13 +10184,13 @@
 
 **39.** Und die Söhne Eseks seines Bruders waren / Ulam sein Erstgebohrner / Jeus der andere / und Eliphelet der dritte.
 
-**40.** Und die Söhne Ulams waren Männer so tapffere Helden waren / die den Bogen spanneten / und hatten viel Söhne und Sohns⸗Söhne / hundert und fünffzig. Diese sind alle von den Söhnen Benjamins.
+**40.** Und die Söhne Ulams waren Männer so tapffere Helden waren / die den Bogen spanneten / und hatten viel Söhne und Sohns-Söhne / hundert und fünffzig. Diese sind alle von den Söhnen Benjamins.
 
 ### Das IX. Capitel
 
 *Inwohner zu Jerusalem und Gibeon / theils vor- theils nach der Babylonischen Gefangenschafft.*
 
-**1.** Und gantz Israel wurde nach den Geschlecht⸗Registern gerechnet / und siehe sie sind angeschrieben im Buch der Könige Israels. Die von Juda aber wurden weggeführt gen Babel um ihrer Untreu willen.
+**1.** Und gantz Israel wurde nach den Geschlecht-Registern gerechnet / und siehe sie sind angeschrieben im Buch der Könige Israels. Die von Juda aber wurden weggeführt gen Babel um ihrer Untreu willen.
 
 **2.** Die ersteren Einwohner aber / welche in ihrer Besitzung in ihren Städten waren / die waren Israel / die Priester / die Leviten / und die Nethinim.
 
@@ -10232,11 +10232,11 @@
 
 **21.** Secharja der Sohn Meselemja war Thorhüter an der Thür der Hütte der Zusammenkunfft.
 
-**22.** Alle diese waren auserlesen zu Thorhütern an den Schwellen / zweyhundert und zwölffe. Diese waren in ihren Dörffern nach dem Geschlecht⸗Register gerechnet. Diese hatte David und Samuel der Seher angeordnet in ihrem Amt.
+**22.** Alle diese waren auserlesen zu Thorhütern an den Schwellen / zweyhundert und zwölffe. Diese waren in ihren Dörffern nach dem Geschlecht-Register gerechnet. Diese hatte David und Samuel der Seher angeordnet in ihrem Amt.
 
 **23.** Darum waren sie und ihre Söhne an den Thoren im Hause des HErrn / im Hause der Hütten / an den Wachten.
 
-**24.** Sie waren die Thor⸗Hüter gegen die vier Winde / gegen Aufgang / gegen Abend / gegen Mitternacht und gegen Mittag.
+**24.** Sie waren die Thor-Hüter gegen die vier Winde / gegen Aufgang / gegen Abend / gegen Mitternacht und gegen Mittag.
 
 **25.** Ihre Brüder aber waren in ihren Dörffern / daß sie hereinkämen nach sieben Tagen von Zeit zu Zeit mit ihnen.
 
@@ -10266,9 +10266,9 @@
 
 **38.** Und Mikloth zeugete den Simeam; und diese wohneten auch gegen ihren Brüdern über zu Jerusalem bey ihren Brüdern.
 
-**39.** Ner aber zeugete den Kis / und Kis zeugete den Saul / und Saul zeugete den Jonathan und den Malchi⸗Sua und den Abinadab und den Esbaal.
+**39.** Ner aber zeugete den Kis / und Kis zeugete den Saul / und Saul zeugete den Jonathan und den Malchi-Sua und den Abinadab und den Esbaal.
 
-**40.** Und der Sohn Jonathans war Merib⸗Baal: und Meri⸗Baal zeugete den Micha.
+**40.** Und der Sohn Jonathans war Merib-Baal: und Meri-Baal zeugete den Micha.
 
 **41.** Und die Söhne Micha waren Pithon und Melech und Thaherea.
 
@@ -10298,9 +10298,9 @@
 
 **8.** Und es geschah des andern Tages / da kamen die Philister die Erschlagenen auszuziehen; und sie funden Saul und seine Söhne liegen auf dem Berge Gilboa.
 
-**9.** Und sie zogen ihn aus / und nahmen sein Haupt und seine Waffen / und sandten sie im Land der Philister rings⸗umher / es zu verkündigen bey ihren Götzen und bey dem Volck.
+**9.** Und sie zogen ihn aus / und nahmen sein Haupt und seine Waffen / und sandten sie im Land der Philister rings-umher / es zu verkündigen bey ihren Götzen und bey dem Volck.
 
-**10.** Und sie legten seine Waffen ins Haus ihres Gottes / und seine Hirn⸗Schaale häfften sie an im Hause Dagon.
+**10.** Und sie legten seine Waffen ins Haus ihres Gottes / und seine Hirn-Schaale häfften sie an im Hause Dagon.
 
 **11.** Da nun alle die zu Jabes in Gilead waren höreten alles was die Philister an Saul gethan hatten;
 
@@ -10328,7 +10328,7 @@
 
 **7.** Also wohnete David in der Vestung. Daher nennte man sie Davids Stadt.
 
-**8.** Und er bauete die Stadt rings⸗umher / von den Vestungs⸗Wercken an und bis gantz umher. Joab aber ließ die übrigen in der Stadt leben.
+**8.** Und er bauete die Stadt rings-umher / von den Vestungs-Wercken an und bis gantz umher. Joab aber ließ die übrigen in der Stadt leben.
 
 **9.** Und David fuhr fort und wurde immer gröser / und der HErr der Heerschaaren war mit ihm.
 
@@ -10338,7 +10338,7 @@
 
 **12.** Und nach ihm war Eleasar der Sohn Dodo der Ahohiter: derselbe war unter den dreyen Helden.
 
-**13.** Dieser war mit David zu Pas⸗Dammim / als die Philister sich daselbst versammlet hatten zum Streit / und es war da ein Stück Ackers voll Gersten; und das Volck flohe vor den Philistern.
+**13.** Dieser war mit David zu Pas-Dammim / als die Philister sich daselbst versammlet hatten zum Streit / und es war da ein Stück Ackers voll Gersten; und das Volck flohe vor den Philistern.
 
 **14.** Da traten sie mitten auf das Stück / und erretteten es / und schlugen die Philister; und der HErr erlösete sie durch ein gros Heyl.
 
@@ -10350,19 +10350,19 @@
 
 **18.** Da brachen die drey durch ins Lager der Philister / und schöpfften des Wassers aus dem Brunnen zu Bethlehem der unter dem Thor war / und trugens und brachtens zu David. Aber David wollte es nicht trincken / sondern goß es dem HErrn aus.
 
-**19.** Und er sprach: Das laß mein GOtt ferne von mir seyn / daß ich dieses thun sollte! Sollte ich das Blut dieser Männer in ihrer Lebens⸗Gefahr trincken? Dann sie haben es mit ihres Lebens Gefahr hergebracht: Darum wollte er es nicht trincken. Dieses haben die drey Helden gethan.
+**19.** Und er sprach: Das laß mein GOtt ferne von mir seyn / daß ich dieses thun sollte! Sollte ich das Blut dieser Männer in ihrer Lebens-Gefahr trincken? Dann sie haben es mit ihres Lebens Gefahr hergebracht: Darum wollte er es nicht trincken. Dieses haben die drey Helden gethan.
 
 **20.** Und Abisai / der Bruder Joabs / derselbe war ein Fürnehmster unter dreyen: und er hub seinen Spieß auf wider dreyhundert die erschlagen wurden: und er war berühmt unter den dreyen.
 
 **21.** Von den dreyen war er geehrt für den zweyen / und war ihr Oberster: aber er kam nicht an jene drey.
 
-**22.** Benaja der Sohn Jojada / eines tapfern Manns Sohn / gros von Thaten / von Kabzeel / derselbe schlug zween Helden der Moabiter / und er gieng hinab und schlug einen Löwen mitten in einer Gruben zur Schnee⸗Zeit.
+**22.** Benaja der Sohn Jojada / eines tapfern Manns Sohn / gros von Thaten / von Kabzeel / derselbe schlug zween Helden der Moabiter / und er gieng hinab und schlug einen Löwen mitten in einer Gruben zur Schnee-Zeit.
 
-**23.** Und er schlug auch einen Egyptischen Mann / einen sehr langen Mann von fünff Ellen / und der Egypter hatte einen Spieß in der Hand wie ein Weberbaum: er aber gieng zu ihm hinab mit einem Stecken / und rieß den Spieß aus des Egypters Hand / und erwürgete ihn mit seinem Spieß.
+**23.** Und er schlug auch einen Egyptischen Mann / einen sehr langen Mann von fünff Ehlen / und der Egypter hatte einen Spieß in der Hand wie ein Weberbaum: er aber gieng zu ihm hinab mit einem Stecken / und rieß den Spieß aus des Egypters Hand / und erwürgete ihn mit seinem Spieß.
 
 **24.** Dieses thät Benaja / der Sohn Jojada / und er war berühmt unter dreyen Helden.
 
-**25.** Siehe derselbe war geehrt unter den dreysigen / aber er kam nicht an jene drey. Und David stellete ihn über seine Leibwacht.
+**25.** Siehe derselbe war geehrt unter den dreysigen / aber er kam nicht an jene drey. Und David stellte ihn über seine Leibwacht.
 
 **26.** Die Helden aber unter den Heeren waren diese: Asahel der Bruder Joabs / Elhanan der Sohn Dodo von Bethlehem.
 
@@ -10404,7 +10404,7 @@
 
 **45.** Jediael der Sohn Simri / und Joha sein Bruder der Thiziter.
 
-**46.** Eliel⸗Hammahavim / und Jeribai und Josavja die Söhne Elnaams / und Jithma der Moabiter.
+**46.** Eliel-Hammahavim / und Jeribai und Josavja die Söhne Elnaams / und Jithma der Moabiter.
 
 **47.** Eliel und Obed und Jahasiel von Mezobaja.
 
@@ -10446,43 +10446,43 @@
 
 **17.** Und David gieng heraus ihnen entgegen / und fieng an und sprach zu ihnen: So ihr in Friede zu mir kommet mir zu helffen / so will ich zugleich ein Hertz zu euch haben: Ist es aber / daß ihr mich meinen Feinden betrüglich überliefern wollt / da kein Frevel in meinen Händen ist; so sehe der GOtt unserer Väter drein / und strafe es!
 
-**18.** Da zog der Geist Amasai / den Fürnehmsten unter den Hauptleuten / an: Dein sind wir David / und mit dir sind wir du Sohn Isai! Friede Friede sey mit dir / und Friede sey mit deinen Helffern! Dann dein GOtt hat dir geholffen. Da nahm sie David an / und setzte sie zu Häuptern über die Kriegs⸗Truppen.
+**18.** Da zog der Geist Amasai / den Fürnehmsten unter den Hauptleuten / an: Dein sind wir David / und mit dir sind wir du Sohn Isai! Friede Friede sey mit dir / und Friede sey mit deinen Helffern! Dann dein GOtt hat dir geholffen. Da nahm sie David an / und setzte sie zu Häuptern über die Kriegs-Truppen.
 
 **19.** Und von Manasseh fielen zu David / da er kam mit den Philistern wider Saul zum Streit / aber sie halffen ihnen nicht. Dann die Fürsten der Philister liessen ihn mit Rath von sich und sprachen: Es mögte uns die Köpffe kosten / so er zu seinem Herrn Saul fallen würde.
 
 **20.** Da er nun gen Ziklag zog / fielen die von Manasseh zu ihm / Adna und Josabad und Jediael und Michael und Josabad und Elihu und Zillethai / Häupter über tausend die von Manasseh waren.
 
-**21.** Und diese stunden David mit Hülffe bey wider die Kriegs⸗Truppen. Dann sie waren alle tapffere Helden / und wurden Obersten in dem Heer.
+**21.** Und diese stunden David mit Hülffe bey wider die Kriegs-Truppen. Dann sie waren alle tapffere Helden / und wurden Obersten in dem Heer.
 
 **22.** Ja es kamen ihrer zu der Zeit von Tage zu Tage zu David ihm zu helffen / bis daß ein gros Heer ward / wie ein Heer GOttes.
 
 **23.** Und diß sind die Zahlen der Häupter derjenigen die zum Heer gerüstet waren / die zu David gen Hebron kamen / das Königreich Sauls zu ihm zu wenden nach dem Wort des HErrn.
 
-**24.** Der Kinder Juda / die Schild und Spieß trugen / waren sechs⸗tausend und achthundert gerüstet zum Heer.
+**24.** Der Kinder Juda / die Schild und Spieß trugen / waren sechs-tausend und achthundert gerüstet zum Heer.
 
-**25.** Von den Kindern Simeon / so tapffere Helden waren zum Heer / sieben⸗tausend und hundert.
+**25.** Von den Kindern Simeon / so tapffere Helden waren zum Heer / sieben-tausend und hundert.
 
-**26.** Von den Kindern Levi vier⸗tausend und sechshundert.
+**26.** Von den Kindern Levi vier-tausend und sechshundert.
 
-**27.** Und Jojada / der Fürst unter denen von Aharon / und mit ihm drey⸗tausend und siebenhundert.
+**27.** Und Jojada / der Fürst unter denen von Aharon / und mit ihm drey-tausend und siebenhundert.
 
 **28.** Und Zadok war ein Jüngling / ein tapferer Held / und der Obersten aus seines Vaters Hause zwey und zwantzig.
 
-**29.** Und von den Kindern Benjamin / Sauls Brüdern / drey⸗tausend. Dann bishieher suchte der meiste Theil von ihnen das Haus Sauls zu bewahren.
+**29.** Und von den Kindern Benjamin / Sauls Brüdern / drey-tausend. Dann bishieher suchte der meiste Theil von ihnen das Haus Sauls zu bewahren.
 
-**30.** Und von den Kindern Ephraim zwantzig⸗tausend und achthundert / tapffere Helden / berühmte Männer im Hause ihrer Väter.
+**30.** Und von den Kindern Ephraim zwantzig-tausend und achthundert / tapffere Helden / berühmte Männer im Hause ihrer Väter.
 
-**31.** Und vom halben Stamm Manasseh achtzehen⸗tausend / die mit Namen ausdrücklich genennet waren / daß sie kämen David zum König zu machen.
+**31.** Und vom halben Stamm Manasseh achtzehen-tausend / die mit Namen ausdrücklich genennet waren / daß sie kämen David zum König zu machen.
 
 **32.** Und von den Kindern Isaschar / die Verstand hatten von den Zeiten / daß sie wußten was Israel thun sollte / zweyhundert von ihren Häuptern / und alle ihre Brüder folgeten ihrem Wort.
 
-**33.** Von Sebulon / die ins Heer auszogen / die sich zum Streit rüsteten mit allerley Kriegs⸗Waffen / fünffzig⸗tausend; und die die Ordnung hielten mit einem unveränderten Muth.
+**33.** Von Sebulon / die ins Heer auszogen / die sich zum Streit rüsteten mit allerley Kriegs-Waffen / fünffzig-tausend; und die die Ordnung hielten mit einem unveränderten Muth.
 
 **34.** Und von Naphthali tausend Obersten / und mit ihnen die mit Schild und Spieß versehen waren / sieben und dreyssig tausend.
 
 **35.** Und von den Danitern / die sich zum Streit rüsteten / acht und zwantzig tausend und sechshundert.
 
-**36.** Und von Aser / die ins Heer auszogen / daß sie einen Streit anordneten / vierzig⸗tausend.
+**36.** Und von Aser / die ins Heer auszogen / daß sie einen Streit anordneten / vierzig-tausend.
 
 **37.** Und von jenseit dem Jordan / von den Rubenitern und den Gaditern und dem halben Stamm Manasseh / mit allerley Waffen zum Kriegsheer / hundert und zwantzig tausend.
 
@@ -10490,11 +10490,11 @@
 
 **39.** Und sie waren daselbst bey David drey Tage / assen und truncken. Dann ihre Brüder hatten für sie zubereitet.
 
-**40.** So auch / welche die näheste an ihnen waren / bis an Isaschar und Sebulon und Naphthali / die brachten Brod herzu auf Eseln und auf Kamelen und auf Maulthieren und auf Rindern / Mähl⸗Speise / Klumpen Feigen und Rosinen / und Wein und Oel und Rinder und Schafe in der Menge. Dann es war eine Freude in Israel.
+**40.** So auch / welche die näheste an ihnen waren / bis an Isaschar und Sebulon und Naphthali / die brachten Brod herzu auf Eseln und auf Kamelen und auf Maulthieren und auf Rindern / Mähl-Speise / Klumpen Feigen und Rosinen / und Wein und Oel und Rinder und Schafe in der Menge. Dann es war eine Freude in Israel.
 
 ### Das XIII. Capitel
 
-*Die vorgeschlagene und vorgenommene Abholung der Bunds⸗Lade.*
+*Die vorgeschlagene und vorgenommene Abholung der Bunds-Lade.*
 
 **1.** Und David hielt einen Rath mit den Obersten über tausend und über hundert / nebst allen Fürsten.
 
@@ -10510,19 +10510,19 @@
 
 **7.** Und sie führten die Lade GOttes auf einem neuen Wagen aus dem Hause Abinadabs: Ussa aber und Ahjo führten den Wagen.
 
-**8.** David aber und gantz Israel spieleten vor dem Angesicht GOttes mit aller Macht / und zwar mit Liedern und mit Harffen und mit Lauten und mit Paucken und mit Cymbeln und mit Trompeten.
+**8.** David aber und gantz Israel spieleten vor dem Angesicht GOttes mit aller Macht / und zwar mit Liedern und mit Harfen und mit Lauten und mit Paucken und mit Cymbeln und mit Trompeten.
 
 **9.** Und als sie kamen bis an die Tenne Chidon / da streckte Ussa seine Hand aus die Lade zu halten: dann die Rinder glitschten aus.
 
 **10.** Da entbrannte der Zorn des HErrn über Ussa / und schlug ihn / darum daß er seine Hand zu der Lade ausgestreckt hatte; und er starb daselbst vor dem Angesicht GOttes.
 
-**11.** Da ward David unmuthig / daß der HErr einen solchen Riß an Ussa thäte: und man hieß dieselbe Stätte Perez⸗Ussa bis auf diesen Tag.
+**11.** Da ward David unmuthig / daß der HErr einen solchen Riß an Ussa thäte: und man hieß dieselbe Stätte Perez-Ussa bis auf diesen Tag.
 
 **12.** Und David forchte sich vor GOtt an demselben Tage und sprach: Wie soll ich die Lade GOttes zu mir bringen!
 
 **13.** Darum ließ David die Lade nicht zu sich einkehren in die Stadt Davids / sondern ließ sie abseits bringen in das Haus Obed Edoms des Gitthiters.
 
-**14.** Also blieb die Lade GOttes bey dem Hause Obed Edoms in seinem Hause drey Monat: und der HErr segnete das Haus Obed⸗Edoms / und alles was er hatte.
+**14.** Also blieb die Lade GOttes bey dem Hause Obed Edoms in seinem Hause drey Monat: und der HErr segnete das Haus Obed-Edoms / und alles was er hatte.
 
 ### Das XIV. Capitel
 
@@ -10548,7 +10548,7 @@
 
 **10.** David aber fragte GOtt und sprach: Soll ich hinaufziehen wider die Philister / und willst du sie in meine Hand geben? Und der HErr sprach zu ihm: Zeuch hinauf / dann ich will sie in deine Hand geben.
 
-**11.** Als sie nun hinaufzogen gen Baal⸗Prazim / so schlug sie David daselbst. Und David sprach: GOtt ist gegen meine Feinde durch meine Hand durchgebrochen / wie die Wasser durchbrechen. Daher nennete man den Namen desselben Orts Baal⸗Prazim.
+**11.** Als sie nun hinaufzogen gen Baal-Prazim / so schlug sie David daselbst. Und David sprach: GOtt ist gegen meine Feinde durch meine Hand durchgebrochen / wie die Wasser durchbrechen. Daher nennte man den Namen desselben Orts Baal-Prazim.
 
 **12.** Und sie liessen daselbst ihre Götter zurück. Da sprach David / daß sie mit Feur sollten verbrannt werden.
 
@@ -10564,7 +10564,7 @@
 
 ### Das XV. Capitel
 
-*Die Versetzung der Bunds⸗Lade gen Zion.*
+*Die Versetzung der Bunds-Lade gen Zion.*
 
 **1.** Und er ließ ihm Häuser machen in der Stadt Davids / und bereitete eine Stätte für die Lade GOttes / und spannete für sie eine Hütte auf.
 
@@ -10706,7 +10706,7 @@
 
 **39.** Und Zadok den Priester / und seine Brüder die Priester / vor der Wohnung des HErrn / auf der Höhe die zu Gibeon ist:
 
-**40.** Daß sie dem HErrn stäts Brandopffer opfferten auf dem Brandopffers⸗Altar / des morgens und des abends / und zwar nach allem das geschrieben ist im Gesetze des HErrn / das er an Israel geboten hat:
+**40.** Daß sie dem HErrn stäts Brandopffer opfferten auf dem Brandopffers-Altar / des morgens und des abends / und zwar nach allem das geschrieben ist im Gesetze des HErrn / das er an Israel geboten hat:
 
 **41.** Und mit ihnen war Heman und Jeduthun / und die übrigen Auserlesenen / die mit Namen ausdrücklich genennt waren / den HErrn zu loben / daß seine Güte währet in Ewigkeit.
 
@@ -10716,7 +10716,7 @@
 
 ### Das XVII. Capitel
 
-*Davids Vorsatz zu einem Tempel⸗Bau / und von GOtt erhaltene Verheissungen.*
+*Davids Vorsatz zu einem Tempel-Bau / und von GOtt erhaltene Verheissungen.*
 
 **1.** Und es geschah als David in seinem Hause wohnete / da sprach David zu dem Profeten Nathan: Siehe ich wohne in einem cedernen Hause / und die Lade des Bundes des HErrn ist unter Teppichen.
 
@@ -10730,7 +10730,7 @@
 
 **6.** Ueberall wo ich mit gantz Israel hingewandelt bin. Habe ich auch ie ein Wort geredet zu einem von den Richtern Israels / denen ich befohlen habe mein Volck zu weyden / und gesprochen: Warum bauet ihr mir nicht ein cedern Haus?
 
-**7.** So sollst du nun also sagen meinem Knecht David: Also spricht der HErr der Heerschaaren; Ich habe dich genommen von den Schaf⸗Hürden / hinter den Schafen weg / daß du solltest seyn ein Fürst über mein Volck Israel.
+**7.** So sollst du nun also sagen meinem Knecht David: Also spricht der HErr der Heerschaaren; Ich habe dich genommen von den Schaf-Hürden / hinter den Schafen weg / daß du solltest seyn ein Fürst über mein Volck Israel.
 
 **8.** Und ich bin mit dir gewesen überall wo du hingegangen bist / und habe alle deine Feinde vor dir her ausgerottet / und habe dir einen Namen gemacht / wie der Name der Grosen ist die auf der Erden sind.
 
@@ -10774,7 +10774,7 @@
 
 ### Das XVIII. Capitel
 
-*Kriege und Siege Davids / und dessen Staats⸗Bediente.*
+*Kriege und Siege Davids / und dessen Staats-Bediente.*
 
 **1.** Und es geschah nach diesem / da schlug David die Philister / und demüthigte sie / und nahm Gath und ihre Töchter aus der Philister Hand.
 
@@ -10782,7 +10782,7 @@
 
 **3.** David schlug auch Hadareser den König zu Zoba nach Hemath zu / da er hinzog seine Macht zu stellen an den Fluß Phrat.
 
-**4.** Und David fieng von ihm tausend Wagen und sieben⸗tausend Reuter / und zwantzigtausend Fußvolcks: und David verlähmte alle Wagen / und behielt von denselben übrig hundert Wagen.
+**4.** Und David fieng von ihm tausend Wagen und sieben-tausend Reuter / und zwantzigtausend Fußvolcks: und David verlähmte alle Wagen / und behielt von denselben übrig hundert Wagen.
 
 **5.** Und die Syrer von Damasco kamen dem Hadareser / dem König zu Zoba / zu helffen: Aber David schlug von den Syrern zwey und zwantzig tausend Mann.
 
@@ -10792,13 +10792,13 @@
 
 **8.** Auch nahm David aus Thibehath und aus Chun / den Städten Hadaresers / sehr viel Ertzes: davon machte Salomo das eherne Meer und die Säulen und die eherne Gefässe.
 
-**9.** Und da Thohu der König zu Hemath hörete / daß David die gantze Heers⸗Macht Hadaresers des Königs zu Zoba geschlagen hatte:
+**9.** Und da Thohu der König zu Hemath hörete / daß David die gantze Heers-Macht Hadaresers des Königs zu Zoba geschlagen hatte:
 
 **10.** Da sandte er Hadoram seinen Sohn zu dem König David / ihn freundlich zu grüssen und ihn zu segnen / darum daß er wider Hadareser gestritten und ihn geschlagen hatte; dann Thohu hatte einen Streit mit Hadareser: nebst allerley göldenen und silbernen und ehernen Gefässen.
 
 **11.** Auch diese heiligte der König David dem HErrn mit dem Silber und dem Golde / das er von allen den Heyden genommen hatte; nämlich von den Edomitern / und von den Moabitern / und von den Kindern Ammon / und von den Philistern und von den Amalekitern.
 
-**12.** Und Abisai der Sohn Zeruja schlug der Edomiter im Saltz⸗Thal achtzehen⸗tausend.
+**12.** Und Abisai der Sohn Zeruja schlug der Edomiter im Saltz-Thal achtzehen-tausend.
 
 **13.** Und er legte Besatzung in Edom / daß alle Edomiter Davids Knechte wurden. Dann der HErr halff dem David aus überall wo er hinzog.
 
@@ -10844,19 +10844,19 @@
 
 **15.** Und als die Kinder Ammon sahen daß die Syrer flohen / da flohen auch sie vor Abisai seinem Bruder / und zogen in die Stadt: Joab aber kam gen Jerusalem.
 
-**16.** Und als die Syrer sahen daß sie vor Israel geschlagen waren / da sandten sie Boten hin / und brachten heraus die Syrer die auf jenseit des Flusses waren: und Sophach der Heers⸗Oberste Hadaresers war vor ihnen her.
+**16.** Und als die Syrer sahen daß sie vor Israel geschlagen waren / da sandten sie Boten hin / und brachten heraus die Syrer die auf jenseit des Flusses waren: und Sophach der Heers-Oberste Hadaresers war vor ihnen her.
 
 **17.** Und als es David angezeigt wurde / da versammlete er das gantze Israel / und zog über den Jordan; und da er an sie kam / so rüstete er sich wider sie. Und als sich David den Syrern entgegen zum Streit gerüstet hatte / da stritten sie wider ihn.
 
-**18.** Aber die Syrer flohen vor Israel / und David erwürgete von den Syrern sieben⸗tausend Wagen und vierzig⸗tausend Mann Fußvolcks: darzu tödtete er Sophach den Heers⸗Obersten.
+**18.** Aber die Syrer flohen vor Israel / und David erwürgete von den Syrern sieben-tausend Wagen und vierzig-tausend Mann Fußvolcks: darzu tödtete er Sophach den Heers-Obersten.
 
 **19.** Und als die Knechte Hadaresers sahen daß sie vor Israel geschlagen waren / da machten sie Friede mit David / und dieneten ihm: und die Syrer wollten den Kindern Ammon nicht mehr helffen.
 
 ### Das XX. Capitel
 
-*Endigung des Ammonitischen Kriegs / und 3 Feld⸗Züge wider die Philister.*
+*Endigung des Ammonitischen Kriegs / und 3 Feld-Züge wider die Philister.*
 
-**1.** Und es geschah zur Zeit als das Jahr herumkam / zur Zeit da die Könige ausziehen / da führte Joab die Heers⸗Macht / und verderbte das Land der Kinder Ammon / und kam und belagerte Rabba; David aber blieb zu Jerusalem: und Joab schlug Rabba und rieß sie nieder.
+**1.** Und es geschah zur Zeit als das Jahr herumkam / zur Zeit da die Könige ausziehen / da führte Joab die Heers-Macht / und verderbte das Land der Kinder Ammon / und kam und belagerte Rabba; David aber blieb zu Jerusalem: und Joab schlug Rabba und rieß sie nieder.
 
 **2.** Und David nahm die Crone ihres Königs von seinem Haupt / und fand daran einen Centner Golds am Gewicht / und es waren Edelgesteine daran / und sie kam aufs Haupt Davids: und er führete aus der Stadt sehr viel Raubs.
 
@@ -10864,7 +10864,7 @@
 
 **4.** Und es geschah nach diesem da entstund ein Streit zu Geser wider die Philister. Dazumal schlug Sibbechai der Hussathiter den Sippai von den Kindern des Riesen / und sie wurden gedemüthiget.
 
-**5.** Und es erhub sich noch ein Krieg wider die Philister / da schlug Elhanan der Sohn Jair den Lahemi den Bruder Goliaths des Gathiters / und seines Spieses Stange war wie ein Weber⸗Baum.
+**5.** Und es erhub sich noch ein Krieg wider die Philister / da schlug Elhanan der Sohn Jair den Lahemi den Bruder Goliaths des Gathiters / und seines Spieses Stange war wie ein Weber-Baum.
 
 **6.** Und es erhub sich noch ein Krieg zu Gath: da war ein sehr langer Mann / und seiner Finger waren ie sechs und sechs / nämlich vier und zwantzig / und derselbe war auch von dem Riesen gebohren.
 
@@ -10884,7 +10884,7 @@
 
 **4.** Aber des Königs Wort war zu mächtig gegen Joab: und Joab zog aus / und wandelte durchs gantze Israel / und kam gen Jerusalem.
 
-**5.** Da übergab Joab die Zahl des gezählten Volcks an David: und es war des gantzen Israels elff⸗hundert mal tausend Mann / die das Schwerdt auszogen / und Juda vier⸗hundert und siebenzig tausend Mann / die das Schwerdt auszogen.
+**5.** Da übergab Joab die Zahl des gezählten Volcks an David: und es war des gantzen Israels elff-hundert mal tausend Mann / die das Schwerdt auszogen / und Juda vier-hundert und siebenzig tausend Mann / die das Schwerdt auszogen.
 
 **6.** Levi aber und Benjamin zählete er nicht unter diese: Dann des Königs Wort war bey Joab ein Gräuel.
 
@@ -10898,11 +10898,11 @@
 
 **11.** Und Gad gieng hinein zu David und sprach zu ihm: Also spricht der HErr; Nimm dir aus:
 
-**12.** Ob drey Jahr Hungers⸗Noth seyn soll; oder ob du drey Monat willst aufgerieben werden vor deinen Widersachern / daß dich das Schwerdt deiner Feinde erreiche; oder ob drey Tage das Schwerdt des HErrn und Pestilentz im Lande seyn soll / daß der Engel des HErrn verderbe in allen Grentzen Israel. So siehe nun zu / was für Antwort ich dem wiederbringen soll der mich gesandt hat.
+**12.** Ob drey Jahr Hungers-Noth seyn soll; oder ob du drey Monat willst aufgerieben werden vor deinen Widersachern / daß dich das Schwerdt deiner Feinde erreiche; oder ob drey Tage das Schwerdt des HErrn und Pestilentz im Lande seyn soll / daß der Engel des HErrn verderbe in allen Grentzen Israel. So siehe nun zu / was für Antwort ich dem wiederbringen soll der mich gesandt hat.
 
 **13.** Und David sprach zu Gad: Mir ist sehr angst! ich will doch in die Hand des HErrn fallen; dann seine Barmhertzigkeit ist sehr gros: und will nicht in der Menschen Hand fallen.
 
-**14.** Also gab der HERR Pestilentz in Israel / daß siebenzig⸗tausend Mann von Israel fielen.
+**14.** Also gab der HERR Pestilentz in Israel / daß siebenzig-tausend Mann von Israel fielen.
 
 **15.** Und GOtt sandte einen Engel gen Jerusalem / sie zu verderben. Und als er verderbete / sahe der HErr drein / und es reuete ihn das Uebel / und sprach zu dem Engel dem Verderber: Es ist genug! laß nun deine Hand ab! Es stund aber der Engel des HErrn bey der Tennen Ornan des Jebusiters.
 
@@ -10932,23 +10932,23 @@
 
 **28.** Zu derselben Zeit / da David sahe daß ihm der HErr geantwortet hatte auf der Tenne Ornan des Jebusiters / so opfferte er daselbst.
 
-**29.** Es war aber die Wohnung des HErrn die Moseh in der Wüsten gemacht hatte / und der Brandopffers⸗Altar / zu derselben Zeit auf der Höhe zu Gibeon.
+**29.** Es war aber die Wohnung des HErrn die Moseh in der Wüsten gemacht hatte / und der Brandopffers-Altar / zu derselben Zeit auf der Höhe zu Gibeon.
 
 **30.** David aber konte nicht vor denselben hingehen GOtt zu suchen: dann er war erschrocken vor dem Schwerdt des Engels des HErrn.
 
 ### Das XXII. Capitel
 
-*Davids Beytrag zum Tempel⸗Bau.*
+*Davids Beytrag zum Tempel-Bau.*
 
 **1.** Und David sprach: Hie soll das Haus GOttes des HERRN seyn / und hier soll der Altar des Brandopffers seyn für Israel!
 
-**2.** Und David sprach / daß man sollte versammlen die Fremdlinge die im Lande Israel waren; und er bestellete Stein⸗Hauer / daß sie Quater⸗Steine hauen sollten / das Haus GOttes zu bauen.
+**2.** Und David sprach / daß man sollte versammlen die Fremdlinge die im Lande Israel waren; und er bestellete Stein-Hauer / daß sie Quater-Steine hauen sollten / das Haus GOttes zu bauen.
 
 **3.** Und David bereitete des Eisens in die Menge zu Nägeln an die Thüren in den Thoren und zu den Banden / und des Ertzes in der Menge / daß es nicht zu wiegen war.
 
 **4.** Auch Cedernholtz ohne Zahl: Dann es brachten die Zidonier und die Tyrer dem David Cedernholtz in der Menge.
 
-**5.** Dann David sprach: Mein Sohn Salomo ist jung und zart; das Haus aber / das dem HErrn soll gebauet werden / soll sehr gros werden / zum Namen und zur Zierde in allen Ländern: So wolte ich doch für dasselbe was zubereiten. Also bereitete dessen David in der Menge vor seinem Tod.
+**5.** Dann David sprach: Mein Sohn Salomo ist jung und zart; das Haus aber / das dem HErrn soll gebauet werden / soll sehr gros werden / zum Namen und zur Zierde in allen Ländern: So wollte ich doch für dasselbe was zubereiten. Also bereitete dessen David in der Menge vor seinem Tod.
 
 **6.** Und er rief seinem Sohn Salomo / und gebot ihm das Haus zu bauen dem HErrn dem GOtt Israel.
 
@@ -10956,7 +10956,7 @@
 
 **8.** Aber es geschah das Wort des HErrn zu mir und sprach: Du hast viel Bluts vergossen / und grose Kriege geführt; du sollst nicht meinem Namen ein Haus bauen / dann du hast viel Bluts auf die Erden vergossen vor meinem Angesicht.
 
-**9.** Siehe der Sohn der dir soll gebohren werden / derselbe wird ein ruhiger Mann seyn: Dann ich will ihm Ruhe verschaffen von allen seinen Feinden rings⸗umher: Dann Salomo soll sein Namen seyn / und ich will Friede und Ruhe geben über Israel in seinen Tagen.
+**9.** Siehe der Sohn der dir soll gebohren werden / derselbe wird ein ruhiger Mann seyn: Dann ich will ihm Ruhe verschaffen von allen seinen Feinden rings-umher: Dann Salomo soll sein Namen seyn / und ich will Friede und Ruhe geben über Israel in seinen Tagen.
 
 **10.** Derselbe soll meinem Namen ein Haus bauen: und er soll mein Sohn seyn / und ich will sein Vater seyn: und ich will den Stul seines Königreichs über Israel bevestigen bis in Ewigkeit.
 
@@ -10966,15 +10966,15 @@
 
 **13.** Alsdann wirst du glücklich seyn / wann du bewahren wirst / daß du thust die Satzungen und die Rechte / die der HErr dem Moseh geboten hat an Israel. Stärcke dich und sey tapffer / förchte dich nicht und erschrecke nicht!
 
-**14.** Und siehe ich habe in meiner Trübsal zubereitet zum Hause des HErrn hundert⸗tausend Centner Golds / und tausendmal⸗tausend Centner Silbers: darzu ist das Ertz und das Eisen ohne Gewicht; dann es ist in der Menge vorhanden. Auch hab ich Holtz und Steine zubereitet / und du kanst zu denselben hinzuthun.
+**14.** Und siehe ich habe in meiner Trübsal zubereitet zum Hause des HErrn hundert-tausend Centner Golds / und tausendmal-tausend Centner Silbers: darzu ist das Ertz und das Eisen ohne Gewicht; dann es ist in der Menge vorhanden. Auch hab ich Holtz und Steine zubereitet / und du kanst zu denselben hinzuthun.
 
-**15.** So hast du auch deren die am Werck arbeiten bey dir in der Menge / Stein⸗Hauer und Zimmerleute an Stein und Holtz / auch allerhand Weisen in allerley Arbeit.
+**15.** So hast du auch deren die am Werck arbeiten bey dir in der Menge / Stein-Hauer und Zimmerleute an Stein und Holtz / auch allerhand Weisen in allerley Arbeit.
 
 **16.** Des Golds / des Silbers / und des Ertzes und des Eisens / ist keine Zahl. So mache dich auf / und richte es aus! Der HErr aber wolle mit dir seyn!
 
 **17.** Und David gebot allen Obersten Israels / daß sie seinem Sohn Salomo hülffen.
 
-**18.** Ist nicht der HERR euer GOtt mit euch / und hat euch Ruhe gegeben rings⸗umher? Dann er hat die Einwohner des Landes in meine Hand gegeben / und das Land ist unterthan geworden vor dem HErrn und vor seinem Volck.
+**18.** Ist nicht der HERR euer GOtt mit euch / und hat euch Ruhe gegeben rings-umher? Dann er hat die Einwohner des Landes in meine Hand gegeben / und das Land ist unterthan geworden vor dem HErrn und vor seinem Volck.
 
 **19.** So gebet nun euer Hertz und eure Seele hin den HErrn euren GOtt zu suchen / und macht euch auf und bauet das Heiligthum des HErrn GOttes / die Lade des Bundes des HErrn und die heiligen Gefässe GOttes ins Haus hineinzubringen / in das Haus das dem Namen des HErrn soll gebauet werden.
 
@@ -10986,11 +10986,11 @@
 
 **2.** Und er versammlete alle Obersten in Israel / und die Priester und die Leviten.
 
-**3.** Und es wurden die Leviten gezählt von denen an die dreyssig Jahr alt waren und drüber: und ihre Zahl war nach ihren Köpffen an Männern acht und dreyssig⸗tausend.
+**3.** Und es wurden die Leviten gezählt von denen an die dreyssig Jahr alt waren und drüber: und ihre Zahl war nach ihren Köpffen an Männern acht und dreyssig-tausend.
 
-**4.** Von diesen waren die am Werck des Hauses des HErrn anhalten sollten / vier und zwantzig⸗tausend / und der Amtleute und Richter sechs⸗tausend.
+**4.** Von diesen waren die am Werck des Hauses des HErrn anhalten sollten / vier und zwantzig-tausend / und der Amtleute und Richter sechs-tausend.
 
-**5.** Und vier⸗tausend Thorhüter / und viertausend die den HErrn lobten mit Instrumenten / die ich gemacht habe zu loben.
+**5.** Und vier-tausend Thorhüter / und viertausend die den HErrn lobten mit Instrumenten / die ich gemacht habe zu loben.
 
 **6.** Und David ließ sie theilen in Vertheilungen nach den Söhnen Levi / von Gerson / Kahath und Merari.
 
@@ -11048,7 +11048,7 @@
 
 ### Das XXIV. Capitel
 
-*Die von David angeordnete 24 Priester⸗Ordnungen / mit ihren Leviten.*
+*Die von David angeordnete 24 Priester-Ordnungen / mit ihren Leviten.*
 
 **1.** Und diß waren der Söhne Aharons ihre Vertheilungen. Die Söhne Aharons waren / Nadab und Abihu / Eleasar und Ithamar.
 
@@ -11060,7 +11060,7 @@
 
 **5.** Und sie theilten sie ab durch Loose / diese mit jenen: dann es waren Obersten im Heiligthum und Obersten für GOtt / von den Söhnen Eleasars und unter den Söhnen Ithamars.
 
-**6.** Und Semaja der Sohn Nethaneel der Schreiber von den Leviten schrieb sie auf / vor dem König und den Obersten und Zadok dem Priester und Ahimelech dem Sohn Ebjathar und den obersten Vätern unter den Priestern und unter den Leviten. Nämlich ein Vaters⸗Haus wurde für Eleasar gegriffen / was hernach gegriffen wurde / wurde für Ithamar gegriffen.
+**6.** Und Semaja der Sohn Nethaneel der Schreiber von den Leviten schrieb sie auf / vor dem König und den Obersten und Zadok dem Priester und Ahimelech dem Sohn Ebjathar und den obersten Vätern unter den Priestern und unter den Leviten. Nämlich ein Vaters-Haus wurde für Eleasar gegriffen / was hernach gegriffen wurde / wurde für Ithamar gegriffen.
 
 **7.** Und das erste Loos kam heraus für Jojarib: für Jedaja das ander.
 
@@ -11122,7 +11122,7 @@
 
 **3.** Von Jeduthun: die Söhne Jeduthun / Gedalja und Zeri und Jesaja / Hasabja und Matthithja / die sechse / zu den Seiten ihres Vaters Jeduthun mit Harfen / der da weissagete bey dem Loben und Preisen des HErrn.
 
-**4.** Von Heman: die Söhne Hemans / Bukkija / Matthanja / Ussiel / Sebuel und Jerimoth / Hananja / Hanani / Elijatha / Giddalthi und Romamthi⸗Eser / Josbekasa / Mallothi / Hothir / Mahasioth.
+**4.** Von Heman: die Söhne Hemans / Bukkija / Matthanja / Ussiel / Sebuel und Jerimoth / Hananja / Hanani / Elijatha / Giddalthi und Romamthi-Eser / Josbekasa / Mallothi / Hothir / Mahasioth.
 
 **5.** Diese waren alle Söhne Hemans / des Schauers des Königs in den Worten GOttes / das Horn zu erheben. Dann GOtt hatte dem Heman vierzehen Söhne und drey Töchter gegeben.
 
@@ -11176,7 +11176,7 @@
 
 **30.** Das drey und zwantzigste für Mahasioth: seiner Söhne und seiner Brüder waren zwölffe.
 
-**31.** Das vier und zwantzigste für Romamthi⸗Eser: seiner Söhne und seiner Brüder waren zwölffe.
+**31.** Das vier und zwantzigste für Romamthi-Eser: seiner Söhne und seiner Brüder waren zwölffe.
 
 ### Das XXVI. Capitel
 
@@ -11208,13 +11208,13 @@
 
 **13.** Und sie warffen die Loose wie dem Kleinen so dem Grosen / nach ihrer Väter Haus von Thor zu Thor.
 
-**14.** Und man warff das Loos gegen Morgen für Selemja; und für Secharja seinen Sohn / der ein kluger Rath war / warffen sie die Loose / und sein Loos kam heraus gegen Mitternacht.
+**14.** Und man warff das Loos gegen Morgen für Selemja; und für Secharja seinen Sohn / der ein kluger Rath war / warfen sie die Loose / und sein Loos kam heraus gegen Mitternacht.
 
 **15.** Für Obed Edom gegen Mittag / und für seine Söhne das Haus der Versammlungen.
 
-**16.** Für Süppim und für Hosa gegen Abend bey dem Auslaß⸗Thor / an dem hinaufgehenden gepflasterten Weg / da eine Wacht gegen der andern über war.
+**16.** Für Süppim und für Hosa gegen Abend bey dem Auslaß-Thor / an dem hinaufgehenden gepflasterten Weg / da eine Wacht gegen der andern über war.
 
-**17.** Gegen dem Morgen waren der Leviten sechse; gegen Mitternacht des Tages viere; gegen Mittag des Tages viere; und bey den Versammlungs⸗Plätzen zween und zween.
+**17.** Gegen dem Morgen waren der Leviten sechse; gegen Mitternacht des Tages viere; gegen Mittag des Tages viere; und bey den Versammlungs-Plätzen zween und zween.
 
 **18.** An der äusseren Seite gegen Abend / viere an dem gepflasterten Weg / zween an jener äusseren Seite.
 
@@ -11244,41 +11244,41 @@
 
 **31.** Von den Hebroniten war Jerija das Haupt / von den Hebroniten in seinen Geschlechten unter den Vätern. Im vierzigsten Jahr des Königreichs Davids wurden sie aufgesucht / und unter ihnen gefunden tapffere Helden / zu Jaeser in Gilead.
 
-**32.** Und seine Brüder so tapffere Leute waren zwey⸗tausend und siebenhundert Häupter der Väter. Und der König David setzte sie über die Rubeniter und die Gaditer und den halben Stamm derer von Manasseh / zu allen Sachen GOttes und den Sachen des Königs.
+**32.** Und seine Brüder so tapffere Leute waren zwey-tausend und siebenhundert Häupter der Väter. Und der König David setzte sie über die Rubeniter und die Gaditer und den halben Stamm derer von Manasseh / zu allen Sachen GOttes und den Sachen des Königs.
 
 ### Das XXVII. Capitel
 
-*Staats⸗ und Hofs⸗Einrichtung.*
+*Staats- und Hofs-Einrichtung.*
 
-**1.** Und diß sind die Kinder Israel nach ihrer Zahl / die Häupter der Väter / und die Obersten über tausend und über hundert / und ihre Amtleute die dem König dieneten in dem gantzen Handel der Abtheilungen / was da ankam und was abgieng von Monat zu Monat in allen Monaten des Jahrs. Eine iegliche Abtheilung war vier und zwantzig⸗tausend.
+**1.** Und diß sind die Kinder Israel nach ihrer Zahl / die Häupter der Väter / und die Obersten über tausend und über hundert / und ihre Amtleute die dem König dieneten in dem gantzen Handel der Abtheilungen / was da ankam und was abgieng von Monat zu Monat in allen Monaten des Jahrs. Eine iegliche Abtheilung war vier und zwantzig-tausend.
 
-**2.** Ueber die erste Abtheilung des ersten Monats war Jasobham der Sohn Sabdiel / und in seiner Abtheilung waren vier und zwantzig⸗tausend.
+**2.** Ueber die erste Abtheilung des ersten Monats war Jasobham der Sohn Sabdiel / und in seiner Abtheilung waren vier und zwantzig-tausend.
 
 **3.** Er war von den Kindern Perez das Haupt über alle Obersten der Heere / im ersten Monat.
 
-**4.** Und über die Abtheilung des andern Monats war Dodai der Ahohiter / und in seiner Abtheilung da war Mikloth der Fürst / und in seiner Abtheilung waren vier und zwantzig⸗tausend.
+**4.** Und über die Abtheilung des andern Monats war Dodai der Ahohiter / und in seiner Abtheilung da war Mikloth der Fürst / und in seiner Abtheilung waren vier und zwantzig-tausend.
 
-**5.** Der dritte Oberste des Heers des dritten Monats war Benaja der Sohn Jojada des Befehlshabers das Haupt / und in seiner Abtheilung waren vier und zwantzig⸗tausend.
+**5.** Der dritte Oberste des Heers des dritten Monats war Benaja der Sohn Jojada des Befehlshabers das Haupt / und in seiner Abtheilung waren vier und zwantzig-tausend.
 
 **6.** Dieser Benaja war ein Held unter den dreyssigen / und über die dreyssige / und in seiner Abtheilung war Ammisabad dessen Sohn.
 
-**7.** Der vierte im vierten Monat war Asahel Joabs Bruder / und nach ihm Sabadja dessen Sohn / und in seiner Abtheilung waren vier und zwantzig⸗tausend.
+**7.** Der vierte im vierten Monat war Asahel Joabs Bruder / und nach ihm Sabadja dessen Sohn / und in seiner Abtheilung waren vier und zwantzig-tausend.
 
-**8.** Der fünffte im fünfften Monat war der Oberste Samhuth der Jisrahiter / und in seiner Abtheilung waren vier und zwantzig⸗tausend.
+**8.** Der fünffte im fünfften Monat war der Oberste Samhuth der Jisrahiter / und in seiner Abtheilung waren vier und zwantzig-tausend.
 
-**9.** Der sechste im sechsten Monat war Ira der Sohn Jkkes der Thekoiter / und in seiner Abtheilung waren vier und zwantzig⸗tausend.
+**9.** Der sechste im sechsten Monat war Ira der Sohn Jkkes der Thekoiter / und in seiner Abtheilung waren vier und zwantzig-tausend.
 
-**10.** Der siebende im siebenden Monat war Helez der Peloniter von den Kindern Ephraim / und in seiner Abtheilung waren vier und zwantzig⸗tausend.
+**10.** Der siebende im siebenden Monat war Helez der Peloniter von den Kindern Ephraim / und in seiner Abtheilung waren vier und zwantzig-tausend.
 
-**11.** Der achte im achten Monat war Sibbechai der Hussathiter / von den Serahitern / und in seiner Abtheilung waren vier und zwantzig⸗tausend.
+**11.** Der achte im achten Monat war Sibbechai der Hussathiter / von den Serahitern / und in seiner Abtheilung waren vier und zwantzig-tausend.
 
-**12.** Der neunte im neunten Monat war Abieser der Anthothiter von den Benjaminitern / und in seiner Abtheilung waren vier und zwantzig⸗tausend.
+**12.** Der neunte im neunten Monat war Abieser der Anthothiter von den Benjaminitern / und in seiner Abtheilung waren vier und zwantzig-tausend.
 
-**13.** Der zehende im zehenden Monat war Maherai der Netophatiter von den Serahitern / und in seiner Abtheilung waren vier und zwantzig⸗tausend.
+**13.** Der zehende im zehenden Monat war Maherai der Netophatiter von den Serahitern / und in seiner Abtheilung waren vier und zwantzig-tausend.
 
-**14.** Der elffte im elfften Monat war Benaja der Pirhathoniter von den Kindern Ephraim / und in seiner Abtheilung waren vier und zwantzig⸗tausend.
+**14.** Der elffte im elfften Monat war Benaja der Pirhathoniter von den Kindern Ephraim / und in seiner Abtheilung waren vier und zwantzig-tausend.
 
-**15.** Der zwölffte im zwölfften Monat war Heldai der Netophatiter von Othniel / und in seiner Abtheilung waren vier und zwantzig⸗tausend.
+**15.** Der zwölffte im zwölfften Monat war Heldai der Netophatiter von Othniel / und in seiner Abtheilung waren vier und zwantzig-tausend.
 
 **16.** Ferner waren über die Stämme Israels: Von den Rubenitern war der Fürst Elieser der Sohn Sichri: von den Simeonitern / Sephatja der Sohn Maacha.
 
@@ -11296,15 +11296,15 @@
 
 **23.** David aber nahm deren Zahl nicht auf die von zwantzig Jahren alt und drunter waren. Dann der HErr hatte gesprochen Israel zu mehren wie die Sterne des Himmels.
 
-**24.** Joab der Sohn Zeruja hatte angefangen zu zählen / aber er vollendete es nicht. Dann es kam deßwegen ein Zorn über Israel; darum kam die Zahl nicht in die Erzehlung der Jahr⸗Geschichte des Königs Davids.
+**24.** Joab der Sohn Zeruja hatte angefangen zu zählen / aber er vollendete es nicht. Dann es kam deßwegen ein Zorn über Israel; darum kam die Zahl nicht in die Erzehlung der Jahr-Geschichte des Königs Davids.
 
 **25.** Und über die Schätze des Königs war Asmaveth der Sohn Adiels: und über die Schätze auf dem Lande / in den Städten und auf den Dörffern und auf den Thürnen / war Jonathan der Sohn Ussijah.
 
-**26.** Und über die so die Feld⸗Arbeit thäten / das Land zu bauen / war Esri der Sohn Chelub.
+**26.** Und über die so die Feld-Arbeit thäten / das Land zu bauen / war Esri der Sohn Chelub.
 
 **27.** Und über die Weinberge war Simei / der Ramathiter: Und über das was von den Weinbergen kam zu den Schätzen des Weins war Sabdi der Siphmiter.
 
-**28.** Und über die Oelbäume und die wilden Feigen⸗Bäume / welche in den Gründen waren / war Baal⸗Hanan der Gederiter: und über die Schätze des Oels war Joas.
+**28.** Und über die Oelbäume und die wilden Feigen-Bäume / welche in den Gründen waren / war Baal-Hanan der Gederiter: und über die Schätze des Oels war Joas.
 
 **29.** Und über die Rinder die in Saron weydeten war Sitrai der Saroniter: und über die Rinder in den Thälern war Saphat der Sohn Adlai.
 
@@ -11320,7 +11320,7 @@
 
 ### Das XXVIII. Capitel
 
-*Davids letzte Reichs⸗Versammlung bey Uebergebung des Reichs an Salomo.*
+*Davids letzte Reichs-Versammlung bey Uebergebung des Reichs an Salomo.*
 
 **1.** Und es versammlete David alle Obersten in Israel / die Obersten der Stämme und die Obersten der Abtheilungen die dem König dieneten / und die Obersten über tausend und die Obersten über hundert / und die Obersten über alle Haabe und Vieh des Königs und seiner Söhne / mit den Kämmerern und den Helden / ja einen ieden tapffern Held / gen Jerusalem.
 
@@ -11342,7 +11342,7 @@
 
 **10.** So siehe nun zu / dann der HErr hat dich erwählet / daß du ein Haus bauest zum Heiligthum: Sey starck und thue es!
 
-**11.** Und David gab seinem Sohn Salomo das Vorbild des Vorgebäus und dessen Behausungen / und seiner Schatzkammern und seiner Ober⸗Sälen / und seiner inwendigen Kammern und von dem Haus des Versöhn⸗Deckels.
+**11.** Und David gab seinem Sohn Salomo das Vorbild des Vorgebäus und dessen Behausungen / und seiner Schatzkammern und seiner Ober-Sälen / und seiner inwendigen Kammern und von dem Haus des Versöhn-Deckels.
 
 **12.** Darzu das Vorbild alles dessen das bey ihm im Gemüth war / der Vorhöfe am Hause des HErrn / und aller Kammern umher / zu den Schätzen des Hauses GOttes und zu den Schätzen der geheiligten Dinge.
 
@@ -11354,9 +11354,9 @@
 
 **16.** Auch das Gold nach dem Gewicht zu den Tischen die man zubereitete zu einem ieglichen Tisch: und das Silber zu den silbernen Tischen.
 
-**17.** Und zu den Gabeln und den Spreng⸗Becken und den Bechern das feinste Gold: und zu den göldenen Handbecken / nach dem Gewicht eines ieden Handbeckens: und zu den silbernen Handbecken / nach dem Gewicht eines ieden Handbeckens.
+**17.** Und zu den Gabeln und den Spreng-Becken und den Bechern das feinste Gold: und zu den göldenen Handbecken / nach dem Gewicht eines ieden Handbeckens: und zu den silbernen Handbecken / nach dem Gewicht eines ieden Handbeckens.
 
-**18.** Und zum Rauch⸗Altar geläutertes Gold nach dem Gewicht: und zum Vorbild des Wagens der göldenen Cherubim / die sich ausbreiten und über der Lade des Bundes des HErrn es bedecken.
+**18.** Und zum Rauch-Altar geläutertes Gold nach dem Gewicht: und zum Vorbild des Wagens der göldenen Cherubim / die sich ausbreiten und über der Lade des Bundes des HErrn es bedecken.
 
 **19.** Dieses alles hat man mir schrifftlich von der Hand des HErrn zu verstehen gegeben / alle Wercke des Vorbilds.
 
@@ -11366,7 +11366,7 @@
 
 ### Das XXIX. Capitel
 
-*Davids Ab⸗ und Salomons Aufgang.*
+*Davids Ab- und Salomons Aufgang.*
 
 **1.** Und der König David sprach zu der gantzen Versammlung: Es ist mein Sohn Salomo allein welchen GOtt erwählet hat / der jung und zart ist; und das Werck ist gros. Dann es ist nicht ein Palast für einen Menschen / sondern für GOtt den HErrn.
 
@@ -11374,13 +11374,13 @@
 
 **3.** Und ferner / weil ich einen Wolgefallen habe am Hause meines GOttes / so habe ich einen eigenthümlichen Schatz an Gold und Silber / den ich über das zum Hause meines GOttes gebe / über allem dem was ich zum Haus des Heiligthums angeschafft habe;
 
-**4.** Drey⸗tausend Centner Golds vom Gold aus Ophir / und sieben⸗tausend Centner geläutertes Silber / die Wände der Häuser zu überziehen.
+**4.** Drey-tausend Centner Golds vom Gold aus Ophir / und sieben-tausend Centner geläutertes Silber / die Wände der Häuser zu überziehen.
 
 **5.** Das Gold zu dem was von Gold / und das Silber zu dem was von Silber seyn soll / und zu allerley Werck durch die Hand der Werckmeister. Und wer ist nun freywillig seine Hand heute dem HErrn zu füllen?
 
 **6.** Da erzeigten sich freywillig die Obersten der Väter / und die Obersten der Stämme Israels / und die Obersten über tausend und über hundert / und die Obersten über des Königs Geschäffte;
 
-**7.** Und gaben zum Dienst im Hause GOttes fünff⸗tausend Centner Golds / und zehen⸗tausend Drachmen / und zehen⸗tausend Centner Silbers / und achtzehen⸗tausend Centner Ertzes / und hundert⸗tausend Centner Eisens.
+**7.** Und gaben zum Dienst im Hause GOttes fünff-tausend Centner Golds / und zehen-tausend Drachmen / und zehen-tausend Centner Silbers / und achtzehen-tausend Centner Ertzes / und hundert-tausend Centner Eisens.
 
 **8.** Und was bey iedem von Steinen gefunden wurde / die gaben sie zum Schatz des Hauses des HErrn / unter die Hand Jehiels des Gersoniten.
 
@@ -11452,7 +11452,7 @@
 
 **9.** So laß nun HErr GOtt dein Wort wahr werden an meinem Vater David! Dann du hast mich zum König gemacht über ein Volck deß so viel ist als Staub der Erden.
 
-**10.** So gib mir nun Weißheit und Erkenntniß / daß ich vor diesem Volck aus⸗ und eingehen möge! Dann wer kan diß dein grosses Volck richten?
+**10.** So gib mir nun Weißheit und Erkenntniß / daß ich vor diesem Volck aus- und eingehen möge! Dann wer kan diß dein grosses Volck richten?
 
 **11.** Da sprach GOtt zu Salomo: Darum daß dieses in deinem Hertzen gewesen / und hast nicht gebeten um Reichthum / Güter und Ehre / noch um die Seele deren die dich hassen; und hast auch nicht um viele Tage gebeten / sondern hast für dich um Weißheit und Erkenntniß gebeten / daß du mein Volck richten mögest / worüber ich dich zum König gemacht habe;
 
@@ -11460,7 +11460,7 @@
 
 **13.** Also kam Salomo von der Höhe die zu Gibeon war gen Jerusalem / von der Hütte der Zusammenkunfft / und regirte über Israel.
 
-**14.** Und Salomo brachte zu hauf Wagen und Reuter / daß er hatte tausend und vierhundert Wagen und zwölff⸗tausend Reuter / und er legte sie in die Wagen⸗Städte / und bey dem König zu Jerusalem.
+**14.** Und Salomo brachte zu hauf Wagen und Reuter / daß er hatte tausend und vierhundert Wagen und zwölff-tausend Reuter / und er legte sie in die Wagen-Städte / und bey dem König zu Jerusalem.
 
 **15.** Und der König machte des Silbers und des Goldes zu Jerusalem wie die Steine / und der Cedern machte er in der Menge wie die wilden Feigenbäume die in den Gründen sind.
 
@@ -11470,27 +11470,27 @@
 
 ### Das II. Capitel
 
-*Anschaffung des Holtzes und der Bauleute zum Tempel⸗Bau.*
+*Anschaffung des Holtzes und der Bauleute zum Tempel-Bau.*
 
 **1.** Und Salomo gedachte zu bauen das Haus dem Namen des HErrn / und ein Haus für sein Königreich.
 
-**2.** Und Salomo zählete ab siebenzig⸗tausend Lastträger und achtzig⸗tausend Zimmerleute auf dem Berge / und deren die sie anhalten sollten drey⸗tausend und sechshundert.
+**2.** Und Salomo zählete ab siebenzig-tausend Lastträger und achtzig-tausend Zimmerleute auf dem Berge / und deren die sie anhalten sollten drey-tausend und sechshundert.
 
 **3.** Und Salomo sandte zu Huram / dem König zu Tyrus / und ließ sagen: Gleichwie du gethan hast an meinem Vater David / und hast ihm Cedern gesandt / daß er ein Haus für sich gebauet / darinnen zu wohnen;
 
 **4.** Siehe so will ich dem Namen des HErrn meines GOttes ein Haus bauen / es ihm zu heiligen / um Räuchwerck von Specereyen vor seinem Angesicht zu räuchern / und zu dem was stäts muß zubereitet werden / und den Brandopffern des morgens und des abends / auf die Sabbathen und auf die Neumonden / und auf die bestimmte Feste des HErrn unsers GOttes: Diß ist Israel auferlegt in Ewigkeit.
 
-**5.** Das Haus aber das ich bauen will soll gros seyn. Dann unser GOtt ist grösser dann alle Götter.
+**5.** Das Haus aber das ich bauen will soll gros seyn. Dann unser GOtt ist gröser dann alle Götter.
 
-**6.** Und wer solte Krafft bekommen haben ihm ein Haus zu bauen? Dann der Himmel und der Himmeln Himmel mögen ihn nicht in sich fassen: Wer sollt ich dann seyn / daß ich ihm ein Haus bauen könte? Daß man nur vor seinem Angesicht räuchere.
+**6.** Und wer sollte Krafft bekommen haben ihm ein Haus zu bauen? Dann der Himmel und der Himmeln Himmel mögen ihn nicht in sich fassen: Wer sollt ich dann seyn / daß ich ihm ein Haus bauen könte? Daß man nur vor seinem Angesicht räuchere.
 
 **7.** So sende mir nun einen weisen Mann zu arbeiten in Gold und in Silber und in Ertz und in Eisen / und in Purpur und Carmesinroth und Himmelblau / und der da wisse Schnitzwerck auszugraben / mit den Weisen die bey mir sind in Juda und zu Jerusalem / welche mein Vater David angeschafft hat.
 
-**8.** Und sende mir Cedern / Tännen⸗ und Eben⸗Holtz / von dem Libanon. Dann ich weiß / daß deine Knechte das Holtz des Libanons zu hauen wissen: und siehe meine Knechte sollen mit deinen Knechten seyn;
+**8.** Und sende mir Cedern / Tännen- und Eben-Holtz / von dem Libanon. Dann ich weiß / daß deine Knechte das Holtz des Libanons zu hauen wissen: und siehe meine Knechte sollen mit deinen Knechten seyn;
 
 **9.** Und daß sie mir Holtz bereiten in der Menge. Dann das Haus das ich bauen will soll gros und wunderbar seyn.
 
-**10.** Und siehe ich will deinen Knechten / den Hauern die das Holtz abhauen / an gemahlenem Weitzen geben zwantzig⸗tausend Cor / und an Gersten zwantzig⸗tausend Cor / und an Wein zwantzig⸗tausend Bath / und an Oel zwantzig⸗tausend Bath.
+**10.** Und siehe ich will deinen Knechten / den Hauern die das Holtz abhauen / an gemahlenem Weitzen geben zwantzig-tausend Cor / und an Gersten zwantzig-tausend Cor / und an Wein zwantzig-tausend Bath / und an Oel zwantzig-tausend Bath.
 
 **11.** Da sprach Huram der König zu Tyrus durch Schrifft / und sandte sie zu Salomo: Darum daß der HErr sein Volck liebet / hat er dich zum König über sie gesetzt.
 
@@ -11504,23 +11504,23 @@
 
 **16.** Wir wollen dann das Holtz abhauen von dem Libanon / nach aller deiner Nothdurfft / und wollen es dir auf Flösen hinbringen auf dem Meer gen Joppe: da kanst du es hinaufbringen gen Jerusalem.
 
-**17.** Und Salomo zählte alle fremde Männer die im Lande Israel waren / nach der Zählung wie sie David sein Vater gezählt hatte / und wurden gefunden hundert und fünffzig⸗tausend und dreytausend und sechshundert.
+**17.** Und Salomo zählte alle fremde Männer die im Lande Israel waren / nach der Zählung wie sie David sein Vater gezählt hatte / und wurden gefunden hundert und fünffzig-tausend und dreytausend und sechshundert.
 
-**18.** Und er machte von denselben siebenzig⸗tausend Lastträger und achtzig⸗tausend die da zimmerten auf dem Berge / und drey⸗tausend und sechshundert die da anhielten daß das Volck arbeiten mußte.
+**18.** Und er machte von denselben siebenzig-tausend Lastträger und achtzig-tausend die da zimmerten auf dem Berge / und drey-tausend und sechshundert die da anhielten daß das Volck arbeiten mußte.
 
 ### Das III. Capitel
 
-*Der Anfang des Tempel⸗Baus.*
+*Der Anfang des Tempel-Baus.*
 
 **1.** Und Salomo fieng an zu bauen das Haus des HERRN zu Jerusalem auf dem Berge Morija / woselbst er David seinem Vater erschienen war / an welchem Orte David zubereitet hatte auf der Tennen Ornan des Jebusiters.
 
 **2.** Er fieng aber an zu bauen im andern Monat am andern Tag / im vierten Jahr seines Königreichs.
 
-**3.** Und dieses war der Grund⸗Satz von Salomo / da er das Haus GOttes bauete: Die Länge war an den Ehlen nach dem ersten Maß sechzig Ehlen / und die Breite zwantzig Ehlen.
+**3.** Und dieses war der Grund-Satz von Salomo / da er das Haus GOttes bauete: Die Länge war an den Ehlen nach dem ersten Maß sechzig Ehlen / und die Breite zwantzig Ehlen.
 
 **4.** Und das Vorgebäu welches vornen an der Länge vor der Breite des Hauses her war / war zwantzig Ehlen / und die Höhe hundert und zwantzig / und er überzog es inwendig mit reinem Golde.
 
-**5.** Und das grose Haus bedeckte er mit Tännenholtz; auch bedeckte er es mit feinem Golde / und machte darauf Palmbäume und Ketten⸗werck.
+**5.** Und das grose Haus bedeckte er mit Tännenholtz; auch bedeckte er es mit feinem Golde / und machte darauf Palmbäume und Ketten-werck.
 
 **6.** Und er überzog das Haus mit köstlichen Steinen zum Schmuck. Das Gold aber war Gold aus Parvaim.
 
@@ -11528,7 +11528,7 @@
 
 **8.** Er machte auch das Haus des Allerheiligsten / dessen Länge war nach der Breite des Hauses zwantzig Ehlen / und seine Breite zwantzig Ehlen / und überzog es mit feinem Gold / von sechshundert Centnern.
 
-**9.** Und das Gewicht zu den Nägeln war von fünffzig Seckeln Golds / und die Ober⸗Säle bedeckte er mit Golde.
+**9.** Und das Gewicht zu den Nägeln war von fünffzig Seckeln Golds / und die Ober-Säle bedeckte er mit Golde.
 
 **10.** Er machte auch im Hause des Allerheiligsten zween Cherubim / die als fortschreitende gemacht waren; und sie überzogen sie mit Golde.
 
@@ -11538,7 +11538,7 @@
 
 **13.** Die Flügel dieser Cherubim breiteten sich zwantzig Ehlen aus / und sie stunden auf ihren Füssen / und ihre Angesichter waren nach dem Hause zu.
 
-**14.** Er machte auch den Fürhang von himmelblauer Wolle und von Purpur⸗Wolle und von Carmesin⸗Wolle und von feinem Linnen / und machte Cherubim drauf.
+**14.** Er machte auch den Fürhang von himmelblauer Wolle und von Purpur-Wolle und von Carmesin-Wolle und von feinem Linnen / und machte Cherubim drauf.
 
 **15.** Und er machte vor dem Hause her zwey Säulen / von fünff und dreysig Ehlen die Länge / und der Knopff / der oben drauf war / war fünff Ehlen.
 
@@ -11552,25 +11552,25 @@
 
 **1.** Und er machte einen ehernen Altar: Zwantzig Ehlen war dessen Länge und zwantzig Ehlen dessen Breite / und zehen Ehlen dessen Höhe.
 
-**2.** Und er machte das gegossene Meer: zehen Ehlen waren von dessen einem Rand bis zu dessen anderm; es war rund umher / und fünff Ehlen waren seine Höhe / und eine Schnur von dreyssig Ehlen umgab dasselbe rings⸗umher.
+**2.** Und er machte das gegossene Meer: zehen Ehlen waren von dessen einem Rand bis zu dessen anderm; es war rund umher / und fünff Ehlen waren seine Höhe / und eine Schnur von dreyssig Ehlen umgab dasselbe rings-umher.
 
-**3.** Und unter demselben waren Gleichnisse von Rindern / die dasselbe gantz rings⸗umher umgaben / zehen in der Ehlen / die rings ums Meer herumgiengen. Es waren zwey Reihen Rinder / die in dessen Giessung gegossen waren.
+**3.** Und unter demselben waren Gleichnisse von Rindern / die dasselbe gantz rings-umher umgaben / zehen in der Ehlen / die rings ums Meer herumgiengen. Es waren zwey Reihen Rinder / die in dessen Giessung gegossen waren.
 
-**4.** Es stund auf zwölff Rindern: Drey wendeten sich gegen Mitternacht / und drey wendeten sich gegen Abend / und drey wendeten sich gegen Mittag / und drey wendeten sich gegen Aufgang / und das Meer war über denselben oben drauf / daß alle ihre Hintertheile inwärts waren.
+**4.** Es stund auf zwölff Rindern: Drey wendeten sich gegen Mitternacht / und drey wendeten sich gegen Abend / und drey wendeten sich gegen Mittag / und drey wendeten sich gegen Aufgang / und das Meer war über denselben oben drauf / daß alle ihre Hintertheile innwärts waren.
 
-**5.** Und seine Dicke war einer Handbreit / und sein Rand war wie eines Bechers Rand gemacht / wie eine Lilien⸗Blühte: es fassete an Bathen drey⸗tausend die drein giengen.
+**5.** Und seine Dicke war einer Handbreit / und sein Rand war wie eines Bechers Rand gemacht / wie eine Lilien-Blühte: es fassete an Bathen drey-tausend die drein giengen.
 
 **6.** Und er machte zehen Waschfässer / und setzte fünff zur Rechten und fünff zur Lincken / darinnen zu waschen. Was zum Brandopffer gehörete das wuschen sie darinnen ab: Das Meer aber war vor die Priester sich darinnen zu wäschen.
 
 **7.** Und er machte zehen göldene Leuchter / nach ihrem Recht / und setzte sie in den Tempel / fünffe zur Rechten und fünffe zur Lincken.
 
-**8.** Und er machte zehen Tische / und stellte sie in den Tempel / fünffe zur Rechten und fünffe zur Lincken: und er machte hundert göldene Spreng⸗Becken.
+**8.** Und er machte zehen Tische / und stellte sie in den Tempel / fünffe zur Rechten und fünffe zur Lincken: und er machte hundert göldene Spreng-Becken.
 
 **9.** Er machte auch einen Vorhoff für die Priester / und den grosen Hoff und die Thüren zu dem Hoff / und ihre Thüren überzog er mit Ertz.
 
 **10.** Und er setzte das Meer auf die rechte Seite gegen Morgen gegen dem Mittag über.
 
-**11.** Und Huram machte die Töpffen und die Schaufeln und die Spreng⸗Becken. Also vollendete Huram das Werck zu machen / das er dem König Salomo machte am Hause Gottes.
+**11.** Und Huram machte die Töpffen und die Schaufeln und die Spreng-Becken. Also vollendete Huram das Werck zu machen / das er dem König Salomo machte am Hause Gottes.
 
 **12.** Nämlich die zwo Säulen / und die Knäufe und die Cronen die oben auf den zwey Säulen waren / und die zwey Netze / zu bedecken die zween Knäufe der Cronen / die oben auf den Säulen waren.
 
@@ -11592,7 +11592,7 @@
 
 **21.** Und die Blumen und die Lampen und die Lichtbutzen waren von Gold; das war das allerbeste Gold.
 
-**22.** Darzu die Messer und die Sprengbecken und die Schaalen und die Kohlpfannen von lauterm Golde. Und der Eingang des Hauses / dessen inwendige Thüren zu dem Allerheiligsten / und die Haus⸗Thüren des Tempels / waren von Golde.
+**22.** Darzu die Messer und die Sprengbecken und die Schaalen und die Kohlpfannen von lauterm Golde. Und der Eingang des Hauses / dessen inwendige Thüren zu dem Allerheiligsten / und die Haus-Thüren des Tempels / waren von Golde.
 
 ### Das V. Capitel
 
@@ -11726,9 +11726,9 @@
 
 **4.** Der König aber und alles Volck opfferten Schlachtopffer vor dem Angesicht des HErrn.
 
-**5.** Es opfferte aber der König Salomo Schlachtopffer von Rindern zwey und zwantzig⸗tausend / und hundert und zwantzig⸗tausend Schafe / und weiheten also das Haus GOttes ein / der König und alles Volck.
+**5.** Es opfferte aber der König Salomo Schlachtopffer von Rindern zwey und zwantzig-tausend / und hundert und zwantzig-tausend Schafe / und weiheten also das Haus GOttes ein / der König und alles Volck.
 
-**6.** Und die Priester stunden auf ihren Wachten / und die Leviten mit den musicalischen Instrumenten des HErrn / die der König David hatte machen lassen / dem HErrn zu dancken / daß seine Güte währet in Ewigkeit / da David durch ihren Dienst lobete: und die Priester trompeteten gegen ihnen über / und gantz Israel stund.
+**6.** Und die Priester stunden auf ihren Wachten / und die Leviten mit den musicalischen Instrumenten des HErrn / die der König David hatte machen lassen / dem HErrn zu dancken / daß seine Güte währet in Ewigkeit / da David durch ihren Dienst lobte: und die Priester trompeteten gegen ihnen über / und gantz Israel stund.
 
 **7.** Und Salomo heiligte das innere Theil des Vorhoffs / der vor dem Hause des HErrn war: Dann er verrichtete daselbst die Brandopffer und das Fett der Danckopffer. Dann der eherne Altar / den Salomo hatte machen lassen / konte nicht das Brandopffer und das Speisopffer und das viele Fett fassen.
 
@@ -11740,7 +11740,7 @@
 
 **11.** Also vollendete Salomo das Haus des HErrn und das Haus des Königs; und alles was in Salomons Hertz kommen war / zu machen im Hause des HErrn und in seinem Hause / richtete er glücklich aus.
 
-**12.** Und der HErr erschien Salomo in der Nacht / und sprach zu ihm: Ich habe dein Gebeht erhöret / und habe diese Stätte mir erwählet zum Opffer⸗Hause.
+**12.** Und der HErr erschien Salomo in der Nacht / und sprach zu ihm: Ich habe dein Gebeht erhöret / und habe diese Stätte mir erwählet zum Opffer-Hause.
 
 **13.** Siehe wann ich den Himmel werde verschliessen / daß kein Regen seyn wird; und siehe wann ich heissen werde die Heuschrecken das Land verzehren; oder wann ich eine Pestilentz unter mein Volck senden werde:
 
@@ -11756,7 +11756,7 @@
 
 **19.** Werdet ihr euch aber umkehren / und meine Satzungen und meine Gebote / die ich euch fürgelegt habe / verlassen / und werdet hingehen und andern Göttern dienen / und euch vor ihnen bücken:
 
-**20.** So werde ich sie ausreissen aus meinem Lande / das ich ihnen gegeben habe; und diß Haus / das ich meinem Namen geheiliget habe / werde ich von meinem Angesicht wegwerffen / und werde es zum Sprichwort und zur Stichel⸗Rede machen unter allen Völckern.
+**20.** So werde ich sie ausreissen aus meinem Lande / das ich ihnen gegeben habe; und diß Haus / das ich meinem Namen geheiliget habe / werde ich von meinem Angesicht wegwerffen / und werde es zum Sprichwort und zur Stichel-Rede machen unter allen Völckern.
 
 **21.** Und diß Haus / das das höchste geworden ist / darüber wird sich iedermann / der fürüber gehet / entsetzen und sagen: Warum hat der HErr diesem Lande und diesem Hause also gethan?
 
@@ -11764,19 +11764,19 @@
 
 ### Das VIII. Capitel
 
-*Salomons übriges Bau⸗ und See⸗Wesen / Dienste des Staats und Tempels.*
+*Salomons übriges Bau- und See-Wesen / Dienste des Staats und Tempels.*
 
 **1.** Und es geschah zu Ende von zwantzig Jahren / in welchen Salomo des HErrn Haus und sein Haus gebauet hatte.
 
 **2.** Daß Salomo diejenigen Städte / die Huram dem Salomo gegeben hatte / bauete / und die Kinder Israel daselbst wohnen ließ.
 
-**3.** Und Salomo zog gen Hemath⸗Zoba / und überwältigte sie.
+**3.** Und Salomo zog gen Hemath-Zoba / und überwältigte sie.
 
-**4.** Und er bauete Thadmor in der Wüsten / und alle Proviant⸗Städte die er bauete in Hemath.
+**4.** Und er bauete Thadmor in der Wüsten / und alle Proviant-Städte die er bauete in Hemath.
 
-**5.** Er bauete auch das obere Beth⸗Horon und das niedere Beth⸗Horon / welches veste Städte waren mit Mauren / Thüren und Riegeln.
+**5.** Er bauete auch das obere Beth-Horon und das niedere Beth-Horon / welches veste Städte waren mit Mauren / Thüren und Riegeln.
 
-**6.** Auch Baelath und alle Proviant⸗Städte die Salomo hatte / und alle Wagen⸗Städte und die Städte vor die Reuter / und alles worzu Salomo Lust hatte / deß ihn gelüstete zu bauen / zu Jerusalem und auf dem Libanon / und im gantzen Lande seiner Herrschafft.
+**6.** Auch Baelath und alle Proviant-Städte die Salomo hatte / und alle Wagen-Städte und die Städte vor die Reuter / und alles worzu Salomo Lust hatte / deß ihn gelüstete zu bauen / zu Jerusalem und auf dem Libanon / und im gantzen Lande seiner Herrschafft.
 
 **7.** Das gantze Volck das übrig war von den Hethitern und den Amoritern und den Pheresitern und den Hevitern und den Jebusitern / die nicht von Israel waren /
 
@@ -11794,11 +11794,11 @@
 
 **14.** Und er stellete nach der Verordnung seines Vaters Davids die Abtheilungen der Priester an ihren Dienst / und die Leviten auf ihre Wachten zu loben und zu dienen gegen den Priestern über / nach dem Geschäffte eines ieden Tages auf seinen Tag / und die Thorhüter in ihren Abtheilungen von Thor zu Thor. Dann also war das Gebot Davids des Manns GOttes.
 
-**15.** Und sie wichen nicht vom Gebot des Königs über die Priester und die Leviten in allerley Sachen / und in den Schätzen.
+**15.** Und sie wiechen nicht vom Gebot des Königs über die Priester und die Leviten in allerley Sachen / und in den Schätzen.
 
 **16.** Also wurde das gantze Werck Salomo fertig / bis zu dem Tage zu da des HErrn Haus gegründet wurde / und bis zu dem zu da es vollendet wurde: da war das Haus des HErrn vollkommen.
 
-**17.** Dazumal zog Salomo hin gen Ezjon⸗Geber und gen Eloth an dem Ufer des Meers im Lande Edom.
+**17.** Dazumal zog Salomo hin gen Ezjon-Geber und gen Eloth an dem Ufer des Meers im Lande Edom.
 
 **18.** Und Huram sandte ihm durch die Hand seiner Knechte Schiffe und Knechte die auf dem Meer erfahren waren / und sie kamen mit den Knechten Salomo gen Ophir / und holeten von dannen vierhundert und fünffzig Centner Golds / und brachtens zu dem König Salomo.
 
@@ -11840,9 +11840,9 @@
 
 **17.** Und der König ließ einen grosen elfenbeinenen Thron machen / und überzog ihn mit reinem Golde.
 
-**18.** Und der Thron hatte sechs Stuffen und einen Fußschemel von Golde an dem Thron / so zusammengefasset waren; und es waren Lehnen auf diß⸗ und auf jenseit an dem Ort da der Sitz war / und zween Löwen stunden bey den Lehnen.
+**18.** Und der Thron hatte sechs Stuffen und einen Fußschemel von Golde an dem Thron / so zusammengefasset waren; und es waren Lehnen auf diß- und auf jenseit an dem Ort da der Sitz war / und zween Löwen stunden bey den Lehnen.
 
-**19.** Und zwölff Löwen stunden daselbst auf den sechs Stuffen auf diß⸗ und auf jenseit. Es ist deßgleichen nicht gemacht worden in allen Königreichen.
+**19.** Und zwölff Löwen stunden daselbst auf den sechs Stuffen auf diß- und auf jenseit. Es ist deßgleichen nicht gemacht worden in allen Königreichen.
 
 **20.** Und alle Trinckgefässe des Königs Salomo waren gölden / und alle Gefässe im Hause des Waldes Libanon waren von lauterm Golde. Das Silber war nicht im geringsten geachtet in den Tagen Salomo.
 
@@ -11852,9 +11852,9 @@
 
 **23.** Und alle Könige der Erden suchten das Angesicht Salomo / seine Weißheit zu hören / die GOtt in sein Hertz gegeben hatte.
 
-**24.** Und sie brachten herzu ein ieglicher sein Geschencke / silberne Gefässe und göldene Gefässe und Kleidung / Harnisch und Specerey / Pferde und Maul⸗Esel / ein ieglicher von Jahr zu Jahr.
+**24.** Und sie brachten herzu ein ieglicher sein Geschencke / silberne Gefässe und göldene Gefässe und Kleidung / Harnisch und Specerey / Pferde und Maul-Esel / ein iegliches von Jahr zu Jahr.
 
-**25.** Und Salomo hatte viertausend Pferde⸗Ställe und Wagen / und zwölff⸗tausend Reuter / und er legte sie in die Wagen⸗Städte und bey dem König zu Jerusalem.
+**25.** Und Salomo hatte viertausend Pferde-Ställe und Wagen / und zwölff-tausend Reuter / und er legte sie in die Wagen-Städte und bey dem König zu Jerusalem.
 
 **26.** Und er herschete über alle die Könige / von dem Fluß an und bis an der Philister Land / und bis an die Grentze Egyptens.
 
@@ -11914,7 +11914,7 @@
 
 *Rehabeams erste Regirung.*
 
-**1.** Und als Rehabeam gen Jerusalem kam / da versammlete er das Haus Juda und Benjamin / hundert und achtzig⸗tausend Auserlesene / so Kriegsleute waren / wider Israel zu streiten / daß sie das Königreich wieder an Rehabeam brächten.
+**1.** Und als Rehabeam gen Jerusalem kam / da versammlete er das Haus Juda und Benjamin / hundert und achtzig-tausend Auserlesene / so Kriegsleute waren / wider Israel zu streiten / daß sie das Königreich wieder an Rehabeam brächten.
 
 **2.** Aber des HErrn Wort geschah zu Semaja dem Mann Gottes und sprach:
 
@@ -11924,9 +11924,9 @@
 
 **5.** Rehabeam aber wohnete zu Jerusalem / und bauete Städte zu Vestungen in Juda.
 
-**6.** Er bauete aber Beth⸗Lehem und Etham und Thekoa /
+**6.** Er bauete aber Beth-Lehem und Etham und Thekoa /
 
-**7.** Und Beth⸗Zur und Socho und Adullam /
+**7.** Und Beth-Zur und Socho und Adullam /
 
 **8.** Und Gath und Maresa und Siph /
 
@@ -11940,7 +11940,7 @@
 
 **13.** Auch die Priester und die Leviten / welche in gantz Israel waren / stellten sich bey ihm dar aus allen ihren Grentzen.
 
-**14.** Dann die Leviten verliessen ihre Vorstädte und ihre Besitzung / und zogen in Juda und gen Jerusalem. Dann Jerobeam und seine Söhne verstiessen sie / daß sie dem HErrn nicht das Priester⸗Amt pflegen sollten.
+**14.** Dann die Leviten verliessen ihre Vorstädte und ihre Besitzung / und zogen in Juda und gen Jerusalem. Dann Jerobeam und seine Söhne verstiessen sie / daß sie dem HErrn nicht das Priester-Amt pflegen sollten.
 
 **15.** Er bestellte ihm aber Priester zu den Höhen und zu den Feldteufeln / und zu den Kälbern die er hatte machen lassen.
 
@@ -11968,7 +11968,7 @@
 
 **2.** Es geschah aber im fünfften Jahr des Königs Rehabeam / da zog herauf Sisak der König in Egypten wider Jerusalem; dann sie waren untreu geworden an dem HErrn:
 
-**3.** Mit tausend und zweyhundert Wagen / und mit sechzig⸗tausend Reutern / und des Volcks war keine Zahl / welche mit ihm aus Egypten kamen; die Lybier / die Suchiter und Moren.
+**3.** Mit tausend und zweyhundert Wagen / und mit sechzig-tausend Reutern / und des Volcks war keine Zahl / welche mit ihm aus Egypten kamen; die Lybier / die Suchiter und Moren.
 
 **4.** Und er gewann die vesten Städte die in Juda waren / und kam bis gen Jerusalem.
 
@@ -11992,7 +11992,7 @@
 
 **14.** Und er thät was böse war; dann er bereitete sein Hertz nicht / den HErrn zu suchen.
 
-**15.** Die Geschichten aber Rehabeams / die ersten und die letzten / sind nicht dieselben geschrieben in den Reden Semaja des Profeten / und Iddo des Schauers / in der Verzeichniß der Geschlechts⸗Register? darzu die Kriege Rehabeams und Jerobeams alle die Tage über.
+**15.** Die Geschichten aber Rehabeams / die ersten und die letzten / sind nicht dieselben geschrieben in den Reden Semaja des Profeten / und Iddo des Schauers / in der Verzeichniß der Geschlechts-Register? darzu die Kriege Rehabeams und Jerobeams alle die Tage über.
 
 **16.** Und Rehabeam entschlief mit seinen Vätern / und ward begraben in der Stadt Davids: und sein Sohn Abija ward König an seine statt.
 
@@ -12004,11 +12004,11 @@
 
 **2.** Er regirte drey Jahre zu Jerusalem: und seiner Mutter Namen war Michaja eine Tochter Uriels von Gibea. Und es entstund ein Krieg zwischen Abija und zwischen Jerobeam.
 
-**3.** Und Abija fieng den Streit an mit einem Heer Kriegs⸗Helden von vierhundert⸗tausend auserlesener Mann: Jerobeam aber rüstete sich gegen ihn zum Streit mit achthundert⸗tausend auserlesener Mann von tapfferen Helden.
+**3.** Und Abija fieng den Streit an mit einem Heer Kriegs-Helden von vierhundert-tausend auserlesener Mann: Jerobeam aber rüstete sich gegen ihn zum Streit mit achthundert-tausend auserlesener Mann von tapfferen Helden.
 
 **4.** Und Abija machte sich auf von dem Berg Zemaraim herab / der auf dem Gebirge Ephraim ist / und sprach: Höret mit zu Jerobeam und gantz Israel!
 
-**5.** Müßt ihrs nicht erkennen / daß der HErr der GOtt Israel das Königreich dem David über Israel gegeben hat in Ewigkeit / ihm und seinen Söhnen mit einem Saltz⸗Bund?
+**5.** Müßt ihrs nicht erkennen / daß der HErr der GOtt Israel das Königreich dem David über Israel gegeben hat in Ewigkeit / ihm und seinen Söhnen mit einem Saltz-Bund?
 
 **6.** Aber Jerobeam der Sohn Nebat / der Knecht Salomo des Sohns Davids / hat sich aufgemacht und sich empöret wider seinen Herrn.
 
@@ -12020,33 +12020,33 @@
 
 **10.** Was uns aber angeht / so ist der HErr unser GOtt / und wir haben ihn nicht verlassen; und die Priester / die dem HErrn dienen / sind die Söhne Aharons / und die Leviten sind an dem Geschäffte:
 
-**11.** Daß sie dem HErrn alle Morgen Brandopfer anzünden und alle Abend / darzu Rauchwerck von wolriechenden Specereyen / und Brod zurichten auf dem reinen Tisch / und daß sie den göldenen Leuchter mit seinen Lampen alle Abend anstecken. Dann wir halten die Wacht des HErrn unsers GOttes: ihr aber habt ihn verlassen.
+**11.** Daß sie dem HErrn alle Morgen Brandopffer anzünden und alle Abend / darzu Rauchwerck von wolriechenden Specereyen / und Brod zurichten auf dem reinen Tisch / und daß sie den göldenen Leuchter mit seinen Lampen alle Abend anstecken. Dann wir halten die Wacht des HErrn unsers GOttes: ihr aber habt ihn verlassen.
 
-**12.** Und siehe mit uns ist an der Spitzen GOtt und seine Priester / und die hell⸗klingende Trompeten / daß sie wider euch erklingen! Ihr Kinder Israel streitet nicht wider den HErrn den GOtt eurer Väter: dann es wird euch nicht gelingen!
+**12.** Und siehe mit uns ist an der Spitzen GOtt und seine Priester / und die hell-klingende Trompeten / daß sie wider euch erklingen! Ihr Kinder Israel streitet nicht wider den HErrn den GOtt eurer Väter: dann es wird euch nicht gelingen!
 
 **13.** Und Jerobeam führte den Hinterhalt herum / daß sie von hinten an sie kämen. Also waren sie vor Juda / und der Hinterhalt war hinter ihnen her.
 
 **14.** Als sich nun Juda umwandte / siehe da hatten sie vornen und hinten Streit: und sie schryen zum HErrn / und die Priester trompeteten mit den Trompeten.
 
-**15.** Und die Männer Juda machten ein Feld⸗Geschrey: und es geschah da die Männer Juda das Feldgeschrey machten / so plagte GOtt Jerobeam und das gantze Israel vor Abija und Juda.
+**15.** Und die Männer Juda machten ein Feld-Geschrey: und es geschah da die Männer Juda das Feldgeschrey machten / so plagte GOtt Jerobeam und das gantze Israel vor Abija und Juda.
 
 **16.** Und die Kinder Israel flohen vor Juda / und GOtt gab sie in ihre Hand.
 
-**17.** Daß Abija mit seinem Volck eine grose Schlacht an ihnen thät / und es fielen der Erschlagenen von Israel fünffhundert⸗tausend auserlesener Mann.
+**17.** Daß Abija mit seinem Volck eine grose Schlacht an ihnen thät / und es fielen der Erschlagenen von Israel fünffhundert-tausend auserlesener Mann.
 
 **18.** Also wurden die Kinder Israel gedemüthiget zu derselben Zeit: aber die Kinder Juda stärckten sich; dann sie hatten sich auf den HErrn ihrer Väter GOtt gestützt.
 
-**19.** Und Abija jagte Jerobeam nach / und gewann ihm die Städte ab / Beth⸗El mit ihren Töchtern / und Jesana mit ihren Töchtern / und Ephron mit ihren Töchtern.
+**19.** Und Abija jagte Jerobeam nach / und gewann ihm die Städte ab / Beth-El mit ihren Töchtern / und Jesana mit ihren Töchtern / und Ephron mit ihren Töchtern.
 
 **20.** Also daß Jerobeam nicht mehr zu Kräfften kam / in den Tagen Abija: und der HErr plagte ihn daß er starb.
 
 **21.** Als nun Abijah sich verstärcket hatte / da nahm er sich vierzehen Weiber / und zeugete zwey und zwantzig Söhne und sechzehen Töchter.
 
-**22.** Das übrige aber von den Geschichten Abija / und seine Wege und seine Reden / die sind geschrieben in der Geschicht⸗Beschreibung des Profeten Iddo.
+**22.** Das übrige aber von den Geschichten Abija / und seine Wege und seine Reden / die sind geschrieben in der Geschicht-Beschreibung des Profeten Iddo.
 
 ### Das XIV. Capitel
 
-*Des Asa Kirchen⸗Reformation und Sieg über die Moren.*
+*Des Asa Kirchen-Reformation und Sieg über die Moren.*
 
 **1.** Und Abija entschlief mit seinen Vätern / und sie begruben ihn in der Stadt David / und Asa sein Sohn ward König an seine statt. In seinen Tagen war das Land stille zehen Jahre.
 
@@ -12056,15 +12056,15 @@
 
 **4.** Und er sagte zu Juda / daß sie sollten den HErrn den GOtt ihrer Väter suchen / und thun das Gesetz und das Gebot.
 
-**5.** Und er thät weg aus allen Städten Juda die Höhen und die Sonnen⸗Bilder. Dann das Königreich war ruhig vor ihm.
+**5.** Und er thät weg aus allen Städten Juda die Höhen und die Sonnen-Bilder. Dann das Königreich war ruhig vor ihm.
 
 **6.** Und er bauete veste Städte in Juda / weil das Land stille war / und kein Streit wider ihn war in denselben Jahren: dann der HErr gab ihm Ruhe.
 
 **7.** Und er sprach zu Juda: Lasset uns diese Städte bauen / und Mauren umherführen und Thürne / Thüren und Riegel / da das Land noch vor uns ist. Dann wir haben den HErrn unsern GOtt gesucht / wir haben ihn gesucht so hat er uns ringsumher Ruhe gegeben. Also baueten sie / und es gelung ihnen wol.
 
-**8.** Und Asa hatte ein Heer das Schild und Spiesse trug / von Juda dreyhundert⸗tausend / und von Benjamin das Schilde trug und die den Bogen spannten / zweyhundert und achtzigtausend: diese waren alle tapffere Helden.
+**8.** Und Asa hatte ein Heer das Schild und Spiesse trug / von Juda dreyhundert-tausend / und von Benjamin das Schilde trug und die den Bogen spannten / zweyhundert und achtzigtausend: diese waren alle tapffere Helden.
 
-**9.** Es zog aber aus wider sie Serah der Mor / mit einem Heer von tausendmal⸗tausend / darzu dreyhundert Wagen / und kam bis gen Maresa.
+**9.** Es zog aber aus wider sie Serah der Mor / mit einem Heer von tausendmal-tausend / darzu dreyhundert Wagen / und kam bis gen Maresa.
 
 **10.** Und Asa zog aus gegen ihn / und sie rüsteten sich zum Streit im Thal Zephatha bey Maresa.
 
@@ -12080,9 +12080,9 @@
 
 ### Das XV. Capitel
 
-*Fortsetzung der Kirchen⸗Reformation / und Erneuerung des Bundes mit GOtt unter Asa.*
+*Fortsetzung der Kirchen-Reformation / und Erneuerung des Bundes mit GOtt unter Asa.*
 
-**1.** Und auf Asarja den Sohn Obed kam der Geist GOttes:
+**1.** Und auf Asarja den Sohn Oded kam der Geist GOttes:
 
 **2.** Und er gieng hinaus Asa entgegen und sprach zu ihm: Höret mich Asa und gantz Juda und Benjamin! Der HErr ist mit euch / weil ihr mit ihm seyt! und wann ihr ihn werdet suchen / wird er sich von euch finden lassen. Wenn ihr ihn aber werdet verlassen / so wird er euch verlassen.
 
@@ -12100,9 +12100,9 @@
 
 **9.** Und er versammlete das gantze Juda und Benjamin / und die Fremdlinge die bey ihnen waren / von Ephraim und Manasseh und von Simeon. Dann sie fielen ihm von Israel in der Menge zu / da sie sahen daß der HErr sein GOtt mit ihm war.
 
-**10.** Und sie versammleten sich gen Jerusalem im dritten Monat des fünffzehenden Jahrs des Königreiches Asa.
+**10.** Und sie versammleten sich gen Jerusalem im dritten Monat des fünffzehenden Jahrs des Königreichs Asa.
 
-**11.** Und sie opfferten dem HErrn an demselben Tage / von dem Raub den sie hergebracht hatten / sieben⸗hundert Rinder und sieben⸗tausend Schafe.
+**11.** Und sie opfferten dem HErrn an demselben Tage / von dem Raub den sie hergebracht hatten / sieben-hundert Rinder und sieben-tausend Schafe.
 
 **12.** Und sie traten in den Bund / daß sie den HErrn den GOtt ihrer Väter suchen wollten / mit ihrem gantzen Hertzen und mit ihrer gantzen Seelen.
 
@@ -12112,7 +12112,7 @@
 
 **15.** Und gantz Juda freuete sich über dem Eydschwur: Dann sie hatten mit ihrem gantzen Hertzen geschworen / und sie suchten ihn mit ihrem gantzen Wolgefallen / und er ließ sich von ihnen finden / und der HErr gab ihnen Ruhe ringsumher.
 
-**16.** Darzu setzte man auch sie / die Maecha / die Mutter des Königs Asa / ab / daß sie nicht sollte Königin seyn; dieweil sie einen greßlichen Götzen gemacht hatte im Götzen⸗Walde / und Asa rottete ihren greßlichen Götzen aus / und zermalmte ihn / und verbrannte ihn am Bach Kidron.
+**16.** Darzu setzte man auch sie / die Maecha / die Mutter des Königs Asa / ab / daß sie nicht sollte Königin seyn; dieweil sie einen greßlichen Götzen gemacht hatte im Götzen-Walde / und Asa rottete ihren greßlichen Götzen aus / und zermalmte ihn / und verbrannte ihn am Bach Kidron.
 
 **17.** Aber die Höhen kamen nicht weg von Israel: dennoch aber war das Hertz Asa vollkommen alle seine Tage.
 
@@ -12124,13 +12124,13 @@
 
 *Des Asa Sünden und Strafe.*
 
-**1.** Im sechs und dreystigsten Jahr des Königreichs Asa zog herauf Baesa der König Israel wider Juda / und bauete Rama / daß er niemand verstattete weder aus⸗ noch einzugehen zu Asa dem König Juda.
+**1.** Im sechs und dreystigsten Jahr des Königreichs Asa zog herauf Baesa der König Israel wider Juda / und bauete Rama / daß er niemand verstattete weder aus- noch einzugehen zu Asa dem König Juda.
 
-**2.** Aber Asa nahm heraus Silber und Gold aus den Schätzen im Hause des HErrn und im Hause des Königs / und sandte zu Ben⸗Hadad dem König in Syrien / der zu Damascon wohnete / und ließ sagen:
+**2.** Aber Asa nahm heraus Silber und Gold aus den Schätzen im Hause des HErrn und im Hause des Königs / und sandte zu Ben-Hadad dem König in Syrien / der zu Damascon wohnete / und ließ sagen:
 
 **3.** Es ist ein Bund zwischen mir und zwischen dir / und zwischen meinem Vater und zwischen deinem Vater: Siehe ich habe dir Silber und Gold gesandt / komm brich deinen Bund mit Baesa dem Könige Israel / daß er von mir abziehe.
 
-**4.** Und Ben⸗Hadad gehorchte dem Könige Asa / und sandte die Obersten der Heere die er hatte wider die Städte Israel / und sie schlugen Jjon und Dan und Abel⸗Majim / und alle Proviant⸗Häuser in den Städten Naphthali.
+**4.** Und Ben-Hadad gehorchte dem Könige Asa / und sandte die Obersten der Heere die er hatte wider die Städte Israel / und sie schlugen Jjon und Dan und Abel-Majim / und alle Proviant-Häuser in den Städten Naphthali.
 
 **5.** Und es geschah als Baesa das hörete / so ließ er ab Rama zu bauen / und ließ sein Werck anstehen.
 
@@ -12142,7 +12142,7 @@
 
 **9.** Dann des HERRN seine Augen gehen umher auf der gantzen Erde / daß er sich starck beweise gegen die deren Hertz vollkommen gegen ihn ist. Du hast töhrlich hierin gethan! Dann von nun an werden Kriege gegen dich seyn.
 
-**10.** Aber Asa ward zornig über den Seher / und legte ihn ins Gefangen⸗Haus; Dann er kam in eine Wut gegen ihn hierüber. Und Asa unterdrückte einige vom Volck zu derselben Zeit.
+**10.** Aber Asa ward zornig über den Seher / und legte ihn ins Gefangen-Haus; Dann er kam in eine Wut gegen ihn hierüber. Und Asa unterdrückte einige vom Volck zu derselben Zeit.
 
 **11.** Und siehe / die Geschichten Asa / die ersten und die letzten / siehe dieselbe sind geschrieben in dem Buch der Könige von Juda und Israel.
 
@@ -12150,7 +12150,7 @@
 
 **13.** Also entschlief Asa mit seinen Vätern / und er starb im ein und vierzigsten Jahr seiner Regirung.
 
-**14.** Und sie begruben ihn in seine Begräbnisse / die er für sich hatte graben lassen in der Stadt Davids: und sie legten ihn auf das Lager / welches man mit Specereyen / und das von allerley Gattungen / angefüllet hatte / nach Apothecker⸗Kunst gemänget / und sie zündeten ihm einen sehr grosen Brand an.
+**14.** Und sie begruben ihn in seine Begräbnisse / die er für sich hatte graben lassen in der Stadt Davids: und sie legten ihn auf das Lager / welches man mit Specereyen / und das von allerley Gattungen / angefüllet hatte / nach Apothecker-Kunst gemänget / und sie zündeten ihm einen sehr grosen Brand an.
 
 ### Das XVII. Capitel
 
@@ -12158,7 +12158,7 @@
 
 **1.** Und Josaphat sein Sohn ward König an seine statt / und er stärckte sich wider Israel.
 
-**2.** Und er legte eine Heers⸗Macht in alle veste Städte Juda / und legte Besatzung ins Land Juda und in die Städte Ephraims / die sein Vater Asa gewonnen hatte.
+**2.** Und er legte eine Heers-Macht in alle veste Städte Juda / und legte Besatzung ins Land Juda und in die Städte Ephraims / die sein Vater Asa gewonnen hatte.
 
 **3.** Und der HErr war mit Josaphat: dann er gieng einher in den vorigen Wegen seines Vaters Davids / und suchte nicht die Baalim;
 
@@ -12170,27 +12170,27 @@
 
 **7.** Und im dritten Jahr seiner Regirung sandte er seine Fürsten / Benhail und Obadja und Sacharja und Nethaneel und Michaja / daß man lehren sollte in den Städten Juda:
 
-**8.** Und mit ihnen die Leviten / Semaja und Nethanja und Sebadja und Asahel und Semiramoth und Jonathan und Adonija und Tobia und Tob⸗Adonija die Leviten; und mit ihnen Elisama und Joram die Priester.
+**8.** Und mit ihnen die Leviten / Semaja und Nethanja und Sebadja und Asahel und Semiramoth und Jonathan und Adonija und Tobia und Tob-Adonija die Leviten; und mit ihnen Elisama und Joram die Priester.
 
-**9.** Und sie lehreten in Juda / und hatten das Gesetz⸗Buch des HErrn mit sich / und zogen umher in allen Städten Juda / und lehreten unter dem Volck.
+**9.** Und sie lehreten in Juda / und hatten das Gesetz-Buch des HErrn mit sich / und zogen umher in allen Städten Juda / und lehreten unter dem Volck.
 
 **10.** Und es war ein Schrecken vom HErrn über allen Königreichen der Länder / die um Juda herum waren / daß sie nicht stritten wider Josaphat.
 
-**11.** Und von den Philistern brachten sie dem Josaphat Geschencke / samt dem aufgelegten Gelte. Auch die Araber brachten ihm an Schaf⸗Vieh sieben⸗tausend und siebenhundert Widder und sieben⸗tausend und siebenhundert Böcke.
+**11.** Und von den Philistern brachten sie dem Josaphat Geschencke / samt dem aufgelegten Gelte. Auch die Araber brachten ihm an Schaf-Vieh sieben-tausend und siebenhundert Widder und sieben-tausend und siebenhundert Böcke.
 
-**12.** Also ward Josaphat immer gröser bis zum höchsten / und er bauete in Juda Schlösser und Proviant⸗Städte.
+**12.** Also ward Josaphat immer gröser bis zum höchsten / und er bauete in Juda Schlösser und Proviant-Städte.
 
 **13.** Und er hatte ein groses Gewerbe in den Städten Juda: die Kriegsmänner aber / die tapfferen Helden / waren zu Jerusalem.
 
-**14.** Und diß war ihre Zählung nach ihrer Väter Haus: In Juda war von den Obersten über tausend Adna der Oberste / und mit ihm waren dreyhundert⸗tausend tapffere Helden.
+**14.** Und diß war ihre Zählung nach ihrer Väter Haus: In Juda war von den Obersten über tausend Adna der Oberste / und mit ihm waren dreyhundert-tausend tapffere Helden.
 
-**15.** Und an seiner Seite war Johanan der Oberste / und mit ihm waren zweyhundert und achtzig⸗tausend.
+**15.** Und an seiner Seite war Johanan der Oberste / und mit ihm waren zweyhundert und achtzig-tausend.
 
 **16.** Und an dessen Seite war Amasja der Sohn Sichri / der sich freywillig dem HErrn ergeben hatte / und mit ihm waren zweyhunderttausend tapffere Helden.
 
-**17.** Und von Benjamin war Eljada ein tapfferer Held / und mit ihm waren zweyhundert⸗tausend / die mit Bogen und Schild gewaffnet waren.
+**17.** Und von Benjamin war Eljada ein tapfferer Held / und mit ihm waren zweyhundert-tausend / die mit Bogen und Schild gewaffnet waren.
 
-**18.** Und an dessen Seite war Josabad / und mit ihm waren hundert und achtzig⸗tausend die zum Heer gerüstet waren.
+**18.** Und an dessen Seite war Josabad / und mit ihm waren hundert und achtzig-tausend die zum Heer gerüstet waren.
 
 **19.** Diese sinds / die dem König dieneten / ohne die der König gelegt hatte in die veste Städte in gantz Juda.
 
@@ -12248,7 +12248,7 @@
 
 **25.** Da sprach der König Israel: Nehmet Micha / und bringet ihn zurück zu Amon dem Obersten der Stadt / und zu Joas dem Sohn des Königs;
 
-**26.** Und saget: Also spricht der König; Setzet diesen ins Gefangen⸗Haus / und speiset ihn mit Brod der Trübsal und mit Wasser der Trübsal / bis daß ich wiederkomme im Frieden!
+**26.** Und saget: Also spricht der König; Setzet diesen ins Gefangen-Haus / und speiset ihn mit Brod der Trübsal und mit Wasser der Trübsal / bis daß ich wiederkomme im Frieden!
 
 **27.** Da sprach Micha: Wirst du allerdings im Frieden wiederkehren / so hat der HErr nicht durch mich geredt. Ferner sprach er: Hörets ihr Völcker allesamt!
 
@@ -12274,9 +12274,9 @@
 
 **2.** Und es gieng heraus ihm entgegen Jehu der Sohn Hanani der Schauer / und sprach zum König Josaphat: Solltest du dem Gottlosen helffen / und lieben die den HErrn hassen? Und umdeßwillen ist ein groser Zorn über dir vor dem Angesicht des HErrn!
 
-**3.** Aber doch hat sich was Guts bey dir gefunden / daß du die Götzen⸗Wälder hast hinweggethan aus dem Lande / und hast dein Hertz bevestiget GOtt zu suchen.
+**3.** Aber doch hat sich was Guts bey dir gefunden / daß du die Götzen-Wälder hast hinweggethan aus dem Lande / und hast dein Hertz bevestiget GOtt zu suchen.
 
-**4.** Also blieb Josaphat zu Jerusalem: und er zog wiederum aus unter das Volck / von Beer⸗Seba an bis aufs Gebirge Ephraim / und brachte sie wieder zu dem HErrn dem GOtt ihrer Väter.
+**4.** Also blieb Josaphat zu Jerusalem: und er zog wiederum aus unter das Volck / von Beer-Seba an bis aufs Gebirge Ephraim / und brachte sie wieder zu dem HErrn dem GOtt ihrer Väter.
 
 **5.** Und er bestellete Richter in dem Lande in allen vesten Städten Juda / von Stadt zu Stadt.
 
@@ -12298,7 +12298,7 @@
 
 **1.** Und es geschah nach diesem / da kamen die Kinder Moab und die Kinder Ammon / und mit ihnen von denen die auf jenseit der Ammoniter waren / wider Josaphat zum Streit.
 
-**2.** Und sie kamen und zeigten es Josaphat an und sprachen: Es kommet wider dich ein groser Haufen von jenseit dem Meer / aus Syrien; und siehe sie sind zu Hazezon Thamar! das ist En⸗Gedi.
+**2.** Und sie kamen und zeigten es Josaphat an und sprachen: Es kommet wider dich ein groser Haufen von jenseit dem Meer / aus Syrien; und siehe sie sind zu Hazezon Thamar! das ist En-Gedi.
 
 **3.** Und er forchte sich / und Josaphat stellete sein Angesicht den HErrn zu suchen / und ließ eine Fasten ausrufen in gantz Juda.
 
@@ -12342,11 +12342,11 @@
 
 **23.** Dann die Kinder Ammons und Moabs stunden wider die Einwohner vom Gebirge Seir auf / zu verbannen und zu vertilgen: und als sie die Einwohner von Seir aufgerieben hatten / halffen sie einer wider den andern zum Verderben.
 
-**24.** Und als Juda zu dem Wacht⸗Thurn kam in der Wüsten / da wandten sie sich gegen den Haufen: und siehe es waren todte Leichname die auf der Erden lagen / und keiner war entrunnen.
+**24.** Und als Juda zu dem Wacht-Thurn kam in der Wüsten / da wandten sie sich gegen den Haufen: und siehe es waren todte Leichname die auf der Erden lagen / und keiner war entrunnen.
 
 **25.** Da kam Josaphat mit seinem Volck ihren Raub zu plündern / und sie funden bey ihnen in der Menge beydes Haabe bey den todten Leichnamen und köstliche Geräthe / und entwandtens ihnen / daß es nicht zu tragen war / und sie plünderten drey Tage an dem Raub / dann es war sein viel.
 
-**26.** Und an dem vierten Tag kamen sie zusammen in das Lobe⸗Thal: dann daselbst lobeten sie den HErrn. Daher nennten sie den Namen desselben Orts das Lobe⸗Thal bis auf diesen Tag.
+**26.** Und an dem vierten Tag kamen sie zusammen in das Lobe-Thal: dann daselbst lobeten sie den HErrn. Daher nennten sie den Namen desselben Orts das Lobe-Thal bis auf diesen Tag.
 
 **27.** Also kehrete iederman von Juda und Jerusalem wieder um / und Josaphat an ihrer Spitzen / daß sie wieder gen Jerusalem kehrten mit Freuden: dann der HErr hatte sie erfreuet an ihren Feinden.
 
@@ -12418,7 +12418,7 @@
 
 *Ahasia.*
 
-**1.** Und die Einwohner zu Jerusalem machten zum König Ahasia seinen jüngsten Sohn an seine statt. Dann alle die ersteren hatte der Kriegs⸗Truppe erwürget / der mit den Arabern ins Heerlager gekommen war: darum ward König Ahasia der Sohn Jorams des Königs Juda.
+**1.** Und die Einwohner zu Jerusalem machten zum König Ahasia seinen jüngsten Sohn an seine statt. Dann alle die ersteren hatte der Kriegs-Truppe erwürget / der mit den Arabern ins Heerlager gekommen war: darum ward König Ahasia der Sohn Jorams des Königs Juda.
 
 **2.** Zwey und vierzig Jahr alt war Ahasia da er König ward / und regirte ein Jahr zu Jerusalem: und seiner Mutter Namen war Athalja eine Tochter Omri.
 
@@ -12450,31 +12450,31 @@
 
 **2.** Und sie zogen umher in Juda / und versammleten die Leviten aus allen Städten Juda / und die Häupter der Väter in Israel / daß sie kämen gen Jerusalem.
 
-**3.** Und die gantze Versammlung machte einen Bund im Hause GOttes mit dem König; und er sprach zu ihnen: Siehe des Königs Sohn soll König seyn / gleichwie der HErr geredt hat über die Söhne Davids.
+**3.** Und die gantze Versammlung machte einen Bund im Hause GOttes mit dem König; und er sprach zu ihnen: Siehe des Könige Sohn soll König seyn / gleichwie der HErr geredt hat über die Söhne Davids.
 
 **4.** Diß ist aber die Sache / die ihr thun sollt: Der dritte Theil von euch die ihr des Sabbaths hineingehet / von den Priestern und von den Leviten / die sollen Thorhüter seyn an den Schwellen.
 
-**5.** Und der dritte Theil am Hause des Königs / und der dritte Theil am Grund⸗Thor. Alles Volck aber soll seyn in den Vorhöfen am Hause des HErrn.
+**5.** Und der dritte Theil am Hause des Königs / und der dritte Theil am Grund-Thor. Alles Volck aber soll seyn in den Vorhöfen am Hause des HErrn.
 
 **6.** Und niemand soll in das Haus des HErrn gehen / als nur die Priester und die von den Leviten dienen / die sollen hineingehen; dann sie sind heilig: das gantze Volck aber soll die Wacht des HErrn wahrnehmen.
 
-**7.** Und die Leviten sollen den König rings⸗umher umgeben / ein ieglicher mit seinem Gewehr in seiner Hand: und wer ins Haus hinein gehet / der soll getödtet werden! Also sollt ihr bey dem König seyn wann er eingehet und wann er ausgehet.
+**7.** Und die Leviten sollen den König rings-umher umgeben / ein ieglicher mit seinem Gewehr in seiner Hand: und wer ins Haus hinein gehet / der soll getödtet werden! Also sollt ihr bey dem König seyn wann er eingehet und wann er ausgehet.
 
 **8.** Und die Leviten und gantz Juda thäten nach allem wie der Priester Jojada geboten hatte / und sie nahmen ein ieglicher seine Männer die des Sabbaths hineingiengen mit denen die des Sabbaths abgiengen. Dann Jojada der Priester hatte die Abtheilungen nicht beurlaubet.
 
 **9.** Und Jojada der Priester gab den Obersten über hundert die Spiesse und die Tartschen und die Schilde / die dem König David gehört hatten / welche im Hause Gottes waren.
 
-**10.** Und er stellete das gantze Volck / und zwar einen ieglichen mit seinem Wurffspieß in seiner Hand / von der rechten Seite des Hauses bis zur lincken Seite des Hauses / nach dem Altar und nach dem Hause zu bey dem Königrings⸗umher.
+**10.** Und er stellete das gantze Volck / und zwar einen ieglichen mit seinem Wurffspieß in seiner Hand / von der rechten Seite des Hauses bis zur lincken Seite des Hauses / nach dem Altar und nach dem Hause zu bey dem Königrings-umher.
 
-**11.** Und sie brachten des Königs Sohn herfür / und setzten ihm die Crone auf / und das Zeugniß / und machten ihn zum König: und Jojada samt seinen Söhnen salbeten ihn / und sprachen ; Es lebe der König!
+**11.** Und sie brachten des Königs Sohn herfür / und setzten ihm die Crone auf / und das Zeugniß / und machten ihn zum König: und Jojada samt seinen Söhnen salbeten ihn / und sprachen; Es lebe der König!
 
-**12.** Als aber Athalja hörete das Geschrey des Volcks das herzulief / und die den König lobeten ; da kam sie zu dem Volck in das Haus des HErrn.
+**12.** Als aber Athalja hörete das Geschrey des Volcks das herzulief / und die den König lobeten; da kam sie zu dem Volck in das Haus des HErrn.
 
-**13.** Und als sie zusahe / siehe da stund der König bey seiner Säule in dem Eingang / und die Obersten und die Trompeten bey dem König / und alles Volck des Landes war frölich / und blies mit Trompeten / und die Sänger mit musicalischen Instrumenten / und gaben zu erkennen / daß man loben sollte. Da zerriß Athalja ihre Kleider und sprach: Aufruhr! Aufruhr!
+**13.** Und als sie zusahe / siehe da stund der König bey seiner Säule in dem Eingang / und die Obersten und die Trompeten bey dem König / und alles Volck des Landes war frölich / und blies mit Trompeten / und die Sänger mit musicalischen Instrumenten / und gaben zu erkennen / daß man loben sollte. Da zerrieß Athalja ihre Kleider und sprach: Aufruhr! Aufruhr!
 
-**14.** Aber Jojada der Priester ließ die Obersten über hundert / die über das Heer bestellt waren / herausgehen / und sprach zu ihnen: Führet sie aus den Ordnungen heraus / und wer ihr nachfolget / der soll mit dem Schwerdt getödtet werden! Dann der Priester hatte gesagt : ihr sollt sie nicht im Hause des HErrn tödten.
+**14.** Aber Jojada der Priester ließ die Obersten über hundert / die über das Heer bestellt waren / herausgehen / und sprach zu ihnen: Führet sie aus den Ordnungen heraus / und wer ihr nachfolget / der soll mit dem Schwerdt getödtet werden! Dann der Priester hatte gesagt: ihr sollt sie nicht im Hause des HErrn tödten.
 
-**15.** Und sie machten ihr Raum / und da sie kam wo man zum Pferde⸗Thor hineingeht im Hause des Königs / so tödteten sie sie daselbst.
+**15.** Und sie machten ihr Raum / und da sie kam wo man zum Pferde-Thor hineingeht im Hause des Königs / so tödteten sie sie daselbst.
 
 **16.** Und Jojada machte einen Bund zwischen ihm und zwischen dem gantzen Volck und zwischen dem König / daß sie des HErrn Volck seyn sollten.
 
@@ -12492,7 +12492,7 @@
 
 *Des Joas gute und schlimme Regirung.*
 
-**1.** Joas war sieben Jahre alt / da er König ward / und regirete vierzig Jahr zu Jerusalem : und seiner Mutter Namen war Zibja von BeerSeba.
+**1.** Joas war sieben Jahre alt / da er König ward / und regirte vierzig Jahr zu Jerusalem: und seiner Mutter Namen war Zibja von BeerSeba.
 
 **2.** Und Joas thät was recht war in den Augen des HErrn alle die Tage des Priesters Jojada.
 
@@ -12500,9 +12500,9 @@
 
 **4.** Und es geschah nach diesem / da hatte Joas im Hertzen das Haus des HErrn zu erneuern.
 
-**5.** Und er versammlete die Priester und die Leviten / und sprach zu ihnen: Ziehet aus zu den Städten Juda / und sammlet von gantz Israel Gelt / das Haus eures Gottes auszubessern von Jahr zu Jahr ; und ihr sollt eilen in der Sache! Aber die Leviten eileten nicht.
+**5.** Und er versammlete die Priester und die Leviten / und sprach zu ihnen: Ziehet aus zu den Städten Juda / und sammlet von gantz Israel Gelt / das Haus eures Gottes auszubessern von Jahr zu Jahr; und ihr sollt eilen in der Sache! Aber die Leviten eileten nicht.
 
-**6.** Da rief der König Jojada dem Fürnehmsten / und sprach zu ihm: Warum hast du nicht bey den Leviten nachgeforschet / daß sie einbrächten von Juda und von Jerusalem die Steur von Moseh dem Knecht des HErrn ? nämlich von der Versammlung Israels zu der Hütten des Zeugnisses.
+**6.** Da rief der König Jojada dem Fürnehmsten / und sprach zu ihm: Warum hast du nicht bey den Leviten nachgeforschet / daß sie einbrächten von Juda und von Jerusalem die Steur von Moseh dem Knecht des HErrn? nämlich von der Versammlung Israels zu der Hütten des Zeugnisses.
 
 **7.** Dann der gottlosen Athalja ihre Söhne hatten das Haus Gottes zerrissen / und auch alle geheiligte Dinge des Hauses des HErrn hatten sie an die Baalim angewendet.
 
@@ -12512,25 +12512,25 @@
 
 **10.** Da freueten sich alle Obersten und das gantze Volck / und brachtens herzu / und wurffens in die Lade / bis sie es vollendet hatten.
 
-**11.** Und es geschah zur Zeit da man die Lade nach dem königlichen Amt bringen mußte / durch die Hand der Leviten / als sie nämlich sahen / daß des Geltes viel war ; so kam der Schreiber des Königs und wer vom Hohenpriester bestellt war / und leerten die Lade aus / und trugen sie hin und brachten sie wieder an ihren Ort. So thäten sie von Tage zu Tage / und sammleten Gelts die Menge.
+**11.** Und es geschah zur Zeit da man die Lade nach dem königlichen Amt bringen mußte / durch die Hand der Leviten / als sie nämlich sahen / daß des Geltes viel war; so kam der Schreiber des Königs und wer vom Hohenpriester bestellt war / und leerten die Lade aus / und trugen sie hin und brachten sie wieder an ihren Ort. So thäten sie von Tage zu Tage / und sammleten Gelts die Menge.
 
 **12.** Und der König und Jojada gaben es denen die am Werck arbeiteten zum Dienst des Hauses des HErrn / und dieselben dingeten Steinhauer und Zimmerleute / das Haus des HErrn zu erneuern: so auch den Meistern in Eisen und Ertz / das Haus des HErrn auszubessern.
 
 **13.** Also arbeiteten die am Werck geschäfftig waren / daß die Besserung des Wercks durch ihre Hand zunähm. Also stellten sie das Haus Gottes in seinen Stand und bevestigten es.
 
-**14.** Und als sie es vollendet hatten / brachten sie das übrige Gelt vor den König und Jojada ; und er ließ davon machen Gefässe zum Hause des HErrn / Gefässe zum Dienst / und Schaalen zu opffern / und göldene und silberne Gefässe: und sie opfferten stäts Brandopffer in dem Hause des HErrn / alle die Tage Jojada.
+**14.** Und als sie es vollendet hatten / brachten sie das übrige Gelt vor den König und Jojada; und er ließ davon machen Gefässe zum Hause des HErrn / Gefässe zum Dienst / und Schaalen zu opffern / und göldene und silberne Gefässe: und sie opfferten stäts Brandopffer in dem Hause des HErrn / alle die Tage Jojada.
 
-**15.** Und Jojada wurde alt und der Tage satt / und starb : er war hundert und dreyssig Jahr alt da er starb.
+**15.** Und Jojada wurde alt und der Tage satt / und starb: er war hundert und dreyssig Jahr alt da er starb.
 
 **16.** Und sie begruben ihn in der Stadt Davids bey die Könige / darum daß er Gutes gethan hatte an Israel / und gegen GOtt und sein Haus.
 
 **17.** Und nach dem Tode Jojada kamen die Obersten in Juda / und bückten sich vor dem König. Dazumal gehorchte ihnen der König.
 
-**18.** Und sie verliessen das Haus des HErrn des Gottes ihrer Väter / und dieneten den Götzen⸗Wäldern und den Götzen. Da kam ein groser Zorn über Juda und Jerusalem / um dieser ihrer Schuld willen.
+**18.** Und sie verliessen das Haus des HErrn des Gottes ihrer Väter / und dieneten den Götzen-Wäldern und den Götzen. Da kam ein groser Zorn über Juda und Jerusalem / um dieser ihrer Schuld willen.
 
-**19.** Er sandte aber unter sie Profeten / sie zum HErrn zu bekehren / und sie bezeugtens ihnen ; aber sie nahmen es nicht zu Ohren.
+**19.** Er sandte aber unter sie Profeten / sie zum HErrn zu bekehren / und sie bezeugtens ihnen; aber sie nahmen es nicht zu Ohren.
 
-**20.** Und der Geist GOttes zog an Secharja den Sohn Jojada des Priesters / und er trat oben über das Volck / und sprach zu ihnen : So spricht GOtt; Warum übertretet ihr die Gebote des HErrn / weswegen ihr nicht glücklich seyn werdet ? Dann ihr habt den HErrn verlassen / darum wird er euch verlassen!
+**20.** Und der Geist GOttes zog an Secharja den Sohn Jojada des Priesters / und er trat oben über das Volck / und sprach zu ihnen: So spricht GOtt; Warum übertretet ihr die Gebote des HErrn / weswegen ihr nicht glücklich seyn werdet? Dann ihr habt den HErrn verlassen / darum wird er euch verlassen!
 
 **21.** Aber sie verbunden sich wider ihn / und steinigten ihn nach dem Gebot des Königs / im Vorhoff am Hause des HErrn.
 
@@ -12540,11 +12540,11 @@
 
 **24.** Obschon das Heer der Syrer mit wenig Männern kam / so gab doch der HErr in ihre Hand ein sehr groses Heer / darum daß sie den HErrn ihrer Väter GOtt verlassen hatten. Also übten sie Gerichte an Joas.
 
-**25.** Und da sie von ihm zogen / nachdem sie ihn in grosen Kranckheiten verliessen / verbunden sich seine Knechte wider ihn / um des Bluts willen der Söhne Jojada des Priesters / und sie erwürgeten ihn auf seinem Bette / daß er starb : und sie begruben ihn in der Stadt Davids / aber sie begruben ihn nicht in der Könige Gräber.
+**25.** Und da sie von ihm zogen / nachdem sie ihn in grosen Kranckheiten verliessen / verbunden sich seine Knechte wider ihn / um des Bluts willen der Söhne Jojada des Priesters / und sie erwürgeten ihn auf seinem Bette / daß er starb: und sie begruben ihn in der Stadt Davids / aber sie begruben ihn nicht in der Könige Gräber.
 
-**26.** Und diese sind es die sich wider ihn verbunden hatten : Sabad der Sohn Simeath der Ammonitin / und Josabad der Sohn Simrith der Moabitin.
+**26.** Und diese sind es die sich wider ihn verbunden hatten: Sabad der Sohn Simeath der Ammonitin / und Josabad der Sohn Simrith der Moabitin.
 
-**27.** Seine Söhne aber / und die grose Steur / die bey ihm geschah / und Grundlegung des Hauses Gottes ; siehe die sind beschrieben in der Geschicht⸗Beschreibung des Buchs der Könige : und sein Sohn Amazja ward König an seine statt.
+**27.** Seine Söhne aber / und die grose Steur / die bey ihm geschah / und Grundlegung des Hauses Gottes; siehe die sind beschrieben in der Geschicht-Beschreibung des Buchs der Könige: und sein Sohn Amazja ward König an seine statt.
 
 ### Das XXV. Capitel
 
@@ -12556,47 +12556,47 @@
 
 **3.** Und es geschah als das Königreich bey ihm bevestiget war / da erwürgete er seine Knechte / die den König seinen Vater geschlagen hatten.
 
-**4.** Aber ihre Kinder tödtete er nicht ; sondern als geschrieben stehet im Gesetz / im Buch Moseh / da der HErr geboten hat und gesagt : Die Väter sollen nicht sterben um der Kinder willen / und die Kinder sollen nicht sterben um der Väter willen ; sondern ein ieglicher soll um seiner Sünde willen sterben.
+**4.** Aber ihre Kinder tödtete er nicht; sondern als geschrieben stehet im Gesetz / im Buch Moseh / da der HErr geboten hat und gesagt: Die Väter sollen nicht sterben um der Kinder willen / und die Kinder sollen nicht sterben um der Väter willen; sondern ein ieglicher soll um seiner Sünde willen sterben.
 
-**5.** Und Amazja versammlete Juda und stellete sie nach der Väter Häusern / zu Obersten über tausend und zu Obersten über hundert / in gantz Juda und Benjamin: und er zählete sie von zwantzig Jahren alt und drüber / und fand ihrer dreyhundert⸗tausend Auserlesene die ins Heer zogen / die Spieß und Schild führten.
+**5.** Und Amazja versammlete Juda und stellete sie nach der Väter Häusern / zu Obersten über tausend und zu Obersten über hundert / in gantz Juda und Benjamin: und er zählete sie von zwantzig Jahren alt und drüber / und fand ihrer dreyhundert-tausend Auserlesene die ins Heer zogen / die Spieß und Schild führten.
 
-**6.** Darzu dingete er von Israel hundert⸗tausend tapffere Helden für hundert Centner Silbers.
+**6.** Darzu dingete er von Israel hundert-tausend tapffere Helden für hundert Centner Silbers.
 
-**7.** Es kam aber ein Mann Gottes zu ihm / und sprach : O König / laß nicht das Heer Israel mit dir kommen ! Dann der HErr ist nicht mit Israel / mit allen Kindern Ephraim.
+**7.** Es kam aber ein Mann Gottes zu ihm / und sprach: O König / laß nicht das Heer Israel mit dir kommen! Dann der HErr ist nicht mit Israel / mit allen Kindern Ephraim.
 
-**8.** Wann du aber hingehest / so thue es / stärcke dich zum Streit ; GOtt wird dich vor dem Feind fallen lassen ! Dann bey GOtt ist die Krafft zu helffen / oder fallen zu lassen.
+**8.** Wann du aber hingehest / so thue es / stärcke dich zum Streit; GOtt wird dich vor dem Feind fallen lassen! Dann bey GOtt ist die Krafft zu helffen / oder fallen zu lassen.
 
-**9.** Und Amazja sprach zum Mann Gottes : Was ist dann zu thun wegen der hundert Centner / die ich den Kriegs⸗Truppen von Israel gegeben habe? Da sprach der Mann Gottes: Es stehet bey dem HErrn / daß er dir viel mehr / dann diß ist / geben kan.
+**9.** Und Amazja sprach zum Mann Gottes: Was ist dann zu thun wegen der hundert Centner / die ich den Kriegs-Truppen von Israel gegeben habe? Da sprach der Mann Gottes: Es stehet bey dem HErrn / daß er dir viel mehr / dann diß ist / geben kan.
 
-**10.** Da sonderte sie Amazja ab / nämlich die Kriegs⸗Truppen die zu ihm von Ephraim kommen waren / daß sie an ihren Ort hingiengen. Da entbrannte ihr Zorn sehr wider Juda / und kehrten wieder an ihren Ort mit grimmigem Zorn.
+**10.** Da sonderte sie Amazja ab / nämlich die Kriegs-Truppen die zu ihm von Ephraim kommen waren / daß sie an ihren Ort hingiengen. Da entbrannte ihr Zorn sehr wider Juda / und kehrten wieder an ihren Ort mit grimmigem Zorn.
 
-**11.** Amazja aber stärckte sich / und führete sein Volck aus / und zog ins Saltz⸗Thal / und schlug der Kinder von Seir zehen⸗tausend.
+**11.** Amazja aber stärckte sich / und führete sein Volck aus / und zog ins Saltz-Thal / und schlug der Kinder von Seir zehen-tausend.
 
-**12.** Und zehen⸗tausend Lebendige führten die Kinder Juda gefangen weg / und brachten sie auf die Spitze eines Felsen / und stürtzeten sie von der Spitze des Felsen / daß sie alle zerbersteten.
+**12.** Und zehen-tausend Lebendige führten die Kinder Juda gefangen weg / und brachten sie auf die Spitze eines Felsen / und stürtzeten sie von der Spitze des Felsen / daß sie alle zerbersteten.
 
-**13.** Aber die Leute von den Kriegs⸗Truppen die Amazja hatte lassen umkehren / daß sie nicht mit ihm in den Streit zögen / die fielen ein in die Städte Juda von Samaria an und bis gen BethHoron / und schlugen von ihnen drey⸗tausend / und brachten viel Raubs davon.
+**13.** Aber die Leute von den Kriegs-Truppen die Amazja hatte lassen umkehren / daß sie nicht mit ihm in den Streit zögen / die fielen ein in die Städte Juda von Samaria an und bis gen BethHoron / und schlugen von ihnen drey-tausend / und brachten viel Raubs davon.
 
 **14.** Und es geschah nachdem Amazja von der Edomiter Schlacht gekommen war / da brachte er die Götter der Kinder von Seir hin / und stellete sie ihm zu Göttern / und bückte sich vor ihnen / und räucherte ihnen.
 
 **15.** Da entbrannte der Zorn des HErrn über Amazja / und sandte einen Profeten zu ihm / und sprach zu ihm: Warum suchest du die Götter des Volcks / die ihr Volck aus deiner Hand nicht errettet haben?
 
-**16.** Und es geschah da er zu ihm redete / so sprach er zu ihm : Hat man dich zum Rath des Königs gemacht ? Höre auf ! warum soll man dich schlagen ? Da hörete der Profet auf und sprach : Ich mercke wol / daß GOtt Raths worden ist dich zu verderben / weil du solches gethan hast / und gehorchest meinem Rath nicht.
+**16.** Und es geschah da er zu ihm redete / so sprach er zu ihm: Hat man dich zum Rath des Königs gemacht? Höre auf! warum soll man dich schlagen? Da hörete der Profet auf und sprach: Ich mercke wol / daß GOtt Raths worden ist dich zu verderben / weil du solches gethan hast / und gehorchest meinem Rath nicht.
 
-**17.** Und Amazja der König Juda ward Raths / und sandte hin zu Joas dem Sohn Joahas / des Sohns Jehu / dem König Israels / und ließ sagen : Komm / laß uns einander von Angesicht sehen.
+**17.** Und Amazja der König Juda ward Raths / und sandte hin zu Joas dem Sohn Joahas / des Sohns Jehu / dem König Israels / und ließ sagen: Komm / laß uns einander von Angesicht sehen.
 
-**18.** Aber Joas der König Israel sandte zu Amazja dem König Juda / und ließ sagen : Der Dornstrauch der auf dem Libanon ist sandte zum Cedern der auf dem Libanon ist / und ließ sagen ; Gib deine Tochter meinem Sohn zum Weibe ! Aber die wilden Thiere / die auf dem Libanon sind / liefen drüber her und zertraten den Dornstrauch.
+**18.** Aber Joas der König Israel sandte zu Amazja dem König Juda / und ließ sagen: Der Dornstrauch der auf dem Libanon ist sandte zum Cedern der auf dem Libanon ist / und ließ sagen; Gib deine Tochter meinem Sohn zum Weibe! Aber die wilden Thiere / die auf dem Libanon sind / liefen drüber her und zertraten den Dornstrauch.
 
-**19.** Du denckest : siehe du hast die Edomiter geschlagen ! darum erhebt dich dein Hertz was herrlichers zu thun. So bleibe nun in deinem Hause ! warum willst du dich zum Unglück in Streit begeben / daß du fallest / du und Juda mit dir ?
+**19.** Du denckest: siehe du hast die Edomiter geschlagen! darum erhebt dich dein Hertz was herrlichers zu thun. So bleibe nun in deinem Hause! warum willst du dich zum Unglück in Streit begeben / daß du fallest / du und Juda mit dir?
 
-**20.** Aber Amazja gehorchte nicht : dann es war von GOtt / daß er sie hingäbe in die Hand / dieweil sie die Götter der Edomiter gesucht hatten.
+**20.** Aber Amazja gehorchte nicht: dann es war von GOtt / daß er sie hingäbe in die Hand / dieweil sie die Götter der Edomiter gesucht hatten.
 
-**21.** Da zog Joas der König Israel herauf / und sie sahen sich einander von Angesicht er und Amazja der König Juda zu Beth⸗Semes die in Juda ligt.
+**21.** Da zog Joas der König Israel herauf / und sie sahen sich einander von Angesicht er und Amazja der König Juda zu Beth-Semes die in Juda ligt.
 
 **22.** Aber Juda ward geschlagen vor Israel / daß sie flohen ein ieglicher in seine Hütten.
 
-**23.** Und Joas der König Israel grief Amazja den König Juda / den Sohn Joas / des Sohns Joahas / zu Beth⸗Semes / und brachte ihn hin gen Jerusalem / und zerrieß die Maur Jerusalems von dem Thor Ephraim an bis an das Eck⸗Thor / vierhundert Ehlen lang.
+**23.** Und Joas der König Israel grief Amazja den König Juda / den Sohn Joas / des Sohns Joahas / zu Beth-Semes / und brachte ihn hin gen Jerusalem / und zerrieß die Maur Jerusalems von dem Thor Ephraim an bis an das Eck-Thor / vierhundert Ehlen lang.
 
-**24.** Und alle das Gold und das Silber und alle die Gefässe die gefunden wurden im Hause Gottes bey Obed⸗Edom / und die Schätze im Hause des Königs / und die Geisseln / nahm er / und kehrte wieder gen Samaria.
+**24.** Und alle das Gold und das Silber und alle die Gefässe die gefunden wurden im Hause Gottes bey Obed-Edom / und die Schätze im Hause des Königs / und die Geisseln / nahm er / und kehrte wieder gen Samaria.
 
 **25.** Und Amazja der Sohn Joas der König Juda lebte nach dem Tod Joas des Sohns Joahas des Königs Israel fünffzehen Jahr.
 
@@ -12614,47 +12614,47 @@
 
 **2.** Derselbe bauete Eloth / und brachte sie wieder zu Juda / nachdem der König entschlafen war mit seinen Vätern.
 
-**3.** Sechzehen Jahr alt war Ussija da er König ward / und regirte zwey und fünfftzig Jahr zu Jerusalem : und seiner Mutter Namen war Jecholja von Jerusalem.
+**3.** Sechzehen Jahr alt war Ussija da er König ward / und regirte zwey und fünfftzig Jahr zu Jerusalem: und seiner Mutter Namen war Jecholja von Jerusalem.
 
 **4.** Und er thät was recht war in den Augen des HErrn / nach allem wie sein Vater Amazja gethan hatte.
 
-**5.** Und er suchte GOtt / in den Tagen Secharja / der verständig war in den Gesichten Gottes : und in den Tagen da er den HErrn suchte / ließ es ihm GOtt gelingen.
+**5.** Und er suchte GOtt / in den Tagen Secharja / der verständig war in den Gesichten Gottes: und in den Tagen da er den HErrn suchte / ließ es ihm GOtt gelingen.
 
 **6.** Dann er zog aus und stritt wider die Philister / und zerrieß die Maur zu Gath / und die Maur zu Jabne / und die Maur zu Asdod / und bauete Städte bey Asdod und bey den Philistern.
 
 **7.** Und GOtt halff ihm wider die Philister und wider die Araber die zu GurBaal wohneten / und die Meuniter.
 
-**8.** Und die Ammoniter gaben dem Ussija Geschencke / und sein Namen kam aus bis man kommt in Egypten : Dann er stärckte sich zum höchsten zu.
+**8.** Und die Ammoniter gaben dem Ussija Geschencke / und sein Namen kam aus bis man kommt in Egypten: Dann er stärckte sich zum höchsten zu.
 
-**9.** Und Ussija bauete Thürne zu Jerusalem auf das Eck⸗Thor / und auf das Thal⸗Thor / und auf die Ecken / und er bevestigte sie.
+**9.** Und Ussija bauete Thürne zu Jerusalem auf das Eck-Thor / und auf das Thal-Thor / und auf die Ecken / und er bevestigte sie.
 
-**10.** Er bauete auch Thürne in der Wüsten / und hieb viele Cisternen aus. Dann er hatte viel Viehs / beydes in den Gründen und auf der Ebene / auch Ackerleute und Weingärtner auf den Bergen und auf dem Acker⸗Feld : dann er war ein Liebhaber des Landes.
+**10.** Er bauete auch Thürne in der Wüsten / und hieb viele Cisternen aus. Dann er hatte viel Viehs / beydes in den Gründen und auf der Ebene / auch Ackerleute und Weingärtner auf den Bergen und auf dem Acker-Feld: dann er war ein Liebhaber des Landes.
 
-**11.** Und Ussija hatte eine Heersmacht / die den Krieg führte / die ins Heer auszogen bey Truppen⸗weis / nach der Zahl ihrer Musterung / durch den Dienst Jegiels des Schreibers und Maeseja des Amtmanns / unter der Hand Hananja von den Obersten des Königs.
+**11.** Und Ussija hatte eine Heersmacht / die den Krieg führte / die ins Heer auszogen bey Truppen-weis / nach der Zahl ihrer Musterung / durch den Dienst Jegiels des Schreibers und Maeseja des Amtmanns / unter der Hand Hananja von den Obersten des Königs.
 
-**12.** Die gantze Zahl der fürnehmsten Väter von den tapfferen Helden war zwey⸗tausend und sechshundert.
+**12.** Die gantze Zahl der fürnehmsten Väter von den tapfferen Helden war zwey-tausend und sechshundert.
 
-**13.** Und unter ihrer Hand war eine Heers⸗macht von dreyhundert⸗tausend und sieben⸗tausend und fünffhundert / so den Krieg führten mit Heers⸗Krafft / zu helffen dem König wider den Feind.
+**13.** Und unter ihrer Hand war eine Heers-macht von dreyhundert-tausend und sieben-tausend und fünffhundert / so den Krieg führten mit Heers-Krafft / zu helffen dem König wider den Feind.
 
 **14.** Und Ussija ließ ihnen bereiten unter dem gantzen Heer Schilde und Spiesse und Helme und Pantzer und Bogen / auch zu den Schleudersteinen zu.
 
-**15.** Und er machte zu Jerusalem künstliche Wercke / so von den Künstlern erfunden waren / die auf den Thürnen und auf den Ecken seyn sollten / zu schiessen mit Pfeilen und mit grosen Steinen. Und sein Namen kam aus bis in die Ferne : dann ihm wurde wunderbar geholffen / bis daß er starck wurde.
+**15.** Und er machte zu Jerusalem künstliche Wercke / so von den Künstlern erfunden waren / die auf den Thürnen und auf den Ecken seyn sollten / zu schiessen mit Pfeilen und mit grosen Steinen. Und sein Namen kam aus bis in die Ferne: dann ihm wurde wunderbar geholffen / bis daß er starck wurde.
 
-**16.** Und als er starck worden war / erhub sich sein Hertz bis zum Verderben zu : und er handelte treulos an dem HErrn seinem GOtt ; dann er gieng in den Tempel des HErrn / zu räuchern auf dem Rauch⸗Altar.
+**16.** Und als er starck worden war / erhub sich sein Hertz bis zum Verderben zu: und er handelte treulos an dem HErrn seinem GOtt; dann er gieng in den Tempel des HErrn / zu räuchern auf dem Rauch-Altar.
 
 **17.** Aber Asarja der Priester kam hinter ihm her / und mit ihm achtzig Priester des HErrn / so tapffere Leute waren.
 
-**18.** Und sie stunden wider den König Ussija / und sprachen zu ihm : Es gebühret dir nicht Ussija ! zu räuchern dem HErrn / sondern den Priestern / Aharons Söhnen / die geheiliget sind zu räuchern. Gehe heraus aus dem Heiligthum ! Dann du hast treulos gehandelt / und es wird dir zu keiner Ehre gereichen von GOtt dem HErrn.
+**18.** Und sie stunden wider den König Ussija / und sprachen zu ihm: Es gebühret dir nicht Ussija! zu räuchern dem HErrn / sondern den Priestern / Aharons Söhnen / die geheiliget sind zu räuchern. Gehe heraus aus dem Heiligthum! Dann du hast treulos gehandelt / und es wird dir zu keiner Ehre gereichen von GOtt dem HErrn.
 
-**19.** Aber Ussija ward unmuthig / und hatte in seiner Hand ein Rauchfaß zu räuchern : und da er gegen die Priester unmuthig wurde / da gieng der Aussatz auf an seiner Stirne vor den Priestern im Hause des HErrn bey dem Rauch⸗Altar.
+**19.** Aber Ussija ward unmuthig / und hatte in seiner Hand ein Rauchfaß zu räuchern: und da er gegen die Priester unmuthig wurde / da gieng der Aussatz auf an seiner Stirne vor den Priestern im Hause des HErrn bey dem Rauch-Altar.
 
-**20.** Und Asarja der oberste Priester wandte sich zu ihm hin und alle die Priester / und siehe er war aussätzig an seiner Stirn / und sie machten daß er eiligst von dannen kam ; und er ward auch selbst getrieben herauszugehen / dieweil ihn der HErr geschlagen hatte.
+**20.** Und Asarja der oberste Priester wandte sich zu ihm hin und alle die Priester / und siehe er war aussätzig an seiner Stirn / und sie machten daß er eiligst von dannen kam; und er ward auch selbst getrieben herauszugehen / dieweil ihn der HErr geschlagen hatte.
 
-**21.** Also war Ussija der König aussätzig bis an den Tag seines Todes / und wohnete in einem abgesonderten Hause aussätzig ; dann er ward abgeschnitten vom Hause des HErrn : Jotham aber sein Sohn war über des Königs Haus / und richtete das Volck im Lande.
+**21.** Also war Ussija der König aussätzig bis an den Tag seines Todes / und wohnete in einem abgesonderten Hause aussätzig; dann er ward abgeschnitten vom Hause des HErrn: Jotham aber sein Sohn war über des Königs Haus / und richtete das Volck im Lande.
 
 **22.** Das übrige aber von den Geschichten Ussija / die ersten und die letzten / hat beschrieben der Profet Jesaja / der Sohn Amoz.
 
-**23.** Und Ussija entschlief mit seinen Vätern / und sie begruben ihn bey seine Väter auf den Acker der Begräbniß das für die Könige war : Dann sie sprachen ; er ist aussätzig : und Jotham sein Sohn ward König an seine statt.
+**23.** Und Ussija entschlief mit seinen Vätern / und sie begruben ihn bey seine Väter auf den Acker der Begräbniß das für die Könige war: Dann sie sprachen; er ist aussätzig: und Jotham sein Sohn ward König an seine statt.
 
 ### Das XXVII. Capitel
 
@@ -12662,21 +12662,21 @@
 
 **1.** Jotham war fünff und zwantzig Jahr alt da er König ward / und regirte sechzehen Jahre zu Jerusalem: und seiner Mutter Namen war Jerusa eine Tochter Zadoks.
 
-**2.** Und er thät was recht war in den Augen des HErrn / nach allem wie sein Vater Ussijah gethan hatte ; nur allein gieng er nicht in den Tempel des HErrn / und das Volck verderbte sich noch.
+**2.** Und er thät was recht war in den Augen des HErrn / nach allem wie sein Vater Ussijah gethan hatte; nur allein gieng er nicht in den Tempel des HErrn / und das Volck verderbte sich noch.
 
 **3.** Dieser bauete das hohe Thor am Hause des HErrn / und an der Maur des Hügels Ophel bauete er vieles.
 
 **4.** Und bauete die Städte auf dem Gebirge Juda / und in den Wäldern bauete er Schlösser und Thürne.
 
-**5.** Auch stritt derselbe wider den König der Kinder Ammon / und ward ihrer mächtig und die Kinder Ammon gaben ihm in demselben Jahr hundert Centner Silbers / und zehen⸗tausend Cor Weitzen / und zehen⸗tausend Gersten. Dieses brachten ihm die Kinder Ammon wieder auch im andern und dritten Jahr.
+**5.** Auch stritt derselbe wider den König der Kinder Ammon / und ward ihrer mächtig und die Kinder Ammon gaben ihm in demselben Jahr hundert Centner Silbers / und zehen-tausend Cor Weitzen / und zehen-tausend Gersten. Dieses brachten ihm die Kinder Ammon wieder auch im andern und dritten Jahr.
 
-**6.** Also verstärckte sich Jotham : dann er richtete seine Wege ein vor dem Angesicht des HErrn seines GOttes.
+**6.** Also verstärckte sich Jotham: dann er richtete seine Wege ein vor dem Angesicht des HErrn seines GOttes.
 
 **7.** Das übrige aber von den Geschichten Jothams / und alle seine Kriege und seine Wege / siehe dieselben sind geschrieben im Buch der Könige Israel und Juda.
 
 **8.** Fünff und zwantzig Jahr alt war er da er König ward / und regirte sechzehen Jahre zu Jerusalem.
 
-**9.** Und Jotham entschlief mit seinen Vätern / und sie begruben ihn in der Stadt Davids : und Ahas sein Sohn ward König an seine statt.
+**9.** Und Jotham entschlief mit seinen Vätern / und sie begruben ihn in der Stadt Davids: und Ahas sein Sohn ward König an seine statt.
 
 ### Das XXVIII. Capitel
 
@@ -12684,7 +12684,7 @@
 
 **1.** Ahas war zwantzig Jahr alt da er König ward / und regirte sechzehen Jahr zu Jerusalem / und thät nicht was recht war in den Augen des HErrn / wie sein Vater David.
 
-**2.** Sondern er gieng einher in den Wegen der Könige Israels : Darzu machte er auch gegossene Bilder den Baalim.
+**2.** Sondern er gieng einher in den Wegen der Könige Israels: Darzu machte er auch gegossene Bilder den Baalim.
 
 **3.** Und er räucherte im Thal des Sohns Hinnom / und verbrannte seine Kinder mit Feur / nach den Gräueln der Heyden / die der HErr vor den Kindern Israel her vertrieben hatte.
 
@@ -12692,41 +12692,41 @@
 
 **5.** Darum gab ihn der HErr sein GOtt in die Hand des Königs in Syrien / daß sie ihn schlugen / und einen grosen Haufen von ihm gefangen wegführeten / und gen Damascus brachten. Auch wurde er gegeben in die Hand des Königs Israel / daß er eine grose Schlacht an ihm thät.
 
-**6.** Dann Pekah der Sohn Remalja erwürgete in Juda hundert und zwantzig⸗tausend auf einen Tag / die alle tapffere Leute waren / weil sie den HErrn ihrer Väter GOtt verlassen hatten.
+**6.** Dann Pekah der Sohn Remalja erwürgete in Juda hundert und zwantzig-tausend auf einen Tag / die alle tapffere Leute waren / weil sie den HErrn ihrer Väter GOtt verlassen hatten.
 
 **7.** Und Sichri ein Gewaltiger in Ephraim erwürgete Maeseja den Sohn des Königs / und Asrikam den Fürsten des Hauses / und Elkana den andern nach dem König.
 
-**8.** Und die Kinder Israel führeten gefangen weg von ihren Brüdern zweyhundert⸗tausend Weiber / Söhne und Töchter / und erbeuteten darzu einen grosen Raub von ihnen / und brachten den Raub hin gen Samaria.
+**8.** Und die Kinder Israel führeten gefangen weg von ihren Brüdern zweyhundert-tausend Weiber / Söhne und Töchter / und erbeuteten darzu einen grosen Raub von ihnen / und brachten den Raub hin gen Samaria.
 
-**9.** Es war aber daselbst ein Profet des HErrn / dessen Namen war Oded / und er gieng heraus dem Heer entgegen das gen Samaria kam / und sprach zu ihnen : Siehe weil der HErr eurer Väter GOtt über Juda ergrimmet ist / hat er sie in euere Hand gegeben! Ihr aber habt im Zorn unter ihnen gewürget ; das hat bis an den Himmel gereichet!
+**9.** Es war aber daselbst ein Profet des HErrn / dessen Namen war Oded / und er gieng heraus dem Heer entgegen das gen Samaria kam / und sprach zu ihnen: Siehe weil der HErr eurer Väter GOtt über Juda ergrimmet ist / hat er sie in euere Hand gegeben! Ihr aber habt im Zorn unter ihnen gewürget; das hat bis an den Himmel gereichet!
 
-**10.** Und nun gedencket ihr die Kinder Juda und Jerusalem euch zu unterwerfen zu Knechten und zu Mägden ! Sind nicht selbst bey euch nur Schulden an dem HERRN eurem GOtt?
+**10.** Und nun gedencket ihr die Kinder Juda und Jerusalem euch zu unterwerffen zu Knechten und zu Mägden! Sind nicht selbst bey euch nur Schulden an dem HERRN eurem GOtt?
 
-**11.** So gehorchet mir nun / und bringet die Gefangenen wieder hin / die ihr habt weggeführt von euren Brüdern : dann des HErrn grimmiger Zorn ist wider euch!
+**11.** So gehorchet mir nun / und bringet die Gefangenen wieder hin / die ihr habt weggeführt von euren Brüdern: dann des HErrn grimmiger Zorn ist wider euch!
 
-**12.** Da machten sich Männer auf von den Häuptern der Kinder Ephraim / Asarja der Sohn Johanan / Berechja der Sohn Mesillemoth / und Jehiskija der Sohn Sallum / und Amasa der Sohn Hadlai / wider die so aus dem Heer kamen ;
+**12.** Da machten sich Männer auf von den Häuptern der Kinder Ephraim / Asarja der Sohn Johanan / Berechja der Sohn Mesillemoth / und Jehiskija der Sohn Sallum / und Amasa der Sohn Hadlai / wider die so aus dem Heer kamen;
 
-**13.** Und sprachen zu ihnen : Ihr sollt die Gefangenen nicht hieher bringen ! Dann ihr gedenckt / was zur Schuld an dem HErrn über uns gereichet / daß ihr unserer Sünden und unserer Schuld destomehr machet : wiewol wir eine grose Schuld haben / und der grimmige Zorn wider Israel ist.
+**13.** Und sprachen zu ihnen: Ihr sollt die Gefangenen nicht hieher bringen! Dann ihr gedenckt / was zur Schuld an dem HErrn über uns gereichet / daß ihr unserer Sünden und unserer Schuld destomehr machet: wiewol wir eine grose Schuld haben / und der grimmige Zorn wider Israel ist.
 
 **14.** Da verliessen die Gerüsteten die Gefangene und den Raub vor den Obersten und der gantzen Versamlung.
 
-**15.** Da stunden auf die Männer die mit Namen ausdrücklich genennet sind / und kriegten die Gefangenen / und alle die blos unter ihnen waren kleideten sie von dem Raub / und sie gaben ihnen Kleider und zogen ihnen Schuh an / und gaben ihnen zu essen und zu trincken / und salbeten sie / und führeten sie auf Eseln / alle die schwach waren / und brachten sie gen Jericho zur Palmen⸗Stadt bey ihre Brüder / und kehrten wieder gen Samaria.
+**15.** Da stunden auf die Männer die mit Namen ausdrücklich genennet sind / und kriegten die Gefangenen / und alle die blos unter ihnen waren kleideten sie von dem Raub / und sie gaben ihnen Kleider und zogen ihnen Schuh an / und gaben ihnen zu essen und zu trincken / und salbeten sie / und führeten sie auf Eseln / alle die schwach waren / und brachten sie gen Jericho zur Palmen-Stadt bey ihre Brüder / und kehrten wieder gen Samaria.
 
 **16.** Zu derselben Zeit sandte der König Ahas zu den Königen in Assyrien / daß sie ihm hülffen.
 
 **17.** Dann es waren die Edomiter abermal gekommen / und hatten von Juda geschlagen / und etliche gefangen weggeführt.
 
-**18.** Auch waren die Philister eingefallen in den Städten in dem Grunde und gegen Mittag von Juda / und gewonnen Beth⸗Semes und Ajalon und Gederoth und Socho mit ihren Töchtern / und Thimna mit ihren Töchtern / und Gimso mit ihren Töchtern / und wohneten daselbst.
+**18.** Auch waren die Philister eingefallen in den Städten in dem Grunde und gegen Mittag von Juda / und gewonnen Beth-Semes und Ajjalon und Gederoth und Socho mit ihren Töchtern / und Thimna mit ihren Töchtern / und Gimso mit ihren Töchtern / und wohneten daselbst.
 
 **19.** Dann der HErr demüthigte Juda um Ahas des Königs Israel willen / darum daß er Juda entblöset hatte / daß es an dem HErrn sehr untreu handelte.
 
-**20.** Und es kam zu ihm Thilgath⸗Pilneser der König in Assyrien : aber er ängstigte ihn / und stärckte ihn nicht.
+**20.** Und es kam zu ihm Thilgath-Pilneser der König in Assyrien: aber er ängstigte ihn / und stärckte ihn nicht.
 
-**21.** Dann Ahas nahm ein Theil vom Haus des HErrn / und vom Haus des Königs und der Obersten / und gabs dem König in Assyrien : aber er war ihm nicht zur Hülffe.
+**21.** Dann Ahas nahm ein Theil vom Haus des HErrn / und vom Haus des Königs und der Obersten / und gabs dem König in Assyrien: aber er war ihm nicht zur Hülffe.
 
 **22.** Und zur Zeit da er ihn ängstigte / so fuhr er fort am HErrn untreu zu handeln / eben der König Ahas.
 
-**23.** Und er opfferte den Göttern zu Damascus / die ihn geschlagen hatten / und sprach ; Dieweil die Götter der Könige in Syrien ihnen helffen / so will ich ihnen opffern / daß sie mir auch helffen : Da doch dieselben ihm und dem gantzen Israel zum Fall waren.
+**23.** Und er opfferte den Göttern zu Damascus / die ihn geschlagen hatten / und sprach; Dieweil die Götter der Könige in Syrien ihnen helffen / so will ich ihnen opffern / daß sie mir auch helffen: Da doch dieselben ihm und dem gantzen Israel zum Fall waren.
 
 **24.** Und Ahas brachte zu hauf die Gefässe des Hauses Gottes / und beschnitt die Gefässe des Hauses Gottes / und schloß die Thüren zu am Hause des HErrn / und machte ihm Altäre in allen Ecken zu Jerusalem.
 
@@ -12734,7 +12734,7 @@
 
 **26.** Das übrige aber von seinen Geschichten und allen seinen Wegen / die ersten und die letzten siehe dieselben sind geschrieben im Buch der Könige Juda und Israel.
 
-**27.** Und Ahas entschlief mit seinen Vätern / und sie begruben ihn in der Stadt zu Jerusalem; aber sie brachten ihn nicht in die Gräber der Könige Israels : und sein Sohn Jehiskijah ward König an seine statt.
+**27.** Und Ahas entschlief mit seinen Vätern / und sie begruben ihn in der Stadt zu Jerusalem; aber sie brachten ihn nicht in die Gräber der Könige Israels: und sein Sohn Jehiskijah ward König an seine statt.
 
 ### Das XXIX. Capitel
 
@@ -12748,7 +12748,7 @@
 
 **4.** Und er brachte hinein die Priester und die Leviten / und versammlete sie auf den Plan gegen Aufgang.
 
-**5.** Und er sprach zu ihnen ; Höret mir zu ihr Leviten ! Heiliget euch ietzt / daß ihr heiliget das Haus des HErrn des GOttes eurer Väter / und thut heraus den Unflat aus dem Heiligthum.
+**5.** Und er sprach zu ihnen; Höret mir zu ihr Leviten! Heiliget euch ietzt / daß ihr heiliget das Haus des HErrn des GOttes eurer Väter / und thut heraus den Unflat aus dem Heiligthum.
 
 **6.** Dann unsere Väter haben untreu gehandelt / und gethan was böse ist in den Augen des HErrn unsers GOttes / und haben ihn verlassen. Dann sie haben ihr Angesicht von der Wohnung des HErrn weggewandt / und den Rücken zugekehret.
 
@@ -12760,31 +12760,31 @@
 
 **10.** Nun ist es in meinem Hertzen / einen Bund zu machen mit dem HErrn dem GOtt Israel / daß sein grimmiger Zorn sich von uns kehre.
 
-**11.** Meine Söhne lasset es ietzt an euch nicht fehlen ! Dann euch hat der HErr erwählet / daß ihr vor seinem Angesicht stehen sollt ihm zu dienen / und daß ihr vor ihm seyt die da dienen und räuchern.
+**11.** Meine Söhne lasset es ietzt an euch nicht fehlen! Dann euch hat der HErr erwählet / daß ihr vor seinem Angesicht stehen sollt ihm zu dienen / und daß ihr vor ihm seyt die da dienen und räuchern.
 
-**12.** Da machten sich auf die Leviten / Mahath der Sohn Amasai und Joel der Sohn Asarja von den Söhnen der Kahathiter ; und von den Söhnen Merari Kis der Sohn Abdi und Asarja der Sohn Jehallelels ; und von den Gersonitern Joah der Sohn Simma und Eden der Sohn Joah.
+**12.** Da machten sich auf die Leviten / Mahath der Sohn Amasai und Joel der Sohn Asarja von den Söhnen der Kahathiter; und von den Söhnen Merari Kis der Sohn Abdi und Asarja der Sohn Jehallelels; und von den Gersonitern Joah der Sohn Simma und Eden der Sohn Joah.
 
-**13.** Und von den Söhnen Elizaphans Simri und Jehiel : und von den Söhnen Asaphs Secharja und Mattanja.
+**13.** Und von den Söhnen Elizaphans Simri und Jehiel: und von den Söhnen Asaphs Secharja und Mattanja.
 
-**14.** Und von den Söhnen Hemans Jehiel und Simei : und von den Söhnen Jeduthuns Semahja und Ussiel.
+**14.** Und von den Söhnen Hemans Jehiel und Simei: und von den Söhnen Jeduthuns Semahja und Ussiel.
 
 **15.** Und sie versammleten ihre Brüder und heiligten sich / und giengen hinein nach dem Gebot des Königs / durch die Worte des HErrn / das Haus des HErrn zu reinigen.
 
-**16.** Und als die Priester ins Inwendige des Hauses des HErrn hineingiengen zu reinigen / da thäten sie alle Unreinigkeit hinaus / die sie funden im Tempel des HErrn / in den Vorhoff des Hauses des HErrn ; und die Leviten nahmens auf / daß sie es draussen in den Bach Kidron hinausbrächten.
+**16.** Und als die Priester ins Inwendige des Hauses des HErrn hineingiengen zu reinigen / da thäten sie alle Unreinigkeit hinaus / die sie funden im Tempel des HErrn / in den Vorhoff des Hauses des HErrn; und die Leviten nahmens auf / daß sie es draussen in den Bach Kidron hinausbrächten.
 
 **17.** Sie fiengen aber an am ersten Tage des ersten Monats zu heiligen / und am achten Tage des Monats giengen sie in das Vorgebäu des HErrn / und heiligten das Haus des HErrn in acht Tagen / und am sechzehenden Tage des ersten Monats vollendeten sie es.
 
-**18.** Hernach giengen sie hinein zum König Hiskijah und sprachen : Wir haben gereiniget das gantze Haus des HErrn / und den Brandopffers⸗Altar und alle seine Geräthe / und den Tisch da man zurichtet und alle seine Geräthe.
+**18.** Hernach giengen sie hinein zum König Hiskijah und sprachen: Wir haben gereiniget das gantze Haus des HErrn / und den Brandopffers-Altar und alle seine Geräthe / und den Tisch da man zurichtet und alle seine Geräthe.
 
-**19.** Und alle die Gefässe welche der König Ahas in seiner Regirung weggeworffen hatte / da er untreu gehandelt / die haben wir zugerichtet und geheiliget : und siehe sie sind vor dem Altar des HErrn.
+**19.** Und alle die Gefässe welche der König Ahas in seiner Regirung weggeworffen hatte / da er untreu gehandelt / die haben wir zugerichtet und geheiliget: und siehe sie sind vor dem Altar des HErrn.
 
 **20.** Da machte sich der König Hiskijah früh auf / und versammlete die Obersten der Stadt / und gieng hinauf ins Haus des HErrn.
 
-**21.** Und sie brachten herzu sieben Farren und sieben Widder und sieben Lämmer / und sieben Ziegen⸗Böcke zum Sündopffer / für das Königreich / für das Heiligthum und für Juda. Und er sprach zu den Söhnen Aharons den Priestern / daß sie es opffern sollten auf dem Altar des HErrn.
+**21.** Und sie brachten herzu sieben Farren und sieben Widder und sieben Lämmer / und sieben Ziegen-Böcke zum Sündopffer / für das Königreich / für das Heiligthum und für Juda. Und er sprach zu den Söhnen Aharons den Priestern / daß sie es opffern sollten auf dem Altar des HErrn.
 
-**22.** Da schlachteten sie die Rinder / und die Priester nahmen das Blut auf und sprengeten es auf den Altar : und sie schlachteten die Widder und sprengeten das Blut auf den Altar / und schlachteten die Lämmer und sprengeten das Blut auf den Altar.
+**22.** Da schlachteten sie die Rinder / und die Priester nahmen das Blut auf und sprengeten es auf den Altar: und sie schlachteten die Widder und sprengeten das Blut auf den Altar / und schlachteten die Lämmer und sprengeten das Blut auf den Altar.
 
-**23.** Und sie brachten die Böcke zum Sünd⸗opffer herbey vor den König und die Versammlung / und sie legten ihre Hände auf dieselben.
+**23.** Und sie brachten die Böcke zum Sünd-opffer herbey vor den König und die Versammlung / und sie legten ihre Hände auf dieselben.
 
 **24.** Und die Priester schlachteten sie / und entsündigten mit ihrem Blut auf dem Altar / zu versöhnen das gantze Israel. Dann der König hatte dasselbe Brandopffer und dasselbe Sündopffer für das gantze Israel befohlen.
 
@@ -12792,29 +12792,29 @@
 
 **26.** Und die Leviten stunden mit den Instrumenten Davids / und die Priester mit den Trompeten.
 
-**27.** Und Hiskijah befahl das Brandopffer zu opffern auf dem Altar : und zu der Zeit da das Brandopffer anfieng / da fieng an der Gesang des HErrn und die Trompeten / und das zu den Seiten der Instrumenten Davids des Königs Israel.
+**27.** Und Hiskijah befahl das Brandopffer zu opffern auf dem Altar: und zu der Zeit da das Brandopffer anfieng / da fieng an der Gesang des HErrn und die Trompeten / und das zu den Seiten der Instrumenten Davids des Königs Israel.
 
 **28.** Und die gantze Versammlung bückte sich nieder / und der Gesang der Sänger / und die Trompeten derer die da trompeteten / das alles währete bis das Brandopffer vollendet war.
 
 **29.** Als sie nun zu opffern vollendet hatten / da beugeten sich der König und alle die bey ihm fürhanden waren / und beteten an.
 
-**30.** Und der König Hiskijah samt den Obersten befahl den Leviten den HErrn zu loben mit den Worten Davids und Asaphs des Schauers : und sie lobeten bis zur Freude zu / und sie neigeten sich und beteten an.
+**30.** Und der König Hiskijah samt den Obersten befahl den Leviten den HErrn zu loben mit den Worten Davids und Asaphs des Schauers: und sie lobeten bis zur Freude zu / und sie neigeten sich und beteten an.
 
-**31.** Und Hiskijah fieng an und sprach : Nun habt ihr eure Hände gefüllet dem HErrn / tretet herzu / und bringet her die Schlachtopffer und Lobopffer zum Hause des HErrn. Und die Versammlung brachte herzu Schlachtopffer und Lobopffer / und iedermann so freywilliges Hertzens war Brandopffer.
+**31.** Und Hiskijah fieng an und sprach: Nun habt ihr eure Hände gefüllet dem HErrn / tretet herzu / und bringet her die Schlachtopffer und Lobopffer zum Hause des HErrn. Und die Versammlung brachte herzu Schlachtopffer und Lobopffer / und iedermann so freywilliges Hertzens war Brandopffer.
 
-**32.** Und es war die Zahl der Brandopffer / die die Versammlung brachte / siebenzig Rinder / hundert Widder / zweyhundert Lämmer : dieses alles war zum Brandopffer dem HErrn.
+**32.** Und es war die Zahl der Brandopffer / die die Versammlung brachte / siebenzig Rinder / hundert Widder / zweyhundert Lämmer: dieses alles war zum Brandopffer dem HErrn.
 
-**33.** Und dessen so geheiliget war / war sechshundert Rinder und drey⸗tausend Schafe.
+**33.** Und dessen so geheiliget war / war sechshundert Rinder und drey-tausend Schafe.
 
-**34.** Allein der Priester waren zu wenig / daß sie nicht konten allen Brandopffern die Haut abziehen : darum halffen ihnen ihre Brüder die Leviten / bis das Werck vollendet war / und bis daß die Priester sich geheiliget hatten. Dann die Leviten waren von aufrichtigem Hertzen sich zu heiligen / mehr als die Priester.
+**34.** Allein der Priester waren zu wenig / daß sie nicht konten allen Brandopffern die Haut abziehen: darum halffen ihnen ihre Brüder die Leviten / bis das Werck vollendet war / und bis daß die Priester sich geheiliget hatten. Dann die Leviten waren von aufrichtigem Hertzen sich zu heiligen / mehr als die Priester.
 
-**35.** So war auch der Brandopffer viel mit dem Fett der Danckopffer und mit den Tranck⸗opffern zu dem Brandopffer. Also ward der Dienst im Hause des HErrn bevestigt.
+**35.** So war auch der Brandopffer viel mit dem Fett der Danckopffer und mit den Tranck-opffern zu dem Brandopffer. Also ward der Dienst im Hause des HErrn bevestigt.
 
-**36.** Und Hiskijah freuete sich samt allem Volck / über dem das GOtt dem Volck bereitet hatte : dann die Sache war plötzlich geschehen.
+**36.** Und Hiskijah freuete sich samt allem Volck / über dem das GOtt dem Volck bereitet hatte: dann die Sache war plötzlich geschehen.
 
 ### Das XXX. Capitel
 
-*Reformations⸗Fortgang und celebrirtes Passah unter Hiskijah.*
+*Reformations-Fortgang und celebrirtes Passah unter Hiskijah.*
 
 **1.** Und Hiskijah sandte hin zum gantzen Israel und Juda / so schrieb er auch Briefe an Ephraim und Manasseh / daß sie kämen zum Hause des HErrn in Jerusalem / Passah zu halten dem HErrn dem GOtt Israel.
 
@@ -12824,13 +12824,13 @@
 
 **4.** Und die Sache war recht in den Augen des Königs und in den Augen der gantzen Versammlung.
 
-**5.** Und sie bestelleten die Sache / daß man eine Verkündigung sollte ergehen lassen durch gantz Israel / von Beer⸗Seba an und bis gen Dan / daß sie kamen Passah zu halten dem HErrn dem GOtt Israels zu Jerusalem. Dann sie hattens lange nicht gehalten / wie geschrieben stehet.
+**5.** Und sie bestelleten die Sache / daß man eine Verkündigung sollte ergehen lassen durch gantz Israel / von Beer-Seba an und bis gen Dan / daß sie kamen Passah zu halten dem HErrn dem GOtt Israels zu Jerusalem. Dann sie hattens lange nicht gehalten / wie geschrieben stehet.
 
-**6.** Und die Läufer giengen hin mit den Briefen von der Hand des Königs und seiner Obersten / durchs gantze Israel und Juda / und das nach dem Befehl des Königs / und sprachen : Ihr Kinder Israel bekehret euch zu dem HErrn dem GOtt Abrahams / Isaacs und Israels ! so wird er sich wieder kehren zu den Entrunnenen / die von euch übergeblieben sind aus der Hand der Könige in Assyrien.
+**6.** Und die Läufer giengen hin mit den Briefen von der Hand des Königs und seiner Obersten / durchs gantze Israel und Juda / und das nach dem Befehl des Königs / und sprachen: Ihr Kinder Israel bekehret euch zu dem HErrn dem GOtt Abrahams / Isaacs und Israels! so wird er sich wieder kehren zu den Entrunnenen / die von euch übergeblieben sind aus der Hand der Könige in Assyrien.
 
 **7.** Und seyt nicht wie eure Väter und wie eure Brüder / die an dem HErrn ihrer Väter GOtt untreu gehandelt haben / darum er sie in eine Verwüstung dahingegeben; gleichwie ihr sehet.
 
-**8.** So verhärtet nun nicht euren Nacken wie eure Väter ! Gebet dem HErrn die Hand / und kommet zu seinem Heiligthum / das er geheiliget hat in Ewigkeit / und dienet dem HErrn eurem GOtt : so wird sich der Grimm seines Zorns von euch kehren.
+**8.** So verhärtet nun nicht euren Nacken wie eure Väter! Gebet dem HErrn die Hand / und kommet zu seinem Heiligthum / das er geheiliget hat in Ewigkeit / und dienet dem HErrn eurem GOtt: so wird sich der Grimm seines Zorns von euch kehren.
 
 **9.** Dann wann ihr euch bekehret zu dem HErrn / so werden eure Brüder und eure Kinder Barmhertzigkeit erlangen vor dem Angesicht derer die sie gefangen halten / daß sie wieder in diß Land kehren. Dann der HErr euer GOtt ist gnädig und barmhertzig / und wird das Angesicht nicht von euch wenden / wann ihr euch zu ihm bekehren werdet.
 
@@ -12842,31 +12842,31 @@
 
 **13.** Und es versammlete sich gen Jerusalem ein gros Volck / zu halten das Fest der ungesäurten Brode im andern Monat / eine sehr grose Versammlung.
 
-**14.** Und sie machten sich auf und thäten weg die Altäre die zu Jerusalem waren / und alles Rauch⸗Gezeug thäten sie weg / und warffens in den Bach Kidron.
+**14.** Und sie machten sich auf und thäten weg die Altäre die zu Jerusalem waren / und alles Rauch-Gezeug thäten sie weg / und warffens in den Bach Kidron.
 
-**15.** Und sie schlachteten das Passah am vierzehenden des andern Monats : und die Priester und die Leviten waren beschämt worden und heiligten sich / und brachten die Brandopffer zum Hause des HErrn.
+**15.** Und sie schlachteten das Passah am vierzehenden des andern Monats: und die Priester und die Leviten waren beschämt worden und heiligten sich / und brachten die Brandopffer zum Hause des HErrn.
 
-**16.** Und sie stunden auf ihrer Stelle / nach ihrem Recht / nach dem Gesetz Moseh des Manns Gottes : Die Priester sprengeten das Blut von der Hand der Leviten.
+**16.** Und sie stunden auf ihrer Stelle / nach ihrem Recht / nach dem Gesetz Moseh des Manns Gottes: Die Priester sprengeten das Blut von der Hand der Leviten.
 
-**17.** Dann ihrer war viel in der Versamlung / die sich nicht geheiliget hatten : darum waren die Leviten zum Schlachten der Passah⸗Lämmer bestellt für alle die nicht rein waren / daß sie sie dem HErrn heiligen möchten.
+**17.** Dann ihrer war viel in der Versamlung / die sich nicht geheiliget hatten: darum waren die Leviten zum Schlachten der Passah-Lämmer bestellt für alle die nicht rein waren / daß sie sie dem HErrn heiligen möchten.
 
-**18.** Es war eine Menge Volcks / viele von Ephraim und Manasseh / Isaschar und Sebulon / die sich nicht gereiniget hatten / sondern assen das Passah⸗Lamm nicht also / wie geschrieben stehet. Aber Hiskija bat für sie und sprach: Der HErr der gütig ist wird dafür Versöhnung thun;
+**18.** Es war eine Menge Volcks / viele von Ephraim und Manasseh / Isaschar und Sebulon / die sich nicht gereiniget hatten / sondern assen das Passah-Lamm nicht also / wie geschrieben stehet. Aber Hiskija bat für sie und sprach: Der HErr der gütig ist wird dafür Versöhnung thun;
 
 **19.** Nämlich für einen ieden der sein Hertz bereitet hat / GOtt den HErrn den GOtt seiner Väter zu suchen / ob es schon nicht ist nach der Reinigkeit des Heiligthums.
 
 **20.** Und der HErr erhörete Hiskijah / und heylete das Volck.
 
-**21.** Also hielten die Kinder Israel die zu Jerusalem gefunden wurden das Fest der ungesäurten Brode sieben Tage mit groser Freude : und die Leviten und die Priester lobeten den HErrn von Tage zu Tage mit starcken Instrumenten vor dem HErrn.
+**21.** Also hielten die Kinder Israel die zu Jerusalem gefunden wurden das Fest der ungesäurten Brode sieben Tage mit groser Freude: und die Leviten und die Priester lobeten den HErrn von Tage zu Tage mit starcken Instrumenten vor dem HErrn.
 
-**22.** Und Hiskijah redete ins Hertz aller der Leviten / die sich auf einen guten Verstand legten vor dem HErrn : und sie assen das Fest⸗Opffer sieben Tage / sie opfferten Danckopffer / und lobeten den HErrn ihrer Väter GOtt.
+**22.** Und Hiskijah redete ins Hertz aller der Leviten / die sich auf einen guten Verstand legten vor dem HErrn: und sie assen das Fest-Opffer sieben Tage / sie opfferten Danckopffer / und lobeten den HErrn ihrer Väter GOtt.
 
 **23.** Und die gantze Versammlung ward Raths / noch andere sieben Tage zu halten / und hielten die sieben Tage mit Freuden.
 
-**24.** Dann Hiskijah der König Juda ließ der Versammlung zur Hebe geben tausend Farren und sieben⸗tausend Schafe : und die Obersten liessen der Versammlung zur Hebe geben tausend Farren und zehen⸗tausend Schafe. Also heiligten sich die Priester in der Menge.
+**24.** Dann Hiskijah der König Juda ließ der Versammlung zur Hebe geben tausend Farren und sieben-tausend Schafe: und die Obersten liessen der Versammlung zur Hebe geben tausend Farren und zehen-tausend Schafe. Also heiligten sich die Priester in der Menge.
 
 **25.** Und es freuete sich die gantze Versammlung Juda / und die Priester und die Leviten / und die gantze Versammlung die von Israel kommen waren / und die Fremdlingen / die aus dem Lande Israel kommen waren / und die in Juda wohneten.
 
-**26.** Und es war eine grose Freude zu Jerusalem : Dann von den Tagen Salomo an / des Sohns Davids des Königes Israel / war dergleichen zu Jerusalem nicht gewesen.
+**26.** Und es war eine grose Freude zu Jerusalem: Dann von den Tagen Salomo an / des Sohns Davids des Königes Israel / war dergleichen zu Jerusalem nicht gewesen.
 
 **27.** Hernach stunden die Priester die Leviten auf und segneten das Volck / und ihre Stimme ward erhöret / und ihr Gebeht kam hinein in seine heilige Wohnung in den Himmel.
 
@@ -12874,7 +12874,7 @@
 
 *Fernere gottselige Anstalten und Fortsetzung der Reformation Hiskijä.*
 
-**1.** Und als sie dieses alles vollendet hatten / zogen alle Israeliten die fürhanden waren hinaus zu den Städten Juda / und zerbrachen die Säulen / und hieben die Götzen⸗Wälder ab / und brachen ab die Höhen und die Altäre aus gantzem Juda und Benjamin und in Ephraim und Manasseh / bis es vollendet war : Da kehrten alle Kinder Israel wieder um ein ieglicher zu seiner Besitzung in ihre Städte.
+**1.** Und als sie dieses alles vollendet hatten / zogen alle Israeliten die fürhanden waren hinaus zu den Städten Juda / und zerbrachen die Säulen / und hieben die Götzen-Wälder ab / und brachen ab die Höhen und die Altäre aus gantzem Juda und Benjamin und in Ephraim und Manasseh / bis es vollendet war: Da kehrten alle Kinder Israel wieder um ein ieglicher zu seiner Besitzung in ihre Städte.
 
 **2.** Und Hiskijah bestellete die Abtheilungen der Priester und der Leviten nach ihren Vertheilungen / einen ieglichen nach Erheischung seines Diensts / von den Priestern und von den Leviten / zum Brandopffer und zu den Danckopffern / daß sie dieneten und lobeten und preiseten in den Thoren der Heerlager des HErrn.
 
@@ -12882,7 +12882,7 @@
 
 **4.** Und er sagte dem Volck / den Einwohnern Jerusalems / daß sie gäben das Theil der Priester und der Leviten / aufdaß sie mögten gestärckt werden in dem Gesetz des HErrn.
 
-**5.** Und als das Wort ausbrach / gaben die Kinder Israel viel Erstlinge / von Getreyde / Most und Oele und Honig und allerley Einkommens vom Felde ; und den Zehenden von dem allen brachten sie in der Menge hinein.
+**5.** Und als das Wort ausbrach / gaben die Kinder Israel viel Erstlinge / von Getreyde / Most und Oele und Honig und allerley Einkommens vom Felde; und den Zehenden von dem allen brachten sie in der Menge hinein.
 
 **6.** Und die Kinder Israel und Juda die in den Städten Juda wohneten / auch diese brachten den Zehenden von Rindern und Schafen / und den Zehenden von den geheiligten Dingen / die dem HErrn ihrem GOtt geheiliget waren / und machten hie und da Haufen.
 
@@ -12892,25 +12892,25 @@
 
 **9.** Und Hiskijah fragte von den Priestern und den Leviten vonwegen der Haufen.
 
-**10.** Und Asarja der Hohepriester vom Hause Zadoks sprach zu ihm und sagte : Von dem an daß man angefangen hat die Hebe zu bringen in das Haus des HErrn / haben wir gegessen und sind satt worden / und haben bis zur Menge übriggelassen. Dann der HErr hat sein Volck gesegnet / darum ist diese Menge übrig geblieben.
+**10.** Und Asarja der Hohepriester vom Hause Zadoks sprach zu ihm und sagte: Von dem an daß man angefangen hat die Hebe zu bringen in das Haus des HErrn / haben wir gegessen und sind satt worden / und haben bis zur Menge übriggelassen. Dann der HErr hat sein Volck gesegnet / darum ist diese Menge übrig geblieben.
 
-**11.** Da befahl Hiskijah / daß man Kammern zubereiten sollte am Hause des HErrn : und sie bereiteten sie zu.
+**11.** Da befahl Hiskijah / daß man Kammern zubereiten sollte am Hause des HErrn: und sie bereiteten sie zu.
 
-**12.** Und sie brachten hinein das Heb⸗Opffer und die Zehenden und die geheiligten Dinge / treulich. Und über diese Dinge war der Fürst Chananja der Levite ; und Simei sein Bruder der ander.
+**12.** Und sie brachten hinein das Heb-Opffer und die Zehenden und die geheiligten Dinge / treulich. Und über diese Dinge war der Fürst Chananja der Levite; und Simei sein Bruder der ander.
 
 **13.** Und Jehiel und Asasja und Nahath und Asahel und Jerimoth und Josabad und Eliel und Jismachja und Mahath und Benaja waren Aufseher unter der Hand Chananja und Simei seines Bruders / durch Befehl des Königs Hiskijah und Asarja des Fürsten im Hause Gottes.
 
-**14.** Und Kore der Sohn Jimna der Levite / der Thorhüter gegen Aufgang / war über die freywilligen Gaben Gottes / daß er das Heb⸗Opffer des HErrn und die allerheiligsten Dinge ausgeben sollte.
+**14.** Und Kore der Sohn Jimna der Levite / der Thorhüter gegen Aufgang / war über die freywilligen Gaben Gottes / daß er das Heb-Opffer des HErrn und die allerheiligsten Dinge ausgeben sollte.
 
-**15.** Und an seiner Hand waren / Eden und Minjamin und Jesua und Semaja / Amarja und Sechanja / in den Städten der Priester / an dem Amt : daß sie geben sollten ihren Brüdern nach den Vertheilungen / wie dem Grösesten so dem Kleinesten.
+**15.** Und an seiner Hand waren / Eden und Minjamin und Jesua und Semaja / Amarja und Sechanja / in den Städten der Priester / an dem Amt: daß sie geben sollten ihren Brüdern nach den Vertheilungen / wie dem Grösesten so dem Kleinesten.
 
-**16.** Ohne diejenigen / so in den Geschlecht⸗Registern zu den Mannsbildern gerechnet wurden / von drey Jahr alt und drüber / aller derer die in das Haus des HErrn giengen / zu dem was auf ieden Tag beschieden war / zu ihrem Dienst in ihren Wachten nach ihren Vertheilungen.
+**16.** Ohne diejenigen / so in den Geschlecht-Registern zu den Mannsbildern gerechnet wurden / von drey Jahr alt und drüber / aller derer die in das Haus des HErrn giengen / zu dem was auf ieden Tag beschieden war / zu ihrem Dienst in ihren Wachten nach ihren Vertheilungen.
 
-**17.** Auch die im Geschlecht⸗Register der Priester gerechnet wurden nach ihrer Väter Haus / und die Leviten von zwantzig Jahren und drüber / in ihren Wachten nach ihren Vertheilungen.
+**17.** Auch die im Geschlecht-Register der Priester gerechnet wurden nach ihrer Väter Haus / und die Leviten von zwantzig Jahren und drüber / in ihren Wachten nach ihren Vertheilungen.
 
-**18.** Darzu denen die im Geschlecht⸗Register gerechnet wurden mit allen ihren kleinen Kindern / ihren Weibern und ihren Söhnen und ihren Töchtern / von der gantzen Versammlung. Dann sie hatten sich in ihrem Amt in Heiligkeit geheiliget.
+**18.** Darzu denen die im Geschlecht-Register gerechnet wurden mit allen ihren kleinen Kindern / ihren Weibern und ihren Söhnen und ihren Töchtern / von der gantzen Versammlung. Dann sie hatten sich in ihrem Amt in Heiligkeit geheiliget.
 
-**19.** Auch waren von den Söhnen Aharons den Priestern auf dem Felde von der Vorstadt ihrer Städte von Stadt zu Stadt überall Männer die mit Namen genennet waren / daß sie die Theile gäben allen Mannsbildern von den Priestern / und allen die von den Leviten im Geschlecht⸗Register gerechnet wurden.
+**19.** Auch waren von den Söhnen Aharons den Priestern auf dem Felde von der Vorstadt ihrer Städte von Stadt zu Stadt überall Männer die mit Namen genennet waren / daß sie die Theile gäben allen Mannsbildern von den Priestern / und allen die von den Leviten im Geschlecht-Register gerechnet wurden.
 
 **20.** Und dergleichen thät Hiskijah in gantz Juda / und thät was gut und recht und wahrhafftig war vor dem Angesicht des HErrn seines GOttes.
 
@@ -12930,13 +12930,13 @@
 
 **5.** Und er verstärckte sich / und bauete alle Mauren die zerrissen waren / und führte sie auf bis zu den Thürnen; darzu draussen eine andere Maur: und er verstärckte die Vestung von der Stadt Davids / und ließ viel Wurffspiesse und Schilde machen.
 
-**6.** Und er setzte Kriegs⸗Obersten über das Volck / und versamlete sie zu sich auf den Platz am Thor der Stadt / und redete ihnen ins Hertz / und sprach:
+**6.** Und er setzte Kriegs-Obersten über das Volck / und versamlete sie zu sich auf den Platz am Thor der Stadt / und redete ihnen ins Hertz / und sprach:
 
 **7.** Stärcket euch und seyt tapffer / fürchtet euch nicht und erschrecket nicht / vor dem König von Assyrien / noch vor aller der Menge die bey ihm ist! Dann bey uns ist ein Gröserer als bey ihm.
 
 **8.** Bey ihm ist ein fleischlicher Arm / bey uns aber ist der HErr unser GOtt / daß er uns helffe / und daß er unsere Kriege führe. Und das Volck stützte sich auf die Worte Hiskijah des Königs Juda.
 
-**9.** Nach diesem sandte Sanherib der König von Assyrien seine Knechte gen Jerusalem / (er aber war vor Lachis / und alle seine Herrschafft bey ihm) zu Hiskijah dem König Juda / und zu dem gantzen Juda das zu Jerusalem war / und ließ sagen:
+**9.** Nach diesem sandte Sanherib der König von Assyrien seine Knechte gen Jerusalem / (er aber war vor Lachis / und alle seine Herrschafft bey ihm) zu Hiskija dem König Juda / und zu dem gantzen Juda das zu Jerusalem war / und ließ sagen:
 
 **10.** Also spricht Sanherib der König von Assyrien: Worauf verlasset ihr euch / daß ihr in der Vestung zu Jerusalem bleibet?
 
@@ -12952,39 +12952,39 @@
 
 **16.** Darzu redeten seine Knechte noch mehr wider den HErrn den GOtt / und wider seinen Knecht Hiskijah.
 
-**17.** Auch schrieb er Briefe Hohn zu sprechen dem HErrn dem GOtt Israel / und von ihm zu sagen / und sprach: Wie die Götter der Heyden in den Ländern sind / die ihr Volck aus meiner Hand nicht errettet haben : also wird der GOtt Hiskijah sein Volck aus meiner Hand nicht erretten.
+**17.** Auch schrieb er Briefe Hohn zu sprechen dem HErrn dem GOtt Israel / und von ihm zu sagen / und sprach: Wie die Götter der Heyden in den Ländern sind / die ihr Volck aus meiner Hand nicht errettet haben: also wird der GOtt Hiskijah sein Volck aus meiner Hand nicht erretten.
 
 **18.** Und sie riefen mit lauter Stimme auf jüdisch zum Volck zu Jerusalem / das auf der Maur war / sie forchtsam zu machen und sie zu erschröcken / damit sie die Stadt einnehmen mögten.
 
-**19.** Und sie redeten wider den GOtt zu Jerusalem wie wider die Götter der Völcker auf Erden / die Menschen⸗Hände⸗Werck waren.
+**19.** Und sie redeten wider den GOtt zu Jerusalem wie wider die Götter der Völcker auf Erden / die Menschen-Hände-Werck waren.
 
 **20.** Aber es betete der König Hiskijah und der Profet Jesaja der Sohn Amoz deßwegen / und sie schryen gen Himmel.
 
 **21.** Da sandte der HErr einen Engel / und er vertilgete alle tapffere Helden und Fürsten und Obersten im Heerlager des Königs von Assyrien: und er kehrte wieder um mit beschämtem Angesicht in sein Land; und als er in das Haus seines Gottes gieng / da fälleten ihn daselbst die aus seinem Leibe gekommen waren durchs Schwerdt.
 
-**22.** Also erlösete der HErr den Hiskijah und die Einwohner zu Jerusalem aus der Hand Sanheribs des Königs in Assyrien und aus der Hand von iedermann / und er geleitete sie rings⸗herum:
+**22.** Also erlösete der HErr den Hiskijah und die Einwohner zu Jerusalem aus der Hand Sanheribs des Königs in Assyrien und aus der Hand von iedermann / und er geleitete sie rings-herum:
 
 **23.** Daß viele dem HErrn Geschencke herzubrachten gen Jerusalem / und Kostbarkeiten für Hiskijah den König Juda: und er ward nach diesem erhaben für den Augen aller Heyden.
 
 **24.** In denselben Tagen ward Hiskijah kranck bis zum Sterben zu / und er behtete zu dem HErrn / und er sagte es ihm zu / und gab ihm ein Wunder.
 
-**25.** Aber Hiskijah vergalt nicht nach der Wolthat gegen ihn : Dann sein Hertz erhub sich. Darum kam ein groser Zorn über ihn / und über Juda und Jerusalem.
+**25.** Aber Hiskijah vergalt nicht nach der Wolthat gegen ihn: Dann sein Hertz erhub sich. Darum kam ein groser Zorn über ihn / und über Juda und Jerusalem.
 
 **26.** Aber Hiskijah demüthigte sich wegen der Erhebung seines Hertzens / er und die Einwohner zu Jerusalem. Darum kam der grose Zorn des HErrn nicht über sie in den Tagen Hiskijah.
 
 **27.** Und Hiskijah hatte sehr grosen Reichthum und Herrlichkeit / und er machte ihm Schätze von Silber und von Gold und von Edelgesteinen und von Gewürtze und von Schilden und von allerley köstlichem Geräthe:
 
-**28.** Und Vorraths⸗Häuser zum Einkommen des Getreydes und Mosts und Oels / und Ställe für alles und iedes Vieh / und Heerden in den Pferchen.
+**28.** Und Vorraths-Häuser zum Einkommen des Getreydes und Mosts und Oels / und Ställe für alles und iedes Vieh / und Heerden in den Pferchen.
 
-**29.** Auch hatte er sich Städte gemacht / und Schaf⸗ und Rindvieh in der Menge. Dann GOtt hatte ihm eine sehr grose Haabe gegeben.
+**29.** Auch hatte er sich Städte gemacht / und Schaf- und Rindvieh in der Menge. Dann GOtt hatte ihm eine sehr grose Haabe gegeben.
 
-**30.** Und eben der Hiskijah verstopffte die obere Wasser⸗Quellen in Gihon / und leitete sie stracks hinunter gegen Abend zur Stadt Davids: und es gelung Hiskijah wol in allen seinen Wercken.
+**30.** Und eben der Hiskijah verstopffte die obere Wasser-Quellen in Gihon / und leitete sie stracks hinunter gegen Abend zur Stadt Davids: und es gelung Hiskijah wol in allen seinen Wercken.
 
 **31.** Bey den Abgesandten aber der Fürsten von Babel / die zu ihm gesandt hatten / zu fragen nach dem Wunder das im Lande geschehen war / verließ ihn GOtt also / ihn zu versuchen / daß er erführe alles was in seinem Hertzen war.
 
 **32.** Das übrige aber von den Geschichten Hiskijah / und seine Gutthätigkeit / siehe dieselben sind geschrieben in dem Gesichte des Profeten Jesaja des Sohns Amoz / im Buch der Könige Juda und Israel.
 
-**33.** Und Hiskijah entschlief mit seinen Vätern / und sie begruben ihn im obern Theil der Gräber der Söhne Davids ; und sie thäten ihm Ehre an in seinem Tode / gantz Juda und die Einwohner zu Jerusalem : und Manasseh sein Sohn ward König an seine statt.
+**33.** Und Hiskijah entschlief mit seinen Vätern / und sie begruben ihn im obern Theil der Gräber der Söhne Davids; und sie thäten ihm Ehre an in seinem Tode / gantz Juda und die Einwohner zu Jerusalem: und Manasseh sein Sohn ward König an seine statt.
 
 ### Das XXXIII. Capitel
 
@@ -12994,29 +12994,29 @@
 
 **2.** Und er thät was böse war in den Augen des HErrn / nach den Gräueln der Heyden welche der HErr vor den Kindern Israel her vertrieben hatte.
 
-**3.** Und er bauete wieder die Höhen die sein Vater Hiskijah abgebrochen hatte / und richtete den Baalim Altäre auf / und machte Götzen⸗Wälder / und bückte sich vor dem gantzen Heer des Himmels / und dienete ihnen.
+**3.** Und er bauete wieder die Höhen die sein Vater Hiskijah abgebrochen hatte / und richtete den Baalim Altäre auf / und machte Götzen-Wälder / und bückte sich vor dem gantzen Heer des Himmels / und dienete ihnen.
 
-**4.** Er bauete auch Altäre im Hause des HErrn / davon der HErr gesagt hatte : Zu Jerusalem soll mein Name seyn in Ewigkeit.
+**4.** Er bauete auch Altäre im Hause des HErrn / davon der HErr gesagt hatte: Zu Jerusalem soll mein Name seyn in Ewigkeit.
 
 **5.** Und er bauete Altäre dem gantzen Heer des Himmels / in den beyden Vorhöffen des Hauses des HErrn.
 
-**6.** Und er ließ seine Söhne durchs Feur gehen im Thal des Sohns Hinnom / und war ein Tage⸗Wähler / und gieng mit Wahrsagerey und Zauberey um / und hielte Zauberer und Zeichendeuter : er thät viel das böse war in den Augen des HErrn ihn zum Zorn zu reitzen.
+**6.** Und er ließ seine Söhne durchs Feur gehen im Thal des Sohns Hinnom / und war ein Tage-Wähler / und gieng mit Wahrsagerey und Zauberey um / und hielte Zauberer und Zeichendeuter: er thät viel das böse war in den Augen des HErrn ihn zum Zorn zu reitzen.
 
-**7.** Er setzte auch das geschnitzte Bild / das er hatte machen lassen / ins Haus Gottes / davon GOtt zu David und zu Salomo seinem Sohn gesagt hatte : In diesem Hause und in Jerusalem / das ich erwählet habe aus allen Stämmen Israels / will ich meinen Namen setzen in Ewigkeit;
+**7.** Er setzte auch das geschnitzte Bild / das er hatte machen lassen / ins Haus Gottes / davon GOtt zu David und zu Salomo seinem Sohn gesagt hatte: In diesem Hause und in Jerusalem / das ich erwählet habe aus allen Stämmen Israels / will ich meinen Namen setzen in Ewigkeit;
 
-**8.** Und ich will nicht mehr den Fuß Israel weichen lassen aus dem Lande / das ich euren Vätern bestellet habe : nur allein wann sie werden halten daß sie thun alles was ich ihnen geboten habe / nach allem dem Gesetz und den Satzungen und den Rechten durch den Dienst Moseh.
+**8.** Und ich will nicht mehr den Fuß Israel weichen lassen aus dem Lande / das ich euren Vätern bestellet habe: nur allein wann sie werden halten daß sie thun alles was ich ihnen geboten habe / nach allem dem Gesetz und den Satzungen und den Rechten durch den Dienst Moseh.
 
 **9.** Aber Manasseh verführte Juda und die Einwohner zu Jerusalem / daß sie ärger thäten dann die Heyden / die der HErr vor den Kindern Israel her vertilget hatte.
 
 **10.** Und wann der HErr zu Manasseh und zu seinem Volck reden ließ / so mercketen sie nicht drauf.
 
-**11.** Darum ließ der HErr über sie kommen die Obersten des Heers die der König von Assyrien hatte / und sie fiengen den Manasseh in den Dorn⸗Hecken / und bunden ihn mit zwey ehernen Ketten / und führten ihn gen Babel.
+**11.** Darum ließ der HErr über sie kommen die Obersten des Heers die der König von Assyrien hatte / und sie fiengen den Manasseh in den Dorn-Hecken / und bunden ihn mit zwey ehernen Ketten / und führten ihn gen Babel.
 
 **12.** Und als ihm angst war / flehete er an das Angesicht des HErrn seines GOttes / und demüthigte sich sehr vor dem Angesicht des GOttes seiner Väter.
 
 **13.** Und er betete zu ihm / und er ließ sich von ihm erbitten und erhörete sein Flehen / und brachte ihn wieder gen Jerusalem zu seinem Königreich. Da erkennete Manasseh / daß der HErr derselbe GOtt sey.
 
-**14.** Und nach diesem bauete er die äusserste Maur an der Stadt Davids / gegen dem Abend von Gihon in dem Thal / bis da man zum Fisch⸗Thor eingehet / und führete sie um den Hügel / und erhöhete dieselbe sehr : und er legte Heers⸗Obersten in alle veste Städte in Juda.
+**14.** Und nach diesem bauete er die äusserste Maur an der Stadt Davids / gegen dem Abend von Gihon in dem Thal / bis da man zum Fisch-Thor eingehet / und führete sie um den Hügel / und erhöhete dieselbe sehr: und er legte Heers-Obersten in alle veste Städte in Juda.
 
 **15.** Und er thät weg die fremden Götter / und das Bild aus dem Hause des HErrn / und alle die Altäre die er gebauet hatte auf dem Berg des Hauses des HErrn und zu Jerusalem / und warff sie weg zur Stadt hinaus.
 
@@ -13038,45 +13038,45 @@
 
 **24.** Und seine Knechte machten eine Zusammenschwörung wider ihn / und tödteten ihn in seinem Hause.
 
-**25.** Aber das Volck des Landes schlug alle die sich wider den König Amon zusammenverschworen hatten : und das Volck des Landes machte Josija seinen Sohn zum König an seine statt.
+**25.** Aber das Volck des Landes schlug alle die sich wider den König Amon zusammenverschworen hatten: und das Volck des Landes machte Josija seinen Sohn zum König an seine statt.
 
 ### Das XXXIV. Capitel
 
 *Reformation des Josija.*
 
-**1.** Acht Jahr alt war Josija da er König ward / und regirte ein und dreyßig Jahr zu Jerusalem.
+**1.** Acht Jahr alt war Josija da er König ward / und regirte ein und dreyssig Jahr zu Jerusalem.
 
 **2.** Und er thät was recht war in den Augen des HErrn / und gieng einher in den Wegen seines Vaters Davids / und wiech weder zur Rechten noch zur Lincken.
 
-**3.** Dann im achten Jahr seiner Regirung / da er noch ein Knabe war / da fieng er an zu suchen den GOtt seines Vaters Davids : und im zwölfften Jahr fieng er an zu reinigen Juda und Jerusalem von den Höhen und den Götzenwäldern / und den geschnitzten und den gegossenen Bildern.
+**3.** Dann im achten Jahr seiner Regirung / da er noch ein Knabe war / da fieng er an zu suchen den GOtt seines Vaters Davids: und im zwölfften Jahr fieng er an zu reinigen Juda und Jerusalem von den Höhen und den Götzenwäldern / und den geschnitzten und den gegossenen Bildern.
 
-**4.** Und sie mußten vor seinem Angesicht abbrechen die Altäre der Baalim / und die Sonnen⸗Bilder die oben auf denselben waren ließ er abhauen; und die Götzenwälder und die geschnitzte und die gegossene Bilder zerbrach er und zermalmte sie / und zerstreuete sie auf die Gräber derer die ihnen geopffert hatten.
+**4.** Und sie mußten vor seinem Angesicht abbrechen die Altäre der Baalim / und die Sonnen-Bilder die oben auf denselben waren ließ er abhauen; und die Götzenwälder und die geschnitzte und die gegossene Bilder zerbrach er und zermalmte sie / und zerstreuete sie auf die Gräber derer die ihnen geopffert hatten.
 
 **5.** Und er verbrannte die Gebeine der Priester auf ihren Altären / und reinigte also Juda und Jerusalem.
 
-**6.** Darzu in den Städten Manasseh und Ephraim und Simeon / und bis an Naphthali / in ihren verwüsteten Oertern rings⸗umher /
+**6.** Darzu in den Städten Manasseh und Ephraim und Simeon / und bis an Naphthali / in ihren verwüsteten Oertern rings-umher /
 
-**7.** Da brach er die Altäre ab / und die Götzen⸗Wälder ; und die geschnitzte Bilder zerstieß er und zermalmte sie / und alle die Sonnen⸗Bilder hieb er ab im gantzen Lande Israel / und kehrte also wieder gen Jerusalem.
+**7.** Da brach er die Altäre ab / und die Götzen-Wälder; und die geschnitzte Bilder zerstieß er und zermalmte sie / und alle die Sonnen-Bilder hieb er ab im gantzen Lande Israel / und kehrte also wieder gen Jerusalem.
 
 **8.** Und im achtzehenden Jahr seiner Regirung / nachdem er das Land und das Haus gereiniget hatte / sandte er Saphan den Sohn Azalja und Maeseja den Obersten der Stadt / und Joah den Sohn Joahas den Cantzler / daß sie ausbessern sollten das Haus des HErrn seines GOttes.
 
-**9.** Und sie kamen zu Hilkijah dem Hohenpriester / und sie übergaben das Geld das zum Hause Gottes herzugebracht war / welches die Leviten die der Schwelle hüteten gesammlet hatten von der Hand Manasseh und Ephraim / und von allen übrigen in Israel / und von gantz Juda und Benjamin / da sie wieder gen Jerusalem gekehret waren.
+**9.** Und sie kamen zu Hilkijah dem Hohenpriester / und sie übergaben das Gelt das zum Hause Gottes herzugebracht war / welches die Leviten die der Schwelle hüteten gesammlet hatten von der Hand Manasseh und Ephraim / und von allen übrigen in Israel / und von gantz Juda und Benjamin / da sie wieder gen Jerusalem gekehret waren.
 
-**10.** Und sie gabens in die Hand derer die am Werck geschäfftig waren / die über das Haus des HErrn bestellt waren : und die gaben es denen die das Werck thäten / die am Hause des HErrn arbeiteten / daß sie das Haus ergänzten und ausbesserten.
+**10.** Und sie gabens in die Hand derer die am Werck geschäfftig waren / die über das Haus des HErrn bestellt waren: und die gaben es denen die das Werck thäten / die am Hause des HErrn arbeiteten / daß sie das Haus ergänzten und ausbesserten.
 
-**11.** Sie gabens auch den Zimmerleuten und den Bauleuten / um gehauene Steine und Holtz zu den Quer⸗Balcken zu kauffen / und die Häuser zu wölben / welche die Könige Juda verderbet hatten.
+**11.** Sie gabens auch den Zimmerleuten und den Bauleuten / um gehauene Steine und Holtz zu den Quer-Balcken zu kauffen / und die Häuser zu wölben / welche die Könige Juda verderbet hatten.
 
-**12.** Und die Männer arbeiteten treulich an dem Werck ; und es waren über sie verordnet Jahath und Obadja die Leviten von den Söhnen Merari / und Secharja und Mesullam von den Söhnen der Kahathiten / daß sie antreiben sollten : und die Leviten verstunden sich alle auf musicalische Instrumenten.
+**12.** Und die Männer arbeiteten treulich an dem Werck; und es waren über sie verordnet Jahath und Obadja die Leviten von den Söhnen Merari / und Secharja und Mesullam von den Söhnen der Kahathiten / daß sie antreiben sollten: und die Leviten verstunden sich alle auf musicalische Instrumenten.
 
-**13.** Und über die Lastträger / und über alle so am Werck arbeiteten / waren derer so da antrieben zu einem ieden Dienst : Und von den Leviten waren die Schreiber und Amtleute und Thorhüter.
+**13.** Und über die Lastträger / und über alle so am Werck arbeiteten / waren derer so da antrieben zu einem ieden Dienst: Und von den Leviten waren die Schreiber und Amtleute und Thorhüter.
 
-**14.** Und da sie das Geld heraus nahmen / das ins Haus des HErrn war eingebracht worden / fand Hilkijah der Priester das Buch des Gesetzes des HErrn / durch den Dienst Moseh.
+**14.** Und da sie das Gelt heraus nahmen / das ins Haus des HErrn war eingebracht worden / fand Hilkijah der Priester das Buch des Gesetzes des HErrn / durch den Dienst Moseh.
 
-**15.** Und Hilkija fieng an / und sprach zu Saphan dem Schreiber: Ich habe das Gesetzbuch gefunden im Hause des HErrn ! Und Hilkijah gab das Buch an Saphan.
+**15.** Und Hilkija fieng an / und sprach zu Saphan dem Schreiber: Ich habe das Gesetzbuch gefunden im Hause des HErrn! Und Hilkijah gab das Buch an Saphan.
 
-**16.** Und Saphan brachte das Buch zu dem König ; auch brachte er ferner dem König die Antwort und sprach: Alles was unter die Hand deiner Knechte gegeben ist / das machen sie.
+**16.** Und Saphan brachte das Buch zu dem König; auch brachte er ferner dem König die Antwort und sprach: Alles was unter die Hand deiner Knechte gegeben ist / das machen sie.
 
-**17.** Und sie haben das Geld zusammengemacht das im Hause des HErrn gefunden ist / und haben es gegeben in die Hand derer die bestellt sind / und in die Hand derer die am Werck arbeiten.
+**17.** Und sie haben das Gelt zusammengemacht das im Hause des HErrn gefunden ist / und haben es gegeben in die Hand derer die bestellt sind / und in die Hand derer die am Werck arbeiten.
 
 **18.** Ferner zeigte Saphan der Schreiber dem König an und sprach: Hilkijah der Priester hat mir ein Buch gegeben. Und Saphan las darinnen vor dem König.
 
@@ -13086,27 +13086,27 @@
 
 **21.** Gehet hin / fraget den HErrn für mich / und für die übrigen in Israel und in Juda / über den Worten des Buchs das gefunden ist! Dann der Grimm des HErrn ist gros der sich über uns ergossen hat / darum daß unsere Väter nicht gehalten haben das Wort des HErrn / daß sie gethan hätten nach allem das geschrieben stehet in diesem Buch.
 
-**22.** Da gieng Hilkijah hin samt denen vom Könige / zu Hulda der Profetin / dem Weibe Sallum des Sohns Thokhaths / des Sohns Hasra des Kleider⸗Hüters ; es wohnte aber dieselbe zu Jerusalem im andern Theil : und sie redeten zu ihr solches.
+**22.** Da gieng Hilkijah hin samt denen vom Könige / zu Hulda der Profetin / dem Weibe Sallum des Sohns Thokhaths / des Sohns Hasra des Kleider-Hüters; es wohnte aber dieselbe zu Jerusalem im andern Theil: und sie redeten zu ihr solches.
 
-**23.** Und sie sprach zu ihnen: So spricht der HErr der GOtt Israels ; Saget dem Mann der euch zu mir gesandt hat:
+**23.** Und sie sprach zu ihnen: So spricht der HErr der GOtt Israels; Saget dem Mann der euch zu mir gesandt hat:
 
-**24.** So spricht der HErr: Siehe ich will Unglück herzubringen über diesen Ort und über dessen Einwohner / alle die Flüche die geschrieben stehen in dem Buch das sie vor dem Könige Juda gelesen haben !
+**24.** So spricht der HErr: Siehe ich will Unglück herzubringen über diesen Ort und über dessen Einwohner / alle die Flüche die geschrieben stehen in dem Buch das sie vor dem Könige Juda gelesen haben!
 
 **25.** Dafür daß sie mich verlassen haben / und andern Göttern geräuchert / damit sie mich zum Zorn reitzeten mit allen Wercken ihrer Hände: darum soll sich mein Grimm ergiessen über diesen Ort / und nicht gelöscht werden!
 
-**26.** Und zum Könige Juda der euch gesandt hat den HErrn zu fragen / zu dem sollt ihr also sagen : So spricht der HErr der GOtt Israel / was anlangt die Worte die du gehöret hast ;
+**26.** Und zum Könige Juda der euch gesandt hat den HErrn zu fragen / zu dem sollt ihr also sagen: So spricht der HErr der GOtt Israel / was anlangt die Worte die du gehöret hast;
 
-**27.** Darum daß dein Hertz weich worden ist / und hast dich gedemüthiget vor dem Angesichte GOttes / da du seine Worte höretest wider diesen Ort und wider dessen Einwohner / und hast dich vor meinem Angesicht gedemüthiget und deine Kleider zerrissen / und hast vor meinem Angesicht geweynet ; so habe ich es auch erhöret / spricht der HErr.
+**27.** Darum daß dein Hertz weich worden ist / und hast dich gedemüthiget vor dem Angesichte GOttes / da du seine Worte höretest wider diesen Ort und wider dessen Einwohner / und hast dich vor meinem Angesicht gedemüthiget und deine Kleider zerrissen / und hast vor meinem Angesicht geweynet; so habe ich es auch erhöret / spricht der HErr.
 
-**28.** Siehe ich will dich zu deinen Vätern versammlen / und du sollst in deine Gräber im Frieden versamlet werden / daß deine Augen nicht ansehen sollen alle das Unglück / das ich über diesen Ort und über dessen Einwohner herzubringen will. Und sie brachten dem König die Antwort wieder.
+**28.** Siehe ich will dich zu deinen Vätern versammlen / und du sollst in deine Gräber im Frieden versammlet werden / daß deine Augen nicht ansehen sollen alle das Unglück / das ich über diesen Ort und über dessen Einwohner herzubringen will. Und sie brachten dem König die Antwort wieder.
 
 **29.** Da sandte der König hin / und versammlete alle Aeltesten in Juda und Jerusalem.
 
-**30.** Und der König gieng hinauf ins Haus des HErrn / und alle Männer Juda und die Einwohner Jerusalems / und die Priester und die Leviten / und alles Volck vom grösten und bis zum kleinsten ; und man las für ihren Ohren alle Worte im Buch des Bundes / das im Hause des HErrn gefunden war.
+**30.** Und der König gieng hinauf ins Haus des HErrn / und alle Männer Juda und die Einwohner Jerusalems / und die Priester und die Leviten / und alles Volck vom grösten und bis zum kleinsten; und man las für ihren Ohren alle Worte im Buch des Bundes / das im Hause des HErrn gefunden war.
 
 **31.** Und der König stund auf seiner Stelle / und machte den Bund vor dem Angesicht des HErrn / daß man dem HErrn sollte nachfolgen / und halten seine Gebote und seine Zeugnisse und seine Satzungen von seinem gantzen Hertzen und von seiner gantzen Seelen / zu thun die Worte des Bundes / die geschrieben stunden in diesem Buch.
 
-**32.** Und er machte daß sie beytraten / alle die zu Jerusalem und von Benjamin zugegen waren ; und die Einwohner zu Jerusalem thäten nach dem Bunde GOttes / des GOttes ihrer Väter.
+**32.** Und er machte daß sie beytraten / alle die zu Jerusalem und von Benjamin zugegen waren; und die Einwohner zu Jerusalem thäten nach dem Bunde GOttes / des GOttes ihrer Väter.
 
 **33.** Und Josijah thät weg alle die Gräuel aus allen Ländern / die den Kindern Israel waren / und machte daß sie dienen mußten / alle die von Israel zugegen waren / nämlich zu dienen dem HErrn ihrem GOtt: Alle seine Tage da wiechen sie nicht zu folgen dem HErrn dem GOtt ihrer Väter.
 
@@ -13114,35 +13114,35 @@
 
 *Des Josija Passah und übriges Verhalten bis an sein Ende.*
 
-**1.** Und Josijah hielt dem HErrn Passah zu Jerusalem / und sie schlachteten das Passah⸗Lamm am vierzehenden des ersten Monats.
+**1.** Und Josijah hielt dem HErrn Passah zu Jerusalem / und sie schlachteten das Passah-Lamm am vierzehenden des ersten Monats.
 
-**2.** Und er stellete die Priester auf ihre Wachten / und stärckete sie zum Dienst im Hause des HErrn ;
+**2.** Und er stellete die Priester auf ihre Wachten / und stärckete sie zum Dienst im Hause des HErrn;
 
-**3.** Und sprach zu den Leviten / die gantz Israel lehreten / die dem HErrn heilig waren : Setzt die heilige Lade ins Haus / das Salomo der Sohn Davids der König Israels gebauet hat ; Ihr sollt sie nicht auf der Schulter tragen. So dienet nun dem HErrn eurem GOtt / und seinem Volck Israel!
+**3.** Und sprach zu den Leviten / die gantz Israel lehreten / die dem HErrn heilig waren: Setzt die heilige Lade ins Haus / das Salomo der Sohn Davids der König Israels gebauet hat; Ihr sollt sie nicht auf der Schulter tragen. So dienet nun dem HErrn eurem GOtt / und seinem Volck Israel!
 
 **4.** Und bereitet euch nach eurer Väter Haus / nach euren Abtheilungen / nach der Vorschrifft Davids des Königs Israel / und nach der Vorschrifft seines Sohns Salomo.
 
 **5.** Und stehet im Heiligthum nach den Vertheilungen der Väter Häuser unter euren Brüdern / den Kindern des Volcks / und nach der Abtheilung der Väter Häuser unter den Leviten.
 
-**6.** Und schlachtet das Passah⸗Lamm / und heiliget euch / und bereitets zu für eure Brüder / daß sie thun nach dem Wort des HErrn durch den Dienst Moseh.
+**6.** Und schlachtet das Passah-Lamm / und heiliget euch / und bereitets zu für eure Brüder / daß sie thun nach dem Wort des HErrn durch den Dienst Moseh.
 
-**7.** Und Josijah gab zum Heb⸗Opffer den Kindern des Volcks an kleinem Vieh / an Lämmern und jungen Ziegen / nämlich alles zu den Passah⸗Lämmern / für alle die zugegen waren / an der Zahl dreyßig⸗tausend / und drey⸗tausend Rinder: Dieses war von der Haabe des Königs.
+**7.** Und Josijah gab zum Heb-Opffer den Kindern des Volcks an kleinem Vieh / an Lämmern und jungen Ziegen / nämlich alles zu den Passah-Lämmern / für alle die zugegen waren / an der Zahl dreyssig-tausend / und drey-tausend Rinder: Dieses war von der Haabe des Königs.
 
-**8.** Seine Fürsten aber gaben zum freywilligen Heb⸗Opffer für das Volck / für die Priester und für die Leviten : nämlich Hilkija und Secharja und Jehiel / die Fürsten im Hause GOttes / die gaben den Priestern zu den Passah⸗Lämmern zwey⸗tausend und sechshundert / und dreyhundert Rinder.
+**8.** Seine Fürsten aber gaben zum freywilligen Heb-Opffer für das Volck / für die Priester und für die Leviten: nämlich Hilkija und Secharja und Jehiel / die Fürsten im Hause GOttes / die gaben den Priestern zu den Passah-Lämmern zwey-tausend und sechshundert / und dreyhundert Rinder.
 
-**9.** Und Chananja und Semaja und Nethaneel seine Brüder / und Hasabja und Jehiel und Josabad / die Obersten der Leviten / gaben zum Heb⸗Opffer den Leviten zu den Passah⸗Lämmern fünf⸗tausend / und fünfhundert Rinder.
+**9.** Und Chananja und Semaja und Nethaneel seine Brüder / und Hasabja und Jehiel und Josabad / die Obersten der Leviten / gaben zum Heb-Opffer den Leviten zu den Passah-Lämmern fünf-tausend / und fünfhundert Rinder.
 
 **10.** Also ward der Dienst zubereitet / und die Priester stunden auf ihrer Stelle / und die Leviten auf ihren Abtheilungen / nach dem Gebot des Königs.
 
-**11.** Und sie schlachteten das Passah⸗Lamm / und die Priester sprengetens von ihrer Hand / und die Leviten zogen die Haut ab.
+**11.** Und sie schlachteten das Passah-Lamm / und die Priester sprengetens von ihrer Hand / und die Leviten zogen die Haut ab.
 
 **12.** Und sie nahmen das Brandopffer davon / daß sie es gäben nach den Vertheilungen der Väter Häuser den Kindern des Volcks / dem HErrn zu opffern / wie es geschrieben stehet im Buch Moseh: und also geschahs mit den Rindern.
 
-**13.** Und sie kochten das Passah⸗Lamm am Feur nach dem Recht. Die geheiligten Dinge aber kochten sie in den Töpffen und in den Kesseln und in den Pfannen / und sie liessens geschwind umgehen unter allen Kindern des Volcks.
+**13.** Und sie kochten das Passah-Lamm am Feur nach dem Recht. Die geheiligten Dinge aber kochten sie in den Töpffen und in den Kesseln und in den Pfannen / und sie liessens geschwind umgehen unter allen Kindern des Volcks.
 
-**14.** Darnach aber bereiteten sie auch für sich und für die Priester zu. Dann die Priester / die Söhne Aharons / waren im Opffern der Brand⸗opffer und des Fettes begriffen bis in die Nacht: Darum mußten die Leviten für sich und für die Priester die Söhne Aharons zubereiten.
+**14.** Darnach aber bereiteten sie auch für sich und für die Priester zu. Dann die Priester / die Söhne Aharons / waren im Opffern der Brand-opffer und des Fettes begriffen bis in die Nacht: Darum mußten die Leviten für sich und für die Priester die Söhne Aharons zubereiten.
 
-**15.** Und die Sänger / die Söhne Asaphs / waren auf ihrer Stelle / nach dem Gebot Davids und Asaphs und Hemans und Jeduthuns des Schauers des Königs : und die Thorhüter waren an einem ieglichen Thor : sie hatten nicht nöthig von ihrem Dienst zu weichen ; dann die Leviten ihre Brüder bereiteten für sie zu.
+**15.** Und die Sänger / die Söhne Asaphs / waren auf ihrer Stelle / nach dem Gebot Davids und Asaphs und Hemans und Jeduthuns des Schauers des Königs: und die Thorhüter waren an einem ieglichen Thor: sie hatten nicht nöthig von ihrem Dienst zu weichen; dann die Leviten ihre Brüder bereiteten für sie zu.
 
 **16.** Also ward der gantze Dienst des HErrn zubereitet an demselben Tage / das Passah zu halten / und die Brandopffer zu opffern auf dem Altar des HErrn / nach dem Gebot des Königs Josijah.
 
@@ -13154,15 +13154,15 @@
 
 **20.** Nach allem diesem / da Josija das Haus bereitet hatte / zog Necho der König in Egypten herauf zu streiten wider Charchemis am Phrat / und Josija zog aus ihm entgegen.
 
-**21.** Aber er sandte Boten zu ihm und ließ sagen : Was habe ich mit dir zu thun du König Juda ! Ich bin heut eben nicht wider dich / sondern wider ein Haus das mit mir Krieg führet ; und GOtt hat gesagt / daß ich eilen sollte. Laß ab von GOtt / der mit mir ist / daß er dich nicht verderbe!
+**21.** Aber er sandte Boten zu ihm und ließ sagen: Was habe ich mit dir zu thun du König Juda! Ich bin heut eben nicht wider dich / sondern wider ein Haus das mit mir Krieg führet; und GOtt hat gesagt / daß ich eilen sollte. Laß ab von GOtt / der mit mir ist / daß er dich nicht verderbe!
 
 **22.** Aber Josijah wendete sein Angesicht nicht von ihm / sondern er verstellete sich wider ihn zu streiten / und gehorchte nicht den Worten Necho aus dem Munde GOttes / und kam zu streiten in das Thal Megiddo.
 
-**23.** Aber die Schützen schossen den König Josijah. Da sprach der König zu seinen Knechten : Führet mich weg / dann ich bin sehr verwundet.
+**23.** Aber die Schützen schossen den König Josijah. Da sprach der König zu seinen Knechten: Führet mich weg / dann ich bin sehr verwundet.
 
-**24.** Und seine Knechte nahmen ihn von dem Wagen ab / und setzten ihn auf den andern Wagen den er hatte / und führten ihn gen Jerusalem : und er starb / und ward begraben in die Gräber seiner Väter ; und gantz Juda und Jerusalem trugen Leyd über Josijah.
+**24.** Und seine Knechte nahmen ihn von dem Wagen ab / und setzten ihn auf den andern Wagen den er hatte / und führten ihn gen Jerusalem: und er starb / und ward begraben in die Gräber seiner Väter; und gantz Juda und Jerusalem trugen Leyd über Josijah.
 
-**25.** Und Jeremia machte ein Klaglied über Josijah / und alle Sänger und Sängerinnen sprachen in ihren Klagliedern von Josijah bis auf diesen Tag / und sie machten es zur Satzung in Israel : und siehe dieselben sind geschrieben in den Klagliedern.
+**25.** Und Jeremia machte ein Klaglied über Josijah / und alle Sänger und Sängerinnen sprachen in ihren Klagliedern von Josijah bis auf diesen Tag / und sie machten es zur Satzung in Israel: und siehe dieselben sind geschrieben in den Klagliedern.
 
 **26.** Das übrige aber von den Geschichten Josijah / und seine Gutthätigkeit / wie es geschrieben stehet im Gesetz des HErrn /
 
@@ -13176,9 +13176,9 @@
 
 **2.** Dreyund zwantzig Jahr alt war Joahas da er König ward / und regirte drey Monat zu Jerusalem.
 
-**3.** Dann der König in Egypten setzte ihn ab zu Jerusalem / und legte dem Land eine Gelt⸗Busse auf / von hundert Centner Silbers und einem Centner Golds.
+**3.** Dann der König in Egypten setzte ihn ab zu Jerusalem / und legte dem Land eine Gelt-Busse auf / von hundert Centner Silbers und einem Centner Golds.
 
-**4.** Und der König in Egypten machte Eljakim seinen Bruder zum König über Juda und Jerusalem / und wandte seinen Namen Jojakim : aber seinen Bruder Joahas nahm Necho / und brachte ihn hin in Egypten.
+**4.** Und der König in Egypten machte Eljakim seinen Bruder zum König über Juda und Jerusalem / und wandte seinen Namen Jojakim: aber seinen Bruder Joahas nahm Necho / und brachte ihn hin in Egypten.
 
 **5.** Fünff und zwantzig Jahr alt war Jojakim da er König ward / und regirte elff Jahr zu Jerusalem / und thät was böse war in den Augen des HErrn seines GOttes.
 
@@ -13186,7 +13186,7 @@
 
 **7.** Auch brachte Nebucadnezar von den Gefässen des Hauses des HErrn hin gen Babel / und thät sie in seinen Tempel zu Babel.
 
-**8.** Das übrige aber von den Geschichten Jojakims und seine Gräuel die er gethan hat / und was an ihm gefunden wurde ; siehe das ist geschrieben im Buch der Könige Israel und Juda : und sein Sohn Jojachin ward König an seine statt.
+**8.** Das übrige aber von den Geschichten Jojakims und seine Gräuel die er gethan hat / und was an ihm gefunden wurde; siehe das ist geschrieben im Buch der Könige Israel und Juda: und sein Sohn Jojachin ward König an seine statt.
 
 **9.** Acht Jahr alt war Jojachin da er König ward / und regirte drey Monat und zehen Tage zu Jerusalem / und thät was böse war in den Augen des HErrn.
 
@@ -13194,7 +13194,7 @@
 
 **11.** Ein und zwantzig Jahr alt war Zidkijah da er König ward / und regirte elff Jahr zu Jerusalem.
 
-**12.** Und er thät was böse war in den Augen des HErrn seines GOttes : er demüthigte sich nicht vor dem Profeten Jeremia / nach dem Munde des HErrn.
+**12.** Und er thät was böse war in den Augen des HErrn seines GOttes: er demüthigte sich nicht vor dem Profeten Jeremia / nach dem Munde des HErrn.
 
 **13.** Darzu ward er auch abtrünnig von dem König Nebucadnezar / der ihn bey GOtt hatte schwören lassen / und verhärtete seinen Nacken und verstockte sein Hertz / daß er sich nicht bekehrete zu dem HErrn dem GOtt Israel.
 
@@ -13204,7 +13204,7 @@
 
 **16.** Aber sie spotteten der Boten GOttes / und verachteten seine Worte / und betrogen stäts seine Profeten / bis daß der Grimm des HErrn gegen sein Volck aufführ / so gar daß kein Heylen mehr da war.
 
-**17.** Dann er brachte wider sie herauf den König der Chaldäer / und ließ erwürgen ihre junge Mannschafft mit dem Schwerdt im Hause ihres Heiligthums / und verschonete weder der Jünglinge noch der Jungfrauen / der Alten noch der stein⸗Alten ; er gab sie alle in seine Hand.
+**17.** Dann er brachte wider sie herauf den König der Chaldäer / und ließ erwürgen ihre junge Mannschafft mit dem Schwerdt im Hause ihres Heiligthums / und verschonete weder der Jünglinge noch der Jungfrauen / der Alten noch der stein-Alten; er gab sie alle in seine Hand.
 
 **18.** Und alle Gefässe des Hauses Gottes / die grosen und die kleinen / und die Schätze des Hauses des HErrn / und die Schätze des Königs und seiner Obersten / das alles ließ er gen Babel hinbringen.
 
@@ -13216,13 +13216,13 @@
 
 **22.** Aber im ersten Jahr Cores des Königs in Persien / daß das Wort des HErrn durch den Mund Jeremia vollbracht würde / erweckte der HErr den Geist Cores des Königs in Persen / daß er durchaus verkündigen ließ in seinem gantzen Königreich / und das auch durch Schrifft / die so lautete:
 
-**23.** So spricht Cores der König in Persien : Der HErr der GOtt des Himmels hat mir alle Königreiche der Erden gegeben / und derselbe hat mir befohlen ihm ein Haus zu bauen zu Jerusalem / welches in Juda ist. Wer unter euch von allem seinem Volck ist / mit dem sey der HErr sein GOtt / und er ziehe hinauf !
+**23.** So spricht Cores der König in Persen: Der HErr der GOtt des Himmels hat mir alle Königreiche der Erden gegeben / und derselbe hat mir befohlen ihm ein Haus zu bauen zu Jerusalem / welches in Juda ist. Wer unter euch von allem seinem Volck ist / mit dem sey der HErr sein GOtt / und er ziehe hinauf!
 
 ## Das Buch Esra
 
 ### Das I. Capitel
 
-*Cyri königliches Patent und Geleits⸗Brief vor das Jüdische Volck zur Wiederkehr in ihr Land.*
+*Cyri königliches Patent und Geleits-Brief vor das Jüdische Volck zur Wiederkehr in ihr Land.*
 
 **1.** Und im ersten Jahr Cores des Königs in Persen / daß vollbracht würde das Wort des HErrn durch den Mund Jeremia / erweckte der HErr den Geist Cores des Königs in Persen / daß er durchaus verkündigen ließ in seinem gantzen Königreich / und das auch durch Schrifft die so lautete:
 
@@ -13244,7 +13244,7 @@
 
 **10.** Dreyssig göldene Becher / der silbernen Becher von der andern Gattung vierhundert und zehen / der andern Gefässe tausend.
 
-**11.** Aller Gefässe von Gold und von Silber waren fünff⸗tausend und vierhundert. Diß alles brachte Sesbazar hinauf mit denen die von den Gefangenen aus Babel hinaufgebracht wurden gen Jerusalem.
+**11.** Aller Gefässe von Gold und von Silber waren fünff-tausend und vierhundert. Diß alles brachte Sesbazar hinauf mit denen die von den Gefangenen aus Babel hinaufgebracht wurden gen Jerusalem.
 
 ### Das II. Capitel
 
@@ -13254,13 +13254,13 @@
 
 **2.** Welche kamen mit Serubbabel / Jesua / Nehemja / Seraja / Reelaja / Mordechai / Bilsan / Mispar / Bigvai / Rehum / Baena: die Zahl nämlich der Männer des Volcks Israel.
 
-**3.** Der Kinder Parhos zwey⸗tausend hundert zwey und siebenzig.
+**3.** Der Kinder Parhos zwey-tausend hundert zwey und siebenzig.
 
 **4.** Der Kinder Sephatja dreyhundert zwey und siebenzig.
 
 **5.** Der Kinder Arah siebenhundert fünff und siebenzig.
 
-**6.** Der Kinder Pahath⸗Moab von den Kindern Jesua Joabs zwey⸗tausend achthundert und zwölff.
+**6.** Der Kinder Pahath-Moab von den Kindern Jesua Joabs zwey-tausend achthundert und zwölff.
 
 **7.** Der Kinder Elam tausend zweyhundert vier und fünffzig.
 
@@ -13276,7 +13276,7 @@
 
 **13.** Der Kinder Adonikam sechshundert sechs und sechzig.
 
-**14.** Der Kinder Bigvai zwey⸗tausend sechs und fünffzig.
+**14.** Der Kinder Bigvai zwey-tausend sechs und fünffzig.
 
 **15.** Der Kinder Adin vierhundert vier und fünffzig.
 
@@ -13298,13 +13298,13 @@
 
 **24.** Der Kinder von Asmaveth zwey und vierzig.
 
-**25.** Der Kinder von Kiriath⸗Arim / Chephira und Beeroth / siebenhundert und drey und vierzig.
+**25.** Der Kinder von Kiriath-Arim / Chephira und Beeroth / siebenhundert und drey und vierzig.
 
-**26.** Der Kinder von Rama und Gaba sechs⸗hundert ein und zwantzig.
+**26.** Der Kinder von Rama und Gaba sechs-hundert ein und zwantzig.
 
 **27.** Der Männer von Michmas hundert zwey und zwantzig.
 
-**28.** Der Männer von Beth⸗El und Ai zwey⸗hundert drey und zwantzig.
+**28.** Der Männer von Beth-El und Ai zwey-hundert drey und zwantzig.
 
 **29.** Der Kinder von Nebo zwey und fünffzig.
 
@@ -13314,11 +13314,11 @@
 
 **32.** Der Kinder Harim dreyhundert und zwantzig.
 
-**33.** Der Kinder Lod / Hadid und Ono / sieben⸗hundert fünff und zwantzig.
+**33.** Der Kinder Lod / Hadid und Ono / sieben-hundert fünff und zwantzig.
 
 **34.** Der Kinder Jereho dreyhundert fünff und vierzig.
 
-**35.** Der Kinder Senaa drey⸗tausend und sechshundert und dreyssig.
+**35.** Der Kinder Senaa drey-tausend und sechshundert und dreyssig.
 
 **36.** Der Priester: der Kinder Jedaja / von dem Hause Jesua / neunhundert drey und siebenzig.
 
@@ -13366,27 +13366,27 @@
 
 **58.** Aller der Nethinim / und der Kinder der Knechte Salomo / waren dreyhundert zwey und neunzig.
 
-**59.** Auch diese die zogen herauf von Thel⸗Melah / Thel⸗Harsa; Cherub / Addan / Immer: sie konten aber nicht anzeigen ihrer Väter Haus / noch ihren Samen / ob sie aus Israel wären.
+**59.** Auch diese die zogen herauf von Thel-Melah / Thel-Harsa; Cherub / Addan / Immer: sie konten aber nicht anzeigen ihrer Väter Haus / noch ihren Samen / ob sie aus Israel wären.
 
 **60.** Die Kinder Delaja / die Kinder Tobijah / die Kinder Nekoda / sechshundert zwey und fünffzig.
 
 **61.** Und von den Kindern der Priester / die Kinder Habajja / die Kinder Hakkoz / die Kinder Barsillai / der von den Töchtern Barsillai des Gileaditers ein Weib genommen hatte / und ward nach derselben Namen genennet.
 
-**62.** Diese suchten ihre Schrifft / wie sie nach den Geschlecht⸗Registern gerechnet werden; aber sie wurden nicht gefunden: darum wurden sie als unreine vom Priesterthum abgehalten.
+**62.** Diese suchten ihre Schrifft / wie sie nach den Geschlecht-Registern gerechnet werden; aber sie wurden nicht gefunden: darum wurden sie als unreine vom Priesterthum abgehalten.
 
 **63.** Und der Landpfleger sagte zu ihnen; daß sie nicht essen sollten vom Allerheiligsten / bis daß ein Priester aufstünde mit dem Urim und Thummim.
 
-**64.** Der gantzen Versammlung wie ein einziger war zwey und vierzig⸗tausend dreyhundert sechzig.
+**64.** Der gantzen Versammlung wie ein einziger war zwey und vierzig-tausend dreyhundert sechzig.
 
-**65.** Ausgenommen dieser ihre Knechte und ihre Mägde / der waren sieben⸗tausend dreyhundert sieben und dreyssig; und sie hatten zweyhundert Sänger und Sängerinnen.
+**65.** Ausgenommen dieser ihre Knechte und ihre Mägde / der waren sieben-tausend dreyhundert sieben und dreyssig; und sie hatten zweyhundert Sänger und Sängerinnen.
 
 **66.** Ihrer Rosse waren siebenhundert sechs und dreyssig / ihrer Maulthiere zweyhundert fünff und vierzig;
 
-**67.** Ihrer Kameele vierhundert fünff und dreyssig / der Esel sechs⸗tausend siebenhundert und zwantzig.
+**67.** Ihrer Kameele vierhundert fünff und dreyssig / der Esel sechs-tausend siebenhundert und zwantzig.
 
 **68.** Und etliche von den Häuptern der Väter / da sie kamen zum Hause des HErrn der zu Jerusalem ist / erzeigten sich freywillig zum Hause GOttes / es zu stellen auf seine Stätte.
 
-**69.** Sie gaben nach ihrem Vermögen zum Schatz des Wercks / an Gold ein und sechzig⸗tausend Drachmen / und an Silber fünff⸗tausend Pfund / und hundert Priester⸗Röcke.
+**69.** Sie gaben nach ihrem Vermögen zum Schatz des Wercks / an Gold ein und sechzig-tausend Drachmen / und an Silber fünff-tausend Pfund / und hundert Priester-Röcke.
 
 **70.** Also wohneten die Priester und die Leviten / und die von dem Volck / und die Sänger und die Thorhüter und die Nethinim in ihren Städten / und gantz Israel in seinen Städten.
 
@@ -13406,7 +13406,7 @@
 
 **6.** Vom ersten Tage an des siebenden Monats fiengen sie an dem HErrn Brandopffer zu opffern: aber es war vom Tempel des HErrn der Grund noch nicht geleget.
 
-**7.** Und sie gaben Geld den Steinmetzen und den Zimmerleuten / und Speis und Tranck und Oel denen von Zidon und von Tyrus / daß sie Cedernholz vom Libanon auf dem Meer gen Joppe hinbrächten / nach der Erlaubniß Cores des Königs in Persen an sie.
+**7.** Und sie gaben Gelt den Steinmetzen und den Zimmerleuten / und Speis und Tranck und Oel denen von Zidon und von Tyrus / daß sie Cedernholz vom Libanon auf dem Meer gen Joppe hinbrächten / nach der Erlaubniß Cores des Königs in Persen an sie.
 
 **8.** Im andern Jahr aber / nachdem sie zum Hause GOttes gen Jerusalem gekommen waren / im andern Monat / fiengen an Serubbabel der Sohn Sealthiels / und Jesua der Sohn Jozadak / und die übrigen ihrer Brüder / die Priester und die Leviten / und alle die von den Gefangenen gekommen waren gen Jerusalem / und stelleten die Leviten von zwantzig Jahren alt und drüber / zu treiben das Werck am Hause des HErrn.
 
@@ -13414,19 +13414,19 @@
 
 **10.** Und als die Bauleute den Grund legten am Tempel des HErrn / da stelleten sie dahin die Priester angekleidet / mit Trompeten / und die Leviten die Söhne Asaphs mit Cymbeln / zu loben den HErrn / nach der Verordnung Davids des Königs Israel.
 
-**11.** Und sie antworteten einander mit Loben und mit Dancken dem HErrn / daß er gütig ist / daß seine Gutthätigkeit währet in Ewigkeit über Israel. Und alles Volck machte ein groses Freuden⸗Geschrey mit Loben den HErrn / daß der Grund vom Hause des HErrn geleget war.
+**11.** Und sie antworteten einander mit Loben und mit Dancken dem HErrn / daß er gütig ist / daß seine Gutthätigkeit währet in Ewigkeit über Israel. Und alles Volck machte ein groses Freuden-Geschrey mit Loben den HErrn / daß der Grund vom Hause des HErrn geleget war.
 
 **12.** Und viele von den alten Priestern und den Leviten und Obersten der Väter / die das vorige Haus auf seinem Grund gesehen hatten / da diß Haus für ihren Augen war / weyneten sie mit lauter Stimme: viele aber erhuben die Stimme mit freudigem Jauchzen.
 
-**13.** Daß das Volck nicht erkennen konte die Stimme des Jauchzens für Freuden für der Stimme des Weynens im Volck. Dann das Volck machte ein gros Freuden⸗Geschrey / daß der Schall bis in die Ferne hin gehöret wurde.
+**13.** Daß das Volck nicht erkennen konte die Stimme des Jauchzens für Freuden für der Stimme des Weynens im Volck. Dann das Volck machte ein gros Freuden-Geschrey / daß der Schall bis in die Ferne hin gehöret wurde.
 
 ### Das IV. Capitel
 
-*Verhinderung des Stadt⸗ und Tempel⸗Baus.*
+*Verhinderung des Stadt- und Tempel-Baus.*
 
 **1.** Als nun die Widersacher Juda und Benjamins hörten / daß die Kinder deren die weggeführt gewesen waren den Tempel baueten dem HErrn dem GOtt Israel:
 
-**2.** Da machten sie sich herbey zu Serubbabel und zu den Häuptern der Väter / und sprachen zu ihnen: Wir wollen mit euch bauen! Dann wir wollen / gleichwie ihr / euren GOtt suchen. Und zwar haben wir ihm geopffert von den Tagen Esar⸗Haddons her / des Königs in Assyrien / der uns hier herauf gebracht hat.
+**2.** Da machten sie sich herbey zu Serubbabel und zu den Häuptern der Väter / und sprachen zu ihnen: Wir wollen mit euch bauen! Dann wir wollen / gleichwie ihr / euren GOtt suchen. Und zwar haben wir ihm geopffert von den Tagen Esar-Haddons her / des Königs in Assyrien / der uns hier herauf gebracht hat.
 
 **3.** Aber Serubbabel und Jesua und die übrigen Häupter der Väter in Israel sprachen zu ihnen: Wir haben nichts mit euch zu schaffen / unserm GOtt ein Haus zu bauen; sondern wir die beysammen sind wollen dem HErrn dem GOtt Israel bauen / wie uns der König Cores der König in Persen geboten hat.
 
@@ -13452,7 +13452,7 @@
 
 **14.** Dieweil wir nun aus dem Palast den Unterhalt geniessen / und uns nicht geziemet des Königs Unehre anzusehen; derowegen so haben wir hingesendet / und es dem König kund gethan.
 
-**15.** Daß man nachsuchen möge in dem Buch der Geschichts⸗Register deiner Väter: so wirst du finden in dem Buch der Geschichts⸗Register und erfahren / daß diese Stadt eine aufrührische Stadt ist / die den Königen und Landschafften Schaden gebracht hat / und in welcher sie Aufruhr erreget haben von alten Tagen her / derowegen diese Stadt ist zerstöret worden.
+**15.** Daß man nachsuchen möge in dem Buch der Geschichts-Register deiner Väter: so wirst du finden in dem Buch der Geschichts-Register und erfahren / daß diese Stadt eine aufrührische Stadt ist / die den Königen und Landschafften Schaden gebracht hat / und in welcher sie Aufruhr erreget haben von alten Tagen her / derowegen diese Stadt ist zerstöret worden.
 
 **16.** So thun wir dem König kund / daß / wenn diese Stadt wird gebauet / und die Mauren vollzogen werden / so wirst du umdeßwillen auf disseit des Flusses keinen Theil mehr haben.
 
@@ -13474,19 +13474,19 @@
 
 ### Das V. Capitel
 
-*Der wieder vorgenommene Tempel⸗Bau.*
+*Der wieder vorgenommene Tempel-Bau.*
 
 **1.** Und es weissagete Haggai der Profet / und Secharja der Sohn Iddo / die Profeten waren / bey den Juden die in Juda und zu Jerusalem waren / im Namen des GOttes Israel über sie.
 
 **2.** Da machten sich auf Serubbabel der Sohn Sealthiels und Jesua der Sohn Jozadaks / und fiengen an zu bauen das Haus GOttes der zu Jerusalem ist / und mit ihnen die Profeten GOttes / die sie stärketen.
 
-**3.** Zu der Zeit kam zu ihnen Thathnai der Landpfleger disseit des Flusses / und Sethar⸗Bosnai und ihre Gesellschafft / und sprachen also zu ihnen: Wer hat euch einen Befehl gegeben dieses Haus zu bauen / und diese Mauren zu vollziehen?
+**3.** Zu der Zeit kam zu ihnen Thathnai der Landpfleger disseit des Flusses / und Sethar-Bosnai und ihre Gesellschafft / und sprachen also zu ihnen: Wer hat euch einen Befehl gegeben dieses Haus zu bauen / und diese Mauren zu vollziehen?
 
 **4.** Da sprachen wir zu ihnen auf solche Weise / welches die Namen wären der Männer die diesen Bau baueten.
 
 **5.** Aber das Auge ihres GOttes war über den Aeltesten der Juden / daß sie dieselben nicht verhinderten / bis die Sache an Darius gelangte / da sie dann deßwegen eine Schrifft wiederbrachten.
 
-**6.** Die Abschrifft des Briefes / welchen Thathnai der Landpfleger disseit des Flusses und Sethar⸗Bosnai und ihre Gesellschafft / die Apharsechaiter die disseit des Flusses waren / an den König Darius sandte.
+**6.** Die Abschrifft des Briefes / welchen Thathnai der Landpfleger disseit des Flusses und Sethar-Bosnai und ihre Gesellschafft / die Apharsechaiter die disseit des Flusses waren / an den König Darius sandte.
 
 **7.** An denselben sandten sie den Bericht / und also war darinnen geschrieben: Dem Könige Darius allen Frieden!
 
@@ -13498,7 +13498,7 @@
 
 **11.** Und sie gaben uns dergleichen Antwort wieder und sprachen: Wir sind Knechte GOttes des Himmels und der Erden / und bauen das Haus das sehr viele Jahre vor diesem gebauet war / und ein groser König in Israel hatte es gebauet und es vollendet.
 
-**12.** Darum von dem an / daß unsere Väter den GOtt des Himmels zum Zorn gereitzt haben / hat er sie gegeben in die Hand Nebucadnezars des Königs zu Babel des Chaldäers; und er zerbrach diß Haus / und führete das Volck weg gen Babel.
+**12.** Darum von dem an / daß unsere Väter den GOtt des Himmels zum Zorn gereitzt haben / hat er sie gegeben in die Hand Nebucadnezars des Königs zu Babel des Chaldäers; und er zerbrach diß Haus / und führte das Volck weg gen Babel.
 
 **13.** Aber im ersten Jahr Cores des Königs zu Babel gab der König Cores einen Befehl / dieses Haus GOttes zu bauen.
 
@@ -13508,7 +13508,7 @@
 
 **16.** Da kam derselbe Sesbazar / und legte den Grund von dem Hause GOttes das zu Jerusalem ist. Und von dar an und bis nun wirds gebauet / es ist aber nicht vollendet.
 
-**17.** Und wann es nun bey dem König gut ist / so lasse man suchen in dem Schatz⸗Hause des Königs daselbst / das zu Babel ist / ob ihm so sey / daß von dem König Cores ein Befehl gegeben ist / diß Haus GOttes zu Jerusalem zu bauen / und man sende zu uns des Königs Wolgefallen hierüber.
+**17.** Und wann es nun bey dem König gut ist / so lasse man suchen in dem Schatz-Hause des Königs daselbst / das zu Babel ist / ob ihm so sey / daß von dem König Cores ein Befehl gegeben ist / diß Haus GOttes zu Jerusalem zu bauen / und man sende zu uns des Königs Wolgefallen hierüber.
 
 ### Das VI. Capitel
 
@@ -13516,15 +13516,15 @@
 
 **1.** Da gab der König Darius einen Befehl / daß sie suchen sollten in der Cantzley / woselbst sie die verwahrlichen Sachen pflegten hinzulegen in Babel.
 
-**2.** Und es wurde zu Ahmetha im Schloß / welches in der Landschafft Meden liegt / ein Buch gefunden / und es war also darinnen geschrieben; eine Gedenck⸗Schrifft:
+**2.** Und es wurde zu Ahmetha im Schloß / welches in der Landschafft Meden liegt / ein Buch gefunden / und es war also darinnen geschrieben; eine Gedenck-Schrifft:
 
 **3.** Im ersten Jahr des Königs Cores hat der König Cores einen Befehl gegeben; Das Haus GOttes zu Jerusalem belangend / so soll das Haus gebauet werden zu einer Stätte da sie die Schlachtopffer opffern / und dessen Gründe sollen vest gelegt werden. Seine Höhe soll sechzig Ehlen / seine Breite sechzig Ehlen seyn.
 
-**4.** Es sollen drey Stockwercke von Quater⸗Steinen und ein Stockwerck von neuem Holtz seyn / und die Unkosten sollen aus dem Hause des Königs gegeben werden.
+**4.** Es sollen drey Stockwercke von Quater-Steinen und ein Stockwerck von neuem Holtz seyn / und die Unkosten sollen aus dem Hause des Königs gegeben werden.
 
 **5.** Darzu auch die göldene und silberne Gefässe des Hauses GOttes / die Nebucadnezar aus dem Tempel zu Jerusalem herausgenommen und gen Babel gebracht hat / soll man wiedergeben / daß sie wieder kommen in den Tempel zu Jerusalem an ihre Stätte / und du sollst sie hinabbringen ins Haus GOttes.
 
-**6.** So machet euch nun ferne weg von dannen / du Thatnai der Landpfleger jenseit des Flusses / und Sethar⸗Bosnai und ihre Gesellschafft / ihr Apharsechaiten / die ihr jenseit des Flusses seyd.
+**6.** So machet euch nun ferne weg von dannen / du Thatnai der Landpfleger jenseit des Flusses / und Sethar-Bosnai und ihre Gesellschafft / ihr Apharsechaiten / die ihr jenseit des Flusses seyd.
 
 **7.** Laßt sie an der Arbeit von diesem Hause GOttes! Der Landpfleger der Juden und die Aeltesten der Juden sollen diß Haus GOttes bauen auf seine Stätte.
 
@@ -13538,9 +13538,9 @@
 
 **12.** Der GOtt aber / der seinen Namen daselbst hat wohnen lassen / wolle umbringen alle Könige und das Volck / das seine Hand ausstrecken wird um abermals zu verderben das Haus dieses GOttes der zu Jerusalem ist! Ich Darius habe den Befehl gegeben / daß er eiligst gethan werde!
 
-**13.** Da thäten Thatnai der Landpfleger jenseit dem Fluß / Sethar⸗Bosnai und ihre Gesellschafft / eiligst also / von deßwegen daß der König Darius gesandt hatte.
+**13.** Da thäten Thatnai der Landpfleger jenseit dem Fluß / Sethar-Bosnai und ihre Gesellschafft / eiligst also / von deßwegen daß der König Darius gesandt hatte.
 
-**14.** Und die Aeltesten der Juden baueten / und gieng ihnen wol von statten / durch die Weissagung des Profeten Haggai und Secharja des Sohns Iddo / und baueten und vollendetens nach dem Befehl des GOttes Israel / und nach dem Befehl Cores und Darius und Arthahsastha des Königs in Persen.
+**14.** Und die Aeltesten der Juden baueten / und gieng ihnen wol von statten / durch die Weissagung des Profeten Haggai und Secharja des Sohns Iddo / und baueten und vollendetens nach dem Befehl des GOttes Israel / und nach dem Befehl Cores und Darius und Arthasastha des Königs in Persen.
 
 **15.** Also ward diß Haus vollbracht / bis an den dritten Tag des Monats Adar: dasselbe war das sechste Jahr der Regirung des Könige Darius.
 
@@ -13552,7 +13552,7 @@
 
 **19.** Und die Kinder deren so weggeführt waren hielten das Passah am vierzehenden des ersten Monats.
 
-**20.** Dann die Priester und die Leviten hatten sich gereiniget wie ein Einziger / sie waren alle rein / und sie schlachteten das Passah⸗Lamm für alle Kinder deren die weggeführt gewesen / und für ihre Brüder die Priester und für sich.
+**20.** Dann die Priester und die Leviten hatten sich gereiniget wie ein Einziger / sie waren alle rein / und sie schlachteten das Passah-Lamm für alle Kinder deren die weggeführt gewesen / und für ihre Brüder die Priester und für sich.
 
 **21.** Also assen die Kinder Israel die aus der Gefangenschafft waren wiedergekommen / und alle die sich zu ihnen abgesondert hatten von der Unreinigkeit der Heyden im Lande / zu suchen den HErrn den GOtt Israels.
 
@@ -13594,7 +13594,7 @@
 
 **16.** Und alles Silber und Gold das du finden wirst in der gantzen Landschafft Babels / nebst der freywilligen Gabe des Volcks und der Priester / so sie freywillig geben werden zum Hause ihres GOttes das zu Jerusalem ist.
 
-**17.** Umdeßwillen sollst du eiligst für dasselbe Gelt kauffen Farren / Widder / Lämmer / nebst ihrem Speisopffer und ihren Tranck⸗opffern / daß du sie opffert auf dem Altar des Hauses eures GOttes der zu Jerusalem ist.
+**17.** Umdeßwillen sollst du eiligst für dasselbe Gelt kauffen Farren / Widder / Lämmer / nebst ihrem Speisopffer und ihren Tranck-opffern / daß du sie opffert auf dem Altar des Hauses eures GOttes der zu Jerusalem ist.
 
 **18.** Und was bey dir und bey deinen Brüdern gut seyn wird mit dem übrigen Silber und Gold zu thun / das sollt ihr nach dem Wolgefallen eures GOttes thun.
 
@@ -13602,7 +13602,7 @@
 
 **20.** Das übrige aber was noth seyn wird zum Hause deines GOttes / das dir fürfallen wird auszugeben; das sollst du geben aus dem Schatzhaus des Königs.
 
-**21.** Und von mir / dem König Arthahsastha / ist ein Befehl gegeben an alle Schatzmeister die jenseit des Flusses sind / daß alles was Esra / der Priester und Schrifftgelehrte im Gesetz des GOttes des Himmels / von euch fordern wird / das soll eiligst gethan werden.
+**21.** Und von mir / dem König Arthasastha / ist ein Befehl gegeben an alle Schatzmeister die jenseit des Flusses sind / daß alles was Esra / der Priester und Schrifftgelehrte im Gesetz des GOttes des Himmels / von euch fordern wird / das soll eiligst gethan werden.
 
 **22.** Bis auf hundert Centner Silbers / und auf hundert Cor Weitzen / und auf hundert Bath Weins / und auf hundert Bath Oels / und Salzes ohne Vorschrifft.
 
@@ -13626,9 +13626,9 @@
 
 **2.** Von den Söhnen Pinehas Gersom: von den Söhnen Ithamars Daniel: von den Söhnen Davids Hattus.
 
-**3.** Von den Söhnen Sechanja / von den Söhnen Pareos / Secharja / und mit ihm was von Mannsbildern nach dem Geschlecht⸗Register gerechnet wurde / hundert und fünffzig.
+**3.** Von den Söhnen Sechanja / von den Söhnen Pareos / Secharja / und mit ihm was von Mannsbildern nach dem Geschlecht-Register gerechnet wurde / hundert und fünffzig.
 
-**4.** Von den Söhnen Pahath⸗Moab Eljoenai der Sohn Serahja / und mit ihm zwey⸗hundert Mannsbilder.
+**4.** Von den Söhnen Pahath-Moab Eljoenai der Sohn Serahja / und mit ihm zwey-hundert Mannsbilder.
 
 **5.** Von den Söhnen Sechanja der Sohn Jehasiel / und mit ihm dreyhundert Mannsbilder.
 
@@ -13664,13 +13664,13 @@
 
 **21.** Und ich rief daselbst eine Fasten aus an dem Fluß Ahava / daß wir uns demüthigten vor dem Angesicht unsers GOttes / zu suchen von ihm einen richtigen Weg für uns und für unsere Kinder / und für alle unsere Haabe.
 
-**22.** Dann ich schämete mich von dem König eine Heers⸗Macht und Reuter zu fordern / daß sie uns vor dem Feinde helffen sollten auf dem Wege. Dann wir hatten zum König gesprochen und gesagt: Die Hand unsers GOttes ist zum besten über alle die ihn suchen / und seine Stärcke und sein Zorn über alle die ihn verlassen.
+**22.** Dann ich schämete mich von dem König eine Heers-Macht und Reuter zu fordern / daß sie uns vor dem Feinde helffen sollten auf dem Wege. Dann wir hatten zum König gesprochen und gesagt: Die Hand unsers GOttes ist zum besten über alle die ihn suchen / und seine Stärcke und sein Zorn über alle die ihn verlassen.
 
 **23.** Also fasteten wir / und baten um solches von unserm GOtt: und er ließ sich von uns erbitten.
 
 **24.** Und ich sonderte zwölff aus von den obersten Priestern / Serebja / Hasabja / und mit ihnen von ihren Brüdern zehen.
 
-**25.** Und ich wog ihnen dar das Silber und das Gold und die Gefässe / das Heb⸗Opffer zum Hause unseres GOttes / welches der König und seine Rathsherren und seine Fürsten / und gantz Israel die fürhanden waren / zum Heb⸗Opffer gegeben hatten.
+**25.** Und ich wog ihnen dar das Silber und das Gold und die Gefässe / das Heb-Opffer zum Hause unseres GOttes / welches der König und seine Rathsherren und seine Fürsten / und gantz Israel die fürhanden waren / zum Heb-Opffer gegeben hatten.
 
 **26.** Ich wog dann dar zu ihrer Hand an Silber sechshundert und fünffzig Centner / und hundert silberne Gefässe nach den Centnern / an Gold hundert Centner.
 
@@ -13680,7 +13680,7 @@
 
 **29.** So wachet und bewahret es / bis daß ihrs darwäget vor den Obersten von den Priestern und den Leviten / und den Obersten von den Vätern in Israel zu Jerusalem / in die Kammern des Hauses des HErrn.
 
-**30.** Da nahmen die Priester und die Leviten das gewogene Silber und Gold und die Gefässe an / daß sie es hinbrächten gen Jerusalem zum Hause unsers GOttes.
+**30.** Da nahmen die Priester und die Leviten das gewogene Silber und Gold und die Gefässe an / daß sie es hinbrächten gen Jerusalem zum Hause unseres GOttes.
 
 **31.** Also verreysten wir von dem Fluß Ahava / am zwölfften des ersten Monats / nach Jerusalem hinzuziehen. Und die Hand unseres GOttes war über uns / und errettete uns von der Hand der Feinde / und die auf dem Wege auflaureten.
 
@@ -13690,7 +13690,7 @@
 
 **34.** Nach der Zahl / nach dem Gewicht eines ieglichen: und alles Gewicht wurde aufgeschrieben zu derselben Zeit.
 
-**35.** Also opfferten die Weggeführten / die aus der Gefangenschafft gekommen waren / Brandopffer dem GOtt Israels; zwölff Farren für das gantze Israel / sechs und neunzig Widder / sieben und siebenzig Schaf⸗Lämmer / zwölff Böcke zum Sündopffer / das alles zum Brandopffer dem HErrn.
+**35.** Also opfferten die Weggeführten / die aus der Gefangenschafft gekommen waren / Brandopffer dem GOtt Israels; zwölff Farren für das gantze Israel / sechs und neunzig Widder / sieben und siebenzig Schaf-Lämmer / zwölff Böcke zum Sündopffer / das alles zum Brandopffer dem HErrn.
 
 **36.** Und sie übergaben die Befehle des Königs den Statthaltern des Königs / und den Landpflegern disseit des Flusses: und sie beförderten das Volck und das Haus GOttes.
 
@@ -13702,11 +13702,11 @@
 
 **2.** Dann sie haben von ihren Töchtern ihnen und ihren Söhnen genommen / so daß sich der heilige Samen vermischt hat mit den Völckern der Länder: und die Hand der Obersten und der Vorsteher ist die erste gewesen in dieser Treulosigkeit.
 
-**3.** Und als ich diese Sache hörete / zerrieß ich mein Kleid und meinen Ober⸗Rock / und raufte von meinem Haupt⸗Haar und meinem Bart aus / und saß gantz bestürtzt.
+**3.** Und als ich diese Sache hörete / zerrieß ich mein Kleid und meinen Ober-Rock / und rauffte von meinem Haupt-Haar und meinem Bart aus / und saß gantz bestürtzt.
 
-**4.** Und es versammleten sich zu mir alle die vor den Worten des Gottes Israel erzitterten / über der Treulosigkeit derer Weggeführten: Ich saß aber gantz bestürtzt bis an das Abend⸗Opffer.
+**4.** Und es versammleten sich zu mir alle die vor den Worten des Gottes Israel erzitterten / über der Treulosigkeit derer Weggeführten: Ich saß aber gantz bestürtzt bis an das Abend-Opffer.
 
-**5.** Und bey dem Abendopffer stund ich auf von meiner Casteyung / da ich nämlich mein Kleid und meinen Ober⸗Rock zerrissen hatte / und beugete mich auf meine Knie / und breitete meine Hände aus zu dem HErrn meinem GOtt.
+**5.** Und bey dem Abendopffer stund ich auf von meiner Casteyung / da ich nämlich mein Kleid und meinen Ober-Rock zerrissen hatte / und beugete mich auf meine Knie / und breitete meine Hände aus zu dem HErrn meinem GOtt.
 
 **6.** Und ich sprach: Mein GOtt ich schäme mich und bin schamroth mein Angesicht zu dir meinem GOtt aufzuheben! Dann unsere Missethaten sind über das Haupt gewachsen / und unsere Schuld ist gros geworden bis an den Himmel.
 
@@ -13790,7 +13790,7 @@
 
 **29.** Und von den Söhnen Bani / Mesullam / Malluch und Adaja / Jasub und Seal / Jeremoth.
 
-**30.** Und von den Söhnen Pahath⸗Moabs / Adna und Chelal / Benaja / Maeseja / Matthanja / Bezaleel und Binnui und Manasseh.
+**30.** Und von den Söhnen Pahath-Moabs / Adna und Chelal / Benaja / Maeseja / Matthanja / Bezaleel und Binnui und Manasseh.
 
 **31.** Und die Söhne Harims / Elieser / Jissija / Malchija / Semaja / Simeon /
 
@@ -13850,7 +13850,7 @@
 
 ### Das II. Capitel
 
-*Nehemiä Reyse nach Jerusalem mit königlicher Vollmacht / und vorgekehrte Anstalten zu dessen übriger Wieder⸗Aufbauung.*
+*Nehemiä Reyse nach Jerusalem mit königlicher Vollmacht / und vorgekehrte Anstalten zu dessen übriger Wieder-Aufbauung.*
 
 **1.** Und es geschah im Monat Nisan / des zwantzigsten Jahrs des Königs Arthasastha / als Wein vor ihm stund / da nahm ich den Wein und gab dem König: ich war aber niemals traurig gewesen vor seinem Angesicht.
 
@@ -13858,7 +13858,7 @@
 
 **3.** Und ich sprach zum Könige: Der König lebe in Ewigkeit! warum sollte mein Angesicht nicht traurig seyn / nachdem die Stadt da das Haus der Begräbnisse meiner Väter ist wüste lieget / und ihre Thore mit Feur verzehret sind?
 
-**4.** Da sprach der König zu mir: Worum suchst du dann jetzt nach? Und ich behtete zu dem GOtt des Himmels;
+**4.** Da sprach der König zu mir: Worum suchst du dann ietzt nach? Und ich behtete zu dem GOtt des Himmels;
 
 **5.** Und sprach zu dem König: Wann es bey dem König gut ist / und so dein Knecht vor deinem Angesicht angenehm ist / daß du mich senden wolltest in Juda / zu der Stadt der Begräbnisse meiner Väter; so will ich sie bauen.
 
@@ -13866,7 +13866,7 @@
 
 **7.** Und ich sprach zum König: Wenn es bey dem König gut ist / so gebe man mir Briefe an die Landpfleger jenseit des Flusses / daß sie mich hinüber bringen / bis daß ich werde in Juda kommen.
 
-**8.** Und einen Brief an Asaph / der den Wald bewahrt / den der König hat / daß er mir Holtz gebe / die Pforten des Palasts / die an dem Hause sind und an der Stadt⸗Mauren / zu wölben / und zum Hause darin ich einziehen soll. Und der König gab mirs nach der guten Hand meines GOttes über mir.
+**8.** Und einen Brief an Asaph / der den Wald bewahrt / den der König hat / daß er mir Holtz gebe / die Pforten des Palasts / die an dem Hause sind und an der Stadt-Mauren / zu wölben / und zum Hause darin ich einziehen soll. Und der König gab mirs nach der guten Hand meines GOttes über mir.
 
 **9.** Und als ich kam zu den Landpflegern jenseit des Flusses / so gab ich ihnen die Briefe des Königs. Es hatte aber der König mit mir Obersten vom Heer und Reuter gesendet.
 
@@ -13876,11 +13876,11 @@
 
 **12.** Da machte ich mich des nachts auf / ich und einige wenige Männer mit mir. Dann ich zeigte keinem Menschen an / was mir mein GOtt ins Hertz gegeben hatte zu thun an Jerusalem: und war kein Thier mit mir / ohne das Thier darauf ich ritt.
 
-**13.** Und ich zog zum Thal⸗Thor aus bey der Nacht / und vor dem Drachen⸗Brunnen her / und zu dem Mist⸗Thor: und ich besichtigte die Mauren Jerusalems wie sie zerrissen / und ihre Thore mit Feur verzehrt waren.
+**13.** Und ich zog zum Thal-Thor aus bey der Nacht / und vor dem Drachen-Brunnen her / und zu dem Mist-Thor: und ich besichtigte die Mauren Jerusalems wie sie zerrissen / und ihre Thore mit Feur verzehrt waren.
 
-**14.** Und ich gieng hinüber zu dem Brunnen⸗Thor / und zu des Königs Teich: und es war da kein Raum für das Thier / daß es unter mir hätte fortgehen können.
+**14.** Und ich gieng hinüber zu dem Brunnen-Thor / und zu des Königs Teich: und es war da kein Raum für das Thier / daß es unter mir hätte fortgehen können.
 
-**15.** Da zog ich bey der Nacht an dem Bach hinauf / und besichtigte die Maur / und kehrte um und zog zum Thal⸗Thor ein / und kam also wieder.
+**15.** Da zog ich bey der Nacht an dem Bach hinauf / und besichtigte die Maur / und kehrte um und zog zum Thal-Thor ein / und kam also wieder.
 
 **16.** Und die Vorsteher wußten nicht wo ich hingegangen war / oder was ich machte. Dann ich hatte bis daher den Juden und den Priestern und den Edlen und den Vorstehern / und den übrigen die am Werck arbeiteten / nichts angezeiget.
 
@@ -13896,11 +13896,11 @@
 
 *Der vorgenommene Bau der Thore und Mauren.*
 
-**1.** Und Eljasib der Hohepriester machte sich auf mit seinen Brüdern den Priestern / und bauten das Schaf⸗Thor: Diese heiligten es / und setzten seine Thüren ein. Sie heiligten es aber bis an den Thurn Mea / bis an den Thurn Hananeel.
+**1.** Und Eljasib der Hohepriester machte sich auf mit seinen Brüdern den Priestern / und baueten das Schaf-Thor: Diese heiligten es / und setzten seine Thüren ein. Sie heiligten es aber bis an den Thurn Mea / bis an den Thurn Hananeel.
 
-**2.** Und an seiner Seite bauten die Männer von Jericho; auch bauete an seiner Seite Sachur der Sohn Imri.
+**2.** Und an seiner Seite baueten die Männer von Jericho; auch bauete an seiner Seite Sachur der Sohn Imri.
 
-**3.** Und das Fisch⸗Thor bauten die Kinder Senaa: diese wölbeten es / und setzten seine Thüren ein / seine Schlösser und seine Riegel.
+**3.** Und das Fisch-Thor baueten die Kinder Senaa: diese wölbeten es / und setzten seine Thüren ein / seine Schlösser und seine Riegel.
 
 **4.** Und an deren Seite grieff es an Meremoth der Sohn Urija des Sohns Hakkoz: und an deren Seite grieff es an Mesullam der Sohn Berechja des Sohns Mesesabeel: und an deren Seite grieff es an Zadok der Sohn Baena.
 
@@ -13916,15 +13916,15 @@
 
 **10.** Und an deren Seite grieff es an Jedaja der Sohn Harumaph / und das gegen seinem Hause über: und an dessen Seite grieff es an Hattus der Sohn Hasabneja.
 
-**11.** Die andere Abmessung grieff an Malchija der Sohn Harim / und Hassub der Sohn Pahath⸗Moabs / und den Thurn bey den Backöfen.
+**11.** Die andere Abmessung grieff an Malchija der Sohn Harim / und Hassub der Sohn Pahath-Moabs / und den Thurn bey den Backöfen.
 
 **12.** Und an dessen Seite grieff es an Sallum der Sohn Hallohes / der Oberste des halben Strichs von Jerusalem / er und seine Töchter.
 
-**13.** Das Thal⸗Thor grieff an Hanun und die Einwohner von Sanoah: Diese baueten es / und setzten seine Thüren ein / seine Schlösser und seine Riegel / und tausend Ehlen an der Maur bis an das Mist⸗Thor.
+**13.** Das Thal-Thor grieff an Hanun und die Einwohner von Sanoah: Diese baueten es / und setzten seine Thüren ein / seine Schlösser und seine Riegel / und tausend Ehlen an der Maur bis an das Mist-Thor.
 
-**14.** Und das Mist⸗Thor grieff an Malchija der Sohn Rechabs / der Oberste des Strichs da die Weingärten sind: Dieser bauete es / und setzte seine Thüren ein / seine Schlösser und seine Riegel.
+**14.** Und das Mist-Thor grieff an Malchija der Sohn Rechabs / der Oberste des Strichs da die Weingärten sind: Dieser bauete es / und setzte seine Thüren ein / seine Schlösser und seine Riegel.
 
-**15.** Und das Brunnen⸗Thor grieff an Sallun der Sohn Chol⸗Hose / der Oberste des Strichs Mizpa: Dieser bauete es und überdeckte es / und setzte seine Thüren ein / seine Schlösser und seine Riegel; darzu die Maur am Teich Siloha bey dem Garten des Königs / und bis an die Stuffen die von der Stadt Davids hergehen.
+**15.** Und das Brunnen-Thor grieff an Sallun der Sohn Chol-Hose / der Oberste des Strichs Mizpa: Dieser bauete es und überdeckte es / und setzte seine Thüren ein / seine Schlösser und seine Riegel; darzu die Maur am Teich Siloha bey dem Garten des Königs / und bis an die Stuffen die von der Stadt Davids hergehen.
 
 **16.** Nach ihm grieff es an Nehemja der Sohn Asbuk / der Oberste des halben Strichs Bethzur / bis gegen die Gräber Davids über / und bis an den gemachten Teich / und bis an das Haus der Helden.
 
@@ -13934,9 +13934,9 @@
 
 **19.** Und an dessen Seite grieff es an Eser der Sohn Jesua / der Oberste von Mizpa in der andern Abmessung / gegenüber da man zum Zeughaus hinaufgehet / an der Ecke.
 
-**20.** Nach ihm grieff es sehr eiferig an Baruch der Sohn Sabbai in der andern Abmessung / von der Ecken bis an die Haus⸗Thür Eljasibs des Hohenpriesters.
+**20.** Nach ihm grieff es sehr eiferig an Baruch der Sohn Sabbai in der andern Abmessung / von der Ecken bis an die Haus-Thür Eljasibs des Hohenpriesters.
 
-**21.** Nach ihm grieff es an Meremoth der Sohn Urija des Sohns Hakkoz in der andern Abmessung / von der Haus⸗Thür Eljasibs an und bis an das Ende des Hauses Eljasibs.
+**21.** Nach ihm grieff es an Meremoth der Sohn Urija des Sohns Hakkoz in der andern Abmessung / von der Haus-Thür Eljasibs an und bis an das Ende des Hauses Eljasibs.
 
 **22.** Und nach ihm grieffen es an die Priester / die Männer so in der Gegend waren.
 
@@ -13946,19 +13946,19 @@
 
 **25.** Palal der Sohn Usai gegen der Ecke über / und dem Thurn der an dem obersten Hause des Königs hervorgehet / der an dem Vorhof des Gefängnisses ist. Nach ihm Pedaja der Sohn Parhos.
 
-**26.** Und die Nethinim wohneten auf dem Hügel / bis gegen dem Wasser⸗Thor über nach dem Aufgang hin / da der Thurn ist der hervorgehet.
+**26.** Und die Nethinim wohneten auf dem Hügel / bis gegen dem Wasser-Thor über nach dem Aufgang hin / da der Thurn ist der hervorgehet.
 
 **27.** Nachdem grieffens an die Thekoiter in der andern Abmessung gegen dem grosen Thurn über der hervorgehet / und bis an die Maur des Hügels.
 
-**28.** Ueber dem Pferde⸗Thor grieffen es an die Priester / ein ieglicher gegen seinem Hause über.
+**28.** Ueber dem Pferde-Thor grieffen es an die Priester / ein ieglicher gegen seinem Hause über.
 
 **29.** Nach dem grieff es an Zadok der Sohn Immers / gegen seinem Hause über: und nach ihm grieff es an Semaja der Sohn Sechanja / der Hüter des Thors gegen Aufgang.
 
 **30.** Nach dem grieff es an Hananja der Sohn Selemja / und Hanun der Sohn Zalaphs der sechste / in der andern Abmessung. Nach ihm grieff es an Mesullam der Sohn Berechja / gegen seiner Kammer über.
 
-**31.** Nach dem grieff es an Malchija der Sohn eines Goldschmieds / bis an das Haus der Nethinim und der Krämer / gegen dem Raths⸗Thor über / und bis an den Steig zu der Ecken.
+**31.** Nach dem grieff es an Malchija der Sohn eines Goldschmieds / bis an das Haus der Nethinim und der Krämer / gegen dem Raths-Thor über / und bis an den Steig zu der Ecken.
 
-**32.** Und zwischen dem Steig zu der Ecken nach dem Schaf⸗Thor grieffens die Goldschmiede und die Krämer an.
+**32.** Und zwischen dem Steig zu der Ecken nach dem Schaf-Thor grieffens die Goldschmiede und die Krämer an.
 
 ### Das IV. Capitel
 
@@ -13966,11 +13966,11 @@
 
 **1.** Und es geschah als es Sanballat hörete / daß wir die Maur baueten; da entbrannte er und wurde sehr zornig / und spottete der Juden.
 
-**2.** Und er sprach vor seinen Brüdern und dem Heer zu Samaria und sagte: Was machen die ohnmächtigen Juden? Wird man sie so lassen / daß sie opffern können? Werden sie es eines Tags vollenden? Werden sie die Steine aus dem Staub⸗Haufen wieder zum Stande bringen / da dieselben ausgebrannt sind?
+**2.** Und er sprach vor seinen Brüdern und dem Heer zu Samaria und sagte: Was machen die ohnmächtigen Juden? Wird man sie so lassen / daß sie opffern können? Werden sie es eines Tags vollenden? Werden sie die Steine aus dem Staub-Haufen wieder zum Stande bringen / da dieselben ausgebrannt sind?
 
 **3.** Und Tobija der Ammoniter war bey ihm / und er sprach: Auch was sie bauen / wann ein Fuchs hinaufkäme / so würde er ihre steinerne Maur zerreissen.
 
-**4.** Höre unser GOtt / wie wir zur Verachtung geworden! und bringe ihre Schmach wieder auf ihren Kopf / und übergib sie zum Raub im Lande des Gefängnisses.
+**4.** Höre unser GOtt / wie wir zur Verachtung geworden! und bringe ihre Schmach wieder auf ihren Kopff / und übergib sie zum Raub im Lande des Gefängnisses.
 
 **5.** Und decke ihre Missethat nicht zu / und laß ihre Sünde nicht ausgelöscht werden vor deinem Angesicht! Dann sie haben in Gegenwart der Bauleute dich zum Zorn gereitzet.
 
@@ -13996,7 +13996,7 @@
 
 **16.** Und es geschah von diesem Tage an / daß die Hälffte meiner Knaben an dem Werck arbeiteten / und die Hälffte von ihnen hielten beydes die Spiesse / die Schilde / und die Bogen und Pantzer / und die Obersten waren hinter dem gantzen Hause Juda her.
 
-**17.** Die da baueten an der Maur / und die an der Last trugen deren die da aufluden; Mit ihrer einen Hand arbeiteten sie am Werck / und mit der andern hielten sie das Gewehr.
+**17.** Die da baueten an der Maur / und die an der Last trugen deren die da auffluden; Mit ihrer einen Hand arbeiteten sie am Werck / und mit der andern hielten sie das Gewehr.
 
 **18.** Und die da baueten die hatten ein ieglicher sein Schwerdt an seine Lenden gegürtet / da sie baueten: und der mit der Posaunen blies war bey mir.
 
@@ -14034,7 +14034,7 @@
 
 **10.** Haben dann auch ich / meine Brüder und meine Knaben / ihnen Gelt und Korn auf Wucher gegeben? Lasset uns doch diesen Wucher nachlassen!
 
-**11.** Laßt uns doch als heute ihnen ihre Aecker / ihre Weinberge / ihre Oel⸗Gärten und ihre Häuser / wiedergeben / und den Hundertsten am Gelt und am Korn / am Most und am Oele / das ihr ihnen auf Wucher gegeben!
+**11.** Laßt uns doch als heute ihnen ihre Aecker / ihre Weinberge / ihre Oel-Gärten und ihre Häuser / wiedergeben / und den Hundertsten am Gelt und am Korn / am Most und am Oele / das ihr ihnen auf Wucher gegeben!
 
 **12.** Da sprachen sie: Wir wollens wiedergeben / und wollen nichts von ihnen fordern; wir wollen also thun gleichwie du gesagt hast. Und ich rief den Priestern / und ließ sie einen Eydschwur thun / daß sie nach diesem Wort thun sollten.
 
@@ -14096,7 +14096,7 @@
 
 ### Das VII. Capitel
 
-*Geschlecht⸗Register der Inwohner Jerusalems.*
+*Geschlecht-Register der Inwohner Jerusalems.*
 
 **1.** Und es geschah / als die Maur gebauet war / da stellte ich die Thüren auf / und es wurden bestellet die Thorhüter und die Sänger und die Leviten.
 
@@ -14106,19 +14106,19 @@
 
 **4.** Die Stadt aber war weit von Raum und gros / aber wenig Volcks darinnen / und die Häuser waren nicht gebauet.
 
-**5.** Und mein GOtt gab mir ins Hertz / daß ich versammlete die Edlen und die Vorsteher und das Volck / sie nach den Geschlecht⸗Registern zu rechnen: und ich fand ein Buch der Geschlecht⸗Rechnung derer die zuerst herausgekommen waren; und ich fand darin geschrieben:
+**5.** Und mein GOtt gab mir ins Hertz / daß ich versammlete die Edlen und die Vorsteher und das Volck / sie nach den Geschlecht-Registern zu rechnen: und ich fand ein Buch der Geschlecht-Rechnung derer die zuerst herausgekommen waren; und ich fand darin geschrieben:
 
 **6.** Diß sind die Kinder der Landschafft / die heraufgezogen sind von den gefänglich Weggeführten / die Nebucadnezar der König zu Babel weggeführt hatte / und die gen Jerusalem und in Juda wiedergekommen sind / ein ieglicher zu seiner Stadt;
 
 **7.** Die mit Serubbabel gekommen sind: Jesua / Nehemja / Asarja / Raamja / Nahemani / Mordechai / Bilsan / Misperet / Bigvai / Nehum / Baena. Diß ist die Zahl der Männer vom Volck Israel:
 
-**8.** Der Kinder Parhos waren zwey⸗tausend / hundert und zwey und siebenzig.
+**8.** Der Kinder Parhos waren zwey-tausend / hundert und zwey und siebenzig.
 
 **9.** Der Kinder Sephathja / dreyhundert zwey und siebenzig.
 
 **10.** Der Kinder Arah / sechshundert zwey und fünffzig.
 
-**11.** Der Kinder Pahath Moabs / von den Kindern Jesua und Joabs / zwey⸗tausend und achthundert achtzehen.
+**11.** Der Kinder Pahath Moabs / von den Kindern Jesua und Joabs / zwey-tausend und achthundert achtzehen.
 
 **12.** Der Kinder Elams / tausend zweyhundert vier und fünffzig.
 
@@ -14130,11 +14130,11 @@
 
 **16.** Der Kinder Bebai / sechshundert acht und zwantzig.
 
-**17.** Der Kinder Asgad / zwey⸗tausend dreyhundert zwey und zwantzig.
+**17.** Der Kinder Asgad / zwey-tausend dreyhundert zwey und zwantzig.
 
 **18.** Der Kinder Adonikam / sechshundert sieben und sechzig.
 
-**19.** Der Kinder Bigvai / zwey⸗tausend sieben und sechzig.
+**19.** Der Kinder Bigvai / zwey-tausend sieben und sechzig.
 
 **20.** Der Kinder Adins / sechshundert fünff und fünffzig.
 
@@ -14170,9 +14170,9 @@
 
 **36.** Der Kinder Jereho dreyhundert fünff und vierzig.
 
-**37.** Der Kinder Lod⸗Hadids und Ono / siebenhundert und ein und zwantzig.
+**37.** Der Kinder Lod-Hadids und Ono / siebenhundert und ein und zwantzig.
 
-**38.** Der Kinder Senaa / drey⸗tausend neunhundert und dreyssig.
+**38.** Der Kinder Senaa / drey-tausend neunhundert und dreyssig.
 
 **39.** Die Priester: der Kinder Jedaja vom Hause Jesua / neunhundert drey und siebenzig.
 
@@ -14218,29 +14218,29 @@
 
 **60.** Aller Nethinim und der Kinder der Knechte Salomo waren dreyhundert zwey und neunzig.
 
-**61.** Und diese sinds / die heraufzogen von Thel⸗Melah / Thel Harsa / Cherub / Addon und Immer: aber sie konten nicht anzeigen ihrer Väter Haus / noch ihren Samen / ob sie von Israel wären.
+**61.** Und diese sinds / die heraufzogen von Thel-Melah / Thel Harsa / Cherub / Addon und Immer: aber sie konten nicht anzeigen ihrer Väter Haus / noch ihren Samen / ob sie von Israel wären.
 
 **62.** Die Kinder Delaja / die Kinder Tobija / die Kinder Nekoda / sechshundert zwey und vierzig.
 
 **63.** Und von den Priestern die Kinder Habaja / die Kinder Hakkoz / die Kinder Barsillai / der von den Töchtern Barsillai des Gileaditers ein Weib genommen hatte / und ward nach derselben Namen genennt.
 
-**64.** Diese suchten ihre Schrifft / wie sie nach den Geschlechts⸗Registern gerechnet worden; aber es wurde nicht gefunden: Darum wurden sie als Unreine vom Priesterthum abgehalten.
+**64.** Diese suchten ihre Schrifft / wie sie nach den Geschlechts-Registern gerechnet worden; aber es wurde nicht gefunden: Darum wurden sie als Unreine vom Priesterthum abgehalten.
 
 **65.** Und der Landpfleger sagte ihnen: daß sie nicht essen sollten vom Allerheiligsten / bis daß ein Priester aufstünde mit dem Urim und Thummim.
 
-**66.** Der gantzen Versammlung wie ein einziger war zwey und vierzig⸗tausend dreyhundert und sechzig.
+**66.** Der gantzen Versammlung wie ein einziger war zwey und vierzig-tausend dreyhundert und sechzig.
 
-**67.** Ausgenommen dieser ihre Knechte und ihre Mägde / der waren sieben⸗tausend dreyhundert sieben und dreyssig / und sie hatten zweyhundert und fünff und vierzig Sänger und Sängerinnen.
+**67.** Ausgenommen dieser ihre Knechte und ihre Mägde / der waren sieben-tausend dreyhundert sieben und dreyssig / und sie hatten zweyhundert und fünff und vierzig Sänger und Sängerinnen.
 
 **68.** Ihrer Rosse waren siebenhundert sechs und dreyssig / ihrer Maulthiere zweyhundert und fünff und vierzig.
 
-**69.** Der Kamelen vierhundert fünff und dreyssig / der Esel sechs⸗tausend siebenhundert und zwantzig.
+**69.** Der Kamelen vierhundert fünff und dreyssig / der Esel sechs-tausend siebenhundert und zwantzig.
 
-**70.** Und von den vornehmsten Häuptern der Väter gaben zu dem Werck: der Landpfleger gab zu dem Schatz / an Gold tausend Drachmen / fünffzig Spreng⸗Becken / fünffhundert und dreyssig Priester⸗Röcke.
+**70.** Und von den vornehmsten Häuptern der Väter gaben zu dem Werck: der Landpfleger gab zu dem Schatz / an Gold tausend Drachmen / fünffzig Spreng-Becken / fünffhundert und dreyssig Priester-Röcke.
 
-**71.** Und von den Häuptern der Väter gaben zum Schatz des Wercks / an Gold zwantzig⸗tausend Drachmen / und an Silber zwey⸗tausend und zweyhundert Pfund.
+**71.** Und von den Häuptern der Väter gaben zum Schatz des Wercks / an Gold zwantzig-tausend Drachmen / und an Silber zwey-tausend und zweyhundert Pfund.
 
-**72.** Und was die übrigen vom Volck gaben / war an Gold zwantzig⸗tausend Drachmen / und zwey⸗tausend Pfund Silbers / und sieben und sechzig Priester⸗Röcke.
+**72.** Und was die übrigen vom Volck gaben / war an Gold zwantzig-tausend Drachmen / und zwey-tausend Pfund Silbers / und sieben und sechzig Priester-Röcke.
 
 **73.** Und die Priester und die Leviten und die Thorhüter und die Sänger / und die von dem Volck / und die Nethinim / und gantz Israel / wohneten in ihren Städten: und als der siebende Monat herannahete / so waren die Kinder Israel in ihren Städten.
 
@@ -14248,13 +14248,13 @@
 
 *Gesetz und Evangelium durch den Dienst Esra und Nehemiä.*
 
-**1.** Und es versammlete sich das gantze Volck wie ein einziger Mann / auf dem Platz der vor dem Wasser⸗Thor ist / und sie sagten zu Esra dem Schrifftgelehrten / daß er das Gesetzbuch Moseh sollte herbringen lassen / welches der HErr an Israel geboten hatte.
+**1.** Und es versammlete sich das gantze Volck wie ein einziger Mann / auf dem Platz der vor dem Wasser-Thor ist / und sie sagten zu Esra dem Schrifftgelehrten / daß er das Gesetzbuch Moseh sollte herbringen lassen / welches der HErr an Israel geboten hatte.
 
 **2.** Und Esra der Priester brachte das Gesetz herbey vor die Versammlung / von Männern und bis zu den Weibern / und alle die verständig waren zuzuhören / am ersten Tage des siebenden Monats.
 
-**3.** Und er las darinnen vor dem Platz / der vor dem Wasser⸗Thor ist / vom lichten Morgen an bis auf die Hälffte des Tags / vor den Männern und den Weibern / und die es verstunden: und die Ohren des gantzen Volcks waren auf das Gesetzbuch.
+**3.** Und er las darinnen vor dem Platz / der vor dem Wasser-Thor ist / vom lichten Morgen an bis auf die Hälffte des Tags / vor den Männern und den Weibern / und die es verstunden: und die Ohren des gantzen Volcks waren auf das Gesetzbuch.
 
-**4.** Und Esra der Schrifftgelehrte stund auf einem hölzernen hohen Ort / den sie zu der Sache gemacht hatten: und es stund bey ihm Matthithja und Sema und Anaja und Urija und Hilkija und Maeseja zu seiner Rechten; und zu seiner Lincken Pedaja und Misael und Malchija und Hasum und Hasbaddana / Secharja / Mesullam.
+**4.** Und Esra der Schrifftgelehrte stund auf einem höltzernen hohen Ort / den sie zu der Sache gemacht hatten: und es stund bey ihm Matthithja und Sema und Anaja und Urija und Hilkija und Maeseja zu seiner Rechten; und zu seiner Lincken Pedaja und Misael und Malchija und Hasum und Hasbaddana / Secharja / Mesullam.
 
 **5.** Und Esra thät das Buch auf für den Augen des gantzen Volcks: Dann er stund höher als das gantze Volck. Und als ers aufthät / stund alles Volck.
 
@@ -14276,9 +14276,9 @@
 
 **14.** Und sie funden geschrieben im Gesetz das der HErr durch den Dienst Moseh geboten hatte / daß die Kinder Israel in Laubhütten wohnen sollten aufs Fest im siebenden Monat.
 
-**15.** Und daß sie es hören und die Verkündigung durchaus ergehen liessen in allen ihren Städten / und zu Jerusalem / und sagten: Gehet hinaus auf das Gebirge / und bringet herzu Büsche von Olyven⸗Bäumen und Büsche von ölichten Bäumen und Büsche von Myrtenbäumen und Büsche von Palmenbäumen und Büsche von dichten Bäumen / daß man Laubhütten mache / wie geschrieben stehet.
+**15.** Und daß sie es hören und die Verkündigung durchaus ergehen liessen in allen ihren Städten / und zu Jerusalem / und sagten: Gehet hinaus auf das Gebirge / und bringet herzu Büsche von Olyven-Bäumen und Büsche von ölichten Bäumen und Büsche von Myrtenbäumen und Büsche von Palmenbäumen und Büsche von dichten Bäumen / daß man Laubhütten mache / wie geschrieben stehet.
 
-**16.** Und das Volck gieng hinaus / und sie brachten herzu und machten ihnen Laubhütten / ein ieglicher auf seinem Dach / und in ihren Vorhöfen / und in den Vorhöfen des Hauses Gottes / und auf dem Platz des Wasser⸗Thors / und auf dem Platz des Thors Ephraim.
+**16.** Und das Volck gieng hinaus / und sie brachten herzu und machten ihnen Laubhütten / ein ieglicher auf seinem Dach / und in ihren Vorhöfen / und in den Vorhöfen des Hauses Gottes / und auf dem Platz des Wasser-Thors / und auf dem Platz des Thors Ephraim.
 
 **17.** Und die gantze Versammlung deren die aus der Gefangenschafft waren wiederkommen machten Laubhütten / und wohneten in den Laubhütten. Dann die Kinder Israel hatten von den Tagen Josua des Sohns Nun nicht also gethan bis auf diesen Tag / und es war eine sehr grose Freude.
 
@@ -14286,7 +14286,7 @@
 
 ### Das IX. Capitel
 
-*Buß⸗ und Fast⸗Tag des Volcks.*
+*Buß- und Fast-Tag des Volcks.*
 
 **1.** Und am vier und zwantzigsten Tage dieses Monats versammleten sich die Kinder Israels / mit Fasten und mit Säcken / und Erden auf ihnen.
 
@@ -14428,11 +14428,11 @@
 
 **30.** Und daß wir unsere Töchter nicht wollten geben den Völckern im Lande / und ihre Töchter für unsere Söhne nicht nehmen.
 
-**31.** Auch wann die Völcker im Lande herzubringen die Waaren und allerley Getreyde am Sabbath⸗Tag zu verkauffen / so wollen wirs von ihnen nicht nehmen an dem Sabbath oder an einem heiligen Tage; und wollen das siebende Jahr frey lassen / und die Schulden von allen Handschrifften.
+**31.** Auch wann die Völcker im Lande herzubringen die Waaren und allerley Getreyde am Sabbath-Tag zu verkauffen / so wollen wirs von ihnen nicht nehmen an dem Sabbath oder an einem heiligen Tage; und wollen das siebende Jahr frey lassen / und die Schulden von allen Handschrifften.
 
 **32.** Und wir wollen Gebote über uns stellen / daß wir bey uns geben wollen den dritten Theil des Seckels in dem Jahr / zum Dienst im Hause unsers GOttes.
 
-**33.** Zum Brod so da zugerichtet wird / und zum stäten Speis⸗Opffer / und zum stäten Brandopffer / auf die Sabbathen / die Neumonden und die bestimmte Feste / und zu den geheiligten Dingen / und zu den Sündopffern / Israel zu versöhnen / und zu allem Geschäfft im Hause unsers GOttes.
+**33.** Zum Brod so da zugerichtet wird / und zum stäten Speis-Opffer / und zum stäten Brandopffer / auf die Sabbathen / die Neumonden und die bestimmte Feste / und zu den geheiligten Dingen / und zu den Sündopffern / Israel zu versöhnen / und zu allem Geschäfft im Hause unsers GOttes.
 
 **34.** Und wir wurffen die Loose über dem Darbringen des Holtzes / nämlich die Priester / die Leviten und das Volck / daß wir es zum Hause unsers GOttes nach den Häusern unserer Väter / auf die bestimmte Zeiten von Jahr zu Jahr / herbeybringen wollten / zu brennen auf dem Altar des HErrn unsers GOttes / wie es im Gesetz geschrieben stehet.
 
@@ -14498,17 +14498,17 @@
 
 **24.** Und Pethaja der Sohn Mesesabeels / von den Kindern Serah des Sohns Juda / war dem König zur Hand in allem Geschäffte an das Volck.
 
-**25.** Und in den Dörffern auf ihren Aeckern wohneten von den Kindern Juda / in Kiriath⸗Arba und ihren Töchtern / und in Dibon und ihren Töchtern / und in Jekabzeel und ihren Dörffern.
+**25.** Und in den Dörffern auf ihren Aeckern wohneten von den Kindern Juda / in Kiriath-Arba und ihren Töchtern / und in Dibon und ihren Töchtern / und in Jekabzeel und ihren Dörffern.
 
-**26.** Und in Jesua / und in Molada / und in Beth⸗Paleth:
+**26.** Und in Jesua / und in Molada / und in Beth-Paleth:
 
-**27.** Und in Hazar⸗Sual / und in Beer⸗Seba / und ihren Töchtern.
+**27.** Und in Hazar-Sual / und in Beer-Seba / und ihren Töchtern.
 
 **28.** Und in Ziklag und in Mechona / und in ihren Töchtern;
 
-**29.** Und in En⸗Rimmon / und in Zorha / und in Jarmuth /
+**29.** Und in En-Rimmon / und in Zorha / und in Jarmuth /
 
-**30.** Sanoah / Adullam / und ihren Dörffern; Lachis und auf ihren Feldern / Aseka und ihren Töchtern. Und sie lagerten sich von Beer⸗Seba an bis an das Thal Hinnoms.
+**30.** Sanoah / Adullam / und ihren Dörffern; Lachis und auf ihren Feldern / Aseka und ihren Töchtern. Und sie lagerten sich von Beer-Seba an bis an das Thal Hinnoms.
 
 **31.** Die Kinder Benjamin aber von Geba in Michmas und Ajja und BethEl und ihren Töchtern:
 
@@ -14524,7 +14524,7 @@
 
 ### Das XII. Capitel
 
-*Geschlecht⸗Register der Priester und Leviten / und Einweihung der Mauren Jerusalems.*
+*Geschlecht-Register der Priester und Leviten / und Einweihung der Mauren Jerusalems.*
 
 **1.** Und diß sind die Priester und die Leviten die mit Serubbabel dem Sohn Sealthiels und Jesua heraufzogen: Seraja / Jeremja / Esra /
 
@@ -14570,7 +14570,7 @@
 
 **22.** Das sind die Leviten in den Tagen Eljasibs / Jojada und Johanan und Jaddua / die als Häupter der Väter aufgeschrieben sind; und die Priester bis in das Königreich Darius des Persen.
 
-**23.** Die Kinder Levi / die Häupter der Väter / sind beschrieben in dem Buch der Jahr⸗Geschichte / und das bis zu den Tagen Johanans des Sohns Eljasibs.
+**23.** Die Kinder Levi / die Häupter der Väter / sind beschrieben in dem Buch der Jahr-Geschichte / und das bis zu den Tagen Johanans des Sohns Eljasibs.
 
 **24.** Und diß waren die Häupter der Leviten: Hasabja / Serebja / und Jesua der Sohn Kadmiels / und ihre Brüder gegen ihnen über / zu loben und zu dancken / nach dem Gebot Davids des Manns GOttes / eine Wacht neben der andern.
 
@@ -14586,7 +14586,7 @@
 
 **30.** Und es reinigten sich die Priester und die Leviten / und sie reinigten das Volck / und die Thore und die Maur.
 
-**31.** Und ich ließ die Fürsten Juda oben auf die Maur steigen / und ich stellete zween grose Danck⸗Chöre und Umgänge / zur Rechten oben auf der Maur / nach dem Mist⸗Thor hin.
+**31.** Und ich ließ die Fürsten Juda oben auf die Maur steigen / und ich stellete zween grose Danck-Chöre und Umgänge / zur Rechten oben auf der Maur / nach dem Mist-Thor hin.
 
 **32.** Und ihnen gieng nach Hosaja / und die Hälffte der Fürsten Juda.
 
@@ -14598,13 +14598,13 @@
 
 **36.** Und seine Brüder / Semaja und Asareel / Milalai / Gilalai / Maai / Nethaneel und Juda / Hanani / mit den musicalischen Instrumenten Davids des Manns GOttes: und Esra der Schrifftgelehrte war vor ihnen her.
 
-**37.** Ferner gegen das Brunnen⸗Thor hin / das gegen ihnen über war / giengen sie hinauf auf den Stuffen der Stadt Davids / da man auf die Maur hinauf gehet / über dem Hause Davids / und bis an das Wasser⸗Thor gegen Aufgang.
+**37.** Ferner gegen das Brunnen-Thor hin / das gegen ihnen über war / giengen sie hinauf auf den Stuffen der Stadt Davids / da man auf die Maur hinauf gehet / über dem Hause Davids / und bis an das Wasser-Thor gegen Aufgang.
 
-**38.** Und der andere Danck⸗Chor der gieng gegen⸗über / und ich hinter ihm her: und die Hälffte des Volcks so auf der Maur war / über dem Backofen⸗Thurn / und bis an die breite Maur.
+**38.** Und der andere Danck-Chor der gieng gegen-über / und ich hinter ihm her: und die Hälffte des Volcks so auf der Maur war / über dem Backofen-Thurn / und bis an die breite Maur.
 
-**39.** Und über dem Thor Ephraim her / und gegen das alte Thor hin / und gegen das Fisch⸗Thor hin / und den Thurn Hananeels / und den Thurn Mea / und bis an das Schaf⸗Thor / und blieben stehen im Gefangen⸗Thor.
+**39.** Und über dem Thor Ephraim her / und gegen das alte Thor hin / und gegen das Fisch-Thor hin / und den Thurn Hananeels / und den Thurn Mea / und bis an das Schaf-Thor / und blieben stehen im Gefangen-Thor.
 
-**40.** Hernach blieben die beyde Danck⸗Chöre stehen im Hause GOttes / und ich und die Hälffte der Vorsteher mit mir.
+**40.** Hernach blieben die beyde Danck-Chöre stehen im Hause GOttes / und ich und die Hälffte der Vorsteher mit mir.
 
 **41.** Und die Priester / Eljakim / Maeseja / Minjamin / Michaja / Eljoenai / Secharja / Hananja / mit den Trompeten.
 
@@ -14616,7 +14616,7 @@
 
 **45.** Und sie nahmen wahr der Wacht ihres GOttes / und der Wacht der Reinigung; die Sänger nämlich und die Thorhüter: nach dem Gebot Davids und seines Sohns Salomo.
 
-**46.** Dann in den Tagen Davids und Asaphs von alters her waren Häupter der Sänger und die Lob⸗Lieder und Dancksagungen zu GOtt.
+**46.** Dann in den Tagen Davids und Asaphs von alters her waren Häupter der Sänger und die Lob-Lieder und Dancksagungen zu GOtt.
 
 **47.** Und gantz Israel gab in den Tagen Serubbabels und in den Tagen Nehemja die Theile der Sänger und der Thorhüter / was auf einen ieglichen Tag beschieden war; und sie heiligtens für die Leviten: die Leviten aber heiligtens für die Kinder Aharons.
 
@@ -14636,7 +14636,7 @@
 
 **6.** Bey diesem allem aber war ich nicht zu Jerusalem. Dann im zwey und dreyssigsten Jahr Arthasastha / des Königs zu Babel / kam ich zu dem König: und da einige Tage vergangen / erbat ich mirs von dem König.
 
-**7.** Und ich kam gen Jerusalem / und bemerckte das Uebel / das Eljasib mit Tobija angerichtet hatte / daß er ihm eine Kammer hatte machen lassen in den Vorhöfen am Hause GOttes.
+**7.** Und ich kam gen Jerusalem / und bemerckte das Uebel / das Eljasib mit Tobija angerichtet hatte / daß er ihm eine Kammer hatte machen lassen in den Vorhöffen am Hause GOttes.
 
 **8.** Und es mißfiel mir sehr / und ich warff alle Geräthe des Hauses Tobija hinaus aus der Kammer.
 
@@ -14696,7 +14696,7 @@
 
 **2.** In denselben Tagen / als der König Ahasverus saß auf seinem königlichen Thron / der auf dem Schloß Susan war /
 
-**3.** Im dritten Jahr seiner Regirung / machte er eine Mahlzeit seinen Fürsten und seinen Knechten / der Heers⸗Macht von Persen und Meden / den Fürnehmsten und Fürsten der Landschafften vor seinem Angesicht.
+**3.** Im dritten Jahr seiner Regirung / machte er eine Mahlzeit seinen Fürsten und seinen Knechten / der Heers-Macht von Persen und Meden / den Fürnehmsten und Fürsten der Landschafften vor seinem Angesicht.
 
 **4.** Da er sehen liesse den Reichthum seiner königlichen Herrlichkeit und die Kostbarkeit seines majestätischen Prachts / viele Tage lang / nämlich hundert und achtzig Tage.
 
@@ -14710,9 +14710,9 @@
 
 **9.** Auch machte die Königin Vasthi eine Mahlzeit für die Weiber / im königlichen Hause das der König Ahasverus hatte.
 
-**10.** Am siebenden Tage / da der König gutes Muths war von dem Wein / sagte er zu Mehuman / Bistha / Harbona / Bigtha und Abagtha / Sethar und Carcas / denen sieben Kämmerern die vor dem König Ahasverus dieneten ;
+**10.** Am siebenden Tage / da der König gutes Muths war von dem Wein / sagte er zu Mehuman / Bistha / Harbona / Bigtha und Abagtha / Sethar und Carcas / denen sieben Kämmerern die vor dem König Ahasverus dieneten;
 
-**11.** Daß sie die Königin Vasthi vor den König hineinbringen sollten mit der königlichen Crone / den Völckern und den Fürsten zu zeigen ihre Schönheit : dann sie war hübsch von Ansehen.
+**11.** Daß sie die Königin Vasthi vor den König hineinbringen sollten mit der königlichen Crone / den Völckern und den Fürsten zu zeigen ihre Schönheit: dann sie war hübsch von Ansehen.
 
 **12.** Aber die Königin Vasthi wegerte sich zu kommen nach dem Wort des Königs / das durch den Dienst der Kämmerer geschehen. Da erzörnte sich der König sehr hefftig / und sein Grimm brannte in ihm.
 
@@ -14722,19 +14722,19 @@
 
 **15.** Was nach dem Gesetz zu thun wäre mit der Königin Vasthi / darum daß sie nicht gethan hatte nach dem Wort des Königs Ahasverus durch den Dienst der Kämmerer?
 
-**16.** Da sprach Memuchan vor dem König und den Fürsten : Die Königin Vasthi hat nicht allein gegen den König unrecht gethan / sondern auch gegen alle Fürsten und gegen alle Völcker / die in allen Landschafften des Königs Ahasverus sind.
+**16.** Da sprach Memuchan vor dem König und den Fürsten: Die Königin Vasthi hat nicht allein gegen den König unrecht gethan / sondern auch gegen alle Fürsten und gegen alle Völcker / die in allen Landschafften des Königs Ahasverus sind.
 
-**17.** Dann es wird der Königin Sache auskommen zu allen Weibern / daß sie ihre Ehemänner verachten werden in ihren Augen / indem sie sagen werden : Der König Ahasverus sagte / daß sie die Königin Vasthi vor ihn hineinbringen sollten ; aber sie kam nicht.
+**17.** Dann es wird der Königin Sache auskommen zu allen Weibern / daß sie ihre Ehemänner verachten werden in ihren Augen / indem sie sagen werden: Der König Ahasverus sagte / daß sie die Königin Vasthi vor ihn hineinbringen sollten; aber sie kam nicht.
 
-**18.** Und so werden dieses Tages die Fürstinnen in Persen und Meden / wenn sie die Sache der Königin hören / sagen zu allen Fürsten des Königs : und so wird der Verachtung und des grosen Zorns genug seyn.
+**18.** Und so werden dieses Tages die Fürstinnen in Persen und Meden / wenn sie die Sache der Königin hören / sagen zu allen Fürsten des Königs: und so wird der Verachtung und des grosen Zorns genug seyn.
 
 **19.** Wenn es bey dem König gut ist / so laß man ein königlich Gebot von ihm ausgehen / daß es geschrieben werde nach den Gesetzen der Perser und Meder / das man nicht übertreten darff / daß Vasthi nicht mehr vor den König Ahasverus komme / und der König gebe ihr Königreich ihrer Nähestin / die besser ist dann sie.
 
-**20.** Und es müsse der Ausspruch des Königs / den er thun wird / gehört werden in seinem ganzen Königreich / nachdem dasselbe gros ist : daß alle Weiber ihren Ehemännern die Ehre geben von dem Grösten an und bis zum Kleinsten.
+**20.** Und es müsse der Ausspruch des Königs / den er thun wird / gehört werden in seinem ganzen Königreich / nachdem dasselbe gros ist: daß alle Weiber ihren Ehemännern die Ehre geben von dem Grösten an und bis zum Kleinsten.
 
-**21.** Und das Wort gefiel in den Augen des Königs und der Fürsten : und der König thät nach dem Wort Memuchans.
+**21.** Und das Wort gefiel in den Augen des Königs und der Fürsten: und der König thät nach dem Wort Memuchans.
 
-**22.** Und er sandte Briefe in alle die Landschafften des Königs / in eine iegliche Landschafft nach ihrer Schrifft / und an ein iegliches Volck nach seiner Sprache / daß ein ieglicher Mann der Ober⸗Herr in seinem Hause seyn sollte : Dann er ließ es reden nach der Sprache seines Volcks.
+**22.** Und er sandte Briefe in alle die Landschafften des Königs / in eine iegliche Landschafft nach ihrer Schrifft / und an ein iegliches Volck nach seiner Sprache / daß ein ieglicher Mann der Ober-Herr in seinem Hause seyn sollte: Dann er ließ es reden nach der Sprache seines Volcks.
 
 ### Das II. Capitel
 
@@ -14742,7 +14742,7 @@
 
 **1.** Nach diesen Geschichten / als der Grimm des Königs Ahasverus sich gelegt hatte / gedachte er an Vasthi / und an das was sie gethan hatte / und was über sie beschlossen worden.
 
-**2.** Da sprachen die Knaben des Königs die ihm dieneten : Man suche dem König junge Jungfrauen / die hübsch von Ansehen sind.
+**2.** Da sprachen die Knaben des Königs die ihm dieneten: Man suche dem König junge Jungfrauen / die hübsch von Ansehen sind.
 
 **3.** Und der König bestelle Aufseher in allen Landschafften seines Königreichs / daß sie allerley junge Jungfrauen von hübschem Ansehen zusammenbringen auf das Schloß Susan in das Haus der Weiber / unter die Hand Hege / des Königs Kämmerer / der der Weiber hütet / und daß man hergebe was zu ihrer Auszierung gehöret.
 
@@ -14752,29 +14752,29 @@
 
 **6.** Welcher von Jerusalem war weggeführt worden mit den Gefangenen die mit Jechonja dem König Juda waren weggeführt worden / welchen Nebucadnezar der König zu Babel weggeführet hatte.
 
-**7.** Und er war ein Pfleg⸗Vater der Hadassa : dieselbe ist Esther / eine Tochter seines Vetterns ; dann sie hatte keinen Vater noch Mutter ; und die Dirne war schön von Gestallt und hübsch von Ansehen ; und da ihr Vater und ihre Mutter starb / nahm sie Mordechai zu sich für eine Tochter.
+**7.** Und er war ein Pfleg-Vater der Hadassa: dieselbe ist Esther / eine Tochter seines Vetterns; dann sie hatte keinen Vater noch Mutter; und die Dirne war schön von Gestallt und hübsch von Ansehen; und da ihr Vater und ihre Mutter starb / nahm sie Mordechai zu sich für eine Tochter.
 
 **8.** Und es geschah da das Wort des Königs und sein Befehl gehöret wurde / und da viele Dirnen auf das Schloß Susan zusammengebracht wurden / unter die Hand Hegai / da wurde Esther genommen in des Königs Haus / unter die Hand Hegai des Hüters der Weiber.
 
-**9.** Und die Dirne gefiel wol in seinen Augen / und sie erlangte Gunst vor seinem Angesicht. Und er eilete mit ihrer Auszierung / und daß er ihr gäbe was ihr zugehörte / nebst sieben Dirnen die ausgesehen worden ihr zu geben aus des Königs Hause : und er brachte sie mit ihren Dirnen anderstwohin / wo es am besten war im Hause der Weiber.
+**9.** Und die Dirne gefiel wol in seinen Augen / und sie erlangte Gunst vor seinem Angesicht. Und er eilete mit ihrer Auszierung / und daß er ihr gäbe was ihr zugehörte / nebst sieben Dirnen die ausgesehen worden ihr zu geben aus des Königs Hause: und er brachte sie mit ihren Dirnen anderstwohin / wo es am besten war im Hause der Weiber.
 
 **10.** Es zeigete Esther nicht an ihr Volck noch ihre Verwandtschafft. Dann Mordechai hatte ihr geboten / daß sie es nicht anzeigen sollte.
 
 **11.** Mordechai aber wandelte allen und ieden Tag vor dem Vorhoff des Hauses der Weiber / daß er erführe obs Esther wol gienge / und was mit ihr geschehen würde.
 
-**12.** Wann nun die Reihe einer ieglichen Dirnen herannahete / daß sie zum König Ahasverus hineinkommen sollte / zu Ende von zwölff Monaten / da an ihr nach dem Gesetz der Weiber geschehen war : (dann also wurden die Tage ihrer Auszierung erfüllet / nämlich sechs Monat mit Myrrhen⸗Oel / und sechs Monat mit Specereyen und mit den Auszierungen der Weiber.)
+**12.** Wann nun die Reihe einer ieglichen Dirnen herannahete / daß sie zum König Ahasverus hineinkommen sollte / zu Ende von zwölff Monaten / da an ihr nach dem Gesetz der Weiber geschehen war: (dann also wurden die Tage ihrer Auszierung erfüllet / nämlich sechs Monat mit Myrrhen-Oel / und sechs Monat mit Specereyen und mit den Auszierungen der Weiber.)
 
-**13.** Und hiermit so gieng die Dirne zu dem König hinein : Alles was sie sagte / das wurde ihr gegeben / daß sie damit aus dem Hause der Weiber zu des Königs Hause hineingienge.
+**13.** Und hiermit so gieng die Dirne zu dem König hinein: Alles was sie sagte / das wurde ihr gegeben / daß sie damit aus dem Hause der Weiber zu des Königs Hause hineingienge.
 
-**14.** An dem Abend da gieng dieselbe hinein / und an dem Morgen kam sie wieder in das andere Haus der Weiber / unter die Hand Saasgas des Königs Kämmerer / der der Kebsweiber hütete : sie gieng nicht wieder zu dem König hinein / als wann der König zu ihr Lust hatte / so wurde sie mit Namen gerufen.
+**14.** An dem Abend da gieng dieselbe hinein / und an dem Morgen kam sie wieder in das andere Haus der Weiber / unter die Hand Saasgas des Königs Kämmerer / der der Kebsweiber hütete: sie gieng nicht wieder zu dem König hinein / als wann der König zu ihr Lust hatte / so wurde sie mit Namen gerufen.
 
-**15.** Da nun die Reihe der Esther herbeykam / der Tochter Abihajils / des Vettern Mordechai / die er zu seiner Tochter angenommen hatte / daß sie zu dem König hineingehen sollte ; da begehrte sie nichts / als was Hegai des Königs Kämmerer / der der Weiber hütete / sagen würde. Und Esther erlangte Gunst in den Augen aller die sie ansahen.
+**15.** Da nun die Reihe der Esther herbeykam / der Tochter Abihajils / des Vettern Mordechai / die er zu seiner Tochter angenommen hatte / daß sie zu dem König hineingehen sollte; da begehrte sie nichts / als was Hegai des Königs Kämmerer / der der Weiber hütete / sagen würde. Und Esther erlangte Gunst in den Augen aller die sie ansahen.
 
 **16.** Es ward aber Esther zum König Ahasverus in sein königliches Haus genommen im zehenden Monat / welches der Monat Thebeth war / im siebenden Jahr seiner Regirung.
 
-**17.** Und der König liebte die Esther vor allen Weibern / und sie bekam Gunst und Gewogenheit vor seinem Angesicht für allen den Jungfrauen : und er setzte die königliche Crone auf ihr Haupt / und machte sie zur Königin an Vasthi statt.
+**17.** Und der König liebte die Esther vor allen Weibern / und sie bekam Gunst und Gewogenheit vor seinem Angesicht für allen den Jungfrauen: und er setzte die königliche Crone auf ihr Haupt / und machte sie zur Königin an Vasthi statt.
 
-**18.** Und der König machte eine grose Mahlzeit allen seinen Fürsten und seinen Knechten / die Mahlzeit wegen der Esther : und er ertheilte den Landschafften einen Nachlaß / und gab Geschenke nach des Königs Vermögen.
+**18.** Und der König machte eine grose Mahlzeit allen seinen Fürsten und seinen Knechten / die Mahlzeit wegen der Esther: und er ertheilte den Landschafften einen Nachlaß / und gab Geschenke nach des Königs Vermögen.
 
 **19.** Und da zum andern mal Jungfrauen versammlet wurden / so saß Mordechai im Thor des Königs.
 
@@ -14784,7 +14784,7 @@
 
 **22.** Und die Sache wurde dem Mordechai kund gethan / und er zeigte es der Königin Esther an / und Esther sagte es dem König in Mordechai Namen.
 
-**23.** Und die Sache wurde untersucht / und so gefunden. Da wurden sie beyde an einen Galgen gehenckt : und es ward geschrieben in das Buch der Jahr⸗Geschichte vor dem Könige.
+**23.** Und die Sache wurde untersucht / und so gefunden. Da wurden sie beyde an einen Galgen gehenckt: und es ward geschrieben in das Buch der Jahr-Geschichte vor dem Könige.
 
 ### Das III. Capitel
 
@@ -14792,45 +14792,45 @@
 
 **1.** Nach diesen Geschichten machte der König Ahasverus Haman gros / den Sohn Medatha den Agagiter / und erhub ihn / und setzte seinen Stul über alle Fürsten die bey ihm waren.
 
-**2.** Und alle Knechte des Königs / die im Thor des Königs waren / beugeten sich und bückten sich nieder vor Haman ; Dann also hatte es der König seinetwegen geboten : Aber Mordechai beugete sich nicht / und bückte sich nicht nieder.
+**2.** Und alle Knechte des Königs / die im Thor des Königs waren / beugeten sich und bückten sich nieder vor Haman; Dann also hatte es der König seinetwegen geboten: Aber Mordechai beugete sich nicht / und bückte sich nicht nieder.
 
-**3.** Da sprachen des Königs Knechte / die im Thor des Königs waren / zu Mordechai : Warum übertrittest du des Königs Gebot?
+**3.** Da sprachen des Königs Knechte / die im Thor des Königs waren / zu Mordechai: Warum übertrittest du des Königs Gebot?
 
 **4.** Es geschah aber / da sie es Tag für Tag zu ihm sageten / und er ihnen nicht gehorchte / da zeigeten sie es dem Haman an / zu sehen ob Mordechai Worte bestehen würden. Dann er hatte ihnen angezeigt / daß er ein Jude wäre.
 
 **5.** Und da Haman sahe / daß Mordechai sich vor ihm weder beugete noch bückte / da wurde Haman voll Grimmes.
 
-**6.** Doch achtete ers für allzu⸗gering in seinen Augen / die Hand an Mordechai allein zu legen. Dann sie hatten ihm das Volck Mordechai angezeigt : Darum suchte Haman das Volck Mordechai / alle Juden / die im gantzen Königreich Ahasverus waren / zu vertilgen.
+**6.** Doch achtete ers für allzu-gering in seinen Augen / die Hand an Mordechai allein zu legen. Dann sie hatten ihm das Volck Mordechai angezeigt: Darum suchte Haman das Volck Mordechai / alle Juden / die im gantzen Königreich Ahasverus waren / zu vertilgen.
 
 **7.** Im ersten Monat / das ist der Monat Nisan / im zwölfften Jahr des Königs Ahasverus / warff man das Pur / das ist / das Loos / vor Haman / von einem Tag zum andern / und von einem Monat bis zum zwölfften Monat / das ist der Monat Adar.
 
-**8.** Und Haman sprach zum König Ahasverus : Es ist ein gewisses Volck / das zerstreuet und abgeschieden ist unter den Völckern / in allen Landschafften deines Königreichs / und ihre Gesetze sind verschieden von iedem Volck / und sie thun nicht nach des Königs Gesetzen / und es hilfft dem König nicht / daß er sie bleiben lasse.
+**8.** Und Haman sprach zum König Ahasverus: Es ist ein gewisses Volck / das zerstreuet und abgeschieden ist unter den Völckern / in allen Landschafften deines Königreichs / und ihre Gesetze sind verschieden von iedem Volck / und sie thun nicht nach des Königs Gesetzen / und es hilfft dem König nicht / daß er sie bleiben lasse.
 
-**9.** Wenn es bey dem König gut ist / so werde es geschrieben daß man sie umbringe : so will ich zehen⸗tausend Centner Silbers darwägen unter die Hände derer die das Geschäffte verrichten / daß sie es in des Königs Schätze hineinbringen.
+**9.** Wenn es bey dem König gut ist / so werde es geschrieben daß man sie umbringe: so will ich zehen-tausend Centner Silbers darwägen unter die Hände derer die das Geschäffte verrichten / daß sie es in des Königs Schätze hineinbringen.
 
 **10.** Da thät der König seinen Ring von seiner Hand / und gab ihn Haman dem Sohn Medatha dem Agagiter / der Juden Widersacher.
 
-**11.** Und der König sprach zu Haman : Das Silber sey dir gegeben / und das Volck / daß du damit thust wie es gut ist in deinen Augen.
+**11.** Und der König sprach zu Haman: Das Silber sey dir gegeben / und das Volck / daß du damit thust wie es gut ist in deinen Augen.
 
-**12.** Da wurden die Schreiber des Königs gerufen im ersten Monat am dreyzehenden Tag in demselben / und ward geschrieben nach allem wie Haman befahl an die Statthalter des Königs / und an die Landpfleger die über eine iede Landschafft waren / und an die Fürsten eines ieglichen Volcks / in einer ieden Landschafft nach ihrer Schrifft / und nach eines ieglichen Volcks seiner Sprache : Im Namen des Königs Ahasverus wurde es geschrieben / und mit des Königs Ring versigelt.
+**12.** Da wurden die Schreiber des Königs gerufen im ersten Monat am dreyzehenden Tag in demselben / und ward geschrieben nach allem wie Haman befahl an die Statthalter des Königs / und an die Landpfleger die über eine iede Landschafft waren / und an die Fürsten eines ieglichen Volcks / in einer ieden Landschafft nach ihrer Schrifft / und nach eines ieglichen Volcks seiner Sprache: Im Namen des Königs Ahasverus wurde es geschrieben / und mit des Königs Ring versigelt.
 
 **13.** Und die Briefe wurden gesandt durch die Hand der Läufer in alle Landschafften des Königs / zu vertilgen / zu erwürgen und umzubringen / alle Juden / von den Jungen und bis zu den Alten / den Kindern und den Weibern / auf einen Tag / auf den dreyzehenden des zwölfften Monats / das ist der Monat Adar / und ihren Raub zu plündern.
 
 **14.** Der Inhalt der Schrifft war / daß ein Gesetz gegeben wäre in allen und ieden Landschafften / so allen Völckern eröffnet wurde / daß sie auf denselben Tag bereit wären.
 
-**15.** Die Läufer giengen aus / da sie durch des Königs Wort fortgetrieben wurden / und das Gesetz ward auf dem Schloß Susan herausgegeben ; der König aber und Haman sassen und truncken : und die Stadt Susan war verwirret.
+**15.** Die Läufer giengen aus / da sie durch des Königs Wort fortgetrieben wurden / und das Gesetz ward auf dem Schloß Susan herausgegeben; der König aber und Haman sassen und truncken: und die Stadt Susan war verwirret.
 
 ### Das IV. Capitel
 
 *Der Juden allgemeine Lamentiren / und des Mordechai mit Esther genommene Abrede wegen des ausgewirckten Decrets von Haman.*
 
-**1.** Als nun Mordechai ersuhr alles was geschehen war / da zerriß Mordechai seine Kleider / und legte einen Sack an und Aschen / und gieng hinaus mitten in die Stadt / und machte ein gros und bitter Geschrey.
+**1.** Als nun Mordechai ersuhr alles was geschehen war / da zerrieß Mordechai seine Kleider / und legte einen Sack an und Aschen / und gieng hinaus mitten in die Stadt / und machte ein gros und bitter Geschrey.
 
-**2.** Und er kam bis vor das Thor des Königs : Dann es durffte niemand in das Thor des Königs mit einem Sack bekleidet hineingehen.
+**2.** Und er kam bis vor das Thor des Königs: Dann es durffte niemand in das Thor des Königs mit einem Sack bekleidet hineingehen.
 
-**3.** Und in allen und ieden Landschafften / an welchen Ort des Königs Wort und sein Gesetz gelangte / war ein gros Trauren unter den Juden / mit Fasten und Weynen und Wehklagen : die meisten lagen in Säcken und Aschen.
+**3.** Und in allen und ieden Landschafften / an welchen Ort des Königs Wort und sein Gesetz gelangte / war ein gros Trauren unter den Juden / mit Fasten und Weynen und Wehklagen: die meisten lagen in Säcken und Aschen.
 
-**4.** Da kamen die Dirnen Esthers / und ihre Kämmerer / und zeigtens ihr an. Und es schmertzte die Königin sehr : und sie sandte Kleider / daß sie sie Mordechai sollten anziehen / und seinen Sack von ihm hinwegthun ; er aber nahms nicht an.
+**4.** Da kamen die Dirnen Esthers / und ihre Kämmerer / und zeigtens ihr an. Und es schmertzte die Königin sehr: und sie sandte Kleider / daß sie sie Mordechai sollten anziehen / und seinen Sack von ihm hinwegthun; er aber nahms nicht an.
 
 **5.** Da rief Esther dem Hathach von des Königs Kämmerern / welchen er vor sie gestellt hatte / und befahl ihm an Mordechai / daß sie erführe was das wäre / und warum es so wäre.
 
@@ -14842,19 +14842,19 @@
 
 **9.** Da gieng Hathach hinein / und zeigte der Esther die Worte Mordechai an.
 
-**10.** Da sprach Esther zu Hathach / und gebot ihm an Mordechai :
+**10.** Da sprach Esther zu Hathach / und gebot ihm an Mordechai:
 
-**11.** Es wissen alle Knechte des Königs / und das Volck in den Landschafften des Königs / daß ein ieder Mann oder Weib / der zum König hineingehet / in den innern Vorhoff / wenn er nicht gerufen ist / dessen einziges Urtheil sey daß man ihn tödte ; es sey dann daß der König den goldenen Scepter gegen ihm reiche / daß er lebendig bleibe : Ich aber bin nun in dreyssig Tagen nicht gerufen zum König hineinzukommen.
+**11.** Es wissen alle Knechte des Königs / und das Volck in den Landschafften des Königs / daß ein ieder Mann oder Weib / der zum König hineingehet / in den innern Vorhoff / wenn er nicht gerufen ist / dessen einziges Urtheil sey daß man ihn tödte; es sey dann daß der König den goldenen Scepter gegen ihm reiche / daß er lebendig bleibe: Ich aber bin nun in dreyssig Tagen nicht gerufen zum König hineinzukommen.
 
 **12.** Und sie zeigten dem Mordechai die Worte der Esther an.
 
-**13.** Da sprach Mordechai / daß man der Esther wieder sagen sollte : Gedencke nicht in deiner Seele / daß du für allen Juden im Hause des Königs entrinnen werdest !
+**13.** Da sprach Mordechai / daß man der Esther wieder sagen sollte: Gedencke nicht in deiner Seele / daß du für allen Juden im Hause des Königs entrinnen werdest!
 
-**14.** Dann wo du allerdings wirst schweigen in dieser Zeit / so wird den Juden eine Erquickung und Errettung aus einem andern Ort entstehen / du aber und deines Vaters Haus ihr werdet umkommen ! Und wer weiß ob du zu einer Zeit als diese ist zum Königreich gelanget bist !
+**14.** Dann wo du allerdings wirst schweigen in dieser Zeit / so wird den Juden eine Erquickung und Errettung aus einem andern Ort entstehen / du aber und deines Vaters Haus ihr werdet umkommen! Und wer weiß ob du zu einer Zeit als diese ist zum Königreich gelanget bist!
 
-**15.** Da sprach Esther / daß sie dem Mordechai antworten sollten :
+**15.** Da sprach Esther / daß sie dem Mordechai antworten sollten:
 
-**16.** Gehe hin versammle alle Juden die zu Susan zugegen sind / und fastet für mich / daß ihr nicht esset noch trincket in dreyen Tagen / Nacht und Tag ; so will auch ich und meine Dirnen also fasten : Und alsdann will ich zum König hineingehen / welches nicht nach dem Gesetz ist : Wann ich dann umkomme / so komm ich um.
+**16.** Gehe hin versammle alle Juden die zu Susan zugegen sind / und fastet für mich / daß ihr nicht esset noch trincket in dreyen Tagen / Nacht und Tag; so will auch ich und meine Dirnen also fasten: Und alsdann will ich zum König hineingehen / welches nicht nach dem Gesetz ist: Wann ich dann umkomme / so komm ich um.
 
 **17.** Da gieng Mordechai fort / und thät nach allem wie ihm Esther geboten hatte.
 
@@ -14862,113 +14862,113 @@
 
 *Der Esther Einladung des Königs und Hamans zu einem doppelten Gastmahl.*
 
-**1.** Und es geschah am dritten Tage da zog sich Esther königlich an / und trat in den innern Vorhoff am Hause des Königs / gegen dem Hause des Königs über : und der König saß auf seinem königlichen Thron im königlichen Hause / gegen der Thür des Hauses über.
+**1.** Und es geschah am dritten Tage da zog sich Esther königlich an / und trat in den innern Vorhoff am Hause des Königs / gegen dem Hause des Königs über: und der König saß auf seinem königlichen Thron im königlichen Hause / gegen der Thür des Hauses über.
 
-**2.** Und es geschah als der König die Königin Esther im Vorhoff stehen sahe / bekam sie Gnade in seinen Augen ; und der König reichte der Esther den göldenen Scepter zu / der in seiner Hand war : da nahete Esther herzu / und rührte die Spitze des Scepters an.
+**2.** Und es geschah als der König die Königin Esther im Vorhoff stehen sahe / bekam sie Gnade in seinen Augen; und der König reichte der Esther den göldenen Scepter zu / der in seiner Hand war: da nahete Esther herzu / und rührte die Spitze des Scepters an.
 
-**3.** Und der König sprach zu ihr : Was ist dir Esther du Königin ? und was ist dein Begehren ? Auch bis zur Hälffte des Königreichs das soll dir gegeben werden.
+**3.** Und der König sprach zu ihr: Was ist dir Esther du Königin? und was ist dein Begehren? Auch bis zur Hälffte des Königreichs das soll dir gegeben werden.
 
-**4.** Und Esther sprach : Wann es bey dem König gut ist / so wolle der König und Haman heute zu der Mahlzeit kommen / die ich ihm bereitet habe.
+**4.** Und Esther sprach: Wann es bey dem König gut ist / so wolle der König und Haman heute zu der Mahlzeit kommen / die ich ihm bereitet habe.
 
-**5.** Da sprach der König : Eilet mit Haman / daß er thue was Esther gesagt hat ! Also kam der König mit Haman zu der Mahlzeit / die Esther bereitet hatte.
+**5.** Da sprach der König: Eilet mit Haman / daß er thue was Esther gesagt hat! Also kam der König mit Haman zu der Mahlzeit / die Esther bereitet hatte.
 
-**6.** Und der König sprach zu Esther / bey dem Wein⸗Trincken : Was ist deine Bitte ? so soll sie dir gegeben werden : und was ist dein Begehren ? Auch bis zur Hälffte des Königreichs / das soll geschehen.
+**6.** Und der König sprach zu Esther / bey dem Wein-Trincken: Was ist deine Bitte? so soll sie dir gegeben werden: und was ist dein Begehren? Auch bis zur Hälffte des Königreichs / das soll geschehen.
 
-**7.** Da antwortete Esther und sprach : Meine Bitte und mein Begehren ist ;
+**7.** Da antwortete Esther und sprach: Meine Bitte und mein Begehren ist;
 
-**8.** Wann ich Gnade gefunden habe in den Augen des Königs / und wann es bey dem König gut ist zu geben meine Bitte / und zu thun mein Begehren ; so wolle der König kommen mit Haman zur Mahlzeit / die ich ihnen bereiten will : so will ich morgen thun nach des Königs Wort.
+**8.** Wann ich Gnade gefunden habe in den Augen des Königs / und wann es bey dem König gut ist zu geben meine Bitte / und zu thun mein Begehren; so wolle der König kommen mit Haman zur Mahlzeit / die ich ihnen bereiten will: so will ich morgen thun nach des Königs Wort.
 
-**9.** Da gieng Haman an demselben Tage hinaus freudig und gutes Muths. Und als Haman den Mordechai im Thor des Königs sahe / daß er nicht aufstund noch sich seinethalben bewegete ; da wurde Haman voll Grimms über Mordechai.
+**9.** Da gieng Haman an demselben Tage hinaus freudig und gutes Muths. Und als Haman den Mordechai im Thor des Königs sahe / daß er nicht aufstund noch sich seinethalben bewegete; da wurde Haman voll Grimms über Mordechai.
 
-**10.** Haman aber enthielt sich : und als er in sein Haus kam / da sandte er hin und ließ kommen seine Freunde und sein Weib Seres ;
+**10.** Haman aber enthielt sich: und als er in sein Haus kam / da sandte er hin und ließ kommen seine Freunde und sein Weib Seres;
 
 **11.** Und es erzehlte ihnen Haman die Herrlichkeit seines Reichthums / und die Menge seiner Kinder / und alles wie ihn der König so gros gemacht hätte / und wie er ihn über die Fürsten und Knechte des Königs erhaben hätte.
 
-**12.** Ferner sprach Haman : Auch hat die Königin Esther niemand lassen kommen mit dem König zur Mahlzeit / die sie bereitet hat / als nur mich ; und ich bin auch auf morgen zu ihr geladen mit dem König.
+**12.** Ferner sprach Haman: Auch hat die Königin Esther niemand lassen kommen mit dem König zur Mahlzeit / die sie bereitet hat / als nur mich; und ich bin auch auf morgen zu ihr geladen mit dem König.
 
 **13.** Aber alles dieses hilfft mich nicht / solang als ich sehe den Juden Mordechai am Thor des Königs sitzen.
 
-**14.** Da sprach zu ihm sein Weib Seres und alle seine Freunde : Laß sie einen Baum machen fünffzig Ehlen hoch / und sage morgen zum König / daß sie Mordechai daran hencken ! so wirst du mit dem König freudig zu der Mahlzeit kommen. Und das Wort gefiel wol vor Haman / und er ließ den Baum machen.
+**14.** Da sprach zu ihm sein Weib Seres und alle seine Freunde: Laß sie einen Baum machen fünffzig Ehlen hoch / und sage morgen zum König / daß sie Mordechai daran hencken! so wirst du mit dem König freudig zu der Mahlzeit kommen. Und das Wort gefiel wol vor Haman / und er ließ den Baum machen.
 
 ### Das VI. Capitel
 
 *Erhöhung des Mordechai.*
 
-**1.** In derselbigen Nacht vergieng dem König der Schlaf / und er sprach / daß man das Buch von den Denckmaalen der Jahr⸗Geschichten bringen sollte : und sie wurden vor dem König gelesen.
+**1.** In derselbigen Nacht vergieng dem König der Schlaf / und er sprach / daß man das Buch von den Denckmaalen der Jahr-Geschichten bringen sollte: und sie wurden vor dem König gelesen.
 
-**2.** Und es wurde geschrieben gefunden / wie Mordechai angezeigt hätte wegen Bigthana und Theres / der zweyen Kämmerer des Königs / von denen die an der Schwelle hüteten / daß sie gesucht hatten die Hände an den König Ahasverus zu legen.
+**2.** Und es wurde geschrieben gefunden / wie Mordechai angezeigt hätte wegen Bigthana und Theres / der zween Kämmerer des Königs / von denen die an der Schwelle hüteten / daß sie gesucht hatten die Hände an den König Ahasverus zu legen.
 
-**3.** Und der König sprach : Was vor Ehre und Herrlichkeit ist dem Mordechai deßwegen geschehen ? Da sprachen die Knaben des Königs / die ihm dieneten : Es ist nicht das Geringste an ihm geschehen.
+**3.** Und der König sprach: Was vor Ehre und Herrlichkeit ist dem Mordechai deßwegen geschehen? Da sprachen die Knaben des Königs / die ihm dieneten: Es ist nicht das Geringste an ihm geschehen.
 
-**4.** Und der König sprach : Wer ist im Vorhoff ? Haman aber war in den äusseren Vorhoff des königlichen Hauses gekommen / dem König zu sagen / daß er den Mordechai mögte an den Baum hencken lassen den er ihm zubereitet hatte.
+**4.** Und der König sprach: Wer ist im Vorhoff? Haman aber war in den äusseren Vorhoff des königlichen Hauses gekommen / dem König zu sagen / daß er den Mordechai mögte an den Baum hencken lassen den er ihm zubereitet hatte.
 
-**5.** Und des Königs Knaben sprachen zu ihm : Siehe Haman stehet im Vorhoff. Da sprach der König : Er soll hereinkommen.
+**5.** Und des Königs Knaben sprachen zu ihm: Siehe Haman stehet im Vorhoff. Da sprach der König: Er soll hereinkommen.
 
-**6.** Und als Haman hineinkam / da sprach der König zu ihm : Was soll man mit dem Mann thun / an dessen Ehre der König ein Wolgefallen hat ? Da dachte Haman in seinem Hertzen : Wem sollte der König mehrere Ehre anzuthun einen Wolgefallen haben dann mir ?
+**6.** Und als Haman hineinkam / da sprach der König zu ihm: Was soll man mit dem Mann thun / an dessen Ehre der König ein Wolgefallen hat? Da dachte Haman in seinem Hertzen: Wem sollte der König mehrere Ehre anzuthun einen Wolgefallen haben dann mir?
 
-**7.** Und Haman sprach zu dem König : Was anlangt den Mann / an dessen Ehre der König ein Wolgefallen hat ;
+**7.** Und Haman sprach zu dem König: Was anlangt den Mann / an dessen Ehre der König ein Wolgefallen hat;
 
 **8.** So lasse man ein königlich Kleid herzubringen / womit sich der König ankleidet / und ein Pferd / worauf der König reutet / und die königliche Crone die auf sein Haupt gesetzt wird.
 
-**9.** Und man gebe das Kleid und das Pferd in die Hand iemands von den fürnehmsten Fürsten des Königs / daß sie es dem Mann anziehen / an dessen Ehre der König ein Wolgefallen hat / und ihn führen auf dem Pferd auf dem Platz der Stadt / und vor ihm her ausrufen : So soll dem Mann geschehen / an dessen Ehre der König ein Wolgefallen hat !
+**9.** Und man gebe das Kleid und das Pferd in die Hand iemands von den fürnehmsten Fürsten des Königs / daß sie es dem Mann anziehen / an dessen Ehre der König ein Wolgefallen hat / und ihn führen auf dem Pferd auf dem Platz der Stadt / und vor ihm her ausrufen: So soll dem Mann geschehen / an dessen Ehre der König ein Wolgefallen hat!
 
-**10.** Da sprach der König zu Haman : Nimm eilends das Kleid und das Pferd / gleichwie du geredet hast / und thue also an Mordechai dem Juden / der am Thor des Königs sitzt / daß du kein Wort hinfallen lassest von allem das du geredt hast !
+**10.** Da sprach der König zu Haman: Nimm eilends das Kleid und das Pferd / gleichwie du geredet hast / und thue also an Mordechai dem Juden / der am Thor des Königs sitzt / daß du kein Wort hinfallen lassest von allem das du geredt hast!
 
-**11.** Da nahm Haman das Kleid und das Pferd / und zogs Mordechai an / und führete ihn auf den Platz der Stadt / und rief vor ihm her aus : Also soll dem Mann geschehen / an dessen Ehre der König ein Wolgefallen hat !
+**11.** Da nahm Haman das Kleid und das Pferd / und zogs Mordechai an / und führete ihn auf den Platz der Stadt / und rief vor ihm her aus: Also soll dem Mann geschehen / an dessen Ehre der König ein Wolgefallen hat!
 
-**12.** Und Mordechai kehrte wieder an das Thor des Königs : Haman aber ward nach seinem Hause getrieben / traurig und mit verhülletem Kopffe.
+**12.** Und Mordechai kehrte wieder an das Thor des Königs: Haman aber ward nach seinem Hause getrieben / traurig und mit verhülletem Kopffe.
 
-**13.** Und Haman erzehlte seinem Weibe Seres / und allen seinen Freunden / alles was ihm begegnet wär. Da sprachen zu ihm seine Weisen und sein Weib Seres : Wann Mordechai vom Samen der Juden ist / vor welchem du zu fallen angefangen hast / so wirst du ihn nicht übermögen / sondern du wirst gewißlich vor ihm fallen.
+**13.** Und Haman erzehlte seinem Weibe Seres / und allen seinen Freunden / alles was ihm begegnet wär. Da sprachen zu ihm seine Weisen und sein Weib Seres: Wann Mordechai vom Samen der Juden ist / vor welchem du zu fallen angefangen hast / so wirst du ihn nicht übermögen / sondern du wirst gewißlich vor ihm fallen.
 
 **14.** Da sie noch mit ihm redeten / da kamen des Königs Kämmerer herbey / und eileten sehr den Haman herbeyzubringen zur Mahlzeit / die Esther bereitet hatte.
 
 ### Das VII. Capitel
 
-*Der Esther zweytes Gast⸗ und des Hamans Hencker⸗Mahl.*
+*Der Esther zweytes Gast- und des Hamans Hencker-Mahl.*
 
-**1.** Als nun der König mit Haman gekommen war / die Mahlzeit zu halten mit der Königin Esther :
+**1.** Als nun der König mit Haman gekommen war / die Mahlzeit zu halten mit der Königin Esther:
 
-**2.** Da sprach der König zu Esther auch an dem andern Tage bey dem Wein⸗Trincken : Was ist deine Bitte / du Königin Esther ? so soll es dir gegeben werden : und was ist dein Begehren ? Auch bis zur Hälffte des Königreichs / das soll geschehen.
+**2.** Da sprach der König zu Esther auch an dem andern Tage bey dem Wein-Trincken: Was ist deine Bitte / du Königin Esther? so soll es dir gegeben werden: und was ist dein Begehren? Auch bis zur Hälffte des Königreichs / das soll geschehen.
 
-**3.** Da antwortete die Königin Esther und sprach : Wann ich Gnade gefunden habe in deinen Augen / o König / und wann es gut ist bey dem Könige ; so müsse mir mein Leben gegeben werden um meiner Bitte willen / und mein Volck um meines Begehrens willen.
+**3.** Da antwortete die Königin Esther und sprach: Wann ich Gnade gefunden habe in deinen Augen / o König / und wann es gut ist bey dem Könige; so müsse mir mein Leben gegeben werden um meiner Bitte willen / und mein Volck um meines Begehrens willen.
 
-**4.** Dann wir sind verkaufft / ich und mein Volck / daß man uns vertilge / erwürge und umbringe. Und wann wir noch zu Knechten und zu Mägden verkaufft wären / so wollte ich geschwiegen haben ! Dann es hilfft den Widersacher doch nicht des Königs Schaden.
+**4.** Dann wir sind verkaufft / ich und mein Volck / daß man uns vertilge / erwürge und umbringe. Und wann wir noch zu Knechten und zu Mägden verkaufft wären / so wollte ich geschwiegen haben! Dann es hilfft den Widersacher doch nicht des Königs Schaden.
 
-**5.** Da sprach der König Ahasverus / und sagte zu der Königin Esther : Wer ist derjenige ? oder wo ist derselbe / der ihm in seinen Sinn hat nehmen därffen also zu thun ?
+**5.** Da sprach der König Ahasverus / und sagte zu der Königin Esther: Wer ist derjenige? oder wo ist derselbe / der ihm in seinen Sinn hat nehmen därffen also zu thun?
 
-**6.** Und Esther sprach : Der Mann / so der Widersacher und Feind ist / ist dieser böse Haman. Da entsetzte sich Haman vor dem Angesicht des Königs und der Königin.
+**6.** Und Esther sprach: Der Mann / so der Widersacher und Feind ist / ist dieser böse Haman. Da entsetzte sich Haman vor dem Angesicht des Königs und der Königin.
 
-**7.** Und der König machte sich auf in seinem Grimm von dem Trincken des Weins / nach dem Garten am Palast : Haman aber blieb stehen / von der Königin Esther um sein Leben zu bitten ; dann er sahe / daß das Unglück über ihn beschlossen war von dem König.
+**7.** Und der König machte sich auf in seinem Grimm von dem Trincken des Weins / nach dem Garten am Palast: Haman aber blieb stehen / von der Königin Esther um sein Leben zu bitten; dann er sahe / daß das Unglück über ihn beschlossen war von dem König.
 
-**8.** Und als der König wiederkam aus dem Garten am Palast in den Saal / wo man den Wein getrunken ; da lag Haman darnieder bey dem Tisch / daran Esther war. Und der König sprach : Will er auch die Königin bey mir in dem Hause schwächen ? Als das Wort aus dem Mund des Königs gegangen / so verhülleten sie Haman das Angesicht.
+**8.** Und als der König wiederkam aus dem Garten am Palast in den Saal / wo man den Wein getruncken; da lag Haman darnieder bey dem Tisch / daran Esther war. Und der König sprach: Will er auch die Königin bey mir in dem Hause schwächen? Als das Wort aus dem Mund des Königs gegangen / so verhülleten sie Haman das Angesicht.
 
-**9.** Und Harbona / einer von den Kämmerern / sprach vor dem König : Siehe es stehet auch ein Baum / den Haman hat machen lassen für Mordechai / der Gutes bey dem König geredt hat / im Hause Hamans / so fünffzig Elen hoch ist. Da sprach der König : Hencket ihn an denselben !
+**9.** Und Harbona / einer von den Kämmerern / sprach vor dem König: Siehe es stehet auch ein Baum / den Haman hat machen lassen für Mordechai / der Gutes bey dem König geredt hat / im Hause Hamans / so fünffzig Elen hoch ist. Da sprach der König: Hencket ihn an denselben!
 
-**10.** Also hencketen sie Haman an den Baum / den er für Mordechai zubereitet hatte : Da legte sich der Grimm des Königs.
+**10.** Also henckten sie Haman an den Baum / den er für Mordechai zubereitet hatte: Da legte sich der Grimm des Königs.
 
 ### Das VIII. Capitel
 
 *Entkräfftung des Hamanischen Decrets durch ein neues Decret vor die Juden.*
 
-**1.** An demselben Tage gab der König Ahasverus der Königin Esther das Haus Hamans / des Widersachers der Juden : und Mordechai kam vor das Angesicht des Königs ; dann Esther hatte angezeigt / wie er ihr zugehörete.
+**1.** An demselben Tage gab der König Ahasverus der Königin Esther das Haus Hamans / des Widersachers der Juden: und Mordechai kam vor das Angesicht des Königs; dann Esther hatte angezeigt / wie er ihr zugehörete.
 
-**2.** Da thät der König seinen Ring ab / den er von Haman genommen hatte / und gab ihn dem Mordechai : und Esther setzte Mordechai über das Haus Hamans.
+**2.** Da thät der König seinen Ring ab / den er von Haman genommen hatte / und gab ihn dem Mordechai: und Esther setzte Mordechai über das Haus Hamans.
 
 **3.** Und Esther redete weiter vor dem König / und fiel nieder vor seinen Füssen / und weynete und flehete ihn an / daß er wollte wegthun die Bosheit Hamans des Agagiters / und sein Vornehmen / das er wider die Juden fürgehabt hatte.
 
-**4.** Da reichte der König der Esther das göldene Scepter dar : und Esther stund auf / und trat vor den König.
+**4.** Da reichte der König der Esther das göldene Scepter dar: und Esther stund auf / und trat vor den König.
 
-**5.** Und sie sprach : Wann es bey dem König gut ist / und wann ich Gnade gefunden habe vor seinem Angesicht / und die Sache billig ist vor dem König / und ich angenehm bin in seinen Augen ; so schreibe man / daß man die Briefe wiederrufe / nämlich das Vornehmen Hamans des Sohns Medatha des Agagiters / die er geschrieben hat die Juden umzubringen / die in allen Landschafften des Königs sind.
+**5.** Und sie sprach: Wann es bey dem König gut ist / und wann ich Gnade gefunden habe vor seinem Angesicht / und die Sache billig ist vor dem König / und ich angenehm bin in seinen Augen; so schreibe man / daß man die Briefe wiederrufe / nämlich das Vornehmen Hamans des Sohns Medatha des Agagiters / die er geschrieben hat die Juden umzubringen / die in allen Landschafften des Königs sind.
 
-**6.** Dann wie vermag ich anzusehen das Unglück / das mein Volck treffen würde ! und wie vermag ich anzusehen das Verderben meines Geschlechts !
+**6.** Dann wie vermag ich anzusehen das Unglück / das mein Volck treffen würde! und wie vermag ich anzusehen das Verderben meines Geschlechts!
 
-**7.** Da sprach der König Ahasverus zu der Königin Esther und zu Mordechai dem Juden : Siehe ich habe der Esther das Haus Hamans gegeben / und ihn haben sie an den Baum gehencket / darum daß er seine Hand an die Juden gelegt hat.
+**7.** Da sprach der König Ahasverus zu der Königin Esther und zu Mordechai dem Juden: Siehe ich habe der Esther das Haus Hamans gegeben / und ihn haben sie an den Baum gehencket / darum daß er seine Hand an die Juden gelegt hat.
 
 **8.** So schreibet nun ihr für die Juden wie es gut ist in euren Augen im Namen des Königs / und versigelt es mit des Königs Ring. Dann die Schrifft die ins Königs Namen geschrieben / und mit des Königs Ring versigelt wurde / war nicht zu wiederrufen.
 
 **9.** Da wurden gerufen des Königs Schreiber zu derselben Zeit im dritten Monat / das ist der Monat Sivan / am drey und zwantzigsten in demselben / und es wurde geschrieben nach allem wie Mordechai gebot an die Juden / und an die Statthalter und die Landpfleger und Fürsten der Landschafften / die von Indien an und bis an Morenland waren / nämlich hundert und sieben und zwantzig Landschafften / einer ieglichen Landschafft nach ihrer Schrifft / und einem ieglichen Volck nach seiner Sprache / und an die Juden nach ihrer Schrifft und nach ihrer Sprache.
 
-**10.** Und man schrieb in des Königs Ahasverus Namen / und versigelte es mit des Königs Ring : und man sandte die Briefe durch die Hand der Boten auf den Pferden / die auf Rennthieren und Mauleseln / die von Mutter⸗Pferden geworffen / ritten.
+**10.** Und man schrieb in des Königs Ahasverus Namen / und versigelte es mit des Königs Ring: und man sandte die Briefe durch die Hand der Boten auf den Pferden / die auf Rennthieren und Mauleseln / die von Mutter-Pferden geworffen / ritten.
 
 **11.** Worinnen der König den Juden verstattete / die in allen und ieden Städten waren / sich zu versammlen und zu stehen für ihr Leben / zu vertilgen / zu erwürgen und umzubringen / alle Macht des Volcks und Landschafft / deren die sie ängstigen würden / samt den kleinen Kindern und Weibern / und ihren Raub zu plündern.
 
@@ -14976,13 +14976,13 @@
 
 **13.** Der Inhalt der Schrifft war / daß ein Gesetz gegeben würde in allen und ieden Landschafften / so allen Völckern eröffnet würde / daß die Juden auf diesen Tag bereit seyn sollten sich an ihren Feinden zu rächen.
 
-**14.** Die Boten nun / die auf den Rennthieren und Mauleseln ritten / zogen in groser Eile / und durch das Wort des Königs fortgetrieben / aus : und das Gesetz ward auf dem Schloß Susan herausgegeben.
+**14.** Die Boten nun / die auf den Rennthieren und Mauleseln ritten / zogen in groser Eile / und durch das Wort des Königs fortgetrieben / aus: und das Gesetz ward auf dem Schloß Susan herausgegeben.
 
 **15.** Mordechai aber gieng aus von dem König in königlichen Kleidern / von himmelblau und weiß / und mit einer grosen göldenen Crone / und mit einem Mantel von feinem Linnen und Purpur / und die Stadt Susan jauchzete und war freudig.
 
 **16.** Den Juden nun war ein Licht und Freude und Frölichkeit und Ehre entstanden.
 
-**17.** Und in allen und ieden Landschafften und in allen und ieden Städten / an welchen Ort des Königs Wort und sein Gesetz hinlangte / da war Freude und Frölichkeit unter den Juden / Mahlzeiten und gute Tage / daß viele von den Völckern im Lande Juden wurden : dann es fiel ein Schrecken vor den Juden über sie.
+**17.** Und in allen und ieden Landschafften und in allen und ieden Städten / an welchen Ort des Königs Wort und sein Gesetz hinlangte / da war Freude und Frölichkeit unter den Juden / Mahlzeiten und gute Tage / daß viele von den Völckern im Lande Juden wurden: dann es fiel ein Schrecken vor den Juden über sie.
 
 ### Das IX. Capitel
 
@@ -14990,11 +14990,11 @@
 
 **1.** Und im zwölfften Monat / das ist der Monat Adar / am dreyzehenden Tage in demselben / da des Königs Wort und sein Gesetz herbeykam / daß es sollte gethan werden an dem Tage da die Feinde der Juden warteten ihrer mächtig zu werden / da kehrte es sich um / daß sie / die Juden / derer mächtig wurden die sie hasseten.
 
-**2.** Da versammleten sich die Juden in ihren Städten / in allen Landschafften des Königs Ahasverus / daß sie die Hand legten an die so nach ihrem Unglück trachteten : und es trat nicht ein Mann wider sie auf ; dann es war ein Schrecken vor ihnen auf alle Völcker gefallen.
+**2.** Da versammleten sich die Juden in ihren Städten / in allen Landschafften des Königs Ahasverus / daß sie die Hand legten an die so nach ihrem Unglück trachteten: und es trat nicht ein Mann wider sie auf; dann es war ein Schrecken vor ihnen auf alle Völcker gefallen.
 
 **3.** Auch alle Fürsten der Landschafften / und die Statthalter und die Landpfleger / und die so die Geschäfften ausrichteten die der König hatte / stunden den Juden bey. Dann es war ein Schrecken vor Mordechai über sie gefallen.
 
-**4.** Dann Mordechai war gros im Hause des Königs / und sein Gerücht ergieng in allen Landschafften ; dann es wurde der Mann Mordechai immer gröser.
+**4.** Dann Mordechai war gros im Hause des Königs / und sein Gerücht ergieng in allen Landschafften; dann es wurde der Mann Mordechai immer gröser.
 
 **5.** Also schlugen die Juden alle ihre Feinde mit dem Schlag des Schwerdts und der Erwürgung und des Verderbens / und sie thäten mit denen die sie hasseten nach ihrem Wolgefallen.
 
@@ -15006,21 +15006,21 @@
 
 **9.** Und den Parmastha und den Arisai und den Aridai und den Vajesatha.
 
-**10.** Die zehen Söhne Hamans des Sohns Medatha / des Widersachers der Juden / erwürgeten sie : aber an die Beute legten sie ihre Hand nicht.
+**10.** Die zehen Söhne Hamans des Sohns Medatha / des Widersachers der Juden / erwürgeten sie: aber an die Beute legten sie ihre Hand nicht.
 
 **11.** An demselben Tage kam die Anzahl der Erwürgeten auf das Schloß Susan vor den König.
 
-**12.** Und der König sprach zu der Königin Esther : Auf dem Schloß Susan haben die Juden erwürget und umgebracht fünffhundert Mann / und die zehen Söhne Hamans ; was werden sie gethan haben in den übrigen Landschafften des Königs : Was ist nun deine Bitte ? so soll es dir gegeben werden ; und was ist ferner dein Begehren ? so soll es geschehen.
+**12.** Und der König sprach zu der Königin Esther: Auf dem Schloß Susan haben die Juden erwürget und umgebracht fünffhundert Mann / und die zehen Söhne Hamans; was werden sie gethan haben in den übrigen Landschafften des Königs: Was ist nun deine Bitte? so soll es dir gegeben werden; und was ist ferner dein Begehren? so soll es geschehen.
 
-**13.** Da sprach Esther : Wann es bey dem König gut ist / so werde auch morgen den Juden die zu Susan sind verstattet zu thun nach dem heutigen Gesetz / daß sie die zehen Söhne Hamans an den Baum hencken.
+**13.** Da sprach Esther: Wann es bey dem König gut ist / so werde auch morgen den Juden die zu Susan sind verstattet zu thun nach dem heutigen Gesetz / daß sie die zehen Söhne Hamans an den Baum hencken.
 
-**14.** Und der König sprach / daß es also geschehen sollte : und es ward zu Susan ein Gesetz gegeben ; da henckten sie die zehen Söhne Hamans.
+**14.** Und der König sprach / daß es also geschehen sollte: und es ward zu Susan ein Gesetz gegeben; da henckten sie die zehen Söhne Hamans.
 
-**15.** Und die Juden versammleten sich die zu Susan waren / auch am vierzehenden Tag des Monats Adar / und erwürgeten zu Susan dreyhundert Mann : aber an die Beute legten sie ihre Hand nicht.
+**15.** Und die Juden versammleten sich die zu Susan waren / auch am vierzehenden Tag des Monats Adar / und erwürgeten zu Susan dreyhundert Mann: aber an die Beute legten sie ihre Hand nicht.
 
-**16.** Und die übrigen Juden / die in den Landschafften des Königs waren / versammleten sich und stunden für ihr Leben / daß sie sich Ruhe schafften für ihren Feinden / und erwürgeten von denen die sie hasseten fünff und siebenzig⸗tausend : aber an die Beute legten sie ihre Hand nicht.
+**16.** Und die übrigen Juden / die in den Landschafften des Königs waren / versammleten sich und stunden für ihr Leben / daß sie sich Ruhe schafften für ihren Feinden / und erwürgeten von denen die sie hasseten fünff und siebenzig-tausend: aber an die Beute legten sie ihre Hand nicht.
 
-**17.** Nämlich am dreyzehenden Tag des Monats Adar : und sie ruheten am vierzehenden in demselben / und sie machten denselben zum Tage einer Mahlzeit und Freuden.
+**17.** Nämlich am dreyzehenden Tag des Monats Adar: und sie ruheten am vierzehenden in demselben / und sie machten denselben zum Tage einer Mahlzeit und Freuden.
 
 **18.** Die Juden aber die zu Susan waren hatten sich am dreyzehenden in demselben und am vierzehenden darin versammlet / und ruheten am fünffzehenden in demselben / und machten denselben zum Tage einer Mahlzeit und Freuden.
 
@@ -15032,32 +15032,32 @@
 
 **22.** Nach den Tagen darinnen die Juden zur Ruhe kommen waren vor ihren Feinden / und dem Monat der ihnen aus der Betrübniß in Freude und aus dem Trauren in einen guten Tag herumgekehret war / daß sie dieselben halten sollten für Tage einer Mahlzeit und Freuden / und daß sie einer dem andern Theile senden sollten und Gaben für die Armen.
 
-**23.** Und die Juden nahmen an / das was sie angefangen hatten zu thun / und was Mordechai an sie geschrieben hatte :
+**23.** Und die Juden nahmen an / das was sie angefangen hatten zu thun / und was Mordechai an sie geschrieben hatte:
 
 **24.** Nachdem Haman der Sohn Medatha der Agagiter / aller Juden Widersacher / wider die Juden gedacht hatte sie umzubringen / und hatte das Pur / das ist / das Loos / werffen lassen / sie zu erschröcken und sie umzubringen.
 
 **25.** Da es aber vor den König gekommen / so habe er durch Briefe befohlen / daß sein böses Vornehmen / das er wider die Juden fürgehabt hatte / auf seinen Kopff wiederkehrete / da sie ihn und seine Söhne an einen Baum gehencket.
 
-**26.** Daher nenneten sie diese Tage Purim / nach dem Namen Pur ; umdeßwillen / nämlich wegen aller Worte dieses Briefs / und was sie in solcher Sache gesehen hatten / und was über sie gekommen war.
+**26.** Daher nenneten sie diese Tage Purim / nach dem Namen Pur; umdeßwillen / nämlich wegen aller Worte dieses Briefs / und was sie in solcher Sache gesehen hatten / und was über sie gekommen war.
 
 **27.** Es bestätigten und nahmen die Juden es bey ihnen an und bey ihrem Samen / und bey allen die sich zu ihnen gesellen würden / daß mans nicht übertreten sollte / daß sie diese zween Tage halten sollten nach ihrer Vorschrifft und nach ihrer Zeit von iedem Jahr zu Jahr.
 
-**28.** Daß man dieser Tage sollte eingedenck seyn und daß sie gehalten würden / bey allem und iedem Geschlecht / bey einer ieden Familie / in einer ieden Landschafft und in einer ieden Stadt : und daß man diese Tage Purim nicht übertreten sollte unter den Juden / und daß ihr Gedächtniß kein Ende nehmen sollte bey ihrem Samen.
+**28.** Daß man dieser Tage sollte eingedenck seyn und daß sie gehalten würden / bey allem und iedem Geschlecht / bey einer ieden Familie / in einer ieden Landschafft und in einer ieden Stadt: und daß man diese Tage Purim nicht übertreten sollte unter den Juden / und daß ihr Gedächtniß kein Ende nehmen sollte bey ihrem Samen.
 
 **29.** Und die Königin Esther / die Tochter Abihails / und Mordechai der Jude schrieben mit aller Macht / zu bestätigen diesen andern Brief von Purim.
 
 **30.** Und man sandte die Schreiben an alle Juden / in die hundert und sieben und zwantzig Landschafften des Königreichs Ahasverus / mit friedfertigen und treuen Worten.
 
-**31.** Zu bestätigen diese Tage von Purim auf ihre Zeiten / gleichwie Mordechai der Jude und Esther die Königin es bey ihnen bestätiget hatten / und gleichwie sie es auf ihre Seele und auf ihren Samen bestätiget hatten ; die Geschichten der Fasten und ihres Geschreyes.
+**31.** Zu bestätigen diese Tage von Purim auf ihre Zeiten / gleichwie Mordechai der Jude und Esther die Königin es bey ihnen bestätiget hatten / und gleichwie sie es auf ihre Seele und auf ihren Samen bestätiget hatten; die Geschichten der Fasten und ihres Geschreyes.
 
 **32.** Und das Wort Esther bestätigte diese Geschichten von Purim / und es wurde in ein Buch geschrieben.
 
 ### Das X. Capitel
 
-*Ahasveri Regirungs⸗Zustand unter Mordechai.*
+*Ahasveri Regirungs-Zustand unter Mordechai.*
 
 **1.** Und der König Ahasverus legte eine Schatzung auf das Land und die Inseln des Meers.
 
-**2.** Und alle seine mächtige Wercke und seine Gewalt / und die Erklärung der Hoheit Mordechai / wie ihn der König gros gemacht hat / sind nicht dieselben geschrieben im Buch der Jahr⸗Geschichten der Könige in Meden und Persen ?
+**2.** Und alle seine mächtige Wercke und seine Gewalt / und die Erklärung der Hoheit Mordechai / wie ihn der König gros gemacht hat / sind nicht dieselben geschrieben im Buch der Jahr-Geschichten der Könige in Meden und Persen?
 
-**3.** Dann Mordechai der Jude war der andere nach dem König Ahasverus / und gros bey den Juden / und angenehm bey der Menge seiner Brüder : Er suchte das Gute für sein Volck / und redete zum Frieden für seinen gantzen Samen.
+**3.** Dann Mordechai der Jude war der andere nach dem König Ahasverus / und gros bey den Juden / und angenehm bey der Menge seiner Brüder: Er suchte das Gute für sein Volck / und redete zum Frieden für seinen gantzen Samen.
