@@ -32,7 +32,7 @@
 
 **11.** Welche auch sagten: Ihr Galiläische Männer, was stehet ihr und schauet gen Himmel? Dieser JEsus, welcher von euch weg in den Himmel aufgenommen ist, wird eben auf die Weise kommen, wie ihr ihn gesehen habt gen Himmel hingehen.
 
-**12.** Darauf kehrten sie wieder um gen Jerusalem, von dem Berg, der genennt wird des Oelgartens, welcher nahe bey Jerusalem und einen Sabbater⸗Weg davon ist.
+**12.** Darauf kehrten sie wieder um gen Jerusalem, von dem Berg, der genennt wird des Oelgartens, welcher nahe bey Jerusalem und einen Sabbater-Weg davon ist.
 
 **13.** Und da sie hinein kamen, stiegen sie auf das Obergemach, alwo stäts blieben Petrus, und Jacobus und Johannes, und Andreas, Philippus und Thomas, Bartholomäus und Matthäus, Jacobus Alfäi und Simon der Eiferer, und Judas Jacobi.
 
@@ -46,17 +46,17 @@
 
 **18.** Dieser nun erwarb zwar ein Ackerfeld von dem Lohn der Ungerechtigkeit; aber er ist hinabgestürtzet, und mitten entzwey geborsten, und hat alle sein Eingeweyd ausgeschüttet.
 
-**19.** Und es ist kund worden allen die zu Jerusalem wohnen, also daß dasselbe Ackerfeld auf ihre eigene Red⸗Art genennet wird Akeldama, das ist, Blut⸗Ackerfeld.
+**19.** Und es ist kund worden allen die zu Jerusalem wohnen, also daß dasselbe Ackerfeld auf ihre eigene Red-Art genennet wird Akeldama, das ist, Blut-Ackerfeld.
 
 **20.** Dann im Buch der Psalmen ist geschrieben: Seine Wohnstätte werde öde, und sey niemand der darinnen wohne!
 
-**21.** So muß nun einer von diesen Männern, die mit uns umgegangen in aller der Zeit, in welcher der HErr JEsus bey uns ist ein⸗ und ausgegangen,
+**21.** So muß nun einer von diesen Männern, die mit uns umgegangen in aller der Zeit, in welcher der HErr JEsus bey uns ist ein- und ausgegangen,
 
 **22.** Der von der Tauffe Johannis anfieng, bis auf den Tag an welchem er von uns weg aufgenommen worden, ein Zeuge seiner Auferstehung mit uns werden.
 
 **23.** Und sie stellten zween dar: den Josef, der da hieß Barsabas, welcher mit einem Zunamen Justus genennt wurde, und Matthiam.
 
-**24.** Und sie behteten und sprachen: Du HErr aller Hertzen⸗Kündiger, zeige einen von diesen zweyen an, welchen du auserwählet hast!
+**24.** Und sie behteten und sprachen: Du HErr aller Hertzen-Kündiger, zeige einen von diesen zweyen an, welchen du auserwählet hast!
 
 **25.** Um zu empfangen das Loos dieser Bedienung und Apostelschafft, wovon Judas abgetreten, daß er hingienge an seinen eigenen Ort.
 
@@ -76,11 +76,11 @@
 
 **5.** Es waren aber zu Jerusalem wohnende Juden, gottesfürchtige Männer, von allem Volck derer die unter dem Himmel sind.
 
-**6.** Als aber diese Stimme geschah, kam die Menge zusammen, und wurde bestürtzt, weil ein ieder sie mit seiner eigenen Red⸗Art reden hörte.
+**6.** Als aber diese Stimme geschah, kam die Menge zusammen, und wurde bestürtzt, weil ein ieder sie mit seiner eigenen Red-Art reden hörte.
 
 **7.** Sie erstauneten aber alle, verwunderten sich, und sprachen zu einander: Siehe sind nicht alle diese, die da reden, Galiläer?
 
-**8.** Wie hören wir sie dann ein ieglicher in unserer eigenen Red⸗Art darinnen wir gebohren sind?
+**8.** Wie hören wir sie dann ein ieglicher in unserer eigenen Red-Art darinnen wir gebohren sind?
 
 **9.** Parther und Meder und Elamiter und Einwohner von Mesopotamia, und von Judäa und Cappadocia, Ponto und Asia,
 
@@ -110,7 +110,7 @@
 
 **22.** Ihr Israelitische Männer, höret diese Worte! JEsum den Nazaräer, den Mann von GOtt, der sich bewiesen hat an euch, mit Kräfften, Wundern und Zeichen, die GOtt durch ihn mitten unter euch gethan hat, gleichwie auch ihr selbst wisset;
 
-**23.** Denselben, der durch den bestimmten Rath und Vor⸗Erkenntniß GOttes herausgegeben war, habt ihr genommen und durch die Hände der Ungerechten angehäfftet und umgebracht:
+**23.** Denselben, der durch den bestimmten Rath und Vor-Erkenntniß GOttes herausgegeben war, habt ihr genommen und durch die Hände der Ungerechten angehäfftet und umgebracht:
 
 **24.** Welchen GOTT auferwecket, und die Schmertzen des Todes aufgelöset hat, nachdem es nicht möglich war, daß er von ihm sollte vest gehalten werden.
 
@@ -148,7 +148,7 @@
 
 **41.** Welche nun sein Wort gerne annahmen, die wurden getaufft, und an demselben Tag bey drey tausend Seelen hinzugethan.
 
-**42.** Sie waren aber ämsig anhaltend in der Lehre der Aposteln und in der Gemeinschafft, und im Brod⸗brechen und in den Anbetungen.
+**42.** Sie waren aber ämsig anhaltend in der Lehre der Aposteln und in der Gemeinschafft, und im Brod-brechen und in den Anbetungen.
 
 **43.** Es kam auch alle Seele Furcht an: und viel Wunder und Zeichen geschahen durch die Aposteln.
 
@@ -156,7 +156,7 @@
 
 **45.** Und sie verkaufften die Güter und die Haabe, und theileten dieselbe allen aus, nachdem iemand nöthig hatte.
 
-**46.** Und sie hielten täglich an einmüthig in dem Tempel, brachen auch das Brod von Haus zu Haus, und nahmen Speise zusammen mit Frölichkeit und Hertzens⸗Einfalt,
+**46.** Und sie hielten täglich an einmüthig in dem Tempel, brachen auch das Brod von Haus zu Haus, und nahmen Speise zusammen mit Frölichkeit und Hertzens-Einfalt,
 
 **47.** Lobeten GOtt, und hatten Gnade bey dem gantzen Volck. Der HErr aber that täglich zu der Gemeine hinzu, die erhalten wurden.
 
@@ -184,7 +184,7 @@
 
 **10.** Sie kenneten ihn auch, daß es der wäre, der des Almosens wegen an der schönen Pforte des Tempels gesessen: und sie wurden mit Erstaunen und Entsetzen erfüllet, über dem was sich mit ihm zugetragen hatte.
 
-**11.** Da sich aber der gesund⸗gemachte Lahme vest an Petrum und Johannem hielt, lief alles Volck zu ihnen zusammen, in dem verdeckten Gang der Salomonis heisset, und waren gantz bestürtzt.
+**11.** Da sich aber der gesund-gemachte Lahme vest an Petrum und Johannem hielt, lief alles Volck zu ihnen zusammen, in dem verdeckten Gang der Salomonis heisset, und waren gantz bestürtzt.
 
 **12.** Als es aber Petrus sahe, antwortete er dem Volck: Ihr Israelitische Männer, was verwundert ihr euch hierüber? oder was sehet ihr so steiff auf uns, als hätten wir aus eigener Krafft oder Gottseligkeit denselben wandeln gemacht?
 
@@ -220,17 +220,17 @@
 
 *Erste Inquisition wider die Apostel.*
 
-**1.** Indem sie aber zum Volck redeten, traten die Priester und der Kriegs⸗Oberste des Tempels und die Sadducäer herbey zu ihnen:
+**1.** Indem sie aber zum Volck redeten, traten die Priester und der Kriegs-Oberste des Tempels und die Sadducäer herbey zu ihnen:
 
 **2.** Welche es verdroß, daß sie das Volck lehreten, und in JEsu die Aufferstehung aus den Todten verkündigten.
 
 **3.** Und sie legten die Hände an sie, und setzten sie in Verwahrung bis auf den morgenden Tag; dann es war schon Abend.
 
-**4.** Viele aber von denen die das Wort gehöret hatten glaubten, und die Zahl der Männer wurde bey fünf⸗tausend.
+**4.** Viele aber von denen die das Wort gehöret hatten glaubten, und die Zahl der Männer wurde bey fünf-tausend.
 
 **5.** Es geschahe aber auf den morgenden Tag, daß sich ihre Obersten und Aeltesten und Schrifftgelehrten zu Jerusalem versammleten:
 
-**6.** Beydes Annas der Oberst⸗Priester und Kajafas und Johannes und Alexander, und so viel ihrer waren aus dem oberpriesterlichen Geschlecht.
+**6.** Beydes Annas der Oberst-Priester und Kajafas und Johannes und Alexander, und so viel ihrer waren aus dem oberpriesterlichen Geschlecht.
 
 **7.** Und sie stellten sie in die Mitten, und forscheten: In welcher Krafft oder in welchem Namen habt ihr dieses gethan?
 
@@ -248,7 +248,7 @@
 
 **14.** Sie sahen aber den Menschen der geheylet war bey ihnen stehen, und hatten nichts dargegen zu sagen.
 
-**15.** Sie hiessen sie aber ausser der Raths⸗Versammlung weggehen, und überlegtens unter einander,
+**15.** Sie hiessen sie aber ausser der Raths-Versammlung weggehen, und überlegtens unter einander,
 
 **16.** Und sprachen: Was sollen wir mit diesen Leuten machen? Denn daß ein bekanntes Zeichen durch sie geschehen sey, ist allen Einwohnern Jerusalems offenbar, und wir könnens nicht läugnen.
 
@@ -264,7 +264,7 @@
 
 **22.** Dann der Mensch war mehr als vierzig Jahr alt, an welchem dieses Zeichen der Gesundmachung geschehen war.
 
-**23.** Als sie aber losgelassen waren, kamen sie zu den Ihrigen, und verkündigten, was die Ober⸗Priester und die Aeltesten zu ihnen gesagt.
+**23.** Als sie aber losgelassen waren, kamen sie zu den Ihrigen, und verkündigten, was die Ober-Priester und die Aeltesten zu ihnen gesagt.
 
 **24.** Als sie es aber gehöret, huben sie einmüthig die Stimme auf zu GOtt, und sprachen: HErr, du bist der GOtt, der den Himmel und die Erde und das Meer, und alles was in denselben ist, gemacht hat!
 
@@ -286,7 +286,7 @@
 
 **33.** Und mit groser Krafft statteten die Apostel das Zeugniß der Auferstehung des HErrn JEsu ab, und war grose Gnade ob ihnen allen.
 
-**34.** Dann es war auch keiner bedürfftig unter ihnen: dann soviel ihrer Feld⸗Güter oder Häuser besassen, die verkaufftens, und brachten den Werth des Verkaufften;
+**34.** Dann es war auch keiner bedürfftig unter ihnen: dann soviel ihrer Feld-Güter oder Häuser besassen, die verkaufftens, und brachten den Werth des Verkaufften;
 
 **35.** Und legtens zu der Apostel Füssen: man theilte aber einem ieden aus, nachdem iemand es nöthig hatte.
 
@@ -330,7 +330,7 @@
 
 **16.** Es kam aber auch die Menge der umliegenden Städte gen Jerusalem zusammen, und brachten Krancke und die von unreinen Geistern beunruhiget waren, welche alle geheylet wurden.
 
-**17.** Der Ober⸗Priester aber stund auf, und alle die mit ihm waren, (welches war die Secte der Sadducäer,) und wurden erfüllet mit Eifer:
+**17.** Der Ober-Priester aber stund auf, und alle die mit ihm waren, (welches war die Secte der Sadducäer,) und wurden erfüllet mit Eifer:
 
 **18.** Und legten ihre Hände an die Apostel, und setzten sie in die gemeine Verwahrung.
 
@@ -338,19 +338,19 @@
 
 **20.** Gehet hin, und stellet euch dar, und redet im Tempel zum Volck alle die Worte dieses Lebens.
 
-**21.** Als sie es aber gehöret hatten, giengen sie bey frühem Morgen in den Tempel hinein, und lehreten. Als aber der Ober⸗Priester herbeykam, und die mit ihm waren, riefen sie die Raths⸗Versammlung und alle die Aeltesten der Kinder Israels zusammen, und sandten in das Gefängniß, sie herbey zu führen.
+**21.** Als sie es aber gehöret hatten, giengen sie bey frühem Morgen in den Tempel hinein, und lehreten. Als aber der Ober-Priester herbeykam, und die mit ihm waren, riefen sie die Raths-Versammlung und alle die Aeltesten der Kinder Israels zusammen, und sandten in das Gefängniß, sie herbey zu führen.
 
 **22.** Als aber die Diener herbeykamen, fanden sie dieselben nicht in dem Gefängniß: sie kehrten aber wieder um, und verkündigtens,
 
 **23.** Und sprachen: Das Gefängniß haben wir zwar verschlossen gefunden mit aller Versicherung, und die Hüter ausserhalb stehen vor den Thüren; als wir aber aufthaten, fanden wir niemand drinnen.
 
-**24.** Als aber beydes der Priester und der Kriegs⸗Oberste des Tempels und die Ober⸗Priester diese Worte höreten, waren sie stutzig ihrethalben, was doch dieses werden wollte.
+**24.** Als aber beydes der Priester und der Kriegs-Oberste des Tempels und die Ober-Priester diese Worte höreten, waren sie stutzig ihrethalben, was doch dieses werden wollte.
 
 **25.** Es kam aber einer herbey, verkündigte ihnen und sprach: Siehe die Männer die ihr in das Gefängniß gelegt habt, stehen im Tempel und lehren das Volck.
 
-**26.** Da gieng der Kriegs⸗Oberste mit den Dienern hin, und führte sie herzu, nicht mit Gewalt: dann sie förchteten sich für dem Volck, daß sie nicht gesteiniget würden.
+**26.** Da gieng der Kriegs-Oberste mit den Dienern hin, und führte sie herzu, nicht mit Gewalt: dann sie förchteten sich für dem Volck, daß sie nicht gesteiniget würden.
 
-**27.** Nachdem sie sie aber hergeführt hatten, stellten sie dieselben dar in der Raths⸗Versammlung, und der Ober⸗Priester fragte sie,
+**27.** Nachdem sie sie aber hergeführt hatten, stellten sie dieselben dar in der Raths-Versammlung, und der Ober-Priester fragte sie,
 
 **28.** Und sprach: Haben wir euch nicht ernstlich befohlen, nicht zu lehren in diesem Namen? und siehe ihr habt Jerusalem erfüllet mit eurer Lehre, und wollt dieses Menschen Blut über uns führen!
 
@@ -358,13 +358,13 @@
 
 **30.** Der GOtt unserer Väter hat JEsum auferweckt, welchen ihr getödtet und ans Holtz gehängt habt.
 
-**31.** Diesen hat GOtt zum Ertz⸗Hertzog und Heyland erhöhet durch seine Rechte, um dem Israel zu geben Sinnes⸗Aenderung und Erlassung der Sünden.
+**31.** Diesen hat GOtt zum Ertz-Hertzog und Heyland erhöhet durch seine Rechte, um dem Israel zu geben Sinnes-Aenderung und Erlassung der Sünden.
 
 **32.** Und von diesen Dingen sind wir seine Zeugen; aber auch der H. Geist, welchen GOtt gegeben hat denen die ihm gehorchen.
 
 **33.** Als sie es aber höreten, wurden sie durchsäget, und berathschlagten sich sie umzubringen.
 
-**34.** Ein gewisser Pharisäer aber, mit Namen Gamaliel, ein Gesetz⸗Lehrer der allem Volck werth war, stund in der Raths⸗Versammlung auf, und hieß die Apostel ein wenig hinausthun;
+**34.** Ein gewisser Pharisäer aber, mit Namen Gamaliel, ein Gesetz-Lehrer der allem Volck werth war, stund in der Raths-Versammlung auf, und hieß die Apostel ein wenig hinausthun;
 
 **35.** Und sprach zu ihnen: Ihr Israelitische Männer, habt auf euch selbst Achtung in Ansehung dieser Menschen, was ihr thun wollet!
 
@@ -378,13 +378,13 @@
 
 **40.** Sie aber gehorchten ihm; und riefen die Apostel zu sich, peitschten sie, und befahlen ihnen, nicht zu reden in dem Namen JEsu, und liessen sie los.
 
-**41.** Sie nun giengen freudig von dem Angesicht der Raths⸗Versammlung weg, daß sie waren gewürdiget worden um seines Namens willen geschmähet zu werden:
+**41.** Sie nun giengen freudig von dem Angesicht der Raths-Versammlung weg, daß sie waren gewürdiget worden um seines Namens willen geschmähet zu werden:
 
 **42.** Und höreten nicht auf alle Tage im Tempel und hin und wider in den Häusern zu lehren, und das Evangelium von JEsu Christo zu verkündigen.
 
 ### Das VI. Capitel
 
-*Armen⸗Versorgung in der ersten Kirche. Stefani Historie.*
+*Armen-Versorgung in der ersten Kirche. Stefani Historie.*
 
 **1.** In denselbigen Tagen aber, da die Jünger sich vermehreten, geschah ein Genurmel der Griechischen Juden wider die Hebräischen, weil ihre Widwen in der täglichen Bedienung übersehen wurden.
 
@@ -398,7 +398,7 @@
 
 **6.** Welche sie vors Angesicht der Apostel stelleten: und sie behteten und legten ihnen die Hände auf.
 
-**7.** Und das Wort GOttes wuchs, und die Zahl der Jünger vermehrete sich sehr zu Jerusalem: auch vieles Priester⸗Volck wurden dem Glauben gehorsam.
+**7.** Und das Wort GOttes wuchs, und die Zahl der Jünger vermehrete sich sehr zu Jerusalem: auch vieles Priester-Volck wurden dem Glauben gehorsam.
 
 **8.** Stefanus aber voll Glaubens und Krafft, thät Wunder und grose Zeichen im Volck.
 
@@ -408,19 +408,19 @@
 
 **11.** Da stelleten sie Männer an, die sprachen: Wir haben ihn gehört Lästerworte reden wider Mosen und wider GOtt.
 
-**12.** Und sie bewegten zugleich das Volck und die Aeltesten und die Schrifftgelehrten, und traten herbey, und riessen ihn hin, und führten ihn in die Raths⸗Versammlung;
+**12.** Und sie bewegten zugleich das Volck und die Aeltesten und die Schrifftgelehrten, und traten herbey, und riessen ihn hin, und führten ihn in die Raths-Versammlung;
 
 **13.** Stelleten auch falsche Zeugen dar, die sprachen: Dieser Mensch höret nicht auf Lästerworte zu reden wider diesen heiligen Ort und wider das Gesetz!
 
 **14.** Denn wir haben ihn hören sagen, daß JEsus dieser Nazaräer diesen Ort werde zerstören, und die Gebräuche verändern, die uns Moses überliefert hat.
 
-**15.** Und alle die in der Raths⸗Versammlung sassen sahen steiff auf ihn, und sahen sein Angesicht wie eines Engels Angesicht.
+**15.** Und alle die in der Raths-Versammlung sassen sahen steiff auf ihn, und sahen sein Angesicht wie eines Engels Angesicht.
 
 ### Das VII. Capitel
 
 *Stefani Schutzrede.*
 
-**1.** Der Oberst⸗Priester aber sprach: ob sich dann diese Dinge also verhielten?
+**1.** Der Oberst-Priester aber sprach: ob sich dann diese Dinge also verhielten?
 
 **2.** Er aber sprach: Ihr Männer, Brüder und Väter, höret zu! Der GOtt der Herrlichkeit erschien unserm Vater Abraham, da er in Mesopotamien war, ehe er in Charan wohnete;
 
@@ -478,7 +478,7 @@
 
 **29.** Moses aber flohe auf diß Wort, und ward ein Fremdling im Lande Madian, alwo er zween Söhne zeugete.
 
-**30.** Und da vierzig Jahr erfüllet waren, erschien ihm in der Wüsten des Bergs Sina des HErrn Engel in einer Feurflamme eines Brombeer⸗Busches.
+**30.** Und da vierzig Jahr erfüllet waren, erschien ihm in der Wüsten des Bergs Sina des HErrn Engel in einer Feurflamme eines Brombeer-Busches.
 
 **31.** Als es aber Moses sahe, verwunderte er sich über das Gesicht. Da er aber herzu gieng, es zu betrachten, geschahe eine Stimme des HErrn zu ihm:
 
@@ -500,9 +500,9 @@
 
 **40.** Und sprachen zu Aaron: Mache uns Götter, die vor uns hergehen! Dann wir wissen nicht, was diesem Mosi, der uns aus Egyptenland geführet, widerfahren ist.
 
-**41.** Und sie machten ein Kalb in denselbigen Tagen, und opfferten dem Götzen ein Schlacht⸗Opffer, und waren frölich in den Wercken ihrer Hände.
+**41.** Und sie machten ein Kalb in denselbigen Tagen, und opfferten dem Götzen ein Schlacht-Opffer, und waren frölich in den Wercken ihrer Hände.
 
-**42.** GOtt aber wandte sich, und übergab sie zu dienen dem Heer des Himmels, gleichwie geschrieben ist im Buch der Profeten: Habt ihr, du Haus Israel, mir Schlacht⸗Opffer und Opffer dargebracht, die vierzig Jahr in der Wüsten?
+**42.** GOtt aber wandte sich, und übergab sie zu dienen dem Heer des Himmels, gleichwie geschrieben ist im Buch der Profeten: Habt ihr, du Haus Israel, mir Schlacht-Opffer und Opffer dargebracht, die vierzig Jahr in der Wüsten?
 
 **43.** Ja ihr nahmet auf euch die Hütte Molochs, und das Gestirn eures Gottes Remfan, die Bilder die ihr machtet vor ihnen anzubeten. Darum will ich euch hinüberführen jenseit Babylon!
 
@@ -542,7 +542,7 @@
 
 ### Das VIII. Capitel
 
-*Folgen des Tods Stefani. Böser Hertzens⸗Grund Simons des Zauberers. Bekehrung des Kämmerers aus Morenland.*
+*Folgen des Tods Stefani. Böser Hertzens-Grund Simons des Zauberers. Bekehrung des Kämmerers aus Morenland.*
 
 **1.** Saulus aber hatte mit ein Wolgefallen an seiner Tödung. Es geschah aber an demselbigen Tag eine grose Verfolgung über die Gemeine die zu Jerusalem war; und sie wurden alle zerstreuet durch die Länder Judää und Samariä, ausgenommen die Apostel.
 
@@ -578,7 +578,7 @@
 
 **17.** Alsdann legten sie die Hände auf sie, und sie empfiengen den H. Geist.
 
-**18.** Als aber Simon sahe, daß durch die Händ⸗Aufflegung der Apostel der H. Geist gegeben wurde, bot er ihnen Gelt an;
+**18.** Als aber Simon sahe, daß durch die Händ-Aufflegung der Apostel der H. Geist gegeben wurde, bot er ihnen Gelt an;
 
 **19.** Und sprach: Gebet mir auch diese Macht, daß, wann ich iemand die Hände aufflege, er den H. Geist empfangen möge.
 
@@ -626,9 +626,9 @@
 
 ### Das IX. Capitel
 
-*Pauli Bekehrung und erste Verfolgungen: Petri Wunder⸗Wirckung an Enea und der Tabitha.*
+*Pauli Bekehrung und erste Verfolgungen: Petri Wunder-Wirckung an Enea und der Tabitha.*
 
-**1.** Saulus aber schnaubete noch mit Drohen und Morden wider die Jünger des HErrn, und gieng hin zum Ober⸗Priester,
+**1.** Saulus aber schnaubete noch mit Drohen und Morden wider die Jünger des HErrn, und gieng hin zum Ober-Priester,
 
 **2.** Und bat um Briefe von ihm gen Damascum an die Synagogen, damit, wann er einige, sowol Männer als Weiber, die des Wegs waren, finden mögte, er sie gebunden führete gen Jerusalem.
 
@@ -640,7 +640,7 @@
 
 **6.** Und er sprach zitterend und bebend: HErr, was willt du daß ich thun soll? Und der HErr sprach zu ihm: Stehe auf und gehe in die Stadt hinein, so wird dir gesagt werden, was du thun sollt.
 
-**7.** Die Männer aber, die seine Reys⸗Gefährten waren, stunden bestürtzt, und hörten zwar die Stimme, sahen aber niemand.
+**7.** Die Männer aber, die seine Reys-Gefährten waren, stunden bestürtzt, und hörten zwar die Stimme, sahen aber niemand.
 
 **8.** Saulus aber stund von der Erden auf: da er aber seine Augen aufthat, sahe er niemand. Sie führten ihn aber bey der Hand, und brachten ihn gen Damascum.
 
@@ -654,7 +654,7 @@
 
 **13.** Ananias aber antwortete: HErr, ich habe von vielen gehöret von diesem Mann, wie viel Böses er deinen Heiligen in Jerusalem gethan.
 
-**14.** Und allhier hat er Gewalt von den Ober⸗Priestern, zu binden alle die deinen Namen anrufen.
+**14.** Und allhier hat er Gewalt von den Ober-Priestern, zu binden alle die deinen Namen anrufen.
 
 **15.** Der HErr aber sprach zu ihm: Gehe hin, dann dieser ist mir ein auserwähltes Gefäß, um meinen Namen zu tragen vor den Heyden und Königen und den Kindern Israels.
 
@@ -668,7 +668,7 @@
 
 **20.** Und alsobald verkündigte er Christum in den Synagogen, daß dieser GOttes Sohn wäre.
 
-**21.** Es erstaunten aber alle die es höreten, und sprachen: Ists dieser nicht, der zu Jerusalem verstörete, die diesen Namen anrufen, und eben deßwegen hieher gekommen, daß er dieselben gebunden hinführete zu den Ober⸗Priestern?
+**21.** Es erstaunten aber alle die es höreten, und sprachen: Ists dieser nicht, der zu Jerusalem verstörete, die diesen Namen anrufen, und eben deßwegen hieher gekommen, daß er dieselben gebunden hinführete zu den Ober-Priestern?
 
 **22.** Saulus aber ward ie mehr bekräfftiget, und trieb die Juden ein, die zu Damasco wohneten, indem er bewies, daß dieser der Christus wäre.
 
@@ -700,11 +700,11 @@
 
 **36.** In Joppe aber war eine gewisse Jüngerin, mit Namen Tabitha, welche verdolmetscht genannt wird Rehe: diese war voll guter Wercke und Almosen, die sie that.
 
-**37.** Es geschahe aber in denselbigen Tagen, daß dieselbe kranck wurde und starb. Als sie aber dieselbe gewaschen, legten sie sie ins Ober⸗Gemach.
+**37.** Es geschahe aber in denselbigen Tagen, daß dieselbe kranck wurde und starb. Als sie aber dieselbe gewaschen, legten sie sie ins Ober-Gemach.
 
 **38.** Indem aber Lydda nahe bey Joppe ist, höreten die Jünger, daß Petrus daselbst wäre, und sandten zween Männer zu ihm, und baten, daß er sich nicht säumen mögte, bis zu ihnen hinüber zu kommen.
 
-**39.** Petrus aber stund auf und gieng mit ihnen: welchen sie, da er angekommen, hinaufführten in das Ober⸗Gemach; und es stellten sich bey ihn alle die Widwen, und weyneten, und zeigeten Röcke und Kleider, welche die Rehe machte, da sie bey ihnen war.
+**39.** Petrus aber stund auf und gieng mit ihnen: welchen sie, da er angekommen, hinaufführten in das Ober-Gemach; und es stellten sich bey ihn alle die Widwen, und weyneten, und zeigeten Röcke und Kleider, welche die Rehe machte, da sie bey ihnen war.
 
 **40.** Als aber Petrus alle hinausgetrieben, legte er sich auf die Knie und behtete; und er kehrte sich hin zum Leichnam, und sprach: Tabitha stehe auf! Sie aber that ihre Augen auf, und als sie Petrum sahe, setzte sie sich wieder.
 
@@ -720,7 +720,7 @@
 
 **1.** Es war aber ein gewisser Mann zu Cäsarea, mit Namen Cornelius, ein Hauptmann über hundert, von der Schaar die die Italiänische genennt wird:
 
-**2.** Gottesdienstlich und gottsfürchtig, mit seinem gantzen Haus; der auch dem Volck viel Barmhertzigkeits⸗Wercke that, und unaufhörlich zu GOtt behtete.
+**2.** Gottesdienstlich und gottsfürchtig, mit seinem gantzen Haus; der auch dem Volck viel Barmhertzigkeits-Wercke that, und unaufhörlich zu GOtt behtete.
 
 **3.** Der sahe in einem Gesicht offenbarlich, um die neunte Stunde am Tage, einen Engel GOttes zu ihm hineinkommen, und zu ihm sagen: Cornelie!
 
@@ -738,7 +738,7 @@
 
 **10.** Er ward aber hungerig, und wollte gern essen. Indem sie aber zubereiteten, fiel er in eine Entzückung.
 
-**11.** Und er sahe den Himmel geöffnet, und über ihn herabkommen ein gewiß Gefäß, wie ein gros Lein⸗Tuch, an den vier Ecken gebunden, und auf die Erde niedergelassen.
+**11.** Und er sahe den Himmel geöffnet, und über ihn herabkommen ein gewiß Gefäß, wie ein gros Lein-Tuch, an den vier Ecken gebunden, und auf die Erde niedergelassen.
 
 **12.** In welchem waren allerley vierfüssige Thiere der Erden, auch wilde und kriechende, und Vögel des Himmels.
 
@@ -750,7 +750,7 @@
 
 **16.** Diß aber geschahe zu drey malen: und das Gefäß ward wieder in den Himmel hinaufgenommen.
 
-**17.** Als aber Petrus in sich selbst zweifelte, was doch das Gesicht seyn mögte, das er gesehen; siehe da fragten die Männer, die von Cornelio gesandt waren, nach Simonis Haus, und stunden an der Vorhoff⸗Thür!
+**17.** Als aber Petrus in sich selbst zweifelte, was doch das Gesicht seyn mögte, das er gesehen; siehe da fragten die Männer, die von Cornelio gesandt waren, nach Simonis Haus, und stunden an der Vorhoff-Thür!
 
 **18.** Und sie riefen und erkundigten sich, ob Simon, mit dem Zunamen Petrus, alda zur Herberg wäre?
 
@@ -776,7 +776,7 @@
 
 **29.** Darum bin ich auch ohne Widerrede gekommen, als ich entboten worden. So frage ich nun, um was für einer Sache willen ihr mich entboten habt?
 
-**30.** Und Cornelius sprach: Seiter dem vierten Tag bis auf diese Stunde fastete ich, und um die neunte Stunde behtete ich in meinem Haus; und siehe da stund ein Mann vor mir in einem hell⸗leuchtenden Kleid,
+**30.** Und Cornelius sprach: Seiter dem vierten Tag bis auf diese Stunde fastete ich, und um die neunte Stunde behtete ich in meinem Haus; und siehe da stund ein Mann vor mir in einem hell-leuchtenden Kleid,
 
 **31.** Und sprach: Cornelie, dein Gebeht ist erhöret, und deiner Almosen ist gedacht vor GOttes Angesicht.
 
@@ -852,7 +852,7 @@
 
 **17.** So nun GOtt ihnen eine gleichmässige Gabe gegeben, wie auch uns, die wir an den HErrn JEsum Christ geglaubet haben; wer war dann ich? mächtig GOtt zu wehren?
 
-**18.** Als sie aber dieses gehöret, schwiegen sie still, verherrlichten GOtt, und sprachen: So hat dann GOtt auch den Heyden die Sinnes⸗Aenderung gegeben zum Leben!
+**18.** Als sie aber dieses gehöret, schwiegen sie still, verherrlichten GOtt, und sprachen: So hat dann GOtt auch den Heyden die Sinnes-Aenderung gegeben zum Leben!
 
 **19.** Die nun zerstreuet waren durch die Trübsal so über Stefano entstanden, giengen durchhin bis gen Phönicien und Cypern und Antiochia, und sagten das Wort niemand, als nur den Juden allein.
 
@@ -902,13 +902,13 @@
 
 **10.** Als sie aber durch die erste und zweyte Wache durchgegangen waren, kamen sie zu der eisernen Pforte, die zur Stadt führete, welche sich ihnen von ihr selbst eröffnete. Und als sie herausgekommen, giengen sie eine Gasse fort, und alsobald wiech der Engel von ihm weg.
 
-**11.** Und als Petrus bey ihm selbst war, sprach er: Nun weiß ich wahrhafftig, daß der HErr seinen Engel ausgesandt, und mich herausgerissen hat aus der Hand Herodis und allem dem Erwarten des Juden⸗Volcks!
+**11.** Und als Petrus bey ihm selbst war, sprach er: Nun weiß ich wahrhafftig, daß der HErr seinen Engel ausgesandt, und mich herausgerissen hat aus der Hand Herodis und allem dem Erwarten des Juden-Volcks!
 
 **12.** Und nachdem ers gewahr wurde, kam er an das Haus Mariä, der Mutter Johannis, der mit dem Zunamen Marcus hieß, alwo viele versammlet waren und behteten.
 
 **13.** Als aber Petrus an die Thür des Vorhoffs klopffte, kam eine Magd herbey zu horchen, mit Namen Rode.
 
-**14.** Und als sie des Petri Stimm erkannte, machte sie für Freuden die Vorhoffs⸗Thür nicht auf, sondern lief hinein und verkündigte, daß Petrus vor der Vorhoffs⸗Thür stünde.
+**14.** Und als sie des Petri Stimm erkannte, machte sie für Freuden die Vorhoffs-Thür nicht auf, sondern lief hinein und verkündigte, daß Petrus vor der Vorhoffs-Thür stünde.
 
 **15.** Sie aber sprachen zu ihr: Du bist rasend! Sie aber bekräfftigte, daß es so wäre. Sie aber sprachen: Es ist sein Engel.
 
@@ -962,7 +962,7 @@
 
 **13.** Als aber die so um Paulum waren wieder von Pafo gefahren, kamen sie gen Pergen in Pamphylia. Johannes aber gieng von ihnen ab, und kehrte wieder gen Jerusalem.
 
-**14.** Sie giengen aber von Pergen durchhin, und kamen gen Antiochien in Pisidien, und giengen am Sabbather⸗Tag in die Synagog hinein, und setzten sich nieder.
+**14.** Sie giengen aber von Pergen durchhin, und kamen gen Antiochien in Pisidien, und giengen am Sabbather-Tag in die Synagog hinein, und setzten sich nieder.
 
 **15.** Nach dem Lesen aber des Gesetzes und der Profeten sandten die Obersten der Synagog zu ihnen, und sprachen: Ihr Männer, ihr Brüder, so ein Wort der Vermahnung zum Volck in euch ist, so sagets her.
 
@@ -982,7 +982,7 @@
 
 **23.** Von dessen Samen hat GOtt nach der Verheissung dem Israel den Heyland JEsum erwecket.
 
-**24.** Da Johannes vor dem Angesicht seines Eingangs die Taufe der Sinnes⸗Aenderung dem gantzen Volck Israel zuvor verkündigte.
+**24.** Da Johannes vor dem Angesicht seines Eingangs die Taufe der Sinnes-Aenderung dem gantzen Volck Israel zuvor verkündigte.
 
 **25.** Als aber Johannes den Lauff erfüllete, sprach er: Wer meynet ihr daß ich sey? Ich bins nicht. Aber siehe er kommt nach mir; dessen Schuh von den Füssen loszumachen ich nicht würdig bin.
 
@@ -1002,7 +1002,7 @@
 
 **33.** Wie auch in dem zweyten Psalm geschrieben ist: Du bist mein Sohn, heute hab ich dich gezeuget.
 
-**34.** Daß er ihn aber hat aus den Todten auferwecket, daß er fort nicht mehr in die Verwesung zurückkehren wird, hat er also gesagt: Ich will euch die Glaubens⸗Heiligthümer Davids geben.
+**34.** Daß er ihn aber hat aus den Todten auferwecket, daß er fort nicht mehr in die Verwesung zurückkehren wird, hat er also gesagt: Ich will euch die Glaubens-Heiligthümer Davids geben.
 
 **35.** Darum spricht er auch in einem andern: Du wirst deinen Heiligen nicht hingeben, die Verwesung zu sehen.
 
@@ -1068,7 +1068,7 @@
 
 **12.** Und sie nenneten den Barnabam Jupiter, den Paulum aber Mercurius, dieweil er der vornehmste Sprecher war.
 
-**13.** Der Priester aber des Jupiters, der vor ihrer Stadt war, brachte Ochsen und Kräntze an die Vor⸗Pforten, und wollte mit dem Volck Opffer schlachten.
+**13.** Der Priester aber des Jupiters, der vor ihrer Stadt war, brachte Ochsen und Kräntze an die Vor-Pforten, und wollte mit dem Volck Opffer schlachten.
 
 **14.** Da es aber die Apostel, Barnabas und Paulus, höreten, zerrissen sie ihre Kleider, und sprungen unter das Volck, schryen,
 
@@ -1160,7 +1160,7 @@
 
 **28.** Dann es hat den H. Geist und uns gut gedäucht, keine weitere Beschwerung euch aufzulegen, dann nur diese nöthige Stücke:
 
-**29.** Daß ihr euch enthaltet von Götzen⸗Opffern und Blut und Ersticktem und Hurerey: von welchen Dingen so ihr euch bewahret, so werdet ihr wol thun. Gehabt euch wol.
+**29.** Daß ihr euch enthaltet von Götzen-Opffern und Blut und Ersticktem und Hurerey: von welchen Dingen so ihr euch bewahret, so werdet ihr wol thun. Gehabt euch wol.
 
 **30.** Als man sie nun gehen lassen, kamen sie gen Antiochien, und versammleten die Menge, und überreichten den Brief.
 
@@ -1188,7 +1188,7 @@
 
 ### Das XVI. Capitel
 
-*Timothei erstes Christenthum: Pauli Beruf in Macedonien, da zu Philippis Lydia bekehret, ein Wahrsager⸗Geist ausgetrieben, eine Verfolgung darüber erreget, und der Kärckermeister gewonnen wird.*
+*Timothei erstes Christenthum: Pauli Beruf in Macedonien, da zu Philippis Lydia bekehret, ein Wahrsager-Geist ausgetrieben, eine Verfolgung darüber erreget, und der Kärckermeister gewonnen wird.*
 
 **1.** Er kam aber hinab gen Derben und Lystram, und siehe daselbst war ein gewisser Jünger, mit Namen Timotheus, ein Sohn eines glaubigen Jüdischen Weibes, aber eines Griechischen Vaters.
 
@@ -1212,15 +1212,15 @@
 
 **11.** Als wir nun von Troada wegführen, kamen wir gerades Lauffs gen Samothracen, und des folgenden Tags gen Neapolis;
 
-**12.** Und von dannen gen Philippis, welche ist die Hauptstadt des Land⸗Theils von Macedonien, eine neu⸗besetzte Stadt. Wir hielten uns aber in dieser Stadt etliche Tage auf.
+**12.** Und von dannen gen Philippis, welche ist die Hauptstadt des Land-Theils von Macedonien, eine neu-besetzte Stadt. Wir hielten uns aber in dieser Stadt etliche Tage auf.
 
-**13.** Und am Tage der Sabbater giengen wir hinaus vor die Stadt an den Strom, wo man dafür hielte daß ein Beht⸗Haus wäre, und wir setzten uns, und redeten mit den Weibern die zusammen gekommen waren.
+**13.** Und am Tage der Sabbater giengen wir hinaus vor die Stadt an den Strom, wo man dafür hielte daß ein Beht-Haus wäre, und wir setzten uns, und redeten mit den Weibern die zusammen gekommen waren.
 
-**14.** Und ein gewisses Weib, mit Namen Lydia, eine Purpur⸗Krämerin, der Stadt der Thyatirer, die GOtt förchtete, hörete zu; dero Hertz der HErr eröffnete, daß sie Acht hatte auf das was von Paulo geredet wurde.
+**14.** Und ein gewisses Weib, mit Namen Lydia, eine Purpur-Krämerin, der Stadt der Thyatirer, die GOtt förchtete, hörete zu; dero Hertz der HErr eröffnete, daß sie Acht hatte auf das was von Paulo geredet wurde.
 
 **15.** Als sie aber und ihr Haus getaufft war, bat sie und sprach: Wann ihr geurtheilet, daß ich dem HErrn getreu sey, so kommet in mein Haus herein, und bleibet da. Und sie nöthigte uns mit Gewalt.
 
-**16.** Es geschahe aber, da wir zum Gebeht giengen, daß uns eine gewisse Magd, die einen Wahrsager⸗Geist hatte, begegnete, welche ihren Herren grosen Gewinn zubrachte mit Wahrsagen.
+**16.** Es geschahe aber, da wir zum Gebeht giengen, daß uns eine gewisse Magd, die einen Wahrsager-Geist hatte, begegnete, welche ihren Herren grosen Gewinn zubrachte mit Wahrsagen.
 
 **17.** Diese folgte Paulo und uns nach, schrye und sprach: Diese Menschen sind Knechte GOttes des Allerhöchsten, welche uns den Weg des Heyls verkündigen!
 
@@ -1228,21 +1228,21 @@
 
 **19.** Als aber ihre Herren sahen, daß die Hoffnung ihres Gewinns war ausgegangen, griffen sie den Paulum und Silam, und zogen sie auf den Marckt vor die Obersten,
 
-**20.** Und führten sie zu den Kriegs⸗Obersten, und sprachen: Diese Menschen verwirren unsere Stadt, und sind Juden;
+**20.** Und führten sie zu den Kriegs-Obersten, und sprachen: Diese Menschen verwirren unsere Stadt, und sind Juden;
 
 **21.** Und verkündigen Gebräuche, die uns nicht erlaubt sind anzunehmen noch zu thun, weil wir Römer sind!
 
-**22.** Und das Volck stund mit einander auf wider sie; und die Kriegs⸗Obersten rieffen ihnen die Kleider ab, und hiessen sie stäupen.
+**22.** Und das Volck stund mit einander auf wider sie; und die Kriegs-Obersten rieffen ihnen die Kleider ab, und hiessen sie stäupen.
 
-**23.** Und da sie ihnen mit vielen Streichen zugesetzt, warffen sie sie ins Gefängniß, und befahlen dem Gefangen⸗Verwahrer, sie gewiß zu halten.
+**23.** Und da sie ihnen mit vielen Streichen zugesetzt, warffen sie sie ins Gefängniß, und befahlen dem Gefangen-Verwahrer, sie gewiß zu halten.
 
-**24.** Welcher, als er solchen Befehl empfangen, sie in das innerste Gefängniß warff, und ihre Füsse im Holtz⸗Stock vest machte.
+**24.** Welcher, als er solchen Befehl empfangen, sie in das innerste Gefängniß warff, und ihre Füsse im Holtz-Stock vest machte.
 
 **25.** Um die Mitternacht aber behteten Paulus und Silas, und lobten GOtt mit Gesängen: und die Gefangenen hörten ihnen zu.
 
 **26.** Plötzlich aber geschah ein groses Erdbeben, also daß auch die Grundvesten des Gefängnisses beweget wurden: und alsobald öffneten sich alle Thüren, und aller Bande löseten sich auf.
 
-**27.** Als aber der Gefangen⸗Verwahrer aus dem Schlaf erwachte, und sahe, daß die Thüren des Gefängnisses geöffnet waren, zog er ein Schwerdt aus, und wollte sich selbst umbringen, weil er meynte, die Gefangenen wären entflohen.
+**27.** Als aber der Gefangen-Verwahrer aus dem Schlaf erwachte, und sahe, daß die Thüren des Gefängnisses geöffnet waren, zog er ein Schwerdt aus, und wollte sich selbst umbringen, weil er meynte, die Gefangenen wären entflohen.
 
 **28.** Paulus aber rief mit groser Stimme und sprach: Thue dir nichts übels; dann wir sind alle hier!
 
@@ -1258,13 +1258,13 @@
 
 **34.** Und als er sie in sein Haus hinaufgeführt, setzte er einen Tisch dar, und hüpffte vor Freuden, weil er mit seinem gantzen Haus an GOtt glaubig worden.
 
-**35.** Als es aber Tag worden, sandten die Kriegs⸗Obersten die Stecken⸗Knechte, und sprachen: Laß diese Leute los!
+**35.** Als es aber Tag worden, sandten die Kriegs-Obersten die Stecken-Knechte, und sprachen: Laß diese Leute los!
 
-**36.** Und der Gefangen⸗Verwahrer verkündigte diese Worte an Paulum: Die Kriegs⸗Obersten haben hergesandt, daß ihr sollt losgelassen werden. So kommt dann nun heraus, und gehet hin im Frieden.
+**36.** Und der Gefangen-Verwahrer verkündigte diese Worte an Paulum: Die Kriegs-Obersten haben hergesandt, daß ihr sollt losgelassen werden. So kommt dann nun heraus, und gehet hin im Frieden.
 
 **37.** Paulus aber sprach zu ihnen: Sie haben uns unverurtheilt offentlich gepeitschet, die wir doch Römische Leute sind, und ins Gefängniß geworffen; und nun wollen sie uns heimlich austreiben? Nicht also, sondern sie mögen selber kommen, und uns ausführen.
 
-**38.** Die Stecken⸗Knechte aber verkündigten diese Worte den Kriegs⸗Obersten wieder; und sie furchten sich, als sie höreten, daß sie Römer wären.
+**38.** Die Stecken-Knechte aber verkündigten diese Worte den Kriegs-Obersten wieder; und sie furchten sich, als sie höreten, daß sie Römer wären.
 
 **39.** Und sie kamen und riefen dieselben herbey, und führten sie heraus, und baten sie, aus der Stadt zu gehen.
 
@@ -1282,7 +1282,7 @@
 
 **4.** Und etliche aus ihnen nahmen es für bekannt an, und geselleten sich zu Paulo und Sila, auch der gottesdienstlichen Griechen eine grose Menge, und der fürnehmsten Weiber nicht wenige.
 
-**5.** Die ungehorsamen Juden aber eiferten aus Neid, und nahmen zu sich einige böse Männer des Marckt⸗Volcks, und machten eine Rotte, und einen Lärmen in der Stadt: und sie stelleten sich vor das Haus Jasons, und suchten sie unter das Volck zu führen.
+**5.** Die ungehorsamen Juden aber eiferten aus Neid, und nahmen zu sich einige böse Männer des Marckt-Volcks, und machten eine Rotte, und einen Lärmen in der Stadt: und sie stelleten sich vor das Haus Jasons, und suchten sie unter das Volck zu führen.
 
 **6.** Da sie aber dieselben nicht funden, schleppten sie den Jason und etliche Brüder für die Obersten der Stadt, und schryen: Die den gantzen bewohnten Erdboden aufrührisch machen, diese sind auch hier gegenwärtig!
 
@@ -1310,7 +1310,7 @@
 
 **18.** Etliche aber der Epicurer und Stoiker Weltweisen disputirten mit ihm; und etliche sprachen: Was will doch dieser Plauderer sagen! Andere aber: Er scheinet ein Verkündiger fremder Götter zu seyn! weil er ihnen das Evangelium von JEsu und der Auferstehung verkündigte.
 
-**19.** Und sie ergrieffen ihn, führten ihn auf den Richt⸗Platz, und sprachen: Können wir auch erkennen, was das für eine neue Lehre sey, davon du redest?
+**19.** Und sie ergrieffen ihn, führten ihn auf den Richt-Platz, und sprachen: Können wir auch erkennen, was das für eine neue Lehre sey, davon du redest?
 
 **20.** Dann du bringest einige fremde Dinge in unser Gehör. Darum wollen wir gern wissen, was doch dieses mögte seyn wollen!
 
@@ -1322,15 +1322,15 @@
 
 **24.** Der GOtt, der die Welt und alles was darinnen ist gemacht hat, derselbe, weil er ein Herr Himmels und der Erden ist, wohnet nicht in Tempeln die mit Händen gemacht sind.
 
-**25.** Er wird auch nicht von Menschen⸗Händen bedienet, als der etwas bedürffte, da er selber allen Leben und Odem und alles gibt.
+**25.** Er wird auch nicht von Menschen-Händen bedienet, als der etwas bedürffte, da er selber allen Leben und Odem und alles gibt.
 
-**26.** Und er hat gemacht aus einem einigen Blut alles Menschen⸗Volck, zu wohnen auf dem gantzen Erdboden, und hat bestimmet vorher⸗geordnete Zeiten, und die Grentzsetzungen ihrer Wohnungen.
+**26.** Und er hat gemacht aus einem einigen Blut alles Menschen-Volck, zu wohnen auf dem gantzen Erdboden, und hat bestimmet vorher-geordnete Zeiten, und die Grentzsetzungen ihrer Wohnungen.
 
 **27.** Daß sie den HErrn suchen sollen, ob sie ihn wol etwa tasten und finden mögten; wiewol er nicht ferne ist von einem ieglichen unter uns.
 
 **28.** Dann in ihm leben wir und bewegen uns und sind wir; gleichwie auch einige Poeten bey euch gesprochen haben: Dann wir sind auch sein Geschlecht.
 
-**29.** Weil wir nun GOttes Geschlecht sind, so sollen wir nicht darfürhalten, daß die Gottheit dem Gold, oder Silber, oder einem Stein, so ein Schnitzwerck menschlicher Kunst und Gemüths⸗Erdenckung ist, gleich sey.
+**29.** Weil wir nun GOttes Geschlecht sind, so sollen wir nicht darfürhalten, daß die Gottheit dem Gold, oder Silber, oder einem Stein, so ein Schnitzwerck menschlicher Kunst und Gemüths-Erdenckung ist, gleich sey.
 
 **30.** Die Zeiten nun der Unwissenheit hat zwar GOTT übersehen; aber nun befiehlet er allen Menschen aller Orten den Sinn zu ändern.
 
@@ -1406,13 +1406,13 @@
 
 *Pauli Aufenthalt und Verrichtungen, auch Aufstand wider ihn, zu Efeso.*
 
-**1.** Es geschahe aber, indem Apollo zu Corinthen war, daß Paulus die obern Land⸗Theile durchhingieng, und gen Efesum kam. Und als er einige Jünger fand,
+**1.** Es geschahe aber, indem Apollo zu Corinthen war, daß Paulus die obern Land-Theile durchhingieng, und gen Efesum kam. Und als er einige Jünger fand,
 
 **2.** Sprach er zu ihnen: Habt ihr den H. Geist empfangen, als ihr glaubetet? Sie aber sprachen zu ihm: Wir haben ja noch nicht gehöret, ob ein H. Geist sey.
 
 **3.** Und er sprach zu ihnen: Worauf seyt ihr dann getaufft? Sie aber sprachen: Auf die Taufe Johannis.
 
-**4.** Paulus aber sprach: Johannes hat zwar getaufft mit der Taufe der Sinnes⸗Aenderung, und sagte dem Volck, daß sie in den glauben sollten, der nach ihm kommen würde, das ist, in Christum JEsum.
+**4.** Paulus aber sprach: Johannes hat zwar getaufft mit der Taufe der Sinnes-Aenderung, und sagte dem Volck, daß sie in den glauben sollten, der nach ihm kommen würde, das ist, in Christum JEsum.
 
 **5.** Die es aber höreten, wurden getaufft auf den Namen des HErrn JEsu.
 
@@ -1428,11 +1428,11 @@
 
 **11.** Und GOtt that nicht gemeine Kräfften durch die Hände Pauli.
 
-**12.** Also daß auch Schweiß⸗ oder Schürtztücher von seiner Haut auf die Krancken getragen, und die Kranckheiten von ihnen weggetrieben wurden, auch die bösen Geister von ihnen ausgiengen.
+**12.** Also daß auch Schweiß- oder Schürtztücher von seiner Haut auf die Krancken getragen, und die Kranckheiten von ihnen weggetrieben wurden, auch die bösen Geister von ihnen ausgiengen.
 
 **13.** Es unterstunden sich aber etliche der herumlauffenden Juden, die Beschwörer waren, den Namen des HErrn JEsu zu nennen über die da böse Geister hatten, und sprachen: Wir beschwören euch bey dem JEsu, den Paulus verkündiget!
 
-**14.** Es waren ihrer aber sieben Söhne eines Jüdischen Ober⸗Priesters, Sceva, die solches thaten.
+**14.** Es waren ihrer aber sieben Söhne eines Jüdischen Ober-Priesters, Sceva, die solches thaten.
 
 **15.** Aber der böse Geist antwortete und sprach: JEsum kenne ich, und Paulum weiß ich; wer seyt aber ihr?
 
@@ -1452,7 +1452,7 @@
 
 **23.** Es entstund aber um dieselbe Zeit nicht ein geringer Tumult über diesem Weg.
 
-**24.** Dann einer namens Demetrius, ein Silber⸗Arbeiter, der silberne Dianen⸗Tempel machte, brachte denen Künstlern nicht geringen Gewinn zu:
+**24.** Dann einer namens Demetrius, ein Silber-Arbeiter, der silberne Dianen-Tempel machte, brachte denen Künstlern nicht geringen Gewinn zu:
 
 **25.** Welche er, wie auch die Arbeitsleute, die mit dergleichen Dingen umgiengen, zuhauf versammlete, und sprach: Ihr Männer, ihr wisset, daß aus diesem Handel unsere Wolfahrt kommt.
 
@@ -1462,7 +1462,7 @@
 
 **28.** Als sie es aber gehöret, und voll Grimms geworden, schryen sie und sprachen: Gros ist die Diana der Efesier!
 
-**29.** Und die gantze Stadt ward voll Verwirrung; und sie stürmeten einmüthig zum Schau⸗Platz, und rissen mit sich hin Gajum und Aristarchum die Macedonier, Pauli Reyß⸗Gefährten.
+**29.** Und die gantze Stadt ward voll Verwirrung; und sie stürmeten einmüthig zum Schau-Platz, und rissen mit sich hin Gajum und Aristarchum die Macedonier, Pauli Reyß-Gefährten.
 
 **30.** Als aber Paulus wollte unter das Volck gehen, liessens ihm die Jünger nicht zu.
 
@@ -1474,13 +1474,13 @@
 
 **34.** Da sie aber erkannten, daß er ein Jud wäre, geschah eine einige Stimme von allen, die bey zwo Stunden schryen: Gros ist die Diana der Efesier!
 
-**35.** Als aber der Schreiber das Volck gestillet hatte, sprach er: Ihr Efesische Männer; welcher Mensch ist doch, der nicht wisse, daß die Stadt der Efesier eine Tempel⸗Hüterin sey der grosen Göttin Diana und des aus der Lufft gefallenen Bildes?
+**35.** Als aber der Schreiber das Volck gestillet hatte, sprach er: Ihr Efesische Männer; welcher Mensch ist doch, der nicht wisse, daß die Stadt der Efesier eine Tempel-Hüterin sey der grosen Göttin Diana und des aus der Lufft gefallenen Bildes?
 
 **36.** Weil nun diese Dinge unwidersprechlich sind, so gehöret sichs, daß ihr stille seyt, und nichts verwegenes handelt.
 
-**37.** Dann ihr habt diese Männer hergeführt die weder Kirchen⸗Räuber sind, noch Lästerer eurer Göttin.
+**37.** Dann ihr habt diese Männer hergeführt die weder Kirchen-Räuber sind, noch Lästerer eurer Göttin.
 
-**38.** Wenn nun gleichwol Demetrius und die Künstler mit ihm eine Sache an iemand haben, so hält man Gerichts⸗Tag, und sind Land⸗Vögte da: lasset sie sich einander anklagen.
+**38.** Wenn nun gleichwol Demetrius und die Künstler mit ihm eine Sache an iemand haben, so hält man Gerichts-Tag, und sind Land-Vögte da: lasset sie sich einander anklagen.
 
 **39.** So ihr aber was in andern Stücken verlangt, so mag es in einer rechtmässigen Versammlung abgethan werden.
 
@@ -1488,7 +1488,7 @@
 
 ### Das XX. Capitel
 
-*Pauli verschiedene Reysen und Aufenthalt zu Troada in der Durchreyse, Auferweckung eines Jünglings, an die Eltesten zu Efeso gehaltene Abschieds⸗Rede.*
+*Pauli verschiedene Reysen und Aufenthalt zu Troada in der Durchreyse, Auferweckung eines Jünglings, an die Eltesten zu Efeso gehaltene Abschieds-Rede.*
 
 **1.** Nachdem aber der Tumult aufgehöret hatte, rief Paulus die Jünger zu sich, und als er sie gegrüsset, gieng er aus, um in Macedonien zu reysen.
 
@@ -1506,7 +1506,7 @@
 
 **8.** Es waren aber viel Lampen in dem Oberzimmer, wo sie versammlet waren.
 
-**9.** Es saß aber ein gewisser Jüngling, mit Namen Eutychus, im Fenster⸗Loch, und ward mit einem tiefen Schlaf überfallen, da Paulus etwas länger sich besprach, und ward vom Schlaf überwältiget, und fiel vom dritten Stockwerck herab, und ward todt aufgehaben.
+**9.** Es saß aber ein gewisser Jüngling, mit Namen Eutychus, im Fenster-Loch, und ward mit einem tiefen Schlaf überfallen, da Paulus etwas länger sich besprach, und ward vom Schlaf überwältiget, und fiel vom dritten Stockwerck herab, und ward todt aufgehaben.
 
 **10.** Paulus aber gieng hinab, und fiel auf ihn, und umfieng ihn, und sprach: Machet kein Getümmel; dann seine Seele ist in ihm!
 
@@ -1530,7 +1530,7 @@
 
 **20.** Wie ich nichts verhalten habe, von dem was nützlich war, daß ichs euch nicht sollte verkündiget und euch gelehret haben, offentlich und hin und her in den Häusern.
 
-**21.** Da ich bezeuget habe, beydes den Juden und Griechen, die Sinnes⸗Aenderung auf GOtt und den Glauben an unsern HErrn JEsum Christum.
+**21.** Da ich bezeuget habe, beydes den Juden und Griechen, die Sinnes-Aenderung auf GOtt und den Glauben an unsern HErrn JEsum Christum.
 
 **22.** Und nun sehet ich im Geist gebunden reyse hin gen Jerusalem, und weiß nicht, was mir daselbst begegnen werde.
 
@@ -1618,7 +1618,7 @@
 
 **24.** Diese nehme bey dich, und laß dich mit ihnen heiligen, und wende die Unkosten an sie, daß sie das Haupt schären lassen, und alle erkennen, daß es nichts ist, wessen sie deinetwegen unterrichtet worden, sondern daß du selbst so einhergehest, daß du das Gesetz beobachtest.
 
-**25.** Wegen der glaubigen Heyden aber haben wir geschrieben, und geurtheilt, daß sie nichts dergleichen halten sollen, als nur, daß sie sich bewahren für dem Götzen⸗Opffer, und Blut, und Ersticktem, und Hurerey.
+**25.** Wegen der glaubigen Heyden aber haben wir geschrieben, und geurtheilt, daß sie nichts dergleichen halten sollen, als nur, daß sie sich bewahren für dem Götzen-Opffer, und Blut, und Ersticktem, und Hurerey.
 
 **26.** Da nahm Paulus die Männer bey sich, und ließ sich des folgenden Tags mit ihnen heiligen, und gieng in den Tempel ein, und kündigte an, daß die Tage der Heiligung gantz erfüllet, bis dahin zu, daß für einen ieden derselben das Opffer dargebracht würde.
 
@@ -1644,11 +1644,11 @@
 
 **37.** Und als Paulus ins Lager sollte eingeführt werden, sprach er zu dem Obersten: Ist mir erlaubt, was zu dir zu reden? Er aber sprach: Verstehest du Griechisch?
 
-**38.** Bist du dann nicht der Egypter, der vor diesen Tagen einen Aufstand gemacht, und vier⸗tausend Meuchelmörder in die Wüste hinausgeführet hat?
+**38.** Bist du dann nicht der Egypter, der vor diesen Tagen einen Aufstand gemacht, und vier-tausend Meuchelmörder in die Wüste hinausgeführet hat?
 
 **39.** Paulus aber sprach: Ich bin ein Jüdischer Mann von Tarsen, ein Bürger einer nicht unbekannten Stadt in Cilicien: ich bitte dich aber, erlaube mir, zum Volck zu reden.
 
-**40.** Als ers ihm aber erlaubete, winckete Paulus, der auf den Stuffen stund, dem Volck mit der Hand. Da aber eine grose Stille ward, rief er ihnen zu in der Hebräischen Red⸗Art, und sprach:
+**40.** Als ers ihm aber erlaubete, winckete Paulus, der auf den Stuffen stund, dem Volck mit der Hand. Da aber eine grose Stille ward, rief er ihnen zu in der Hebräischen Red-Art, und sprach:
 
 ### Das XXII. Capitel
 
@@ -1656,13 +1656,13 @@
 
 **1.** Ihr Männer, Brüder und Väter, höret ietzt meine Verantwortung an euch!
 
-**2.** (Als sie aber höreten, daß er in der Hebräischen Red⸗Art ihnen zurief, erzeigten sie noch mehr Stille; und er sprach:)
+**2.** (Als sie aber höreten, daß er in der Hebräischen Red-Art ihnen zurief, erzeigten sie noch mehr Stille; und er sprach:)
 
 **3.** Ich bin ein Jüdischer Mann, gebohren zu Tarsus in Cilicien, bin aber auferzogen in dieser Stadt bey den Füssen Gamaliels, und aufs genaueste unterwiesen in dem väterlichen Gesetz, und war ein Eiferer GOttes, gleichwie ihr heut alle seyt.
 
 **4.** Der ich diesen Weg bis zum Tod verfolgete, und beydes Männer und Weiber band und in die Gefängnisse überlieferte.
 
-**5.** Wie mir auch Zeugniß gibt der Oberst⸗Priester und der gantze Aeltesten⸗Rath: von welchen ich auch Send⸗Briefe nahm an die Brüder, und gen Damascus reysete, willens auch die daselbst waren gebunden nach Jerusalem zu führen, auf daß sie gestraft würden.
+**5.** Wie mir auch Zeugniß gibt der Oberst-Priester und der gantze Aeltesten-Rath: von welchen ich auch Send-Briefe nahm an die Brüder, und gen Damascus reysete, willens auch die daselbst waren gebunden nach Jerusalem zu führen, auf daß sie gestraft würden.
 
 **6.** Es geschahe mir aber, als ich hinzog, und Damasco nahete, um den Mittag, daß plötzlich ein groses Licht vom Himmel mich umleuchtete.
 
@@ -1708,27 +1708,27 @@
 
 **27.** Der Oberste aber kam herzu, und sprach zu ihm: Sage mir, ob du ein Römer bist? Er aber sprach: Ja.
 
-**28.** Und der Oberste antwortete: Ich habe dieses Burger⸗Recht um ein groses Capital an mich gebracht. Paulus aber sprach: Ich aber bin auch so gebohren.
+**28.** Und der Oberste antwortete: Ich habe dieses Burger-Recht um ein groses Capital an mich gebracht. Paulus aber sprach: Ich aber bin auch so gebohren.
 
 **29.** Alsobald nun stunden von ihm ab, die ihn sollten untersuchen: und der Oberste fürchtete sich, als er vernommen, daß er ein Römer wäre, und daß er ihn gebunden hätte.
 
-**30.** Des andern Tags aber wollte er was gewisses erfahren, nämlich warum er von den Juden angeklagt würde, und machte ihn von den Banden los, und hieß die Ober⸗Priester und ihre gantze Raths⸗Versammlung kommen, und führte Paulum herab, und stellte ihn unter sie.
+**30.** Des andern Tags aber wollte er was gewisses erfahren, nämlich warum er von den Juden angeklagt würde, und machte ihn von den Banden los, und hieß die Ober-Priester und ihre gantze Raths-Versammlung kommen, und führte Paulum herab, und stellte ihn unter sie.
 
 ### Das XXIII. Capitel
 
 *Zweyte Verantwortung Pauli zu Jerusalem, und was sich dabey und darauf mit ihm zugetragen.*
 
-**1.** Paulus aber sahe die Raths⸗Versammlung steiff an, und sprach: Ihr Männer, ihr Brüder, ich habe mit allem guten Gewissen als GOttes Bürger gewandelt bis auf diesen Tag!
+**1.** Paulus aber sahe die Raths-Versammlung steiff an, und sprach: Ihr Männer, ihr Brüder, ich habe mit allem guten Gewissen als GOttes Bürger gewandelt bis auf diesen Tag!
 
-**2.** Der Oberst⸗Priester Ananias aber befahl denen die bey ihm stunden, ihn aufs Maul zu schlagen.
+**2.** Der Oberst-Priester Ananias aber befahl denen die bey ihm stunden, ihn aufs Maul zu schlagen.
 
 **3.** Da sprach Paulus zu demselben: GOtt wird dich schlagen du getünchte Wand! Ja sitzest du mich zu richten nach dem Gesetz, und heissest mich schlagen wider das Gesetz!
 
-**4.** Die aber dabey stunden, sprachen: Schmähest du den Oberst⸗Priester GOttes?
+**4.** Die aber dabey stunden, sprachen: Schmähest du den Oberst-Priester GOttes?
 
-**5.** Und Paulus sprach: Ich wußte nicht Brüder, daß ein Oberst⸗Priester ist. Dann es ist geschrieben: Dem Fürsten deines Volcks sollt du nicht Böses reden.
+**5.** Und Paulus sprach: Ich wußte nicht Brüder, daß ein Oberst-Priester ist. Dann es ist geschrieben: Dem Fürsten deines Volcks sollt du nicht Böses reden.
 
-**6.** Als aber Paulus wußte, daß ein Theil Sadducäer wäre, der andere aber Pharisäer; rief er in der Raths⸗Versammlung: Ihr Männer, ihr Brüder, ich bin ein Pharisäer, eines Pharisäers Sohn! Ich werde gerichtet um der Hoffnung und Aufferstehung der Todten willen!
+**6.** Als aber Paulus wußte, daß ein Theil Sadducäer wäre, der andere aber Pharisäer; rief er in der Raths-Versammlung: Ihr Männer, ihr Brüder, ich bin ein Pharisäer, eines Pharisäers Sohn! Ich werde gerichtet um der Hoffnung und Aufferstehung der Todten willen!
 
 **7.** Als er aber dieses redete, ward ein Aufstand zwischen den Pharisäern und den Sadducäern, und die Menge spaltete sich.
 
@@ -1744,9 +1744,9 @@
 
 **13.** Es waren ihrer aber mehr als vierzig, die diese Zusammenschwörung gemacht hatten.
 
-**14.** Die giengen zu den Ober⸗Priestern und Aeltesten, und sprachen: Wir haben uns hart verfluchet, nichts zu kosten, bis wir Paulum getödtet haben.
+**14.** Die giengen zu den Ober-Priestern und Aeltesten, und sprachen: Wir haben uns hart verfluchet, nichts zu kosten, bis wir Paulum getödtet haben.
 
-**15.** Nun dann, so erscheinet ihr samt der Raths⸗Versammlung bey dem Obersten, daß er denselben morgen zu euch herabführte, als wolltet ihr seine Sachen genauer erkundigen. Wir aber sind bereit ihn umzubringen, ehe er herzu nahet.
+**15.** Nun dann, so erscheinet ihr samt der Raths-Versammlung bey dem Obersten, daß er denselben morgen zu euch herabführte, als wolltet ihr seine Sachen genauer erkundigen. Wir aber sind bereit ihn umzubringen, ehe er herzu nahet.
 
 **16.** Als aber Pauli Schwester Sohn die Nachstellung hörete, kam er herbey, und gieng ins Lager hinein, und verkündigte es Paulo.
 
@@ -1756,7 +1756,7 @@
 
 **19.** Der Oberste aber nahm ihn bey der Hand, und entwiech besonders, und erkundigte: Was ists das du mir zu verkündigen hast?
 
-**20.** Er aber sprach: Die Juden sind eins worden dich zu bitten, daß du Paulum morgen in die Raths⸗Versammlung hinabführen mögest, als wollten sie sich genauer um ihn erkundigen.
+**20.** Er aber sprach: Die Juden sind eins worden dich zu bitten, daß du Paulum morgen in die Raths-Versammlung hinabführen mögest, als wollten sie sich genauer um ihn erkundigen.
 
 **21.** Du aber traue ihnen nicht: dann es stellen ihm mehr als vierzig Männer aus ihnen nach, die sich verflucht haben, weder zu essen noch zu trinken, bis sie ihn umgebracht: und nun sind sie bereit, und erwarten von dir die Zusage.
 
@@ -1764,7 +1764,7 @@
 
 **23.** Und er rief zween gewissen Hauptleuten zu sich, und sprach: Haltet zweyhundert Soldaten bereit, auf die dritte Stunde der Nacht, daß sie hingehen gen Cäsareen, und siebenzig Reuter, und zweyhundert Speerträger.
 
-**24.** Und bestellet Last⸗Thiere, daß sie Paulum drauf setzen, und wol erhalten überbringen an den Statthalter Felix.
+**24.** Und bestellet Last-Thiere, daß sie Paulum drauf setzen, und wol erhalten überbringen an den Statthalter Felix.
 
 **25.** Und er schrieb einen Brief dieses Inhalts:
 
@@ -1772,9 +1772,9 @@
 
 **27.** Diesen Mann, der von den Juden gegriffen war, und ietzt von ihnen sollte hingethan werden, rieß ich heraus, als ich mit dem Kriegsvolck herbeytrat, und erlernte, daß er ein Römer wäre.
 
-**28.** Als ich aber wollte die Ursach wissen, warum sie ihn anklagten, führte ich ihn hinab in ihre Raths⸗Versammlung.
+**28.** Als ich aber wollte die Ursach wissen, warum sie ihn anklagten, führte ich ihn hinab in ihre Raths-Versammlung.
 
-**29.** Da befand ich, daß er angeklagt wurde über Streit⸗Fragen ihres Gesetzes, aber keine Klage wider sich hätte, die des Todes oder der Banden werth wäre.
+**29.** Da befand ich, daß er angeklagt wurde über Streit-Fragen ihres Gesetzes, aber keine Klage wider sich hätte, die des Todes oder der Banden werth wäre.
 
 **30.** Da mir aber angedeutet war, daß von den Juden eine Nachstellung wider den Mann geschehen würde, so habe ich ihn alsobald zu dir gesandt, und den Klägern befohlen, vor dir zu sagen, was sie wider ihn hätten. Gehab dich wol!
 
@@ -1786,13 +1786,13 @@
 
 **34.** Als es aber der Statthalter gelesen, und fragte, aus welcher Provintz er wäre, und erkundiget hatte, daß er aus Cilicien wäre;
 
-**35.** Sprach er: Ich will dich verhören, wann deine Kläger auch werden herbeygekommen seyn. Und er hieß ihn in dem Herrschafft⸗Haus Herodis verwahren.
+**35.** Sprach er: Ich will dich verhören, wann deine Kläger auch werden herbeygekommen seyn. Und er hieß ihn in dem Herrschafft-Haus Herodis verwahren.
 
 ### Das XXIV. Capitel
 
 *Handlung Pauli vor dem Landpfleger Felix.*
 
-**1.** Nach fünff Tagen aber kam der Oberst⸗Priester Ananias hinab mit den Aeltesten und einem gewissen Redner Tertullus, welche vor dem Statthalter wider Paulum erschienen.
+**1.** Nach fünff Tagen aber kam der Oberst-Priester Ananias hinab mit den Aeltesten und einem gewissen Redner Tertullus, welche vor dem Statthalter wider Paulum erschienen.
 
 **2.** Da er aber gerufen ward, fieng Tertullus an zu verklagen, und sprach:
 
@@ -1830,7 +1830,7 @@
 
 **19.** Das waren aber etliche Juden aus Asia, welche sollten vor dir hier gegenwärtig seyn, und verklagen, wann sie was wider mich hätten.
 
-**20.** Oder laß selbst diese sagen, ob sie ein ungerechtes Stück an mir gefunden, da ich vor der Raths⸗Versammlung stund.
+**20.** Oder laß selbst diese sagen, ob sie ein ungerechtes Stück an mir gefunden, da ich vor der Raths-Versammlung stund.
 
 **21.** Dann nur um dieser einigen Stimme willen, da ich rief, als ich unter ihnen stund: Um der Auferstehung der Todten willen werde ich heute von euch gerichtet!
 
@@ -1852,7 +1852,7 @@
 
 **1.** Als nun Festus in der Provintz angekommen, gieng er nach drey Tagen von Cäsareen hinauf gen Jerusalem.
 
-**2.** Es erschienen aber vor ihm der Oberst⸗Priester und die Vornehmsten der Juden wider Paulum, und verklagten ihn;
+**2.** Es erschienen aber vor ihm der Oberst-Priester und die Vornehmsten der Juden wider Paulum, und verklagten ihn;
 
 **3.** Und baten eine Gunst wider ihn, daß er ihn gen Jerusalem entbieten mögte, und stellten ihm nach, daß sie ihn auf dem Weg umbrächten.
 
@@ -1878,7 +1878,7 @@
 
 **14.** Als sie aber sich viel Tage daselbst aufgehalten, stellte Festus Pauli Sache dem König vor, und sprach: Ein gewisser Mann ist von Felix gebunden hinterlassen.
 
-**15.** Um welches willen die Ober⸗Priester und Aeltesten der Juden erschienen sind, da ich zu Jerusalem war, und um ein Rechts⸗Urtheil wider ihn baten.
+**15.** Um welches willen die Ober-Priester und Aeltesten der Juden erschienen sind, da ich zu Jerusalem war, und um ein Rechts-Urtheil wider ihn baten.
 
 **16.** Welchen ich antwortete; daß es bey den Römern nicht der Brauch wäre, einen Menschen zum Tod zu schencken, ehe dann der Beklagte die Kläger vor sich habe, und Platz zur Verantwortung über die Anklage bekomme.
 
@@ -1886,7 +1886,7 @@
 
 **18.** Ueber welchen, als die Kläger da stunden, sie keine Ursach einbrachten, die ich vermuthete.
 
-**19.** Sie hatten aber etliche Streit⸗Fragen von ihrem Aberglauben wider ihn, und von einem gewissen Jesu, der gestorben, von welchem Paulus sagte, er lebe.
+**19.** Sie hatten aber etliche Streit-Fragen von ihrem Aberglauben wider ihn, und von einem gewissen Jesu, der gestorben, von welchem Paulus sagte, er lebe.
 
 **20.** Weil ich aber in der Frag von dieser Sache rathlos war, so sagte ich; ob er wollte gen Jerusalem ziehen, und daselbst sich darüber richten lassen.
 
@@ -1894,11 +1894,11 @@
 
 **22.** Agrippas aber sprach zu Festo: Ich wollte wol auch selbst gern den Menschen hören. Er aber sprach; Morgen sollt du ihn hören.
 
-**23.** Da nun des andern Tags Agrippas und Bernice mit grosem Gepräng gekommen, und mit den Obersten und den vornehmsten Männern der Stadt in den Verhör⸗Saal hineingegangen waren, und Festus es geheissen; wurde Paulus hergeführet.
+**23.** Da nun des andern Tags Agrippas und Bernice mit grosem Gepräng gekommen, und mit den Obersten und den vornehmsten Männern der Stadt in den Verhör-Saal hineingegangen waren, und Festus es geheissen; wurde Paulus hergeführet.
 
 **24.** Und Festus sprach: König Agrippa, und ihr Männer alle, die ihr hier bey uns seyt, schauet diesen, um welchen mich die gantze Menge der Juden, beydes zu Jerusalem und hier, angelassen, und schryen, daß er hinfort nicht mehr leben müßte.
 
-**25.** Weil ich aber wol begriffen, daß er nichts Todes⸗würdiges gehandelt, er aber auch selbst auf den Kaiser sich berufen hat, habe ich beschlossen ihn zu senden.
+**25.** Weil ich aber wol begriffen, daß er nichts Todes-würdiges gehandelt, er aber auch selbst auf den Kaiser sich berufen hat, habe ich beschlossen ihn zu senden.
 
 **26.** Von welchem ich nichts gewisses dem Herrn zu schreiben habe. Darum habe ich ihn vor euch herfürgeführt, und zwar meistens vor dich König Agrippa, damit nach geschehener gerichtlichen Examinirung ich was zu schreiben haben möge.
 
@@ -1926,15 +1926,15 @@
 
 **9.** Ich meynte nun zwar wol auch bey mir selbst, ich müßte viel zuwider handeln wider den Namen JESU des Nazareners.
 
-**10.** Welches ich auch zu Jerusalem gethan, und viele der Heiligen in die Gefängnisse verschlossen habe, nachdem ich von den Ober⸗Priestern die Gewalt empfangen: und wann sie hingerichtet wurden, so bracht ich eine Stimme darbey.
+**10.** Welches ich auch zu Jerusalem gethan, und viele der Heiligen in die Gefängnisse verschlossen habe, nachdem ich von den Ober-Priestern die Gewalt empfangen: und wann sie hingerichtet wurden, so bracht ich eine Stimme darbey.
 
 **11.** Und durch alle Synagogen peinigte ich sie offt, und zwang sie zu lästern: und indem ich überaus rasend auf sie war, verfolgte ich sie auch bis in die Städte ausserhalb.
 
-**12.** Unter welchem, als ich auch gen Damascon reyste, mit Gewalt und Erlaubniß von den Ober⸗Priestern,
+**12.** Unter welchem, als ich auch gen Damascon reyste, mit Gewalt und Erlaubniß von den Ober-Priestern,
 
 **13.** Da sahe ich, o König, mitten am Tage auf dem Weg ein Licht, über den Glantz der Sonnen, vom Himmel herab mich, und die mit mir reyseten, umleuchten.
 
-**14.** Da wir aber alle zur Erden niederfielen, hörte ich eine Stimme zu mir reden, und in Hebräischer Red⸗Art sprechen: Saul, Saul, was verfolgst du mich? Es ist ein Hartes für dich, wider den Stachel hinten auszuschlagen.
+**14.** Da wir aber alle zur Erden niederfielen, hörte ich eine Stimme zu mir reden, und in Hebräischer Red-Art sprechen: Saul, Saul, was verfolgst du mich? Es ist ein Hartes für dich, wider den Stachel hinten auszuschlagen.
 
 **15.** Ich aber sprach: Wer bist du HErr? Er aber sprach: Ich bin JEsus, den du verfolgest!
 
@@ -1946,7 +1946,7 @@
 
 **19.** Daher, o König Agrippa, war ich der himmlischen Erscheinung nicht ungehorsam;
 
-**20.** Sondern verkündigte zuerst denen zu Damasco und Jerusalem, und im gantzen Jüdischen Land, und den Heyden, daß sie den Sinn ändern, und sich zu GOtt bekehren sollten, und Wercke thun, die der Sinnes⸗Aenderung würdig wären.
+**20.** Sondern verkündigte zuerst denen zu Damasco und Jerusalem, und im gantzen Jüdischen Land, und den Heyden, daß sie den Sinn ändern, und sich zu GOtt bekehren sollten, und Wercke thun, die der Sinnes-Aenderung würdig wären.
 
 **21.** Um dieser Dinge willen grieffen mich die Juden im Tempel, und versuchten mich zu tödten.
 
@@ -1976,7 +1976,7 @@
 
 *Pauli Reyse nach Rom.*
 
-**1.** Als es aber beschlossen war, daß wir in Italien abschiffen sollten, überlieferten sie Paulum und etliche andere Gebundene dem Hauptmann, mit Namen Julius, von der Kaisers⸗Schaar.
+**1.** Als es aber beschlossen war, daß wir in Italien abschiffen sollten, überlieferten sie Paulum und etliche andere Gebundene dem Hauptmann, mit Namen Julius, von der Kaisers-Schaar.
 
 **2.** Da wir aber in ein Adramyttisch Schiff gestiegen, und an den Oertern Asiens hinschiffen sollten, fuhren wir hinweg, und Aristarchus der Macedonier von Thessalonich war bey uns.
 
@@ -1984,13 +1984,13 @@
 
 **4.** Und von dannen fuhren wir hinweg, und schifften unter Cypern hin, darum daß uns die Winde entgegen waren.
 
-**5.** Und als wir das Meer, das längst Cilicien und Pamfylien ist, durchhin⸗geschifft, kamen wir hinab gen Myra in Lycien.
+**5.** Und als wir das Meer, das längst Cilicien und Pamfylien ist, durchhin-geschifft, kamen wir hinab gen Myra in Lycien.
 
 **6.** Und daselbst fand der Hauptmann ein Alexandrinisch Schiff, das in Italien schiffte, und setzte uns darein.
 
 **7.** Als wir aber in vielen Tagen langsam schifften, und kaum gen Cnidus kamen, indem es uns der Wind nicht zuließ, schifften wir unter Creta hin, gegen Salmone über.
 
-**8.** Und wir waren kaum vor derselben vorübergefahren, so kamen wir an einen gewissen Ort, Schön⸗Hafen genannt, wobey die Stadt Lasäa nahe war.
+**8.** Und wir waren kaum vor derselben vorübergefahren, so kamen wir an einen gewissen Ort, Schön-Hafen genannt, wobey die Stadt Lasäa nahe war.
 
 **9.** Als aber viele Zeit vorbeygegangen war, und die Schifffahrt ietzt gefährlich war, weil auch die Fasten schon vorbey war, vermahnete sie Paulus,
 
@@ -2034,7 +2034,7 @@
 
 **29.** Und als sie sich förchteten, sie mögten etwa auf rauhe Oerter verfallen, warffen sie aus dem Hinterschiff vier Ancker, und wünschten, daß es Tag werden mögte.
 
-**30.** Da aber die Schiffleute suchten aus dem Schiff zu fliehen, und den Kahn ins Meer niederliessen, unter dem Vorwand als wollten sie aus dem Vorder⸗schiff Ancker herauslassen;
+**30.** Da aber die Schiffleute suchten aus dem Schiff zu fliehen, und den Kahn ins Meer niederliessen, unter dem Vorwand als wollten sie aus dem Vorder-schiff Ancker herauslassen;
 
 **31.** Sprach Paulus zu dem Hauptmann und zu den Soldaten: Wann diese nicht im Schiff bleiben, so könnet ihr nicht erhalten werden.
 
@@ -2052,9 +2052,9 @@
 
 **38.** Als sie aber mit Speise sich gesättiget, erleichterten sie das Schiff, und warffen das Getreyd hinaus ins Meer.
 
-**39.** Da es aber Tag ward, kannten sie das Land nicht: sie nahmen aber einen gewissen Meer⸗Busem wahr, der ein Ufer hatte, in welchen sie Raths wurden, wenn sie könten, das Schiff zu treiben.
+**39.** Da es aber Tag ward, kannten sie das Land nicht: sie nahmen aber einen gewissen Meer-Busem wahr, der ein Ufer hatte, in welchen sie Raths wurden, wenn sie könten, das Schiff zu treiben.
 
-**40.** Und als sie die Ancker umher weggenommen, liessen sie es dem Meer, und löseten zugleich die Ruder⸗Bande auf, und huben die Segelstang auf vor den Wind, und hieltens zum Ufer zu.
+**40.** Und als sie die Ancker umher weggenommen, liessen sie es dem Meer, und löseten zugleich die Ruder-Bande auf, und huben die Segelstang auf vor den Wind, und hieltens zum Ufer zu.
 
 **41.** Als sie aber auf einen Ort verfielen der auf beyden Seiten Meer hatte, fuhren sie mit dem Schiff auf: und das Vordertheil blieb unbeweglich veste stecken, das Hintertheil des Schiffs aber wurde zerbrochen von der Gewalt der Wellen.
 
@@ -2108,7 +2108,7 @@
 
 **20.** Um dieser Ursach willen nun habe ich euch hergerufen, daß ich euch sehen und anreden mögte. Dann um der Hoffnung willen Israels bin ich mit dieser Kette umgeben.
 
-**21.** Sie aber sprachen zu ihm: Wir haben weder Briefe deinet⸗wegen aus Judäa empfangen, noch ist iemand von den Brüdern hieher gekommen, der was Arges von dir verkündigt oder geredet hätte.
+**21.** Sie aber sprachen zu ihm: Wir haben weder Briefe deinet-wegen aus Judäa empfangen, noch ist iemand von den Brüdern hieher gekommen, der was Arges von dir verkündigt oder geredet hätte.
 
 **22.** Wir achten es aber würdig, von dir zu hören was dein Sinn sey. Dann von dieser Secte ist uns doch kund, daß ihr allenthalben widersprochen werde.
 
@@ -2148,7 +2148,7 @@
 
 **6.** Unter welchen auch ihr seyt Berufene JEsu Christi.
 
-**7.** Allen Gottes⸗geliebten, berufenen Heiligen, die zu Rom sind: Gnade sey mit euch und Friede, von GOtt unserm Vater und dem HErrn JEsu Christo.
+**7.** Allen Gottes-geliebten, berufenen Heiligen, die zu Rom sind: Gnade sey mit euch und Friede, von GOtt unserm Vater und dem HErrn JEsu Christo.
 
 **8.** Vorerst dancke ich meinem GOtt durch JEsum Christum für euch alle, daß euer Glaube verkündiget wird in der gantzen Welt.
 
@@ -2156,7 +2156,7 @@
 
 **10.** Da ich allezeit bitte in meinen Gebehten, ob ich noch einmal etwan durch GOttes Willen so glücklich seyn mögte, um zu euch zu kommen.
 
-**11.** Denn ich verlange euch zu sehen, daß ich euch einige geistliche Gnaden⸗Gabe mittheile, damit ihr bevestiget werden möget.
+**11.** Denn ich verlange euch zu sehen, daß ich euch einige geistliche Gnaden-Gabe mittheile, damit ihr bevestiget werden möget.
 
 **12.** Das ist aber, daß wir mit einander getröstet werden mögen in euch, durch den Glauben unter einander, beydes euren und meinen.
 
@@ -2176,7 +2176,7 @@
 
 **20.** Dann seine unsichtbare Dinge, beydes seine ewige Macht und Gottheit, werden von Erschaffung der Welt her an den Geschöpffen gemercket und ersehen, aufdaß sie ohne Entschuldigung seyn mögten.
 
-**21.** Darum daß sie GOtt erkennende nicht als einen GOtt verherrlicht, oder ihm gedancket haben, sondern in ihren Vernunfft⸗Schlüssen eitel, und ihr unverständiges Hertz verfinstert worden.
+**21.** Darum daß sie GOtt erkennende nicht als einen GOtt verherrlicht, oder ihm gedancket haben, sondern in ihren Vernunfft-Schlüssen eitel, und ihr unverständiges Hertz verfinstert worden.
 
 **22.** Da sie sagten, sie wären weise, sind sie zu Narren worden;
 
@@ -2194,7 +2194,7 @@
 
 **29.** Die erfüllet sind mit aller Ungerechtigkeit, Hurerey, Argheit, Geitz, Bosheit; voll Neids, Mords, Zancks, Betrugs, böser Art:
 
-**30.** Ohren⸗bläser, Verleumder, GOtt zuwider, Schmäher, Hoffärtige, Ruhmredige, böser Dingen Erfinder, den Eltern Ungehorsame;
+**30.** Ohren-bläser, Verleumder, GOtt zuwider, Schmäher, Hoffärtige, Ruhmredige, böser Dingen Erfinder, den Eltern Ungehorsame;
 
 **31.** Unverständige, Bundbrüchige, Lieblose, Unversöhnliche, Unbarmhertzige.
 
@@ -2210,7 +2210,7 @@
 
 **3.** Meynest du aber diß, o Mensch, der du richtest die dergleichen thun, und thust dieselben, daß du dem Gericht GOttes entfliehen werdest?
 
-**4.** Oder verachtest du den Reichthum seiner Güte und Gedult und Langmuth, und weißst nicht, daß dich GOttes Gütigkeit zur Sinnes⸗Aenderung treibe?
+**4.** Oder verachtest du den Reichthum seiner Güte und Gedult und Langmuth, und weißst nicht, daß dich GOttes Gütigkeit zur Sinnes-Aenderung treibe?
 
 **5.** Sondern nach deiner Härtigkeit und unbußfertigem Hertzen sammlest du dir Zorn als einen Schatz zu Hauf, auf den Tag des Zorns und der Offenbahrung des gerechten Gerichts GOttes.
 
@@ -2274,7 +2274,7 @@
 
 **4.** Das sey ferne! Es sey aber GOtt wahrhafftig, und ein ieder Mensch lügenhafft. Gleichwie geschrieben ist: Auf daß du mögest gerechtfertiget werden in deinen Worten, und überwinden, wann du rechtest.
 
-**5.** Wann aber unsere Ungerechtigkeit GOttes Gerechtigkeit anpreiset, was wollen wir sagen? Ist GOtt nicht ungerecht, da er den Zorn darüber führet? Ich rede nach Menschen⸗Weise.
+**5.** Wann aber unsere Ungerechtigkeit GOttes Gerechtigkeit anpreiset, was wollen wir sagen? Ist GOtt nicht ungerecht, da er den Zorn darüber führet? Ich rede nach Menschen-Weise.
 
 **6.** Das sey ferne! Wie würde sonst GOtt die Welt richten?
 
@@ -2290,7 +2290,7 @@
 
 **12.** Sie sind alle abgewichen; sie sind zusammen unnütz worden: Da ist nicht der Mildigkeit thue; da ist nicht bis zu einem Einigen zu.
 
-**13.** Ihre Kehle ist ein geöffnet Grab! Mit ihren Zungen haben sie Betrug geübt! Schlangen⸗Gifft ist unter ihren Lippen!
+**13.** Ihre Kehle ist ein geöffnet Grab! Mit ihren Zungen haben sie Betrug geübt! Schlangen-Gifft ist unter ihren Lippen!
 
 **14.** Ihr Mund ist voll Fluchens und Bitterkeit!
 
@@ -2304,7 +2304,7 @@
 
 **19.** Wir wissen aber, daß alles was das Gesetz sagt, das redet es zu denen die unter dem Gesetz sind, aufdaß aller Mund gestopffet werde, und alle Welt GOttes Gericht unterworffen sey.
 
-**20.** Darum wird aus Gesetzes⸗Wercken gar kein Fleisch in seinen Augen gerecht werden: dann durchs Gesetz ist Erkenntniß der Sünden.
+**20.** Darum wird aus Gesetzes-Wercken gar kein Fleisch in seinen Augen gerecht werden: dann durchs Gesetz ist Erkenntniß der Sünden.
 
 **21.** Nun aber ist die Gerechtigkeit GOttes ohne Gesetz geoffenbahret, die von dem Gesetz und den Profeten Zeugniß hat.
 
@@ -2312,15 +2312,15 @@
 
 **23.** Dann sie haben alle gesündiget, und mangeln der Herrlichkeit GOttes.
 
-**24.** Und werden Geschencks⸗weise gerecht gemacht durch seine Gnade, durch die Erlösung, so in Christo JEsu ist.
+**24.** Und werden Geschencks-weise gerecht gemacht durch seine Gnade, durch die Erlösung, so in Christo JEsu ist.
 
-**25.** Welchen GOtt hat vorgestellet zum Versöhnungs⸗Deckel durch den Glauben in seinem Blut, zu einer Anzeigung seiner Gerechtigkeit, durch Vorbeylassung der unter GOttes Ertragung vorher geschehenen Sünden:
+**25.** Welchen GOtt hat vorgestellet zum Versöhnungs-Deckel durch den Glauben in seinem Blut, zu einer Anzeigung seiner Gerechtigkeit, durch Vorbeylassung der unter GOttes Ertragung vorher geschehenen Sünden:
 
 **26.** Zu einer Anzeigung seiner Gerechtigkeit in dieser ietzigen Zeit; auf daß er gerecht seye, und gerecht mache den der aus dem Glauben JEsu ist.
 
 **27.** Wo ist nun der Ruhm? Er ist ausgeschlossen! Durch was für ein Gesetz? Der Wercke? Mitnichten; sondern durch das Gesetz des Glaubens.
 
-**28.** So erachten wir dann, daß der Mensch durch den Glauben gerecht gemacht werde, ohne Gesetzes⸗Wercke.
+**28.** So erachten wir dann, daß der Mensch durch den Glauben gerecht gemacht werde, ohne Gesetzes-Wercke.
 
 **29.** Oder ist GOtt allein der Juden? nicht aber auch der Heyden? Allerdings auch der Heyden.
 
@@ -2372,7 +2372,7 @@
 
 **20.** Er machte aber keinen Zweifel durch Unglauben gegen GOttes Verheissung, sondern ward innerlich kräfftig durch den Glauben, und gab GOtt Herrlichkeit;
 
-**21.** Und hatte volle Glaubens⸗Gewißheit, daß, was er verheissen, er auch mächtig wäre zu thun.
+**21.** Und hatte volle Glaubens-Gewißheit, daß, was er verheissen, er auch mächtig wäre zu thun.
 
 **22.** Darum ists ihm auch zur Gerechtigkeit gerechnet.
 
@@ -2414,17 +2414,17 @@
 
 **14.** Sondern der Tod hat geherrschet von Adam bis auf Mose, auch über die, so nicht gesündiget haben in der Gleichheit der Uebertretung Adams, der da ist ein Vorbild desjenigen der zukünfftig war.
 
-**15.** Aber es ist nicht, wie der Sündenfall, so auch die Gnaden⸗Gabe. Dann so durch den Sünden⸗Fall des Einen die viele gestorben sind, so ist vielmehr GOttes Gnade und die Gabe in der Gnade des einen Menschen JEsu Christi gegen die viele überflüssiger worden.
+**15.** Aber es ist nicht, wie der Sündenfall, so auch die Gnaden-Gabe. Dann so durch den Sünden-Fall des Einen die viele gestorben sind, so ist vielmehr GOttes Gnade und die Gabe in der Gnade des einen Menschen JEsu Christi gegen die viele überflüssiger worden.
 
-**16.** Und das Gnaden⸗Geschenck ist nicht, wie das so durch den Einen der gesündiget hat entstanden ist. Denn das Urtheil ist aus dem Einigen zur Verdammung, die Gnaden⸗Gabe aber aus vielen Sünden⸗Fällen zur Gerechtmachung.
+**16.** Und das Gnaden-Geschenck ist nicht, wie das so durch den Einen der gesündiget hat entstanden ist. Denn das Urtheil ist aus dem Einigen zur Verdammung, die Gnaden-Gabe aber aus vielen Sünden-Fällen zur Gerechtmachung.
 
 **17.** Denn so durch des Einen Sündenfall der Tod geherrschet hat durch den Einen; vielmehr werden die, welche den Ueberfluß der Gnade und der Gabe der Gerechtigkeit empfangen, im Leben herrschen durch den einigen JEsum Christum.
 
-**18.** Derohalben nun, wie durch einen Sünden⸗Fall es auf alle Menschen zur Verurtheilung kam; also ist es auch durch ein einiges Recht auf alle Menschen zur Gerechtmachung des Lebens.
+**18.** Derohalben nun, wie durch einen Sünden-Fall es auf alle Menschen zur Verurtheilung kam; also ist es auch durch ein einiges Recht auf alle Menschen zur Gerechtmachung des Lebens.
 
 **19.** Denn gleichwie durch des einigen Menschen Ungehorsam die viele zu Sündern sind gestellet worden, also werden auch durch des Einigen Gehorsam die viele zu Gerechten gestellt werden.
 
-**20.** Das Gesetz aber ist neben⸗eingekommen, aufdaß der Sünden⸗Fall sich vermehrete. Wo aber die Sünde sich vermehret hat, da ist die Gnade noch viel überflüssiger worden.
+**20.** Das Gesetz aber ist neben-eingekommen, aufdaß der Sünden-Fall sich vermehrete. Wo aber die Sünde sich vermehret hat, da ist die Gnade noch viel überflüssiger worden.
 
 **21.** Aufdaß, gleichwie die Sünde in dem Tod geherrschet hat, also auch die Gnade durch die Gerechtigkeit herrsche zum ewigen Leben, durch JEsum Christum unsern Herrn.
 
@@ -2476,7 +2476,7 @@
 
 **22.** Nun ihr aber von der Sünde frey, und GOtt zu Knechten gemacht seyt; so habt ihr eure Frucht zur Heiligung, das Ende aber ist ewiges Leben.
 
-**23.** Dann die Besoldung der Sünde ist der Tod: aber das Gnaden⸗Geschenck GOttes ist ewiges Leben in Christo JEsu unserm HErrn.
+**23.** Dann die Besoldung der Sünde ist der Tod: aber das Gnaden-Geschenck GOttes ist ewiges Leben in Christo JEsu unserm HErrn.
 
 ### Das VII. Capitel
 
@@ -2496,7 +2496,7 @@
 
 **7.** Was sollen wir nun sagen? Ist das Gesetz Sünde? Das sey ferne! Aber die Sünde erkannte ich nicht, als nur durchs Gesetz. Dann ich wußte nichts von der Lust, wenn das Gesetz nicht sagte: Du sollt nicht gelüsten.
 
-**8.** Die Sünde aber nahm Gelegenheit durch das Gebot, und wirckte in mir allerley Lust⸗Begierde. Dann ohne das Gesetz ist die Sünde todt.
+**8.** Die Sünde aber nahm Gelegenheit durch das Gebot, und wirckte in mir allerley Lust-Begierde. Dann ohne das Gesetz ist die Sünde todt.
 
 **9.** Ich aber lebte ehmals ohne Gesetz. Da aber das Gebot kam, wurde die Sünde wieder lebendig.
 
@@ -2534,13 +2534,13 @@
 
 ### Das VIII. Capitel
 
-*An einem guten Fort⸗ und Ausgang seines Lauffs hat ein Glaubiger nicht zu zweiffeln, wenn ihm schon das Fleisch noch zu thun machet.*
+*An einem guten Fort- und Ausgang seines Lauffs hat ein Glaubiger nicht zu zweiffeln, wenn ihm schon das Fleisch noch zu thun machet.*
 
 **1.** Derowegen haben die nun keine Verurtheilung die in Christo JESU sind, die nicht nach dem Fleisch wandeln, sondern nach dem Geist.
 
 **2.** Dann das Gesetz des Geistes des Lebens in Christo JESU hat mich frey gemacht von dem Gesetz der Sünde und des Todes.
 
-**3.** Denn das war des Gesetzes Unmöglichkeit, worin es durch das Fleisch schwach war: so sandte GOtt seinen Sohn in der Gleichheit des Fleisches der Sünden und zum Sünd⸗Opffer, und verurtheilte die Sünde in dem Fleisch;
+**3.** Denn das war des Gesetzes Unmöglichkeit, worin es durch das Fleisch schwach war: so sandte GOtt seinen Sohn in der Gleichheit des Fleisches der Sünden und zum Sünd-Opffer, und verurtheilte die Sünde in dem Fleisch;
 
 **4.** Aufdaß das Recht des Gesetzes in uns erfüllet werden möge, die nicht nach dem Fleisch wandeln, sondern nach dem Geist.
 
@@ -2568,7 +2568,7 @@
 
 **16.** Derselbige Geist gibt Mitzeugniß unserm Geist, daß wir Kinder GOttes sind.
 
-**17.** Wann wir aber Kinder sind, so sind wir auch Erben; nämlich GOttes Erben und Mit⸗Erben Christi, so wir anderst mit leiden, aufdaß wir auch mit verherrlicht werden.
+**17.** Wann wir aber Kinder sind, so sind wir auch Erben; nämlich GOttes Erben und Mit-Erben Christi, so wir anderst mit leiden, aufdaß wir auch mit verherrlicht werden.
 
 **18.** Dann ich halte dafür, daß die Leiden dieser ietzigen Zeit nichts werth seyen gegen die Herrlichkeit, die in uns entdecket werden soll.
 
@@ -2578,9 +2578,9 @@
 
 **21.** Daß auch selbst das Geschöpff werde frey gemacht werden von der Dienstbarkeit des Verderbens, zur Freyheit der Herrlichkeit der Kinder GOttes.
 
-**22.** Dann wir wissen, daß die gantze Schöpffung zusammen seuffzet und zusammen Gebuhrts⸗Schmertzen hat bis nun zu.
+**22.** Dann wir wissen, daß die gantze Schöpffung zusammen seuffzet und zusammen Gebuhrts-Schmertzen hat bis nun zu.
 
-**23.** Nicht allein aber diß, sondern auch selbst die die Erstlinge des Geistes haben, ja wir selbst seufzen in uns selbst, wartende auf die Kinds⸗Annehmung, auf die Erlösung unsers Leibes.
+**23.** Nicht allein aber diß, sondern auch selbst die die Erstlinge des Geistes haben, ja wir selbst seufzen in uns selbst, wartende auf die Kinds-Annehmung, auf die Erlösung unsers Leibes.
 
 **24.** Dann in der Hoffnung sind wir selig gemacht. Eine Hoffnung aber, die man siehet, ist keine Hoffnung. Denn was hofft einer das noch, was er siehet?
 
@@ -2606,7 +2606,7 @@
 
 **35.** Wer will uns scheiden von der Liebe Christi? Drangsal? oder Angst? oder Verfolgung? oder Hunger? oder Blöße? oder Gefahr? oder Schwerdt?
 
-**36.** Gleichwie geschrieben ist: Wir werden deinet⸗halben getödtet den gantzen Tag; wir sind geachtet als Schlacht⸗Schafe.
+**36.** Gleichwie geschrieben ist: Wir werden deinet-halben getödtet den gantzen Tag; wir sind geachtet als Schlacht-Schafe.
 
 **37.** Aber in allen diesen Stücken überwinden wir weit, durch den der uns geliebet hat!
 
@@ -2618,13 +2618,13 @@
 
 *Von der Wahl der Gnaden.*
 
-**1.** Ich sage die Wahrheit in Christo, ich lüge nicht, dessen mir mein Gewissen Mit⸗Zeugniß gibt im H. Geist,
+**1.** Ich sage die Wahrheit in Christo, ich lüge nicht, dessen mir mein Gewissen Mit-Zeugniß gibt im H. Geist,
 
 **2.** Daß ich grose Traurigkeit und unablässigen Schmertzen in meinem Hertzen habe.
 
 **3.** Dann ich mögte wünschen selbst verbannet zu seyn von Christo für meine Brüder, die meine Verwandten sind nach dem Fleisch:
 
-**4.** Die da sind Israeliten, deren die Kinds⸗Annehmung ist, und die Herrlichkeit, und die Testamenten, und die Gesetz⸗Gebung, und der Gottesdienst, und die Verheissungen:
+**4.** Die da sind Israeliten, deren die Kinds-Annehmung ist, und die Herrlichkeit, und die Testamenten, und die Gesetz-Gebung, und der Gottesdienst, und die Verheissungen:
 
 **5.** Deren die Väter sind, und aus welchen der Christus ist, nach dem Fleisch nämlich, der da ist GOTT über alle, gesegnet in die Ewigkeiten. Amen.
 
@@ -2740,9 +2740,9 @@
 
 **3.** HErr, sie haben deine Profeten getödtet, und deine Altäre niedergerissen; und ich bin allein übrig gelassen, und sie suchen meine Seele!
 
-**4.** Aber was sagt ihm die göttliche Offenbahrung? Ich habe mir selber sieben⸗tausend Männer übrig gelassen, die der Säule Baals kein Knie gebeuget haben.
+**4.** Aber was sagt ihm die göttliche Offenbahrung? Ich habe mir selber sieben-tausend Männer übrig gelassen, die der Säule Baals kein Knie gebeuget haben.
 
-**5.** Also ist es nun auch zu dieser ietzigen Zeit: Es ist ein Uebrig⸗gelassenes, nach der Wahl der Gnaden.
+**5.** Also ist es nun auch zu dieser ietzigen Zeit: Es ist ein Uebrig-gelassenes, nach der Wahl der Gnaden.
 
 **6.** So es aber durch Gnade ist, so ist es schon nicht mehr aus Wercken: weil sonst Gnade schon nicht mehr würde Gnade seyn. So es aber aus Wercken ist, so ist es nicht mehr Gnade; weil sonst das Werck schon nicht mehr ein Werck wäre.
 
@@ -2790,7 +2790,7 @@
 
 **28.** Nach dem Evangelio zwar sind sie Feinde um euret willen; nach der Wahl aber sind sie Geliebte um der Väter willen.
 
-**29.** Dann es gereuet GOtt nicht seiner Gnaden⸗Geschencke und Berufung.
+**29.** Dann es gereuet GOtt nicht seiner Gnaden-Geschencke und Berufung.
 
 **30.** Dann gleichwie auch ihr GOtt ehemals nicht gehorchet habt, nun aber über derselben Ungehorsam Barmhertzigkeit erlanget habt:
 
@@ -2820,7 +2820,7 @@
 
 **5.** Also sind wir viele ein Leib in Christo; aber unter einander sind wir ie einer des andern Glied.
 
-**6.** Da wir aber unterschiedene Gnaden⸗Gaben haben, nach der Gnade die uns gegeben ist: Entweder eine Weissagung, nach der Aehnlichkeit des Glaubens;
+**6.** Da wir aber unterschiedene Gnaden-Gaben haben, nach der Gnade die uns gegeben ist: Entweder eine Weissagung, nach der Aehnlichkeit des Glaubens;
 
 **7.** Oder eine Bedienung, in der Bedienung; oder einer der da lehret, in der Lehre:
 
@@ -2828,7 +2828,7 @@
 
 **9.** Die Liebe sey unheuchlerisch. Habt einen Abscheu vor dem Bösen, und hanget dem Guten an.
 
-**10.** Seyt in der Bruder⸗Liebe gegen einander wie durch einen angebohrnen Trieb liebreich, und gehet einer dem andern mit Ehrerbietung vor.
+**10.** Seyt in der Bruder-Liebe gegen einander wie durch einen angebohrnen Trieb liebreich, und gehet einer dem andern mit Ehrerbietung vor.
 
 **11.** In der Munterkeit seyt nicht verdrossen: im Geist seyt brünstig: dienet der Zeit.
 
@@ -2840,7 +2840,7 @@
 
 **15.** Freuet euch mit denen die sich freuen, und weynet mit denen die da weynen.
 
-**16.** Seyt gleich⸗gesinnet gegen einander; Habt nicht hohe Dinge im Sinn, sondern bequemet euch nach denen Niedrigen: Werdet nicht solche die bey sich selbst klug sind.
+**16.** Seyt gleich-gesinnet gegen einander; Habt nicht hohe Dinge im Sinn, sondern bequemet euch nach denen Niedrigen: Werdet nicht solche die bey sich selbst klug sind.
 
 **17.** Vergeltet niemand Böses mit Bösem; Besorget gute Dinge vorher in dem Angesicht aller Menschen.
 
@@ -2888,15 +2888,15 @@
 
 *Vom Tractament der Schwachen, und Urtheilen über einander.*
 
-**1.** Den aber, der schwach im Glauben ist, nehmet auf, nicht in Verurtheilungen der Vernunfft⸗Schlüsse.
+**1.** Den aber, der schwach im Glauben ist, nehmet auf, nicht in Verurtheilungen der Vernunfft-Schlüsse.
 
 **2.** Der eine glaubt, daß er alles essen möge: der aber schwach ist, der isset Kraut.
 
 **3.** Welcher isset, der verachte den nicht welcher nicht isset: und der nicht isset, der richte den nicht der da isset; denn GOtt hat ihn aufgenommen.
 
-**4.** Wer bist du, daß du einen fremden Haus⸗Knecht richtest? Er stehet oder fallet seinem eigenen Herrn. Er wird aber vestgestellet werden: dann GOtt ist mächtig ihn vestzustellen.
+**4.** Wer bist du, daß du einen fremden Haus-Knecht richtest? Er stehet oder fallet seinem eigenen Herrn. Er wird aber vestgestellet werden: dann GOtt ist mächtig ihn vestzustellen.
 
-**5.** Der eine urtheilet einen Tag über den andern zu seyn, der ander aber urtheilet alle Tage gleich zu seyn. Ein ieder habe in seinem eigenen Gemüth volle Glaubens⸗Gewißheit.
+**5.** Der eine urtheilet einen Tag über den andern zu seyn, der ander aber urtheilet alle Tage gleich zu seyn. Ein ieder habe in seinem eigenen Gemüth volle Glaubens-Gewißheit.
 
 **6.** Wer sich den Tag zu Sinne ziehet, der thuts dem HErrn: und der sich den Tag nicht zu Sinn ziehet, der thuts dem HErrn nicht. Welcher isset, der isset dem HErrn; dann er dancket GOtt: und welcher nicht isset, der isset dem HErrn nicht, und dancket GOtt.
 
@@ -2936,7 +2936,7 @@
 
 ### Das XV. Capitel
 
-*Christi Muster in vertragsamer Liebe, und der Schrifft Zeugnisse von der Heyden Beruf. Pauli Vorhaben nach Rom zu kommen, nach gewissen Amts⸗Geschäfften die noch vorhergehen müßten.*
+*Christi Muster in vertragsamer Liebe, und der Schrifft Zeugnisse von der Heyden Beruf. Pauli Vorhaben nach Rom zu kommen, nach gewissen Amts-Geschäfften die noch vorhergehen müßten.*
 
 **1.** Wir aber, die wir starck sind, sollen die Schwachheiten der Unvermögenden tragen, und nicht uns selbsten gefallen.
 
@@ -2974,7 +2974,7 @@
 
 **18.** Dann ich würde mich nicht erkühnen was zu reden von Dingen die Christus nicht durch mich gewircket, zum Gehorsam der Heyden, mit Wort und Wercke:
 
-**19.** Durch Krafft der Zeichen und Wunder, durch Krafft des Geistes GOttes; also daß ich von Jerusalem an und rund⸗herum bis gen Illyricum das Evangelium Christi erfüllet habe:
+**19.** Durch Krafft der Zeichen und Wunder, durch Krafft des Geistes GOttes; also daß ich von Jerusalem an und rund-herum bis gen Illyricum das Evangelium Christi erfüllet habe:
 
 **20.** Mich aber also bestrebend das Evangelium zu verkündigen, wo Christus nicht genennet worden, damit ich nicht auf einen fremden Grund bauen möge.
 
@@ -3006,11 +3006,11 @@
 
 ### Das XVI. Capitel
 
-*Der Beschluß mit Grüssen, noch einer eingefügten Vermahn⸗ und Warnung, und dem Lob GOttes.*
+*Der Beschluß mit Grüssen, noch einer eingefügten Vermahn- und Warnung, und dem Lob GOttes.*
 
 **1.** Ich empfehle euch aber unsere Schwester Föben, die eine Dienerin ist der Gemeine zu Kenchreen:
 
-**2.** Daß ihr sie aufnehmet in dem HErrn, wie es den Heiligen ziemet, und ihr beystehet, in welchem Geschäffte sie auch euer bedärffen mögte: denn sie ist auch eine Vorsteherin vieler worden, auch mein⸗selbst.
+**2.** Daß ihr sie aufnehmet in dem HErrn, wie es den Heiligen ziemet, und ihr beystehet, in welchem Geschäffte sie auch euer bedärffen mögte: denn sie ist auch eine Vorsteherin vieler worden, auch mein-selbst.
 
 **3.** Grüsset Priscillam und Aquilam, meine Mitarbeiter in Christo JEsu:
 
@@ -3020,11 +3020,11 @@
 
 **6.** Grüsset Mariam, die viel Mühe und Arbeit unserthalben gehabt.
 
-**7.** Grüsset Andronicum und Juniam, meine Verwandten und meine Mitgefangene, welche unter den Aposteln wol⸗bekannte sind, die auch vor mir in Christo gewesen sind.
+**7.** Grüsset Andronicum und Juniam, meine Verwandten und meine Mitgefangene, welche unter den Aposteln wol-bekannte sind, die auch vor mir in Christo gewesen sind.
 
 **8.** Grüsset Ampliam meinen Geliebten im HErrn.
 
-**9.** Grüsset Urbanum, unsern Mit⸗Arbeiter in Christo, und Stachyn meinen Geliebten.
+**9.** Grüsset Urbanum, unsern Mit-Arbeiter in Christo, und Stachyn meinen Geliebten.
 
 **10.** Grüsset Apellen, den Bewährten in Christo: Grüsset die von Aristobuli Leuten sind.
 
@@ -3066,7 +3066,7 @@
 
 ### Das I. Capitel
 
-*Nach gemachtem Eingang wird vor dem Trennungs⸗wesen gewarnet, und die falsche und wahre Weißheit gegen einander gehalten.*
+*Nach gemachtem Eingang wird vor dem Trennungs-wesen gewarnet, und die falsche und wahre Weißheit gegen einander gehalten.*
 
 **1.** Paulus ein berufener Apostel JEsu Christi, durch den Willen GOttes, und der Bruder Sosthenes,
 
@@ -3080,7 +3080,7 @@
 
 **6.** Gleichwie das Zeugniß Christi bevestiget ist in euch.
 
-**7.** Also daß es euch nicht mangelt an einiger Gnaden⸗Gabe, die ihr wartet auf die Offenbahrung unsers HErrn JEsu Christi.
+**7.** Also daß es euch nicht mangelt an einiger Gnaden-Gabe, die ihr wartet auf die Offenbahrung unsers HErrn JEsu Christi.
 
 **8.** Der euch auch bevestigen wird bis ans Ende, daß ihr unsträfflich seyt an dem Tag unsers HErrn JEsu Christi.
 
@@ -3100,7 +3100,7 @@
 
 **16.** Doch ich habe auch des Stefanä Haus getaufft: Im übrigen weiß ich nicht, ob ich iemand anders getaufft habe.
 
-**17.** Dann Christus hat mich nicht gesandt zu taufen, sondern das Evangelium zu verkündigen: nicht mit Wort⸗Klugheit; damit das Creutz Christi nicht vereitelt werde.
+**17.** Dann Christus hat mich nicht gesandt zu taufen, sondern das Evangelium zu verkündigen: nicht mit Wort-Klugheit; damit das Creutz Christi nicht vereitelt werde.
 
 **18.** Denn das Wort des Creutzes ist zwar denen die verlohren werden eine Tohrheit: uns aber, die wir erhalten werden, ist es eine Krafft GOttes.
 
@@ -3142,11 +3142,11 @@
 
 **4.** Auch war meine Rede und meine Verkündigung nicht in scheinbaren Worten menschlicher Weißheit, sondern in Beweisung des Geistes und der Krafft.
 
-**5.** Aufdaß euer Glaube nicht mögte seyn durch Menschen⸗Weißheit, sondern durch GOttes Krafft.
+**5.** Aufdaß euer Glaube nicht mögte seyn durch Menschen-Weißheit, sondern durch GOttes Krafft.
 
-**6.** Wir reden aber Weißheit unter den Vollkommenen; nicht aber eine Weißheit dieses Welt⸗Lauffs, noch der Obersten dieser Welt, die abgeschafft werden sollen:
+**6.** Wir reden aber Weißheit unter den Vollkommenen; nicht aber eine Weißheit dieses Welt-Lauffs, noch der Obersten dieser Welt, die abgeschafft werden sollen:
 
-**7.** Sondern wir reden GOttes Weißheit in einem Geheimniß, die verborgen gewesen, welche GOtt vor den Welt⸗Läuffen zuvor bestimmet hat zu unserer Herrlichkeit:
+**7.** Sondern wir reden GOttes Weißheit in einem Geheimniß, die verborgen gewesen, welche GOtt vor den Welt-Läuffen zuvor bestimmet hat zu unserer Herrlichkeit:
 
 **8.** Welche keiner von den Obersten dieser Welt erkannt hat: denn wofern sie dieselbe erkannt hätten, würden sie den HErrn der Herrlichkeit nicht gecreutziget haben.
 
@@ -3186,7 +3186,7 @@
 
 **8.** Der aber pflantzet und der es begiesset sind eins. Ein ieder aber wird seinen Lohn empfahen nach seiner eigenen Arbeit.
 
-**9.** Dann wir sind GOttes Mit⸗Arbeiter; GOttes Ackerwerck, GOttes Gebäu seyt ihr.
+**9.** Dann wir sind GOttes Mit-Arbeiter; GOttes Ackerwerck, GOttes Gebäu seyt ihr.
 
 **10.** Nach der Gnade GOttes, die mir gegeben ist, habe ich als ein weiser Baumeister Grund geleget; ein ander aber bauet darauf: ein ieglicher aber sehe zu, wie er darauf baue.
 
@@ -3204,7 +3204,7 @@
 
 **17.** So iemand den Tempel GOttes verderbet, denselben wird GOtt verderben. Dann der Tempel GOttes ist heilig; der seyt ihr.
 
-**18.** Niemand verführe sich selbst. Wenn iemand sich bedüncket ein Weiser zu seyn unter euch in diesem Welt⸗Lauff, der werde ein Narr, aufdaß er weise werde.
+**18.** Niemand verführe sich selbst. Wenn iemand sich bedüncket ein Weiser zu seyn unter euch in diesem Welt-Lauff, der werde ein Narr, aufdaß er weise werde.
 
 **19.** Dann die Weißheit dieser Welt ist Tohrheit bey GOtt. Dann es ist geschrieben: Der die Weisen erhaschet in ihrer Listigkeit.
 
@@ -3248,7 +3248,7 @@
 
 **14.** Dieses schreibe ich nicht, euch zu beschämen, sondern führe es euch als meinen geliebten Kindern zu Gemüth.
 
-**15.** Dann wann ihr schon zehen⸗tausend Zuchtmeister hättet in Christo, so habt ihr doch nicht viele Väter: dann ich habe euch gezeuget in Christo JEsu durch das Evangelium.
+**15.** Dann wann ihr schon zehen-tausend Zuchtmeister hättet in Christo, so habt ihr doch nicht viele Väter: dann ich habe euch gezeuget in Christo JEsu durch das Evangelium.
 
 **16.** So ermahne ich euch nun; werdet meine Nachfolger.
 
@@ -3264,7 +3264,7 @@
 
 ### Das V. Capitel
 
-*Vom Blutschänder und Kirchen⸗Bann.*
+*Vom Blutschänder und Kirchen-Bann.*
 
 **1.** Durchgehends höret man von Hurerey unter euch, ja von sothaner Hurerey, die auch unter den Heyden nicht genennet wird, daß einer seines Vaters Weib habe.
 
@@ -3284,9 +3284,9 @@
 
 **9.** Ich habe euch geschrieben in dem Brief, daß ihr euch mit den Hurern nicht vermängen sollt.
 
-**10.** Jedoch nicht allerdings mit den Hurern dieser Welt, oder mit den Geitzigen, oder Räubern, oder Götzen⸗Dienern: dann sonst müßtet ihr aus der Welt hinausgehen.
+**10.** Jedoch nicht allerdings mit den Hurern dieser Welt, oder mit den Geitzigen, oder Räubern, oder Götzen-Dienern: dann sonst müßtet ihr aus der Welt hinausgehen.
 
-**11.** Nun aber habe ich euch geschrieben, daß ihr euch nicht vermängen sollt: wann iemand, der sich einen Bruder nennen läßt, entweder ein Hurer ist, oder ein Geitziger, oder ein Götzen⸗Diener, oder ein Lästerer, oder ein Trunckenbold, oder Räuber; mit dergleichen sollet ihr auch nicht essen.
+**11.** Nun aber habe ich euch geschrieben, daß ihr euch nicht vermängen sollt: wann iemand, der sich einen Bruder nennen läßt, entweder ein Hurer ist, oder ein Geitziger, oder ein Götzen-Diener, oder ein Lästerer, oder ein Trunckenbold, oder Räuber; mit dergleichen sollet ihr auch nicht essen.
 
 **12.** Dann was geht das mich an, auch die draussen sind zu richten? Richtet ihr nicht die drinnen sind?
 
@@ -3294,25 +3294,25 @@
 
 ### Das VI. Capitel
 
-*Von Gerichts⸗Processen vor den Heyden.*
+*Von Gerichts-Processen vor den Heyden.*
 
 **1.** Erkühnet sich iemand unter euch, so er einen Handel gegen den andern hat, zu rechten vor den Ungerechten, und nicht vor den Heiligen?
 
-**2.** Wisset ihr nicht, daß die Heiligen die Welt richten werden? Und so die Welt durch euch gerichtet wird, seyt ihr dann unwürdig der geringsten Gerichts⸗Händel?
+**2.** Wisset ihr nicht, daß die Heiligen die Welt richten werden? Und so die Welt durch euch gerichtet wird, seyt ihr dann unwürdig der geringsten Gerichts-Händel?
 
 **3.** Wisset ihr nicht, daß wir die Engel richten werden? wievielmehr über zeitliche Güter?
 
-**4.** Wann ihr nun um zeitliche Güter Gerichts⸗Händel habt, so setzet ihr die darzu, die in der Gemeine für nichts geachtet sind.
+**4.** Wann ihr nun um zeitliche Güter Gerichts-Händel habt, so setzet ihr die darzu, die in der Gemeine für nichts geachtet sind.
 
 **5.** Zur Beschämung sage ichs euch! Ist also nicht ein Weiser unter euch, auch nicht ein einiger, der da könte richten zwischen Bruder und Bruder?
 
 **6.** Sondern ein Bruder rechtet mit dem andern; und das vor den Unglaubigen!
 
-**7.** Es ist nun allerdings schon ein Gebrechen in euch, daß ihr Rechts⸗Händel mit einander habt. Warum laßt ihr euch nicht vielmehr unrecht thun? Warum laßt ihr euch nicht vielmehr zu kurtz thun?
+**7.** Es ist nun allerdings schon ein Gebrechen in euch, daß ihr Rechts-Händel mit einander habt. Warum laßt ihr euch nicht vielmehr unrecht thun? Warum laßt ihr euch nicht vielmehr zu kurtz thun?
 
 **8.** Sondern ihr thut unrecht und zu kurtz, und das Brüdern!
 
-**9.** Oder wisset ihr nicht, daß die Ungerechten das Königreich GOttes nicht ererben werden? Lasset euch nicht irrführen: weder Hurer, noch Götzen⸗Diener, noch Ehebrecher, noch Weichlinge, noch Knaben⸗schänder,
+**9.** Oder wisset ihr nicht, daß die Ungerechten das Königreich GOttes nicht ererben werden? Lasset euch nicht irrführen: weder Hurer, noch Götzen-Diener, noch Ehebrecher, noch Weichlinge, noch Knaben-schänder,
 
 **10.** Noch Diebe, noch Geitzige, noch Trunkenbolde, noch Lästerer, noch Räuber, werden das Königreich GOttes ererben.
 
@@ -3324,7 +3324,7 @@
 
 **14.** GOtt aber hat beydes den HErrn auferweckt, und wird uns auch auferwecken durch seine Krafft.
 
-**15.** Wisset ihr nicht, daß eure Leiber Christi Glieder sind? Sollte ich nun die Glieder Christi nehmen, und sie zu Huren⸗Gliedern machen? Das sey ferne!
+**15.** Wisset ihr nicht, daß eure Leiber Christi Glieder sind? Sollte ich nun die Glieder Christi nehmen, und sie zu Huren-Gliedern machen? Das sey ferne!
 
 **16.** Oder wisset ihr nicht, daß, wer der Hure anklebet, ein Leib sey? Dann er spricht: Die zwey werden seyn zu einem Fleisch.
 
@@ -3350,9 +3350,9 @@
 
 **5.** Entziehet euch einander nicht, es sey dann etwan aus Zusammenstimmung eine zeitlang, daß ihr Musse habt zum Fasten und Gebeht, und wiederum zusammen kommt, damit euch der Satan nicht versuche wegen eurer Unmässigkeit.
 
-**6.** Dieses aber sage ich Zulassungs⸗ nicht Befehls⸗weise.
+**6.** Dieses aber sage ich Zulassungs- nicht Befehls-weise.
 
-**7.** Dann ich wollte daß alle Menschen wären wie ich selber. Aber ein ieglicher hat seine eigene Gnaden⸗Gabe aus GOtt, einer so, der ander so.
+**7.** Dann ich wollte daß alle Menschen wären wie ich selber. Aber ein ieglicher hat seine eigene Gnaden-Gabe aus GOtt, einer so, der ander so.
 
 **8.** Ich sage aber den Unverehlichten und Widwen: Es ist ihnen gut, wann sie auch bleiben wie ich.
 
@@ -3408,7 +3408,7 @@
 
 **34.** Die Unverehlichte besorget die Dinge des HErrn, daß sie beydes am Leib und Geist heilig seyn möge. Die aber verehlichet ist, besorget die Dinge der Welt, wie sie dem Mann gefallen möge.
 
-**35.** Dieses aber sage ich darzu, daß es euch selbst fürträglich ist; nicht daß ich euch einen Strick anwerffe, sondern dazu, daß man wolanständig und wol⸗beygefügt sey dem HErrn, ohne hin und her abgezogen zu werden.
+**35.** Dieses aber sage ich darzu, daß es euch selbst fürträglich ist; nicht daß ich euch einen Strick anwerffe, sondern dazu, daß man wolanständig und wol-beygefügt sey dem HErrn, ohne hin und her abgezogen zu werden.
 
 **36.** So aber iemand dafürhält, es sey seiner Jungfrau nicht wolanständig, wenn sie die mannbaren Jahre übergienge, und es ie also geschehen muß; so thue er was er will, er sündiget nicht: man lasse sie ehelichen.
 
@@ -3422,27 +3422,27 @@
 
 ### Das VIII. Capitel
 
-*Von den Götzen⸗Opffern.*
+*Von den Götzen-Opffern.*
 
-**1.** Was aber die Götzen⸗Opffer betrifft, so wissen wir, daß wir alle Erkenntniß haben. Die Erkenntniß macht aufgeblasen, aber die Liebe erbauet.
+**1.** Was aber die Götzen-Opffer betrifft, so wissen wir, daß wir alle Erkenntniß haben. Die Erkenntniß macht aufgeblasen, aber die Liebe erbauet.
 
 **2.** So aber iemand sich dünken lässet etwas zu wissen, der erkennet noch nichts, wie man erkennen soll.
 
 **3.** So aber iemand GOtt liebet, derselbe ist von ihm erkannt.
 
-**4.** Was nun das Essen der Götzen⸗Opffer betrifft, so wissen wir, daß ein Götz nichts ist in der Welt, und daß kein ander GOtt sey als nur ein Einiger.
+**4.** Was nun das Essen der Götzen-Opffer betrifft, so wissen wir, daß ein Götz nichts ist in der Welt, und daß kein ander GOtt sey als nur ein Einiger.
 
 **5.** Denn obwol sind die Götter genannt werden, es sey im Himmel oder auf Erden, (wie dann viel Götter und viel Herren sind,)
 
 **6.** So haben wir doch nur einen einigen GOtt den Vater, aus welchem alle Dinge sind, und wir zu ihm; und einen einigen HErrn JEsum Christum, durch welchen alle Dinge sind, und wir durch ihn.
 
-**7.** Aber nicht iederman hat das Erkenntniß: sondern etliche essens bis noch zu als Götzen⸗Opffer, mit einem Gewissen über den Götzen; und ihr Gewissen, weil es schwach ist, wird befleckt.
+**7.** Aber nicht iederman hat das Erkenntniß: sondern etliche essens bis noch zu als Götzen-Opffer, mit einem Gewissen über den Götzen; und ihr Gewissen, weil es schwach ist, wird befleckt.
 
 **8.** Aber die Speise stellet uns GOtt nicht dar. Dann wir haben nichts zuvor, wann wir essen; und kommen nicht zu kurtz, wann wir nicht essen.
 
 **9.** Sehet aber zu, daß nicht etwan diese eure Macht den Schwachen zum Anstoß werde!
 
-**10.** Dann so iemand dich, der du das Erkenntniß hast, sähe im Götzen⸗Haus zu Tische liegen; wird nicht sein Gewissen, dieweil es schwach ist, aufgebracht werden, die Götzen⸗Opffer zu essen?
+**10.** Dann so iemand dich, der du das Erkenntniß hast, sähe im Götzen-Haus zu Tische liegen; wird nicht sein Gewissen, dieweil es schwach ist, aufgebracht werden, die Götzen-Opffer zu essen?
 
 **11.** Und der schwache Bruder wird über deiner Erkenntniß verderben, um welches willen Christus gestorben ist?
 
@@ -3466,7 +3466,7 @@
 
 **6.** Oder haben allein ich und Barnabas nicht Macht nicht zu arbeiten?
 
-**7.** Wer thut iemals Kriegs⸗Dienste auf seinen eigenen Sold? Wer pflantzet einen Weingarten, und isset nicht von dessen Frucht? Oder wer weydet eine Heerde, und isset nicht von der Milch der Heerde?
+**7.** Wer thut iemals Kriegs-Dienste auf seinen eigenen Sold? Wer pflantzet einen Weingarten, und isset nicht von dessen Frucht? Oder wer weydet eine Heerde, und isset nicht von der Milch der Heerde?
 
 **8.** Rede ich dieses menschlicher weise? oder saget nicht dieses auch das Gesetz?
 
@@ -3500,9 +3500,9 @@
 
 **23.** Dieses aber thue ich um des Evangelii willen, daß ich dessen mittheilhafftig werden möge.
 
-**24.** Wisset ihr nicht, daß, die in einer Renn⸗Bahn laufen, zwar alle laufen, aber ein einiger empfängt das Kleinod? Laufet also, daß ihrs ergreiffet!
+**24.** Wisset ihr nicht, daß, die in einer Renn-Bahn laufen, zwar alle laufen, aber ein einiger empfängt das Kleinod? Laufet also, daß ihrs ergreiffet!
 
-**25.** Ein ieder Kampff⸗Ringer aber enthält sich in allem: Jene zwar nun, daß sie eine verderbliche Crone empfangen; wir aber eine unverderbliche.
+**25.** Ein ieder Kampff-Ringer aber enthält sich in allem: Jene zwar nun, daß sie eine verderbliche Crone empfangen; wir aber eine unverderbliche.
 
 **26.** Ich laufe dann also, nicht als ungewiß: ich fechte also, nicht als einer der Lufftstreiche thut.
 
@@ -3510,7 +3510,7 @@
 
 ### Das X. Capitel
 
-*Fürbild der Israeliten. Der Tisch des HErrn leidet keinen Götzen⸗Dienst und unheilige Gemeinschafft.*
+*Fürbild der Israeliten. Der Tisch des HErrn leidet keinen Götzen-Dienst und unheilige Gemeinschafft.*
 
 **1.** Ich will euch aber nicht unbewußt seyn lassen, Brüder, daß unsere Väter alle sind unter der Wolcke gewesen, und alle durchs Meer durchgegangen;
 
@@ -3524,21 +3524,21 @@
 
 **6.** Diese Dinge aber sind unsere Fürbilder geworden, daß wir nicht mögten böser Dingen Begehrer seyn, wie auch jene begehret haben.
 
-**7.** Werdet auch nicht Götzen⸗Diener, gleichwie ihrer etliche: wie geschrieben ist: Das Volck setzte sich nieder zu essen und zu trincken, und stunden auf zu spielen.
+**7.** Werdet auch nicht Götzen-Diener, gleichwie ihrer etliche: wie geschrieben ist: Das Volck setzte sich nieder zu essen und zu trincken, und stunden auf zu spielen.
 
-**8.** Auch lasset uns nicht huren, gleichwie ihrer etliche gehuret haben, und fielen in einem Tag drey und zwantzig⸗tausend.
+**8.** Auch lasset uns nicht huren, gleichwie ihrer etliche gehuret haben, und fielen in einem Tag drey und zwantzig-tausend.
 
 **9.** Auch lasset uns Christum nicht versuchen, gleichwie auch ihrer etliche ihn versucht haben, und von den Schlangen verderbet wurden.
 
 **10.** Murret auch nicht, gleichwie auch ihrer etliche gemurret, und von dem Verderber umgekommen sind.
 
-**11.** Dieses alles aber ist jenen als Fürbildern widerfahren, es ist aber zu unserer Warnung geschrieben, auf welche die Endigungen der Welt⸗Läufe gekommen sind.
+**11.** Dieses alles aber ist jenen als Fürbildern widerfahren, es ist aber zu unserer Warnung geschrieben, auf welche die Endigungen der Welt-Läufe gekommen sind.
 
 **12.** Wer sich demnach dünken lässet, er stehe, sehe zu daß er nicht falle.
 
 **13.** Es hat euch noch keine als nur menschliche Versuchung befangen. GOtt aber ist getreu, der euch nicht wird lassen versucht werdeu über das was ihr vermöget, sondern mit der Versuchung auch den Ausgang machen wird, daß ihrs könnet ertragen.
 
-**14.** Darum, meine Geliebten, fliehet vor dem Götzen⸗Dienst.
+**14.** Darum, meine Geliebten, fliehet vor dem Götzen-Dienst.
 
 **15.** Als zu Klugen rede ich: Urtheilet ihr was ich sage.
 
@@ -3548,7 +3548,7 @@
 
 **18.** Sehet an den Israel nach dem Fleisch. Sind nicht die so die Opffer essen Mitgenossen des Altars?
 
-**19.** Was soll ich dann nun sagen? Daß ein Götz etwas sey? oder daß Götzen⸗Opffer etwas sey?
+**19.** Was soll ich dann nun sagen? Daß ein Götz etwas sey? oder daß Götzen-Opffer etwas sey?
 
 **20.** Aber, daß die Heyden, was sie opffern, den Geistern opffern, und nicht GOtt. Nun wollte ich aber nicht, daß ihr Mitgenossen der Geister würdet.
 
@@ -3566,7 +3566,7 @@
 
 **27.** So aber iemand der Unglaubigen euch berufet, und ihr wollet hingehen; so esset alles was euch vorgeleget wird, und examiniret nichts, um des Gewissens willen.
 
-**28.** So aber iemand zu euch sagen würde; Das ist Götzen⸗Opffer: so essets nicht, um deß willen der es angedeutet, und um des Gewissens willen. Dann die Erde und ihre Fülle ist des HErrn.
+**28.** So aber iemand zu euch sagen würde; Das ist Götzen-Opffer: so essets nicht, um deß willen der es angedeutet, und um des Gewissens willen. Dann die Erde und ihre Fülle ist des HErrn.
 
 **29.** Ich sage aber vom Gewissen, nicht das dein selbst, sondern das des andern ist. Denn warum soll meine Freyheit von eines andern Gewissen geurtheilt werden?
 
@@ -3580,7 +3580,7 @@
 
 ### Das XI. Capitel
 
-*Zur Kirchen⸗Ordnung gehörige Apostolische Erinnerungen, insonderheit das Abendmahl betreffend.*
+*Zur Kirchen-Ordnung gehörige Apostolische Erinnerungen, insonderheit das Abendmahl betreffend.*
 
 **1.** Werdet meine Nachfolger, gleichwie auch ich Christi.
 
@@ -3630,7 +3630,7 @@
 
 **24.** Und danckte und brachs, und sprach: Nehmet, esset; diß ist mein Leib, der für euch gebrochen wird: dieses thut zu meinem Gedächtniß.
 
-**25.** Deßgleichen auch den Becher nach dem Abend⸗Essen, und sprach: Dieser Becher ist das neue Testament in meinem Blut; dieses thut, so offt ihrs trincket, zu meinem Gedächtniß.
+**25.** Deßgleichen auch den Becher nach dem Abend-Essen, und sprach: Dieser Becher ist das neue Testament in meinem Blut; dieses thut, so offt ihrs trincket, zu meinem Gedächtniß.
 
 **26.** Denn so offt ihr dieses Brod esset, und diesen Becher trincket, so verkündiget den Tod des HErrn, bis daß er kommt.
 
@@ -3660,7 +3660,7 @@
 
 **3.** Darum mache ich euch bekannt, daß niemand, der durch GOttes Geist redet, JEsum einen Fluch nennet: und niemand kan sagen, daß JEsus der HErr sey, dann nur durch den H. Geist.
 
-**4.** Es sind aber unterschiedene Austheilungen der Gnaden⸗Gaben, aber es ist eben derselbe Geist.
+**4.** Es sind aber unterschiedene Austheilungen der Gnaden-Gaben, aber es ist eben derselbe Geist.
 
 **5.** Und es sind unterschiedene Austheilungen der Bedienungen, und doch eben derselbe HErr.
 
@@ -3670,7 +3670,7 @@
 
 **8.** Dann dem einen wird durch den Geist gegeben ein Wort der Weißheit, einem andern aber ein Wort der Erkenntniß, nach eben demselben Geist.
 
-**9.** Einem andern aber der Glaube, durch eben denselben Geist: einem andern aber Gnaden⸗Gaben der Gesundmachungen, durch eben denselben Geist.
+**9.** Einem andern aber der Glaube, durch eben denselben Geist: einem andern aber Gnaden-Gaben der Gesundmachungen, durch eben denselben Geist.
 
 **10.** Einem andern aber Wirckungen der Kräfften; einem andern aber Weissagung; einem andern aber Unterscheidungen der Geister; einem andern aber Gattungen der Sprachen; einem andern aber der Sprachen Auslegung.
 
@@ -3708,19 +3708,19 @@
 
 **27.** Ihr aber seyt Christi Leib, und Glieder gegen einander.
 
-**28.** Und einige hat GOtt in der Gemeinde erstlich gesetzt zu Aposteln, zweytens Profeten, drittens Lehrer, darnach Kräfften, darnach Gnaden⸗Gaben der Gesundmachungen, Helffer, Regirungen, Gattungen der Sprachen?
+**28.** Und einige hat GOtt in der Gemeinde erstlich gesetzt zu Aposteln, zweytens Profeten, drittens Lehrer, darnach Kräfften, darnach Gnaden-Gaben der Gesundmachungen, Helffer, Regirungen, Gattungen der Sprachen?
 
 **29.** Sind sie alle Apostel? Sind sie alle Profeten? Sind sie alle Lehrer? Haben sie alle Kräfften?
 
-**30.** Haben sie alle Gnaden⸗Gaben der Gesundmachungen? Reden sie alle mit Sprachen? Sind sie alle Ausleger?
+**30.** Haben sie alle Gnaden-Gaben der Gesundmachungen? Reden sie alle mit Sprachen? Sind sie alle Ausleger?
 
-**31.** Eifert aber nach den besten Gnaden⸗Gaben: so zeige ich euch noch einen Weg nach der Fürtrefflichkeit.
+**31.** Eifert aber nach den besten Gnaden-Gaben: so zeige ich euch noch einen Weg nach der Fürtrefflichkeit.
 
 ### Das XIII. Capitel
 
 *Unterricht von der Liebe, als dem Band der Einigkeit.*
 
-**1.** Wann ich mit Menschen⸗ und Engel⸗Zungen redete, hätte aber die Liebe nicht, so wäre ich ein thönendes Ertz oder eine klingende Schelle.
+**1.** Wann ich mit Menschen- und Engel-Zungen redete, hätte aber die Liebe nicht, so wäre ich ein thönendes Ertz oder eine klingende Schelle.
 
 **2.** Und wann ich Weissagung hätte, und wüßte die Geheimnisse alle und alle Erkenntniß, und wann ich allen Glauben hätte, so daß ich Berge versetzte, hätte aber die Liebe nicht; so wäre ich nichts.
 
@@ -3740,7 +3740,7 @@
 
 **10.** Wenn aber das Vollkommene wird gekommen seyn, alsdann wird das was stückweise ist, abgeschafft werden.
 
-**11.** Da ich ein Kind war, da redete ich wie ein Kind, war gesinnet wie ein Kind, machte Vernunfft⸗Schlüsse wie ein Kind. Da ich aber ein Mann worden, hab ich abgethan was kindisch war.
+**11.** Da ich ein Kind war, da redete ich wie ein Kind, war gesinnet wie ein Kind, machte Vernunfft-Schlüsse wie ein Kind. Da ich aber ein Mann worden, hab ich abgethan was kindisch war.
 
 **12.** Dann wir sehen ietzt durch einen Spiegel in einem Rätzel, alsdann aber von Angesicht zu Angesicht. Jetzt erkenne ichs stückweise; alsdann aber werde ichs innerlich erkennen gleichwie auch ich erkannt bin.
 
@@ -3896,7 +3896,7 @@
 
 **31.** Bey unserm Ruhm, den ich habe in Christo JESU unserm HErrn, ich sterbe täglich!
 
-**32.** Wann ich auf Menschen⸗Weise mit den wilden Thieren zu Efesus gestritten habe, was für Nutzen hab ich davon, wann die Todten nicht auferweckt werden? So lasset uns essen und trincken; dann morgen sterben wir.
+**32.** Wann ich auf Menschen-Weise mit den wilden Thieren zu Efesus gestritten habe, was für Nutzen hab ich davon, wann die Todten nicht auferweckt werden? So lasset uns essen und trincken; dann morgen sterben wir.
 
 **33.** Lasset euch nicht irrführen. Böse Gespräche verderben gute Sitten.
 
@@ -3994,9 +3994,9 @@
 
 **20.** Es grüssen euch die Brüder alle. Grüsset einander mit einem heiligen Kuß.
 
-**21.** Der Gruß mit meiner Paulus⸗Hand.
+**21.** Der Gruß mit meiner Paulus-Hand.
 
-**22.** So iemand den HErrn JEsum Christum nicht liebet, der sey eine Verfluchung! Maran⸗atha.
+**22.** So iemand den HErrn JEsum Christum nicht liebet, der sey eine Verfluchung! Maran-atha.
 
 **23.** Die Gnade des Herrn JEsu Christi seye mit euch!
 
@@ -4046,7 +4046,7 @@
 
 **19.** Dann der Sohn GOttes JEsus Christus, der durch uns unter euch verkündiget ist, durch mich und Silvanum und Timotheum, ist nicht ja und nein worden, sondern es ist Ja in ihm worden.
 
-**20.** Dann so viele GOttes⸗Verheissungen sind, sind in ihm Ja und in ihm Amen, GOtt zur Herrlichkeit durch uns.
+**20.** Dann so viele GOttes-Verheissungen sind, sind in ihm Ja und in ihm Amen, GOtt zur Herrlichkeit durch uns.
 
 **21.** Der uns aber samt euch bevestiget in Christum, und der uns gesalbet hat, ist GOtt;
 
@@ -4066,7 +4066,7 @@
 
 **3.** Und eben dieses habe ich euch geschrieben, damit ich nicht, wann ich komme, Traurigkeit möge haben von denen ich sollte Freude haben: dieweil ich zu euch allen der Zuversicht bin, daß meine Freude euer aller sey.
 
-**4.** Denn ich habe euch aus groser Bedrängniß und Hertzens⸗Beklemmung geschrieben mit vielen Thränen: nicht daß ihr traurig gemacht würdet, sondern daß ihr die Liebe erkennen mögtet, die ich sonderlich zu euch habe.
+**4.** Denn ich habe euch aus groser Bedrängniß und Hertzens-Beklemmung geschrieben mit vielen Thränen: nicht daß ihr traurig gemacht würdet, sondern daß ihr die Liebe erkennen mögtet, die ich sonderlich zu euch habe.
 
 **5.** So aber iemand traurig gemacht hat, der hat nicht mich traurig gemacht, sondern zum theil, damit ich nicht beschwere, euch alle.
 
@@ -4098,11 +4098,11 @@
 
 *Das Amt des Neuen Testaments. Unterscheid des Gesetzes und Evangelii.*
 
-**1.** Fangen wir wiederum an uns selbsten zu recommendiren? Oder brauchen wir, wie etliche, Recommendations⸗Briefe an euch? oder Recommendations⸗Schreiben von euch?
+**1.** Fangen wir wiederum an uns selbsten zu recommendiren? Oder brauchen wir, wie etliche, Recommendations-Briefe an euch? oder Recommendations-Schreiben von euch?
 
 **2.** Unser Brief seyt ihr, eingeschrieben in unsere Hertzen, der erkannt und gelesen wird von allen Menschen.
 
-**3.** Die ihr offenbar werdet, daß ihr ein durch uns bedienter Brief Christi seyt, nicht mit schwartzer Tinten eingeschrieben, sondern mit dem Geist des lebendigen GOttes, nicht in steinernen Tafeln, sondern in fleischernen Hertzens⸗Tafeln.
+**3.** Die ihr offenbar werdet, daß ihr ein durch uns bedienter Brief Christi seyt, nicht mit schwartzer Tinten eingeschrieben, sondern mit dem Geist des lebendigen GOttes, nicht in steinernen Tafeln, sondern in fleischernen Hertzens-Tafeln.
 
 **4.** Ein solch Vertrauen aber haben wir durch Christum zu GOtt.
 
@@ -4136,7 +4136,7 @@
 
 ### Das IV. Capitel
 
-*Eigenschafften, Zufälle und Wirckungen des Evangelischen Predig⸗Amts.*
+*Eigenschafften, Zufälle und Wirckungen des Evangelischen Predig-Amts.*
 
 **1.** Derohalben, weil wir diese Bedienung haben, gleichwie wir Barmhertzigkeit erlangt, so werden wir nicht nachlässig:
 
@@ -4166,17 +4166,17 @@
 
 **14.** Und wissen, daß, der den HErrn JEsum auferwecket hat, der werde auch uns durch JEsum auferwecken, und samt euch darstellen.
 
-**15.** Denn alles geschicht um euert willen, aufdaß die überschwänglich⸗gewesene Gnade durch vieler Dancksagung überflüssig seye zu der Herrlichkeit GOttes.
+**15.** Denn alles geschicht um euert willen, aufdaß die überschwänglich-gewesene Gnade durch vieler Dancksagung überflüssig seye zu der Herrlichkeit GOttes.
 
 **16.** Darum werden wir nicht nachlässig: Ja ob auch unser äusserlicher Mensch verdirbt, so wird doch der innerliche von Tag zu Tag wieder erneuert.
 
-**17.** Dann unsere kurtz⸗währende leichte Drangsal wircket uns ein von einer Uebertrefflichkeit zur andern ewig⸗währendes Gewicht der Herrlichkeit aus:
+**17.** Dann unsere kurtz-währende leichte Drangsal wircket uns ein von einer Uebertrefflichkeit zur andern ewig-währendes Gewicht der Herrlichkeit aus:
 
 **18.** Weil wir nicht nach den Dingen sehen die sichtbar sind, sondern nach denen die nicht gesehen werden. Dann die sichtbaren sind nur auf eine zeitlang: die aber nicht gesehen werden sind ewig.
 
 ### Das V. Capitel
 
-*1) Pilgrims⸗Wandel der Glaubigen in der Sterblichkeit; 2) Geschäffte und Kern⸗Lehren der Diener des Evangelii.*
+*1) Pilgrims-Wandel der Glaubigen in der Sterblichkeit; 2) Geschäffte und Kern-Lehren der Diener des Evangelii.*
 
 **1.** Dann wir wissen, daß, wann unser irdisches Haus dieser Hütten abgebrochen seyn wird, wir einen Bau aus GOtt haben, ein Haus ohne Hände gemacht, das ewig ist in den Himmeln.
 
@@ -4224,9 +4224,9 @@
 
 *Nothwendige Früchte des Evangelii.*
 
-**1.** Da wir aber Mit⸗Arbeiter sind, so bitten wir auch, daß ihr die Gnade GOttes nicht vergeblich möget angenommen haben.
+**1.** Da wir aber Mit-Arbeiter sind, so bitten wir auch, daß ihr die Gnade GOttes nicht vergeblich möget angenommen haben.
 
-**2.** Dann er spricht: Ich habe dich zur angenehmen Zeit erhöret, und am Tage des Heyls bin ich dir zu Hülff gekommen. Siehe nun ist die wol⸗angenehme Zeit! siehe nun ist der Tag des Heyls!
+**2.** Dann er spricht: Ich habe dich zur angenehmen Zeit erhöret, und am Tage des Heyls bin ich dir zu Hülff gekommen. Siehe nun ist die wol-angenehme Zeit! siehe nun ist der Tag des Heyls!
 
 **3.** Wir geben keinen Anstoß in keinem Stück, damit die Bedienung nicht getadelt werde!
 
@@ -4248,7 +4248,7 @@
 
 **12.** Ihr seyt nicht in uns beängstiget, aber ihr seyt beängstiget in eurem Ingeweyd.
 
-**13.** Werdet aber, zu einer gleichen Gegen⸗Belohnung, ich spreche als zu Kindern, auch ihr ausgebreitet.
+**13.** Werdet aber, zu einer gleichen Gegen-Belohnung, ich spreche als zu Kindern, auch ihr ausgebreitet.
 
 **14.** Ziehet nicht ein anderes Joch mit Unglaubigen. Denn was für Theilhafftigkeit hat die Gerechtigkeit mit der Ungerechtigkeit? und was für Gemeinschafft hat das Licht mit der Finsterniß?
 
@@ -4280,9 +4280,9 @@
 
 **8.** Denn ob ich euch auch durch den Brief traurig gemacht, so reuet es mich nicht, ob es mich schon gereuet hätte. Dann ich sehe, daß derselbe Brief, obschon nur auf eine Stunde, euch traurig gemacht.
 
-**9.** Nun freue ich mich; nicht daß ihr traurig gemacht worden, sondern daß ihr zur Sinnes⸗Aenderung seyt traurig gemacht worden: dann ihr seyt nach GOtt traurig gemacht worden, daß ihr von uns in keinem Stück Verlust leiden mögtet.
+**9.** Nun freue ich mich; nicht daß ihr traurig gemacht worden, sondern daß ihr zur Sinnes-Aenderung seyt traurig gemacht worden: dann ihr seyt nach GOtt traurig gemacht worden, daß ihr von uns in keinem Stück Verlust leiden mögtet.
 
-**10.** Dann die Traurigkeit nach GOtt wircket eine Sinnes⸗Aenderung zum Heyl, der man sich nicht hat reuen zu lassen: aber die Traurigkeit der Welt wircket den Tod.
+**10.** Dann die Traurigkeit nach GOtt wircket eine Sinnes-Aenderung zum Heyl, der man sich nicht hat reuen zu lassen: aber die Traurigkeit der Welt wircket den Tod.
 
 **11.** Dann siehe, eben dieses, daß ihr nach GOtt traurig seyt gemacht worden, was für einen Fleiß hat es in euch gewircket! ja Verantwortung, ja Unzufriedenheit, ja Furcht, ja Verlangen, ja Eifer, ja Rache. In allem habt ihr euch dargestellt daß ihr rein seyt in diesem Handel.
 
@@ -4302,9 +4302,9 @@
 
 **1.** Wir thun euch aber kund, Brüder, die Gnade GOttes die in den Gemeinden von Macedonien gegeben ist:
 
-**2.** Daß unter vieler Drangsals⸗Probe der Ueberfluß ihrer Freude und ihre tiefe Armuth überflüssig gewesen zum Reichthum ihrer Einfalt.
+**2.** Daß unter vieler Drangsals-Probe der Ueberfluß ihrer Freude und ihre tiefe Armuth überflüssig gewesen zum Reichthum ihrer Einfalt.
 
-**3.** Dann sie sind nach Vermögen, (das zeuge ich,) ja über Vermögen, selbst⸗willig gewesen,
+**3.** Dann sie sind nach Vermögen, (das zeuge ich,) ja über Vermögen, selbst-willig gewesen,
 
 **4.** Und baten uns mit vielem Vermahnen, daß wir das Geschenck und die Mittheilung der Bedienung an die Heiligen annehmen mögten:
 
@@ -4314,11 +4314,11 @@
 
 **7.** Ja wie ihr in allem überflüssig seyt, im Glauben und Wort und Erkenntniß, und allem Fleiß, und in eurer Liebe zu uns, daß ihr auch in diesem Geschenck überflüssig seyn möget.
 
-**8.** Ich rede nicht Befehls⸗weise, sondern durch den Fleiß anderer auch eure Liebe zu prüfen, ob sie rechter Art sey.
+**8.** Ich rede nicht Befehls-weise, sondern durch den Fleiß anderer auch eure Liebe zu prüfen, ob sie rechter Art sey.
 
 **9.** Dann ihr erkennet die Gnade unsers HErrn JEsu Christi, daß er euerthalben arm worden, da er reich war, aufdaß ihr durch seine Armuth reich würdet.
 
-**10.** Und ich gebe einen Rath hierin. Dann diß ist euch fürträglich, die ihr nicht allein das Thun, sondern auch das Willig⸗seyn, vorhin angefangen von vorm Jahr her.
+**10.** Und ich gebe einen Rath hierin. Dann diß ist euch fürträglich, die ihr nicht allein das Thun, sondern auch das Willig-seyn, vorhin angefangen von vorm Jahr her.
 
 **11.** Nun aber vollziehet auch das Thun, damit, gleichwie die Willfertigkeit zu wollen da gewesen, also auch da seye die Willfertigkeit es zu vollziehen, aus dem was ihr habt.
 
@@ -4336,7 +4336,7 @@
 
 **18.** Wir haben aber zugleich einen Bruder mit ihm gesandt, der das Lob hat am Evangelio durch alle Gemeinden.
 
-**19.** Nicht allein aber das, sondern er ist auch durch Wahl⸗stimmen bestellt von den Gemeinden zu unserm Reys⸗Gefährten, bey diesem Geschenck, das von uns bedienet wird, zur Herrlichkeit selbst des HErrn, und zu eurer Willfertigkeit.
+**19.** Nicht allein aber das, sondern er ist auch durch Wahl-stimmen bestellt von den Gemeinden zu unserm Reys-Gefährten, bey diesem Geschenck, das von uns bedienet wird, zur Herrlichkeit selbst des HErrn, und zu eurer Willfertigkeit.
 
 **20.** Da wir dieses vermeiden, daß uns nicht iemand tadlen möge bey diesem vollen Ueberfluß, der von uns bedienet wird:
 
@@ -4350,7 +4350,7 @@
 
 ### Das IX. Capitel
 
-*Die Mildthätigkeit gegen dürfftige Glaubens⸗Genossen wird recommendirt.*
+*Die Mildthätigkeit gegen dürfftige Glaubens-Genossen wird recommendirt.*
 
 **1.** Jedoch von der Bedienung an die Heiligen, ist mir zu überflüssig euch zu schreiben.
 
@@ -4384,7 +4384,7 @@
 
 ### Das X. Capitel
 
-*Pauli Schutz⸗Rede gegen die falschen Apostel.*
+*Pauli Schutz-Rede gegen die falschen Apostel.*
 
 **1.** Ich derselbe Paulus aber bitte euch durch die Sanfftmuth und Gelindigkeit Christi, der ich zwar nach dem äusserlichen Ansehen unter euch niedrig, abwesend aber muthig bin gegen euch.
 
@@ -4392,7 +4392,7 @@
 
 **3.** Dann ob wir wol im Fleisch wandeln, so führen wir doch nicht Krieg nach dem Fleisch.
 
-**4.** Dann die Waffen unsers Kriegs sind nicht fleischlich, sondern GOtt mächtig, zur Niederreissung der Vestungen, indem wir die Vernunfft⸗Schlüsse niederreissen,
+**4.** Dann die Waffen unsers Kriegs sind nicht fleischlich, sondern GOtt mächtig, zur Niederreissung der Vestungen, indem wir die Vernunfft-Schlüsse niederreissen,
 
 **5.** Und alle Höhe, die sich erhebet gegen das Erkenntniß GOttes, und gefangen nehmen alle Gedancken in den Gehorsam Christi;
 
@@ -4428,7 +4428,7 @@
 
 **1.** Wollte GOtt ihr vertrüget mich ein wenig in meiner Tohrheit: doch ihr vertraget mich ja.
 
-**2.** Dann ich eifere um euch mit einem Gottes⸗Eifer. Dann ich habe euch zugerichtet einem einigen Mann, nämlich Christo als eine keusche Jungfrau darzustellen.
+**2.** Dann ich eifere um euch mit einem Gottes-Eifer. Dann ich habe euch zugerichtet einem einigen Mann, nämlich Christo als eine keusche Jungfrau darzustellen.
 
 **3.** Ich fürchte aber, daß nicht etwan, wie die Schlange Evam verführet hat durch ihre Arglistigkeit, also eure Gedancken verderbet werden mögten, von der Einfalt auf Christum weg.
 
@@ -4470,11 +4470,11 @@
 
 **22.** Sind sie Hebräer? Ich auch. Sind sie Israeliten? Ich auch. Sind sie Abrahams Samen? Ich auch.
 
-**23.** Sind sie Diener Christi? (ich rede ohne Verstand:) Ich bin drüber: in Arbeit überflüssiger, in Schlägen übertreffender, in Gefängnissen überflüssiger, in Todes⸗Nöthen offtmals.
+**23.** Sind sie Diener Christi? (ich rede ohne Verstand:) Ich bin drüber: in Arbeit überflüssiger, in Schlägen übertreffender, in Gefängnissen überflüssiger, in Todes-Nöthen offtmals.
 
 **24.** Von den Juden habe ich fünffmal viertzig weniger einen empfangen.
 
-**25.** Dreymal bin ich mit Ruthen geschlagen, einmal bin ich gesteinigt worden, dreymal hab ich Schiffbruch erlidten, eine Nacht und Tag hab ich in der Meeres⸗Tiefe zugebracht:
+**25.** Dreymal bin ich mit Ruthen geschlagen, einmal bin ich gesteinigt worden, dreymal hab ich Schiffbruch erlidten, eine Nacht und Tag hab ich in der Meeres-Tiefe zugebracht:
 
 **26.** Auf Reysen offtmals, in Gefahren von Strömen, in Gefahren von Mördern, in Gefahren aus dem Geschlecht, in Gefahren von den Heyden, in Gefahren in der Stadt, in Gefahren in der Wüsten, in Gefahren auf dem Meer, in Gefahren unter falschen Brüdern.
 
@@ -4490,7 +4490,7 @@
 
 **32.** Des Königs Areta Statthalter zu Damasco verwahrte die Stadt der Damascener, und wollte mich greiffen:
 
-**33.** Und ich bin durch ein Fenster⸗Loch in einem Korb herniedergelassen worden durch die Maur, und seinen Händen entflohen.
+**33.** Und ich bin durch ein Fenster-Loch in einem Korb herniedergelassen worden durch die Maur, und seinen Händen entflohen.
 
 ### Das XII. Capitel
 
@@ -4508,7 +4508,7 @@
 
 **6.** Dann wann ich mich wollte rühmen, so würde ich nicht unverständig seyn, dann ich würde die Wahrheit sagen. Ich schone aber, damit nicht iemand mir was zurechne über das was er an mir siehet, oder aus mir höret.
 
-**7.** Und damit ich wegen der übertrefflichen Offenbahrungen mich nicht überhebe, so ist mir gegeben zu einem Dorn dem Fleisch ein Satans⸗Engel, daß er mich mit Fäusten schlage, damit ich mich nicht überhebe.
+**7.** Und damit ich wegen der übertrefflichen Offenbahrungen mich nicht überhebe, so ist mir gegeben zu einem Dorn dem Fleisch ein Satans-Engel, daß er mich mit Fäusten schlage, damit ich mich nicht überhebe.
 
 **8.** Hierüber hab ich den HErrn dreymal gebeten, daß er von mir abstehen mögte.
 
@@ -4534,7 +4534,7 @@
 
 **19.** Meynet ihr wiederum, daß wir uns bey euch verantworten? Vor GOttes Angesicht in Christo reden wir: aber das alles, ihr Geliebten, um euerer Auferbauung willen.
 
-**20.** Dann ich förchte, daß nicht etwa, wann ich komme, ich euch nicht so beschaffen finde wie ich will, und ich auch von euch gefunden werde wie ihr nicht gern wollet; daß nicht etwan viel Hader, Neid, Grimm, Zanck, Verleumdungen, Ohren⸗Blasen, Aufgeblasenheiten, Zerrüttungen seyen.
+**20.** Dann ich förchte, daß nicht etwa, wann ich komme, ich euch nicht so beschaffen finde wie ich will, und ich auch von euch gefunden werde wie ihr nicht gern wollet; daß nicht etwan viel Hader, Neid, Grimm, Zanck, Verleumdungen, Ohren-Blasen, Aufgeblasenheiten, Zerrüttungen seyen.
 
 **21.** Daß nicht, wann ich komme, mich mein GOtt wiederum demüthige bey euch, und ich über viele Leyd tragen müsse, die zuvor gesündigt, und ihren Sinn nicht geändert haben über der Unreinigkeit und Hurerey und Geilheit, die sie gethan.
 
@@ -4594,7 +4594,7 @@
 
 **10.** Geht dann mein Bereden ietzt auf GOtt oder Menschen? Oder suche ich Menschen zu gefallen? Dann so ich noch Menschen gefiele, so wäre ich nicht Christi Knecht.
 
-**11.** Ich mache euch aber bekannt, Brüder, daß das Evangelium, so von mir verkündiget ist, nicht nach Menschen⸗Weise seye.
+**11.** Ich mache euch aber bekannt, Brüder, daß das Evangelium, so von mir verkündiget ist, nicht nach Menschen-Weise seye.
 
 **12.** Dann ich habe es auch nicht von einem Menschen empfangen noch gelernet, sondern durch Offenbahrung JEsu Christi.
 
@@ -4632,7 +4632,7 @@
 
 **3.** Aber auch Titus, der mit mir war, ob er schon ein Grieche war, wurde nicht genöthiget sich beschneiden zu lassen.
 
-**4.** Aber um der neben⸗eingedrungenen falschen Brüder willen, welche neben⸗eingekommen waren, zu verkundschafften unsere Freyheit, die wir haben in Christo JEsu, aufdaß sie uns in Knechtschafft unterbringen mögten,
+**4.** Aber um der neben-eingedrungenen falschen Brüder willen, welche neben-eingekommen waren, zu verkundschafften unsere Freyheit, die wir haben in Christo JEsu, aufdaß sie uns in Knechtschafft unterbringen mögten,
 
 **5.** Wiechen wir ihnen auch nicht eine Stund lang durch Unterwerffung, aufdaß die Wahrheit des Evangelii bey euch durchaus verbliebe
 
@@ -4652,11 +4652,11 @@
 
 **13.** Und es heucheleten mit ihm auch die übrigen Juden, also daß auch Barnabas von ihrer Heucheley mit hingerissen wurde.
 
-**14.** Aber da ich sahe, daß sie nicht richtig einhergiengen nach der Wahrheit des Evangelii, so sagte ich zu Petro für allen: So du, der du ein Jude bist, heydnischer⸗ und nicht jüdischer weise lebest; was nöthigst du dann die Heyden Jüdisch zu werden?
+**14.** Aber da ich sahe, daß sie nicht richtig einhergiengen nach der Wahrheit des Evangelii, so sagte ich zu Petro für allen: So du, der du ein Jude bist, heydnischer- und nicht jüdischer weise lebest; was nöthigst du dann die Heyden Jüdisch zu werden?
 
 **15.** Wir, wiewol wir von Natur Juden, und nicht Sünder aus den Heyden sind,
 
-**16.** Wissen, daß ein Mensch nicht gerecht wird aus den Gesetzes⸗Wercken, sondern durch den Glauben JEsu Christi; darum haben wir auch in JEsum Christum geglaubet, aufdaß wir gerecht werden mögen aus Christi Glauben, und nicht aus Gesetzes⸗Wercken, darum daß kein Fleisch aus Gesetzes⸗Wercken gerecht werden wird.
+**16.** Wissen, daß ein Mensch nicht gerecht wird aus den Gesetzes-Wercken, sondern durch den Glauben JEsu Christi; darum haben wir auch in JEsum Christum geglaubet, aufdaß wir gerecht werden mögen aus Christi Glauben, und nicht aus Gesetzes-Wercken, darum daß kein Fleisch aus Gesetzes-Wercken gerecht werden wird.
 
 **17.** So aber wir, die wir suchen in Christo gerecht zu werden, auch noch selbst Sünder erfunden würden, so wäre ja Christus ein Diener der Sünde: Das sey ferne!
 
@@ -4674,13 +4674,13 @@
 
 **1.** O Ihr unverständige Galater, wer hat euch bezaubert, der Wahrheit nicht zu gehorchen? welchen JEsus Christus, der in euch gecreutziget ist, zuvor vor Augen geschrieben war!
 
-**2.** Diß allein wollte ich gern von euch lernen: Habt ihr aus Gesetzes⸗Wercken den Geist empfangen, oder aus dem Ruf des Glaubens?
+**2.** Diß allein wollte ich gern von euch lernen: Habt ihr aus Gesetzes-Wercken den Geist empfangen, oder aus dem Ruf des Glaubens?
 
 **3.** Seyt ihr so unverständig? die ihr im Geist angefangen, vollendet ihrs nun im Fleisch?
 
 **4.** Habt ihr so vieles umsonst erlidten? so es noch umsonst ist.
 
-**5.** Der euch nun den Geist darreichte, und Krafften in euch wirckete, that ers aus Gesetzes⸗Wercken, oder aus dem Gehör des Glaubens?
+**5.** Der euch nun den Geist darreichte, und Krafften in euch wirckete, that ers aus Gesetzes-Wercken, oder aus dem Gehör des Glaubens?
 
 **6.** Gleichwie Abraham hat GOtt geglaubet, und es ist ihm zur Gerechtigkeit gerechnet.
 
@@ -4736,13 +4736,13 @@
 
 **1.** Ich sage aber, so lang der Erbe unmündig ist, so ist er nicht von einem Knecht unterschieden, wiewol er aller Dingen Herr ist:
 
-**2.** Sondern er ist unter Vormundern und Haushaltern, bis zu der vorher⸗bestimmten Zeit des Vaters.
+**2.** Sondern er ist unter Vormundern und Haushaltern, bis zu der vorher-bestimmten Zeit des Vaters.
 
 **3.** Also auch wir, da wir unmündig waren, waren wir in Knechtschafft gehalten unter den ersten Buchstaben der Welt.
 
 **4.** Da aber die Fülle der Zeit gekommen war, sandte GOtt seinen Sohn aus, gebohren aus einem Weibe, dem Gesetz unterthan gemacht;
 
-**5.** Aufdaß er die, so unter dem Gesetz sind, auskauffete, damit wir die Kindes⸗Annehmung empfiengen.
+**5.** Aufdaß er die, so unter dem Gesetz sind, auskauffete, damit wir die Kindes-Annehmung empfiengen.
 
 **6.** Weil ihr dann Söhne seyt, so hat GOtt den Geist seines Sohnes ausgesandt in eure Hertzen, der schreyet: Abba, Vater!
 
@@ -4786,7 +4786,7 @@
 
 **26.** Aber das obere Jerusalem ist das freye, welches unser aller Mutter ist.
 
-**27.** Dann es ist geschrieben: Sey frölich, du Unfruchtbare, die du nicht gebährest! Brich aus und rufe, die du nicht Geburt⸗Schmertzen hast! Dann der Kinder der Einsamen sind mehr, als der die den Mann hat.
+**27.** Dann es ist geschrieben: Sey frölich, du Unfruchtbare, die du nicht gebährest! Brich aus und rufe, die du nicht Geburt-Schmertzen hast! Dann der Kinder der Einsamen sind mehr, als der die den Mann hat.
 
 **28.** Wir aber, Brüder, sind Isaac nach Kinder der Verheissung.
 
@@ -4850,7 +4850,7 @@
 
 **25.** So wir im Geist leben, so lasset uns auch im Geist einhergehen.
 
-**26.** Lasset uns nicht eitel⸗einbildisch seyn, die einander herausfordern, die einander beneiden.
+**26.** Lasset uns nicht eitel-einbildisch seyn, die einander herausfordern, die einander beneiden.
 
 ### Das VI. Capitel
 
@@ -4862,7 +4862,7 @@
 
 **3.** Dann so iemand sich düncken lässet etwas zu seyn, da er doch nichts ist, der betrüget sich selbst.
 
-**4.** Ein ieglicher aber prüfe sein⸗selbst Werck, so wird er alsdann an sich selbst allein Ruhm haben, und nicht an einem andern.
+**4.** Ein ieglicher aber prüfe sein-selbst Werck, so wird er alsdann an sich selbst allein Ruhm haben, und nicht an einem andern.
 
 **5.** Dann ein ieglicher wird seine eigene Last tragen.
 
@@ -4906,11 +4906,11 @@
 
 **4.** Gleichwie er uns auserwählet hat in ihm vor der Welt Grundlegung, daß wir sollten heilig und untadelhafft seyn vor seinem Angesicht, in Liebe:
 
-**5.** Und hat uns zuvor bestimmet zur Kinds⸗Annehmung durch JEsum Christum zu ihm selbst, nach dem Wolgefallen seines Willens:
+**5.** Und hat uns zuvor bestimmet zur Kinds-Annehmung durch JEsum Christum zu ihm selbst, nach dem Wolgefallen seines Willens:
 
 **6.** Zum Lob der Herrlichkeit seiner Gnade, womit er uns begnadiget hat in dem Geliebten.
 
-**7.** In welchem wir haben die Erlösung durch sein Blut, nämlich die Wegnehmung der Sünden⸗Fälle, nach dem Reichthum seiner Gnade,
+**7.** In welchem wir haben die Erlösung durch sein Blut, nämlich die Wegnehmung der Sünden-Fälle, nach dem Reichthum seiner Gnade,
 
 **8.** Welche er an uns überflüssig seyn lassen, in aller Weißheit und Klugheit,
 
@@ -4938,7 +4938,7 @@
 
 **20.** Womit er kräfftig gewircket hat in Christo, da er ihn aus den Todten auferwecket hat, und gesetzet zu seiner Rechten in den himmlischen Dingen,
 
-**21.** Ueber alles Fürstenthum und Obrigkeit und Gewalt und Herrschafft, und allen Namen der genennt wird, nicht allein in diesem Welt⸗Lauff, sondern auch in dem künfftigen;
+**21.** Ueber alles Fürstenthum und Obrigkeit und Gewalt und Herrschafft, und allen Namen der genennt wird, nicht allein in diesem Welt-Lauff, sondern auch in dem künfftigen;
 
 **22.** Und hat alle Dinge unter seine Füsse unterworffen, und ihn zum Haupt über alles der Gemeine gegeben,
 
@@ -4960,7 +4960,7 @@
 
 **6.** Und hat uns mit auferwecket, und mitgesetzet in die himmlische Dinge in Christo JEsu.
 
-**7.** Aufdaß er in den hernach⸗kommenden Welt⸗Läuffen erzeigete den übertrefflichen Reichthum seiner Gnade, durch Mildigkeit gegen uns in Christo JEsu.
+**7.** Aufdaß er in den hernach-kommenden Welt-Läuffen erzeigete den übertrefflichen Reichthum seiner Gnade, durch Mildigkeit gegen uns in Christo JEsu.
 
 **8.** Denn durch die Gnade seyt ihr erhalten worden durch den Glauben: (und das nicht aus euch; GOttes Gabe ist es:)
 
@@ -4990,7 +4990,7 @@
 
 **21.** In welchem der gantze Bau zusammengefüget, zu einem heiligen Tempel im HErrn wächst;
 
-**22.** In welchem auch ihr mit⸗erbauet werdet zu einem Wohnhaus GOttes im Geist.
+**22.** In welchem auch ihr mit-erbauet werdet zu einem Wohnhaus GOttes im Geist.
 
 ### Das III. Capitel
 
@@ -4998,7 +4998,7 @@
 
 **1.** Dessentwegen ich Paulus, der Gebundene Christi JEsu, für euch Heyden:
 
-**2.** So ihr anderst gehöret habt von der Haus⸗Verwaltung der mir gegebenen Gnade GOttes an euch:
+**2.** So ihr anderst gehöret habt von der Haus-Verwaltung der mir gegebenen Gnade GOttes an euch:
 
 **3.** Daß er mir das Geheimniß durch Offenbahrung bekannt gemacht, gleichwie ich vorhin mit wenigem geschrieben:
 
@@ -5006,17 +5006,17 @@
 
 **5.** Welches in andern Geschlechten den Menschenkindern nicht bekannt gemacht ist, wie es nun seinen heiligen Aposteln und Profeten im Geist geoffenbahret ist;
 
-**6.** Daß nämlich die Heyden Miterben und mit⸗eingeleibt seyn sollten, und mittheilhafftig seiner Verheissung in Christo durchs Evangelium:
+**6.** Daß nämlich die Heyden Miterben und mit-eingeleibt seyn sollten, und mittheilhafftig seiner Verheissung in Christo durchs Evangelium:
 
 **7.** Dessen Diener ich worden bin nach der Gabe der Gnade GOttes, die mir gegeben ist nach der innerlichen Wirckung seiner Krafft.
 
 **8.** Mir, dem Geringsten unter allen Heiligen, ist diese Gnade gegeben, den unausforschlichen Reichthum Christi unter den Heyden zu verkündigen,
 
-**9.** Und alle zu erleuchten, welches da sey die Mittheilung des Geheimnisses, das von den Welt⸗Läuffen her verborgen gewesen in GOtt, der alle Dinge geschaffen hat durch Jesum Christum:
+**9.** Und alle zu erleuchten, welches da sey die Mittheilung des Geheimnisses, das von den Welt-Läuffen her verborgen gewesen in GOtt, der alle Dinge geschaffen hat durch Jesum Christum:
 
 **10.** Aufdaß ietzt die manchfaltige Weißheit GOttes den Fürstenthümern und Obrigkeiten in himmlischen Dingen bekannt gemacht würde durch die Gemeine;
 
-**11.** Nach dem Fürsatz der Welt⸗Läuffen, welchen er gemacht hat in Christo JEsu unserm HErrn:
+**11.** Nach dem Fürsatz der Welt-Läuffen, welchen er gemacht hat in Christo JEsu unserm HErrn:
 
 **12.** In welchem wir die Freymüthigkeit und den Zugang mit Zuversicht haben, durch seinen Glauben.
 
@@ -5032,7 +5032,7 @@
 
 **18.** Aufdaß ihr wol vermöget zu begreiffen mit allen Heiligen, welche da sey die Breite und Länge und Tiefe und Höhe;
 
-**19.** Und zu erkennen die Liebe Christi, die das Erkenntniß übertrifft; damit ihr erfüllet werdet zu aller GOttes⸗Fülle.
+**19.** Und zu erkennen die Liebe Christi, die das Erkenntniß übertrifft; damit ihr erfüllet werdet zu aller GOttes-Fülle.
 
 **20.** Dem aber, der mächtig ist, mehr als überflüssig zu thun, über alles was wir bitten oder verstehen, nach der Krafft die inwendig in uns wircket,
 
@@ -5068,7 +5068,7 @@
 
 **13.** Bis daß wir alle hinankommen in die Einigkeit des Glaubens und der innerlichen Erkenntniß des Sohns GOttes, zu einem vollkommenen Mann, in das Maß der Statur der Fülle Christi:
 
-**14.** Aufdaß wir nicht mehr unmündige Kinder seyen, die wie Meeres⸗Wellen sich hin und her bewegen und umtreiben lassen, von einem ieden Wind der Lehre, durch Teuscherey der Menschen, durch Arglistigkeit zur Hinterschleichung in den Irrthum.
+**14.** Aufdaß wir nicht mehr unmündige Kinder seyen, die wie Meeres-Wellen sich hin und her bewegen und umtreiben lassen, von einem ieden Wind der Lehre, durch Teuscherey der Menschen, durch Arglistigkeit zur Hinterschleichung in den Irrthum.
 
 **15.** Lasset uns aber der Wahrheit uns befleissigen in Liebe, und wachsen in allen Stücken in ihn, welcher das Haupt ist, nämlich Christus:
 
@@ -5108,17 +5108,17 @@
 
 ### Das V. Capitel
 
-*Christen⸗ und Ehe⸗Pflichten, die aus dem Geheimniß folgen, das die Ehe abbildet.*
+*Christen- und Ehe-Pflichten, die aus dem Geheimniß folgen, das die Ehe abbildet.*
 
 **1.** So werdet dann GOttes Nachfolger, als geliebte Kinder.
 
-**2.** Und wandelt in Liebe, gleichwie auch Christus uns geliebet, und sich selbst für uns übergeben hat, GOTT zu einem Opffer und Schlacht⸗Opffer, zu einem wol⸗riechenden Geruch.
+**2.** Und wandelt in Liebe, gleichwie auch Christus uns geliebet, und sich selbst für uns übergeben hat, GOTT zu einem Opffer und Schlacht-Opffer, zu einem wol-riechenden Geruch.
 
 **3.** Hurerey aber und alle Unreinigkeit oder Geitz lasset auch nicht unter euch genannt werden, gleichwie es den Heiligen geziemet.
 
-**4.** Auch Schandbarkeit und Narren⸗Rede oder Schertz⸗Possen, die sich nicht geziemen, sondern vielmehr Dancksagung.
+**4.** Auch Schandbarkeit und Narren-Rede oder Schertz-Possen, die sich nicht geziemen, sondern vielmehr Dancksagung.
 
-**5.** Denn das erkennet ihr, daß kein Hurer, oder Unreiner, oder Geitziger, der ein Götzen⸗Diener ist, Erbtheil hat in dem Königreich Christi und GOttes.
+**5.** Denn das erkennet ihr, daß kein Hurer, oder Unreiner, oder Geitziger, der ein Götzen-Diener ist, Erbtheil hat in dem Königreich Christi und GOttes.
 
 **6.** Niemand verführe euch mit lären Worten! Dann dieser Dinge wegen kommt der Zorn GOttes über die Kinder des Ungehorsams.
 
@@ -5178,7 +5178,7 @@
 
 ### Das VI. Capitel
 
-*Häusliche Pflichten der Kinder und Knechte, Väter und Herren. Geistliche Kriegs⸗Rüstung gegen die finstern Geister. Beschluß der Epistel.*
+*Häusliche Pflichten der Kinder und Knechte, Väter und Herren. Geistliche Kriegs-Rüstung gegen die finstern Geister. Beschluß der Epistel.*
 
 **1.** Ihr Kinder seyt gehorsam euren Eltern im HErrn; dann diß ist recht.
 
@@ -5190,7 +5190,7 @@
 
 **5.** Ihr Knechte seyt gehorsam den Herren nach dem Fleisch, mit Furcht und Zittern, in Einfalt eures Hertzens, als Christo:
 
-**6.** Nicht mit Augen⸗Dienst, als die den Menschen gefallen wollen, sondern als Knechte Christi, die GOttes Willen von Hertzen thun;
+**6.** Nicht mit Augen-Dienst, als die den Menschen gefallen wollen, sondern als Knechte Christi, die GOttes Willen von Hertzen thun;
 
 **7.** Die mit Gutwilligkeit dem HErrn dienen, und nicht Menschen:
 
@@ -5202,11 +5202,11 @@
 
 **11.** Ziehet an die gantze Waffenrüstung GOttes, daß ihr stehen könnet gegen die Hinterschleichungen des Teufels.
 
-**12.** Denn wir haben den Kampff nicht gegen Blut und Fleisch, sondern gegen die Fürstenthümer, gegen die Machten, gegen die Welt⸗mächtige Herrscher der Finsterniß dieses Weltlauffs, gegen die geistliche Bosheiten in den himmlischen Dingen.
+**12.** Denn wir haben den Kampff nicht gegen Blut und Fleisch, sondern gegen die Fürstenthümer, gegen die Machten, gegen die Welt-mächtige Herrscher der Finsterniß dieses Weltlauffs, gegen die geistliche Bosheiten in den himmlischen Dingen.
 
-**13.** Umdeßwillen ergreiffet die gantze Waffen⸗Rüstung GOttes, aufdaß ihr könnet widerstehen an dem bösen Tage, und alles wol ausrichten und bestehen möget.
+**13.** Umdeßwillen ergreiffet die gantze Waffen-Rüstung GOttes, aufdaß ihr könnet widerstehen an dem bösen Tage, und alles wol ausrichten und bestehen möget.
 
-**14.** So stehet nun, und habet eure Lenden umgürtet mit Wahrheit, und habt angezogen den Brust⸗Harnisch der Gerechtigkeit:
+**14.** So stehet nun, und habet eure Lenden umgürtet mit Wahrheit, und habt angezogen den Brust-Harnisch der Gerechtigkeit:
 
 **15.** Und habt die Füsse geschuhet mit Bereitfertigkeit des Evangelii des Friedens.
 
@@ -5258,7 +5258,7 @@
 
 **12.** Ich lasse euch aber wissen, Brüder, daß die Sachen mit mir mehr zur Förderung des Evangelii gedyen;
 
-**13.** Also daß meine Bande in Christo offenbar worden im gantzen Herrschafft⸗Haus, und den übrigen allen;
+**13.** Also daß meine Bande in Christo offenbar worden im gantzen Herrschafft-Haus, und den übrigen allen;
 
 **14.** Und daß die meisten unter den Brüdern im HErrn durch meine Bande Zuversicht bekommen, und sich desto mehr erkühnen das Wort zu reden ohne Furcht.
 
@@ -5286,7 +5286,7 @@
 
 **26.** Aufdaß euer Ruhm überflüssig sey in Christo JEsu an mir, durch meine Zukunfft wieder zu euch.
 
-**27.** Allein führet euren Bürger⸗Wandel nur würdiglich dem Evangelio Christi, aufdaß, es sey daß ich komme und euch sehe, oder daß ich abwesend bin, ich von euren Sachen hören möge, daß ihr veste stehet in einem Geist und einer Seele, und zusammen kämpfet für den Glauben des Evangelii;
+**27.** Allein führet euren Bürger-Wandel nur würdiglich dem Evangelio Christi, aufdaß, es sey daß ich komme und euch sehe, oder daß ich abwesend bin, ich von euren Sachen hören möge, daß ihr veste stehet in einem Geist und einer Seele, und zusammen kämpfet für den Glauben des Evangelii;
 
 **28.** Und euch in nichts erschröcken lasset von denen die sich widersetzen, welches ihnen zwar ist ein Anzeigen des Verderbens, euch aber der Seligkeit: und dasselbe von GOtt.
 
@@ -5346,7 +5346,7 @@
 
 **24.** Ich bin aber guter Zuversicht im HErrn, daß ich auch selbst bald kommen werde.
 
-**25.** Ich habe aber für nöthig erachtet, den Bruder Epafroditum, der auch mein Mit⸗Arbeiter und Mitstreiter, und euer Apostel und meiner Nothdurfft Diener ist, zu euch zu senden.
+**25.** Ich habe aber für nöthig erachtet, den Bruder Epafroditum, der auch mein Mit-Arbeiter und Mitstreiter, und euer Apostel und meiner Nothdurfft Diener ist, zu euch zu senden.
 
 **26.** Sintemal er nach euch allen ein Verlangen hatte, und hoch bekümmert war, weil ihr gehöret hattet, daß er kranck gewesen.
 
@@ -5392,15 +5392,15 @@
 
 **15.** So viel nun unser vollkommen sind, die lasset uns also gesinnet seyn: und so ihr in einem Stück anderst gesinnet seyt, so wird euch GOtt auch dasselbe entdecken.
 
-**16.** Doch sollen wir, in dem wozu wir gekommen sind, nach einerley Richtschnur einhergehen, und gleich⸗gesinnet seyn.
+**16.** Doch sollen wir, in dem wozu wir gekommen sind, nach einerley Richtschnur einhergehen, und gleich-gesinnet seyn.
 
-**17.** Werdet meine Mit⸗Nachfolger, Brüder, und sehet auf die die also wandeln, gleichwie ihr uns zum Fürbilde habt.
+**17.** Werdet meine Mit-Nachfolger, Brüder, und sehet auf die die also wandeln, gleichwie ihr uns zum Fürbilde habt.
 
 **18.** Denn viele wandeln, von welchen ich euch offt gesagt, nun aber auch weynend sage, sie seyen Feinde des Creutzes Christi.
 
 **19.** Deren Ende das Verderben ist, deren Gott der Bauch ist, und die Herrlichkeit in ihrer Schande, deren Sinn nach irdischen Dingen stehet.
 
-**20.** Unser Bürger⸗Wandel aber ist in den Himmeln, aus welchem wir auch den Heyland erwarten, nämlich den HErrn JEsum Christum:
+**20.** Unser Bürger-Wandel aber ist in den Himmeln, aus welchem wir auch den Heyland erwarten, nämlich den HErrn JEsum Christum:
 
 **21.** Welcher den Leib unserer Demüthigung verwandeln wird, daß er dem Leib seiner Herrlichkeit gleich gestaltet werde, durch die kräfftige Wirckung, womit er auch ihm selbsten alle Dinge unterwerffen kan.
 
@@ -5410,9 +5410,9 @@
 
 **1.** Darum, meine geliebte und sehr erwünschte Brüder, meine Freude und Crone, stehet also im HErrn ihr Geliebte!
 
-**2.** Die Evodiam ermahne ich, und die Syntychen ermahne ich, daß sie gleich⸗gesinnet seyen im HErrn.
+**2.** Die Evodiam ermahne ich, und die Syntychen ermahne ich, daß sie gleich-gesinnet seyen im HErrn.
 
-**3.** Ja ich bitte auch dich, mein rechter Art seyender Mitgespan, sey denselben behülfflich, die samt mir über dem Evangelio gekämpffet haben, und mit Clemens und meinen übrigen Mit⸗Arbeitern, deren Namen im Buch des Lebens sind.
+**3.** Ja ich bitte auch dich, mein rechter Art seyender Mitgespan, sey denselben behülfflich, die samt mir über dem Evangelio gekämpffet haben, und mit Clemens und meinen übrigen Mit-Arbeitern, deren Namen im Buch des Lebens sind.
 
 **4.** Freuet euch im HErrn allezeit! Ich sage wiederum: Freuet euch!
 
@@ -5428,7 +5428,7 @@
 
 **10.** Ich habe mich aber sehr erfreuet im HErrn, daß ihr nun einmal wieder habt herfürgrünen lassen eure Gesinntheit für mich; wozu ihr auch gesinnet waret, aber der Gelegenheit ermangeltet.
 
-**11.** Nicht daß ichs Mangels⸗halben sage: denn ich habe gelernt, mit dem worin ich bin vergnügt zu seyn.
+**11.** Nicht daß ichs Mangels-halben sage: denn ich habe gelernt, mit dem worin ich bin vergnügt zu seyn.
 
 **12.** Und ich weiß mich zu demüthigen, ich weiß auch Ueberfluß zu haben: In allem und bey allem bin ich abgerichtet, beydes satt zu seyn und hungerig zu seyn, beydes Ueberfluß und Mangel zu haben.
 
@@ -5508,9 +5508,9 @@
 
 **24.** Nun freue ich mich in meinen Leiden für euch, und erfülle dargegen, was zurückgeblieben von Christi Drangsalen, in meinem Fleisch, für seinen Leib, welcher ist die Gemeine.
 
-**25.** Dero Diener ich worden bin, nach der Haus⸗Verwaltung GOttes, die mir an euch gegeben ist, das Wort GOttes zu erfüllen:
+**25.** Dero Diener ich worden bin, nach der Haus-Verwaltung GOttes, die mir an euch gegeben ist, das Wort GOttes zu erfüllen:
 
-**26.** Nämlich das Geheimniß das von den Welt⸗Läuffen und von den Geschlechten her verborgen gewesen, nun aber seinen Heiligen geoffenbahret ist:
+**26.** Nämlich das Geheimniß das von den Welt-Läuffen und von den Geschlechten her verborgen gewesen, nun aber seinen Heiligen geoffenbahret ist:
 
 **27.** Welchen GOTT hat wollen bekannt machen, welcher da sey der Reichthum der Herrlichkeit dieses Geheimnisses unter den Heyden, welcher ist Christus in euch, die Hoffnung der Herrlichkeit;
 
@@ -5520,7 +5520,7 @@
 
 ### Das II. Capitel
 
-*Menschen⸗Satzungen und selbst⸗erwählte Gottesdienste können nicht bey Christo stehen.*
+*Menschen-Satzungen und selbst-erwählte Gottesdienste können nicht bey Christo stehen.*
 
 **1.** Dann ich will, daß ihr wisset, was für einen grosen Kampff ich um euch habe, und um die zu Laodicäa, und so viel mein Angesicht im Fleisch nicht gesehen haben.
 
@@ -5528,7 +5528,7 @@
 
 **3.** In welchem alle die Schätze der Weißheit und der Erkenntniß verborgen sind.
 
-**4.** Diß sage ich aber, damit euch nicht iemand durch falsche Schluß⸗Reden betrüge in scheinbaren Reden.
+**4.** Diß sage ich aber, damit euch nicht iemand durch falsche Schluß-Reden betrüge in scheinbaren Reden.
 
 **5.** Denn ob ich wol im Fleisch abwesend bin, so bin ich doch im Geist bey euch gegenwärtig, freue mich, und sehe eure Ordnung und die Vestigkeit eures Glaubens an Christum.
 
@@ -5536,7 +5536,7 @@
 
 **7.** Gewurtzelt und aufgebauet in ihm, und bevestiget in dem Glauben, gleichwie ihr gelehret seyt, und seyt überflüssig in demselben, in Dancksagung.
 
-**8.** Sehet zu, daß nicht iemand sey, der euch als einen Raub gefangen führe, durch die Filosofie und läre Betrügerey, nach überlieferter Menschen⸗Lehre, nach den ersten Buchstaben der Welt, und nicht nach Christo.
+**8.** Sehet zu, daß nicht iemand sey, der euch als einen Raub gefangen führe, durch die Filosofie und läre Betrügerey, nach überlieferter Menschen-Lehre, nach den ersten Buchstaben der Welt, und nicht nach Christo.
 
 **9.** Denn in ihm wohnet die gantze Fülle der Gottheit leibhafftig.
 
@@ -5546,7 +5546,7 @@
 
 **12.** Und seyt mit ihm begraben in der Taufe; in welchem ihr auch mit auferwecket seyt durch den Glauben der kräfftigen Wirckung GOttes, der ihn aus den Todten auferwecket hat;
 
-**13.** Und er hat euch, da ihr todt waret in Uebertretungen und in der Vorhaut eures Fleisches, mit ihm mit⸗lebendig gemacht, und uns alle die Uebertretungen aus Gnaden geschencket:
+**13.** Und er hat euch, da ihr todt waret in Uebertretungen und in der Vorhaut eures Fleisches, mit ihm mit-lebendig gemacht, und uns alle die Uebertretungen aus Gnaden geschencket:
 
 **14.** Und hat ausgewischt die Handschrifft so wider uns war, die durch die gutdünckende Satzungen uns entgegen war, und dieselbe aus dem Mittel weggenommen, und sie ans Creutz genagelt:
 
@@ -5566,7 +5566,7 @@
 
 **22.** Welche Dinge alle zum Verderben gereichen durch den Gebrauch nach den Geboten und Lehren der Menschen:
 
-**23.** Welche zwar einen Schein einer Weißheit haben, in selbst⸗erwähltem Gottesdienst und Demuth und Unverschonung des Leibes, nicht in einiger Ehre zur Sättigung des Fleisches.
+**23.** Welche zwar einen Schein einer Weißheit haben, in selbst-erwähltem Gottesdienst und Demuth und Unverschonung des Leibes, nicht in einiger Ehre zur Sättigung des Fleisches.
 
 ### Das III. Capitel
 
@@ -5594,7 +5594,7 @@
 
 **11.** Alwo kein Griech noch Jude in ist, Beschneidung und Vorhaut, Barbar, Scyth, Knecht, Freyer, sondern alles und in allen Christus.
 
-**12.** So ziehet nun an, als GOttes auserwählte und geliebte Heiligen, hertz⸗inniges Erbarmen, Gütigkeit, Demuth, Sanfftmuth, Langmuth;
+**12.** So ziehet nun an, als GOttes auserwählte und geliebte Heiligen, hertz-inniges Erbarmen, Gütigkeit, Demuth, Sanfftmuth, Langmuth;
 
 **13.** Und vertraget einander, und vergebet einander, wann iemand wider den andern einige Klage hat: gleichwie auch Christus euch vergeben hat, also auch ihr.
 
@@ -5614,7 +5614,7 @@
 
 **21.** Ihr Väter reitzet eure Kinder nicht, damit sie nicht muthlos werden.
 
-**22.** Ihr Knechte seyt in allen Stücken den Herren nach dem Fleisch gehorsam; nicht mit Augen⸗Diensten, als die Menschen gefällig seyn wollen, sondern mit Einfalt des Hertzens, und fürchtet GOtt.
+**22.** Ihr Knechte seyt in allen Stücken den Herren nach dem Fleisch gehorsam; nicht mit Augen-Diensten, als die Menschen gefällig seyn wollen, sondern mit Einfalt des Hertzens, und fürchtet GOtt.
 
 **23.** Ja alles was ihr auch thut, das thut von Hertzen, als dem HERRN, und nicht Menschen.
 
@@ -5646,7 +5646,7 @@
 
 **10.** Es grüsset euch Aristarchus, mein Mitgefangener, und Marcus der Vetter Barnabä, welcheshalben ihr Befehl empfangen habt: Wann er zu euch kommt, so nehmet ihn auf.
 
-**11.** Und Jesus der so⸗genannte Justus: welche aus der Beschneidung sind. Diese allein sind Mit⸗Arbeiter am Königreich GOttes, welche mir ein Trost worden sind.
+**11.** Und Jesus der so-genannte Justus: welche aus der Beschneidung sind. Diese allein sind Mit-Arbeiter am Königreich GOttes, welche mir ein Trost worden sind.
 
 **12.** Es grüsset euch Epafras, der Knecht Christi aus den Euren, welcher allezeit für euch kämpffend ringet in den Gebehten, daß ihr stehen möget vollkommen, und erfüllet in allem Willen GOttes.
 
@@ -5660,7 +5660,7 @@
 
 **17.** Und saget dem Archippo: Sehe auf die Bedienung, die du empfangen hast im HErrn, daß du dieselbe erfüllest.
 
-**18.** Der Gruß mit meiner Paulus⸗Hand. Gedencket meiner Bande. Die Gnade sey mit euch! Amen.
+**18.** Der Gruß mit meiner Paulus-Hand. Gedencket meiner Bande. Die Gnade sey mit euch! Amen.
 
 ## Die I. Epistel an die Thessalonicher
 
@@ -5676,7 +5676,7 @@
 
 **4.** Dann wir wissen, geliebte Brüder, von GOtt eure Auserwählung;
 
-**5.** Daß unser Evangelium nicht im Wort allein zu euch geschehen, sondern auch in Krafft, und im H. Geist, und in vieler völliger Glaubens⸗Gewißheit; gleichwie ihr wisset, welcherley wir unter euch gewesen euertwegen:
+**5.** Daß unser Evangelium nicht im Wort allein zu euch geschehen, sondern auch in Krafft, und im H. Geist, und in vieler völliger Glaubens-Gewißheit; gleichwie ihr wisset, welcherley wir unter euch gewesen euertwegen:
 
 **6.** Und ihr seyt unsere und des HErrn Nachfolger worden, als ihr das Wort unter vieler Drangsal angenommen, mit Freude des H. Geistes:
 
@@ -5700,7 +5700,7 @@
 
 **4.** Sondern, gleichwie wir von Gott geprüft worden, daß uns das Evangelium mögte anvertrauet werden, also reden wir, nicht daß wir den Menschen gefallen wollten, sondern GOtt, der unsere Hertzen prüfet.
 
-**5.** Dann wir sind niemals mit Schmeichel⸗Worten gekommen, gleichwie ihr wisset, noch mit Geitzes⸗Vorwand; GOTT ists Zeuge!
+**5.** Dann wir sind niemals mit Schmeichel-Worten gekommen, gleichwie ihr wisset, noch mit Geitzes-Vorwand; GOTT ists Zeuge!
 
 **6.** Wir suchten auch nicht Ruhm von Menschen, weder von euch noch von andern:
 
@@ -5716,9 +5716,9 @@
 
 **12.** Und bezeugten, daß ihr GOtt würdiglich wandeln solltet, der euch berufet in sein Königreich und Herrlichkeit.
 
-**13.** Deßwegen dancken wir auch GOTT unablässig, daß, als ihr das Wort des Gehörs Gottes von uns empfienget, ihr es angenommen nicht als Menschen⸗Wort, sondern (gleichwie es wahrhafftig ist) als GOttes Wort, welches auch kräfftig wircket in euch, die ihr glaubet.
+**13.** Deßwegen dancken wir auch GOTT unablässig, daß, als ihr das Wort des Gehörs Gottes von uns empfienget, ihr es angenommen nicht als Menschen-Wort, sondern (gleichwie es wahrhafftig ist) als GOttes Wort, welches auch kräfftig wircket in euch, die ihr glaubet.
 
-**14.** Dann, Brüder, ihr seyt Nachfolger worden der Gemeinden GOttes die in Judäa sind, in Christo JEsu, dieweil auch ihr eben das erlidten habt von euren eigenen Stamm⸗Genossen, gleichwie auch dieselben von den Juden:
+**14.** Dann, Brüder, ihr seyt Nachfolger worden der Gemeinden GOttes die in Judäa sind, in Christo JEsu, dieweil auch ihr eben das erlidten habt von euren eigenen Stamm-Genossen, gleichwie auch dieselben von den Juden:
 
 **15.** Die auch den HErrn JEsum getödtet haben, und ihre eigene Profeten, und uns vertrieben haben, und GOtt nicht gefallen, und allen Menschen entgegen sind;
 
@@ -5726,7 +5726,7 @@
 
 **17.** Wir aber, Brüder, nachdem wir eine Stunde Zeit euer, als ein Vater der Kinder, beraubt gewesen, nach dem Angesicht, nicht nach dem Hertzen, haben desto mehr Fleiß angewendet euer Angesicht zu sehen, mit groser Begierde.
 
-**18.** Darum haben wir wollen zu euch kommen, (ich Paulus zwar beydes ein⸗ und andermal,) aber der Satan hat uns aufgehalten.
+**18.** Darum haben wir wollen zu euch kommen, (ich Paulus zwar beydes ein- und andermal,) aber der Satan hat uns aufgehalten.
 
 **19.** Dann wer ist unsere Hoffnung oder Freude, oder Crone des Ruhms? Oder seyt ihrs nicht auch vor unserm HErrn JEsu Christo in seiner Zukunfft?
 
@@ -5738,7 +5738,7 @@
 
 **1.** Derohalben, weil wir es nicht weiter ertragen mögen, hat es uns wolgefallen, daß wir zu Athen allein gelassen würden;
 
-**2.** Und haben gesandt Timotheum unsern Bruder und GOttes Diener und unsern Mit⸗Arbeiter an dem Evangelio Christi, daß er euch bevestige und euch tröste wegen eures Glaubens:
+**2.** Und haben gesandt Timotheum unsern Bruder und GOttes Diener und unsern Mit-Arbeiter an dem Evangelio Christi, daß er euch bevestige und euch tröste wegen eures Glaubens:
 
 **3.** Damit niemand sich bewegen lasse in diesen Drangsalen. Dann ihr wisset selbst, daß wir dazu gesetzet sind.
 
@@ -5782,7 +5782,7 @@
 
 **8.** Dahero wer diß verwirfft, der verwirfft nicht einen Menschen, sondern GOtt, der auch seinen heiligen Geist in uns gegeben hat.
 
-**9.** Von der Bruder⸗Liebe aber habt ihr nicht nöthig daß man euch schreibe: Dann ihr seyt selbst von GOtt gelehrt einander zu lieben.
+**9.** Von der Bruder-Liebe aber habt ihr nicht nöthig daß man euch schreibe: Dann ihr seyt selbst von GOtt gelehrt einander zu lieben.
 
 **10.** Und dasselbe thut ihr auch gegen alle die Brüder, die in gantz Macedonien sind. Wir bitten euch aber, Brüder, daß ihr noch mehr überflüssig werdet,
 
@@ -5796,7 +5796,7 @@
 
 **15.** Denn diß sagen wir euch in einem Wort des HErrn, daß wir, die wir lebendig überbleiben auf des HErrn Zukunfft, denen die entschlafen sind gar nicht werden zuvorkommen.
 
-**16.** Dann der HErr selbst wird mit einem befehlenden Geruf, mit einer Stimme eines Engels⸗Fürsten und mit einer GOttes⸗Posaune herabsteigen vom Himmel, und die Todten in Christo werden zuerst auferstehen.
+**16.** Dann der HErr selbst wird mit einem befehlenden Geruf, mit einer Stimme eines Engels-Fürsten und mit einer GOttes-Posaune herabsteigen vom Himmel, und die Todten in Christo werden zuerst auferstehen.
 
 **17.** Darnach wir, die wir lebendig überbleiben, werden zusammen mit denselben hinweggerückt werden auf Wolcken, dem HErrn entgegen in die Lufft, und werden also bey dem HErrn seyn allezeit.
 
@@ -5810,7 +5810,7 @@
 
 **2.** Denn ihr selbst wisset genau, daß des HErrn Tag also, wie ein Dieb in der Nacht, kommt.
 
-**3.** Dann wann sie werden sagen: Es ist Friede und Sicherheit! alsdann stehet ihnen ein plötzliches Verderben bevor, gleichwie die Geburts⸗Schmertzen einer Schwangern; und sie sollen mit nichten entfliehen.
+**3.** Dann wann sie werden sagen: Es ist Friede und Sicherheit! alsdann stehet ihnen ein plötzliches Verderben bevor, gleichwie die Geburts-Schmertzen einer Schwangern; und sie sollen mit nichten entfliehen.
 
 **4.** Ihr aber, Brüder, seyt nicht in der Finsterniß, daß euch der Tag wie ein Dieb ergreiffen sollte.
 
@@ -5882,7 +5882,7 @@
 
 **7.** Und euch, die ihr bedränget werdet, Erquickung mit uns, in der Offenbahrung des HErrn JEsu vom Himmel, mit den Engeln seiner Krafft;
 
-**8.** Da er mit Flammen⸗Feur Rache üben wird an denen die GOtt nicht erkennen, und an denen die nicht gehorsam sind dem Evangelio unsers HErrn JEsu Christi;
+**8.** Da er mit Flammen-Feur Rache üben wird an denen die GOtt nicht erkennen, und an denen die nicht gehorsam sind dem Evangelio unsers HErrn JEsu Christi;
 
 **9.** Welche zur Strafe ewiges Verderben leiden werden von dem Angesicht des HErrn, und von der Herrlichkeit seiner Stärcke;
 
@@ -5896,13 +5896,13 @@
 
 *Von Christi Zukunfft und des Antichrists Offenbahrung. Ermahnung und Wunsch vor die Thessalonicher.*
 
-**1.** Wir bitten euch aber, Brüder, der Zukunfft halben unsers HErrn JEsu Christi, und unserer Beyeinander⸗Versammlung zu ihm,
+**1.** Wir bitten euch aber, Brüder, der Zukunfft halben unsers HErrn JEsu Christi, und unserer Beyeinander-Versammlung zu ihm,
 
 **2.** Daß ihr euch nicht geschwind hin und her bewegen lasset von dem Sinn, noch erschröcken, weder durch einen Geist, noch durch Wort, noch durch einen Brief, als durch uns, als ob der Tag Christi vorhanden sey.
 
 **3.** Lasset euch niemand verführen auf keinerley Weise. Dann es sey dann zuerst der Abfall gekommen, und entdecket worden der Mensch der Sünden, der Sohn des Verderbens;
 
-**4.** Der sich widersetzt und überhebet über alles was Gott genennet wird, oder ein höchstzu⸗ehrendes Wesen, also daß er sich in den Tempel GOttes als ein Gott setzet, sich erweisende daß er ein Gott sey.
+**4.** Der sich widersetzt und überhebet über alles was Gott genennet wird, oder ein höchstzu-ehrendes Wesen, also daß er sich in den Tempel GOttes als ein Gott setzet, sich erweisende daß er ein Gott sey.
 
 **5.** Gedencket ihr nicht daran, daß, als ich noch bey euch war, ich euch diese Dinge sagte?
 
@@ -5912,7 +5912,7 @@
 
 **8.** Und alsdann wird der Gesetzlose entdecket werden, welchen der HErr verzehren wird durch den Geist seines Mundes, und zerstören durch die Erscheinung seiner Zukunfft den,
 
-**9.** Dessen Zukunfft ist nach des Satans innerlicher Wirckung, mit aller Krafft, und Zeichen und Lügen⸗Wundern,
+**9.** Dessen Zukunfft ist nach des Satans innerlicher Wirckung, mit aller Krafft, und Zeichen und Lügen-Wundern,
 
 **10.** Und mit allem verführischen Betrug der Ungerechtigkeit, in denen die verlohren gehen, darum daß sie die Liebe der Wahrheit nicht angenommen, um erhalten zu werden.
 
@@ -5966,7 +5966,7 @@
 
 **16.** Er aber, der HErr des Friedens, gebe euch den Frieden allwege in aller Weise! Der HErr sey mit euch allen!
 
-**17.** Der Gruß mit meiner Paulus⸗Hand, welches das Zeichen ist in iedem Brief: Also schreibe ich.
+**17.** Der Gruß mit meiner Paulus-Hand, welches das Zeichen ist in iedem Brief: Also schreibe ich.
 
 **18.** Die Gnade unsers HErrn JEsu Christi seye mit euch allen. Amen!
 
@@ -5982,19 +5982,19 @@
 
 **3.** Gleichwie ich dich gebeten habe, zu Efesus zu bleiben, als ich in Macedonien reyste, aufdaß du etlichen mögtest verkündigen, nicht andere Lehre zu führen,
 
-**4.** Noch Acht zu haben auf Fabeln und Geschlecht⸗Register, die kein Ende nehmen, welche vielmehr Fragen beybringen, als Erbauung GOttes, die im Glauben geschicht.
+**4.** Noch Acht zu haben auf Fabeln und Geschlecht-Register, die kein Ende nehmen, welche vielmehr Fragen beybringen, als Erbauung GOttes, die im Glauben geschicht.
 
 **5.** Das Ende aber der Verkündigung ist Liebe aus reinem Hertzen und gutem Gewissen und unheuchlerischem Glauben:
 
 **6.** Welcher Dingen weil etliche im Ziel verfehlet haben, so haben sie sich zu lärem Geschwätz hinausgewandt;
 
-**7.** Wollen Gesetz⸗Lehrer seyn, und verstehen nicht weder was sie sagen, noch was sie vest bestätigen.
+**7.** Wollen Gesetz-Lehrer seyn, und verstehen nicht weder was sie sagen, noch was sie vest bestätigen.
 
 **8.** Wir wissen aber, daß das Gesetz gut ist, so iemand dessen gesetzmässig gebrauchet,
 
-**9.** Und er dieses weiß, daß einem Gerechten kein Gesetz gesetzet ist; sondern Gesetzlosen und denen die sich keiner Ordnung unterwerffen wollen, Gottlosen und Sündern, Unheiligen und Ungeistlichen, Vater⸗ und Mutterschlägern, Menschen⸗Mördern,
+**9.** Und er dieses weiß, daß einem Gerechten kein Gesetz gesetzet ist; sondern Gesetzlosen und denen die sich keiner Ordnung unterwerffen wollen, Gottlosen und Sündern, Unheiligen und Ungeistlichen, Vater- und Mutterschlägern, Menschen-Mördern,
 
-**10.** Hurern, Knaben⸗schändern, Menschen⸗Dieben, Lügnern, Falsch⸗schwörern, und so was anderes der gesund⸗machenden Lehre sich entgegensetzet,
+**10.** Hurern, Knaben-schändern, Menschen-Dieben, Lügnern, Falsch-schwörern, und so was anderes der gesund-machenden Lehre sich entgegensetzet,
 
 **11.** Nach dem Evangelio der Herrlichkeit des seligen GOttes, welches mir vertrauet ist.
 
@@ -6010,7 +6010,7 @@
 
 **17.** Dem König aber der Ewigkeiten, dem unverderblichen, unsichtbaren, allein weisen GOtt, sey Ehre und Herrlichkeit in die Ewigkeiten der Ewigkeiten. Amen.
 
-**18.** Diese Verkündigung vertraue ich dir an, mein Kind, Timothee, nach den vorher über dich ergangenen Weissagungen, daß du in denselben streitest den guten Kriegs⸗Streit,
+**18.** Diese Verkündigung vertraue ich dir an, mein Kind, Timothee, nach den vorher über dich ergangenen Weissagungen, daß du in denselben streitest den guten Kriegs-Streit,
 
 **19.** Und habest Glauben und ein gutes Gewissen, welches etliche von sich gestossen, und am Glauben Schiffbruch erlidten haben.
 
@@ -6048,13 +6048,13 @@
 
 **14.** Und Adam ist nicht verführt, das Weib aber ward verführt, und ist in der Uebertretung geworden.
 
-**15.** Sie wird aber erhalten werden durch das Kinder⸗Gebähren, so sie bleiben im Glauben und Liebe und Heiligung samt der Mässigkeit.
+**15.** Sie wird aber erhalten werden durch das Kinder-Gebähren, so sie bleiben im Glauben und Liebe und Heiligung samt der Mässigkeit.
 
 ### Das III. Capitel
 
-*Wie Kirchen⸗Diener und die Ihrigen beschaffen seyn sollen, und wie die Kirche selber anzusehen.*
+*Wie Kirchen-Diener und die Ihrigen beschaffen seyn sollen, und wie die Kirche selber anzusehen.*
 
-**1.** Diß Wort ist glaubhafft: So iemand eine Aufsehers⸗Bedienung begehret, der begehret ein gut Werck.
+**1.** Diß Wort ist glaubhafft: So iemand eine Aufsehers-Bedienung begehret, der begehret ein gut Werck.
 
 **2.** So muß nun ein Aufseher untadelhafft seyn, eines Weibes Mann, nüchtern, mässig, sauber, der gern herberge, lehrhafftig,
 
@@ -6064,7 +6064,7 @@
 
 **5.** (So aber iemand seinem eigenen Haus nicht weiß vorzustehen, wie will er die Gemeine GOttes versorgen?)
 
-**6.** Der nicht ein Neu⸗angehender sey, damit er sich nicht aufblase, und in das Urtheil des Teufels falle.
+**6.** Der nicht ein Neu-angehender sey, damit er sich nicht aufblase, und in das Urtheil des Teufels falle.
 
 **7.** Er muß aber auch ein gut Zeugniß haben von denen draussen, damit er nicht in Schmach falle und ins Teufels Strick.
 
@@ -6092,7 +6092,7 @@
 
 **1.** Der Geist aber sagt ausdrücklich, daß in den nachkommenden Zeiten etliche von dem Glauben werden abweichen, und Acht haben auf Irrgeister und Lehren der unreinen Geister;
 
-**2.** Deren Leuten die in Heucheley Lügen⸗Redner seynd, die ihr eigen Gewissen hart gebrannt haben;
+**2.** Deren Leuten die in Heucheley Lügen-Redner seynd, die ihr eigen Gewissen hart gebrannt haben;
 
 **3.** Die verbieten zu ehelichen, und von Speisen sich zu enthalten die GOtt geschaffen, zur Geniessung mit Dancksagung für die Glaubigen und die die Wahrheit erkennen.
 
@@ -6102,7 +6102,7 @@
 
 **6.** Wann du diese Dinge den Brüdern vorstellest, so wirst du ein guter Diener JEsu Christi seyn, auferzogen in den Worten des Glaubens und der guten Lehre, die du erlernet hast.
 
-**7.** Der unheiligen und alt⸗weiberischen Fabeln aber entschlage dich: übe dich aber selbst zur Gottseligkeit.
+**7.** Der unheiligen und alt-weiberischen Fabeln aber entschlage dich: übe dich aber selbst zur Gottseligkeit.
 
 **8.** Dann die leibliche Uebung ist zu wenigem nütz; die Gottseligkeit aber ist zu allen Dingen nütz, und hat Verheissung dieses ietzigen und des zukünfftigen Lebens.
 
@@ -6116,7 +6116,7 @@
 
 **13.** Bis daß ich komme, hab Acht aufs Lesen, aufs Ermahnen, aufs Lehren.
 
-**14.** Laß nicht aus der Acht die Gnaden⸗Gabe in dir, welche dir gegeben ist durch eine Weissagung mit Hand⸗Aufflegung der Eltestenschafft.
+**14.** Laß nicht aus der Acht die Gnaden-Gabe in dir, welche dir gegeben ist durch eine Weissagung mit Hand-Aufflegung der Eltestenschafft.
 
 **15.** Diese Dinge bedencke sorgfältig, darin sey stäts begriffen, daß dein Zunehmen in allen Stücken offenbar sey.
 
@@ -6132,7 +6132,7 @@
 
 **3.** Die Widwen ehre, die wahre Widwen sind.
 
-**4.** So aber eine Widwe Kinder oder Kinds⸗Kinder hat, so sollen sie zuvorderst ihr eigen Haus in der Gottseligkeit unterrichten, und den Vor⸗Eltern Vergeltung erstatten: denn das ist gut und angenehm in GOttes Augen.
+**4.** So aber eine Widwe Kinder oder Kinds-Kinder hat, so sollen sie zuvorderst ihr eigen Haus in der Gottseligkeit unterrichten, und den Vor-Eltern Vergeltung erstatten: denn das ist gut und angenehm in GOttes Augen.
 
 **5.** Die aber eine wahre Widwe und allein gelassen ist, die hoffet auf GOtt, und verharret im Bitten und Gebehten nachts und tags.
 
@@ -6184,11 +6184,11 @@
 
 **2.** Die aber glaubige Herren haben, sollen selbige nicht verachten, darum daß sie Brüder sind, sondern destomehr dienen, dieweil sie Glaubige und Geliebte sind, die die Wolthat wol aufnehmen. Diese Dinge lehre und ermahne.
 
-**3.** So iemand andere Lehre führet, und nicht beytritt den gesund⸗machenden Worten unsers HErrn JEsu Christi und der Lehre die nach der Gottseligkeit ist;
+**3.** So iemand andere Lehre führet, und nicht beytritt den gesund-machenden Worten unsers HErrn JEsu Christi und der Lehre die nach der Gottseligkeit ist;
 
-**4.** Der ist aufgeblasen, und weiß nichts, sondern ist seuchig in Fragen und Wort⸗Streiten, aus welchen kommt Neid, Zanck, Lästerungen, arge Muthmassungen,
+**4.** Der ist aufgeblasen, und weiß nichts, sondern ist seuchig in Fragen und Wort-Streiten, aus welchen kommt Neid, Zanck, Lästerungen, arge Muthmassungen,
 
-**5.** Unnütze Zeit⸗Vertreibe deren Menschen, die am Gemüth verdorben, und von der Wahrheit abgewandt sind, die dafür halten, die Gottseligkeit sey ein Gewerb. Weiche von solchen weg.
+**5.** Unnütze Zeit-Vertreibe deren Menschen, die am Gemüth verdorben, und von der Wahrheit abgewandt sind, die dafür halten, die Gottseligkeit sey ein Gewerb. Weiche von solchen weg.
 
 **6.** Es ist aber die Gottseligkeit mit Vergnügsamkeit ein groser Gewinn.
 
@@ -6198,7 +6198,7 @@
 
 **9.** Die aber reich werden wollen, die fallen in Versuchung und in einen Strick, und in viel töhrichte und schädliche Begierden, welche die Menschen ins Verderben und den Untergang versencken.
 
-**10.** Dann die Gelt⸗Liebe ist eine Wurtzel alles Bösen, welcher etliche begierig gewesen, und vom Glauben abgeirret, und sich selbst mit vielen Schmertzen durchstochen haben.
+**10.** Dann die Gelt-Liebe ist eine Wurtzel alles Bösen, welcher etliche begierig gewesen, und vom Glauben abgeirret, und sich selbst mit vielen Schmertzen durchstochen haben.
 
 **11.** Du aber, o Mensch GOttes, fliehe diese Dinge! Jage aber nach der Gerechtigkeit, der Gottseligkeit, dem Glauben, der Liebe, der ausharrenden Gedult, der Sanfftmuth.
 
@@ -6212,13 +6212,13 @@
 
 **16.** Der allein Unsterblichkeit hat, der da wohnet in einem unzugänglichen Licht, welchen kein Mensch gesehen hat, noch sehen kan; welchem sey Ehre und ewige Stärcke: Amen!
 
-**17.** Den Reichen in diesem ietzigen Welt⸗Lauff kündige an, daß sie nicht hoch gesinnet seyen, noch hoffen auf des Reichthums Ungewißheit, sondern auf den lebendigen GOTT, der uns alles reichlich zur Geniessung erzeiget;
+**17.** Den Reichen in diesem ietzigen Welt-Lauff kündige an, daß sie nicht hoch gesinnet seyen, noch hoffen auf des Reichthums Ungewißheit, sondern auf den lebendigen GOTT, der uns alles reichlich zur Geniessung erzeiget;
 
 **18.** Daß sie gutthätig seyen, in guten Wercken reich werden, gern mittheilen, gemeinschafftlich seyen;
 
 **19.** Und für sich selbst einen guten Grundsatz aufs Künfftige zu einem Schatz hinlegen, aufdaß sie ergreiffen das ewige Leben.
 
-**20.** O Timothee, bewahre die Beylage die dir vertrauet ist, und wende dich gantz ab von den unheiligen lären Worten und Gegensätzen der falsch⸗genannten Erkenntniß,
+**20.** O Timothee, bewahre die Beylage die dir vertrauet ist, und wende dich gantz ab von den unheiligen lären Worten und Gegensätzen der falsch-genannten Erkenntniß,
 
 **21.** Welche etliche vorgeben, und des Glaubens im Ziel verfehlet haben. Die Gnade seye mit dir. Amen.
 
@@ -6232,13 +6232,13 @@
 
 **2.** Timotheo dem geliebten Kind, Gnade, Barmhertzigkeit, Friede, von GOtt dem Vater und Christo JEsu unserm HErrn.
 
-**3.** Ich dancke GOtt, dem ich diene von den Vor⸗Eltern her, in reinem Gewissen, daß ich deiner unablässig eingedenck bin in meinen Bitten nachts und tags;
+**3.** Ich dancke GOtt, dem ich diene von den Vor-Eltern her, in reinem Gewissen, daß ich deiner unablässig eingedenck bin in meinen Bitten nachts und tags;
 
 **4.** Und verlange dich zu sehen, wann ich gedencke an deine Thränen, aufdaß ich mit Freude erfüllet werden möge;
 
 **5.** Wann ich mich erinnere des unheuchlerischen Glaubens in dir, welcher zuvor gewohnet hat in deiner Grosmutter Lois, und in deiner Mutter Eunike, bin aber versichert, daß auch in dir.
 
-**6.** Um welcher Ursach willen ich dich erinnere, daß du wie ein Feur anblasest die Gnaden⸗Gabe GOttes, die in dir ist durch die Auflegung meiner Hände.
+**6.** Um welcher Ursach willen ich dich erinnere, daß du wie ein Feur anblasest die Gnaden-Gabe GOttes, die in dir ist durch die Auflegung meiner Hände.
 
 **7.** Dann GOtt hat uns nicht gegeben einen Geist der Furchtsamkeit, sondern der Krafft und der Liebe und einer vernünfftigen Bescheidenheit.
 
@@ -6252,7 +6252,7 @@
 
 **12.** Um welcher Ursach willen ich auch diese leide: aber ich schäme michs nicht. Denn ich weiß, wem ich vertrauet habe, und bin versichert, daß er mächtig ist meine anvertraute Beylage zu bewahren auf jenen Tag.
 
-**13.** Halte das Fürbild der gesund⸗machenden Worten, die du von mir gehöret hast, im Glauben und Liebe, so in Christo JEsu ist.
+**13.** Halte das Fürbild der gesund-machenden Worten, die du von mir gehöret hast, im Glauben und Liebe, so in Christo JEsu ist.
 
 **14.** Diese gute anvertraute Beylage bewahre durch den H. Geist, der in uns wohnet.
 
@@ -6274,7 +6274,7 @@
 
 **3.** So leide nun das Uebel, als ein guter Kriegsmann JEsu Christi.
 
-**4.** Kein Kriegsmann aber flechtet sich ein in Nahrungs⸗Händel, aufdaß er gefalle dem der ihn zum Krieg ausgelesen.
+**4.** Kein Kriegsmann aber flechtet sich ein in Nahrungs-Händel, aufdaß er gefalle dem der ihn zum Krieg ausgelesen.
 
 **5.** Wann aber auch iemand kämpffet, wird er doch nicht gekrönet, wenn er nicht gesetzmässig gekämpffet.
 
@@ -6316,7 +6316,7 @@
 
 **24.** Ein Knecht des HErrn aber muß nicht streiten, sondern freundlich seyn gegen alle, lehrhafftig, der das Uebel ertragen kan;
 
-**25.** Der mit Sanfftmuth unterweise die sich widersetzen: ob ihnen GOtt dermaleins etwa Sinnes⸗Aenderung geben mögte zur innerlichen Erkenntniß der Wahrheit,
+**25.** Der mit Sanfftmuth unterweise die sich widersetzen: ob ihnen GOtt dermaleins etwa Sinnes-Aenderung geben mögte zur innerlichen Erkenntniß der Wahrheit,
 
 **26.** Und sie wieder nüchtern würden aus dem Strick des Teufels, von dem sie lebendig gefangen sind zu seinem Willen.
 
@@ -6324,9 +6324,9 @@
 
 *Zeichen der letzten Zeit. Nutzen der H. Schrifft.*
 
-**1.** Das sollt du aber wissen, daß in den letzten Tagen beschwerlich⸗harte Zeiten werden bevorstehen.
+**1.** Das sollt du aber wissen, daß in den letzten Tagen beschwerlich-harte Zeiten werden bevorstehen.
 
-**2.** Dann die Menschen werden seyn sich selbst liebend, Gelt⸗liebend, Praler, hoffärtig, Lästerer, den Eltern ungehorsam, undanckbar, unheilig;
+**2.** Dann die Menschen werden seyn sich selbst liebend, Gelt-liebend, Praler, hoffärtig, Lästerer, den Eltern ungehorsam, undanckbar, unheilig;
 
 **3.** Lieblos, bundbrüchig, Teufel, die sich nicht enthalten, grimmig, die nicht lieb haben die Guten;
 
@@ -6348,7 +6348,7 @@
 
 **12.** Aber auch alle / die gottselig leben wollen in Christo JEsu / werden verfolget werden.
 
-**13.** Arge Menschen aber und Betrüger werden ie länger ie ärger werden, indem sie irr⸗führen und irr⸗geführet werden.
+**13.** Arge Menschen aber und Betrüger werden ie länger ie ärger werden, indem sie irr-führen und irr-geführet werden.
 
 **14.** Du aber bleibe in dem das du gelernet hast und dir vertrauet ist. Dann du weißst, von wem du es gelernet hast:
 
@@ -6366,13 +6366,13 @@
 
 **2.** Verkündige das Wort, halte an, es seye zu rechter Zeit oder zur Unzeit; überzeuge, bestrafe, ermahne in aller Langmuth und Lehre.
 
-**3.** Dann es wird eine Zeit seyn, da sie die gesund⸗machende Lehre nicht vertragen werden, sondern nach ihren eigenen Begierden sich selbst werden einen Haufen Lehrer auffladen, dieweil ihnen das Gehör jucket,
+**3.** Dann es wird eine Zeit seyn, da sie die gesund-machende Lehre nicht vertragen werden, sondern nach ihren eigenen Begierden sich selbst werden einen Haufen Lehrer auffladen, dieweil ihnen das Gehör jucket,
 
 **4.** Und werden das Gehör von der Wahrheit abwenden, sich aber zu den Fabeln hinauswenden.
 
 **5.** Du aber sey nüchtern in allen Dingen, leide das Uebel, thue das Werck eines Evangelisten, vollbringe deine Bedienung mit Freudigkeit.
 
-**6.** Dann ich werde schon zum Tranck⸗Opffer gemacht, und die Zeit meiner Aufflösung ist herbeygetreten.
+**6.** Dann ich werde schon zum Tranck-Opffer gemacht, und die Zeit meiner Aufflösung ist herbeygetreten.
 
 **7.** Ich habe den guten Kampff gekämpfet; ich habe den Lauff vollendet; ich habe den Glauben behalten!
 
@@ -6386,7 +6386,7 @@
 
 **12.** Tychicum aber habe ich gen Efesum gesandt.
 
-**13.** Den Reyse⸗Mantel, den ich zu Troas bey Karpo hinterließ, bringe mit wann du kommst; auch die Bücher, insonderheit die Pergamenten.
+**13.** Den Reyse-Mantel, den ich zu Troas bey Karpo hinterließ, bringe mit wann du kommst; auch die Bücher, insonderheit die Pergamenten.
 
 **14.** Alexander der Kupfferschmidt hat mir viel Böses erwiesen: der HErr vergelte ihm nach seinen Wercken!
 
@@ -6424,13 +6424,13 @@
 
 **6.** So iemand unsträfflich ist, eines Weibes Mann, der glaubige Kinder hat, die nicht berüchtiget sind, daß sie dem Schwelgen ergeben, oder daß sie keiner Ordnung sich unterwerffen.
 
-**7.** Dann ein Aufseher muß unsträfflich seyn, als GOttes Haushalter, nicht selbst⸗gefällig, nicht zornhaftig, nicht dem Wein ergeben, nicht ein Schläger, nicht schändlichen Gewinns begierig;
+**7.** Dann ein Aufseher muß unsträfflich seyn, als GOttes Haushalter, nicht selbst-gefällig, nicht zornhaftig, nicht dem Wein ergeben, nicht ein Schläger, nicht schändlichen Gewinns begierig;
 
 **8.** Sondern der gern herberge, der die Guten liebe, bescheiden, gerecht, heilig, enthaltend;
 
-**9.** Der da halte über dem nach der Lehre glaubhafften Wort, aufdaß er mächtig sey sowol zu ermahnen mit der gesund⸗machenden Lehre, als auch zu überzeugen die Widersprechende.
+**9.** Der da halte über dem nach der Lehre glaubhafften Wort, aufdaß er mächtig sey sowol zu ermahnen mit der gesund-machenden Lehre, als auch zu überzeugen die Widersprechende.
 
-**10.** Denn es sind viel läre Schwätzer und Gemüther⸗Verführer, die sich auch keiner Ordnung unterwerffen, sonderlich die aus der Beschneidung,
+**10.** Denn es sind viel läre Schwätzer und Gemüther-Verführer, die sich auch keiner Ordnung unterwerffen, sonderlich die aus der Beschneidung,
 
 **11.** Welchen man muß das Maul stopffen, welche gantze Häuser verkehren, und Dinge lehren die sie nicht sollen, um schändlichen Gewinns willen.
 
@@ -6446,7 +6446,7 @@
 
 ### Das II. Capitel
 
-*Lebens⸗Regeln verschiedener Stände. Allgemeiner Zweck der Gnade des Evangelii.*
+*Lebens-Regeln verschiedener Stände. Allgemeiner Zweck der Gnade des Evangelii.*
 
 **1.** Du aber rede was sich geziemet der gesundmachenden Lehre:
 
@@ -6456,7 +6456,7 @@
 
 **4.** Aufdaß sie die jungen Weiber mit Bescheidenheit lehren können, ihre Männer zu lieben, ihre Kinder zu lieben;
 
-**5.** Daß sie bescheiden seyen, keusch, Haus⸗Hüterinnen, gütig, ihren eigenen Männern sich unterwerffen, damit GOttes Wort nicht verlästert werde.
+**5.** Daß sie bescheiden seyen, keusch, Haus-Hüterinnen, gütig, ihren eigenen Männern sich unterwerffen, damit GOttes Wort nicht verlästert werde.
 
 **6.** Desselben gleichen ermahne die jungen Männer, daß sie vernünfftig handeln.
 
@@ -6468,7 +6468,7 @@
 
 **10.** Nicht entwenden, sondern alle gute Treue erzeigen, aufdaß sie die Lehre GOttes unsers Heylandes in allen Stücken zieren mögen.
 
-**11.** Dann die Heyl⸗bringende Gnade GOttes ist allen Menschen erschienen,
+**11.** Dann die Heyl-bringende Gnade GOttes ist allen Menschen erschienen,
 
 **12.** Und unterweiset uns, daß wir sollen verläugnen die Gottlosigkeit und die weltliche Begierden, und vernünfftig und gerecht und gottselig leben mögen in diesem ietzigen Weltlauff;
 
@@ -6498,7 +6498,7 @@
 
 **8.** Das Wort ist glaubhafft: und von diesen Dingen will ich, daß du sie vest bestätigest; aufdaß, die GOtt geglaubet haben, sorgfältig seyen guten Wercken vorzustehen. Diese Dinge sind gut und den Menschen nützlich.
 
-**9.** Den närrischen Fragen aber und Geschlecht⸗Registern und Zänckereyen und Gesetzes⸗Streitigkeiten stehe ab: dann sie sind unnütz und eitel.
+**9.** Den närrischen Fragen aber und Geschlecht-Registern und Zänckereyen und Gesetzes-Streitigkeiten stehe ab: dann sie sind unnütz und eitel.
 
 **10.** Eines sectirischen Menschen entschlage dich, nach einer und andern Erinnerung,
 
@@ -6506,7 +6506,7 @@
 
 **12.** Wann ich Arteman oder Tychicum zu dir senden werde, so sey beflissen eilend zu mir zu kommen gen Nicopolis: Denn ich habe beschlossen daselbst zu überwintern.
 
-**13.** Zenan den Gesetz⸗Gelehrten und Apollo fertige sorgfältig ab, daß ihnen nichts gebreche.
+**13.** Zenan den Gesetz-Gelehrten und Apollo fertige sorgfältig ab, daß ihnen nichts gebreche.
 
 **14.** Es sollen aber auch die Unseren lernen guten Wercken vorzustehen zu nothwendigen Bedürffnissen, aufdaß sie nicht unfruchtbar seyen.
 
@@ -6564,6 +6564,6 @@
 
 **23.** Es grüssen dich Epafras mein Mitgefangener in Christo JEsu,
 
-**24.** Marcus, Aristarchus, Demas, Lucas, meine Mit⸗Arbeiter.
+**24.** Marcus, Aristarchus, Demas, Lucas, meine Mit-Arbeiter.
 
 **25.** Die Gnade unsers HErrn JEsu Christi seye mit eurem Geist. Amen.

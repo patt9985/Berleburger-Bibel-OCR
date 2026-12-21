@@ -12,7 +12,7 @@
 
 **1.** Im zwölfften Jahr des Königreichs Nabuchodonosors, welcher in der grosen Stadt Ninive regirte, in den Tagen Arfaxads, der zu Ecbatana über die Meder herrschte,
 
-**2.** Und zu Ecbatana rund⸗umher Mauren aufführte aus gehauenen Steinen, die drey Ehlen breit und sechs Ehlen lang waren: und die Höhe der Maur machte er siebenzig Ehlen hoch, und ihre Breite fünffzig Ehlen.
+**2.** Und zu Ecbatana rund-umher Mauren aufführte aus gehauenen Steinen, die drey Ehlen breit und sechs Ehlen lang waren: und die Höhe der Maur machte er siebenzig Ehlen hoch, und ihre Breite fünffzig Ehlen.
 
 **3.** Und ihre Thürne setzte er auf ihre Thore, hundert Ehlen hoch:
 
@@ -22,7 +22,7 @@
 
 **6.** Und der König Nabuchodonosor führte in denselbigen Tagen einen Krieg mit dem König Arfaxad in dem grosen Feld: diß ist das Feld an den Grentzen Ragau. Und es kamen ihm entgegen alle die auf dem Gebirge wohneten, und alle die am Eufrat und Tigris und Hydaspes wohnten, und in dem Feld Ariochs, des Königs der Elymäer; und kamen sehr viel Völcker der Söhne Gelod zusammen zum Streit.
 
-**7.** Und Nabuchodonosor, der König der Assyrer, sandte zu allen die in Persien wohnten, und zu allen die gegen Niedergang wohnten, und die Cilicien und Damascum und den Libanum und Anti⸗Libanum bewohnten, und alle die gegen das Angesicht der See⸗Küsten wohnten;
+**7.** Und Nabuchodonosor, der König der Assyrer, sandte zu allen die in Persien wohnten, und zu allen die gegen Niedergang wohnten, und die Cilicien und Damascum und den Libanum und Anti-Libanum bewohnten, und alle die gegen das Angesicht der See-Küsten wohnten;
 
 **8.** Und die so sich unter den Völckern des Carmels und Gileads befunden, und zu dem obern Galiläa, und dem grosen Feld Esdrelom;
 
@@ -32,7 +32,7 @@
 
 **11.** Und Nabuchodonosor ward über die masen ergrimmet über alle diese Länder, und schwur bey seinem Thron und Königreich, daß er sich gewißlich rächen wollte an allen den Grentzen von Cilicien und Damascus und Syrien, und daß er mit seinem Schwerdt vertilgen wollte alle die im Lande Moabs wohneten, und die Kinder Ammons, und das gantze Jüdische Land, und alle die in Egypten wären, bis man kommt an die Grentzen der zweyen Meere.
 
-**12.** Und er zog mit seiner Macht in Schlacht⸗Ordnung wider den König Arfaxad, in dem siebenzehenden Jahr.
+**12.** Und er zog mit seiner Macht in Schlacht-Ordnung wider den König Arfaxad, in dem siebenzehenden Jahr.
 
 **13.** Und er wurde starck in seinem Krieg, und kehrete um die gantze Macht Arfaxads, und alle seine Reuterey, und alle seine Wagen, und bemächtigte sich seiner Städte.
 
@@ -52,13 +52,13 @@
 
 **3.** Und er rief alle Bosheit des Landes zusammen aus seinem Mund: und sie urtheilten, daß man alle diejenigen ausrotten sollte, die dem Wort seines Mundes nicht gefolget waren.
 
-**4.** Und es geschah, da er seinen Rath vollendet hatte, so berief Nabuchodonosor, der Assyrer König, Holofernem, den obersten General seiner Kriegs⸗Macht, der nach ihm der zweyte war, und sprach zu ihm:
+**4.** Und es geschah, da er seinen Rath vollendet hatte, so berief Nabuchodonosor, der Assyrer König, Holofernem, den obersten General seiner Kriegs-Macht, der nach ihm der zweyte war, und sprach zu ihm:
 
-**5.** Diß sagt der grose König, der Herr der gantzen Erde: Siehe du sollt ausgehen von meinem Angesicht, und sollt Männer mit dir nehmen die sich auf ihre Stärcke verlassen, bey hundert und zwantzig tausend zu Fuß, und eine Menge von zwölff⸗tausend Pferden mit ihren Reutern; und sollt ausziehen gegen alle Abend⸗Länder, weil sie meinem Wort ungehorsam gewesen, und ihnen ankündigen, daß sie mir Erde und Wasser sollen zubereiten, weil ich in meinem Grimm wider sie ausziehen will, und das gantze Angesicht der Erden mit den Füssen meiner Armee bedecken, und ich will sie ihnen zum Raub geben! Und ihre Verwundete sollen ihre Graben und Bäche ausfüllen: und der überschwemmende Fluß soll mit ihren Todten erfüllt werden: und ihre Gefangene will ich bis an die äusserste Enden der gantzen Erde führen! Du aber sollt ausziehen und mir vorher einnehmen alle ihre Grentzen, und sie sollen sich dir ausliefern; und du sollt mir dieselbigen in Verwahrung behalten auf den Tag ihrer Bestrafung.
+**5.** Diß sagt der grose König, der Herr der gantzen Erde: Siehe du sollt ausgehen von meinem Angesicht, und sollt Männer mit dir nehmen die sich auf ihre Stärcke verlassen, bey hundert und zwantzig tausend zu Fuß, und eine Menge von zwölff-tausend Pferden mit ihren Reutern; und sollt ausziehen gegen alle Abend-Länder, weil sie meinem Wort ungehorsam gewesen, und ihnen ankündigen, daß sie mir Erde und Wasser sollen zubereiten, weil ich in meinem Grimm wider sie ausziehen will, und das gantze Angesicht der Erden mit den Füssen meiner Armee bedecken, und ich will sie ihnen zum Raub geben! Und ihre Verwundete sollen ihre Graben und Bäche ausfüllen: und der überschwemmende Fluß soll mit ihren Todten erfüllt werden: und ihre Gefangene will ich bis an die äusserste Enden der gantzen Erde führen! Du aber sollt ausziehen und mir vorher einnehmen alle ihre Grentzen, und sie sollen sich dir ausliefern; und du sollt mir dieselbigen in Verwahrung behalten auf den Tag ihrer Bestrafung.
 
 **6.** Der Ungehorsamen aber soll dein Auge nicht schonen, sie in Tod und Raub zu geben in deinem gantzen Land. Dann so wahr ich lebe, und die Macht meines Königreichs, alles was ich geredet habe, das will ich auch thun durch meine Hand! Du aber sollt nicht übertreten ein einiges von den Worten deines Herrn, sondern es gäntzlich vollbringen, gleichwie ich dir befohlen habe, und dasselbe auszuführen nicht verweilen!
 
-**7.** Und Holofernes gieng aus von dem Angesicht seines Herrn, und rief alle die Gewaltigen und die Kriegs⸗Obersten und Hauptleute der Assyrischen Armee, und zählete auserlesene Männer zum Streit, wie ihm sein Herr befohlen hatte, bey hundert und zwantzig tausend, und zwölff⸗tausend Schützen zu Pferd.
+**7.** Und Holofernes gieng aus von dem Angesicht seines Herrn, und rief alle die Gewaltigen und die Kriegs-Obersten und Hauptleute der Assyrischen Armee, und zählete auserlesene Männer zum Streit, wie ihm sein Herr befohlen hatte, bey hundert und zwantzig tausend, und zwölff-tausend Schützen zu Pferd.
 
 **8.** Und er stellte dieselben in Ordnung, wie man das Kriegsvolck zu ordnen pfleget; und nahm Kamele und Esel zu ihrem Geräth, eine sehr grose Menge; und Schafe und Rinder und Ziegen zu ihrem Vorrath, deren keine Zahl war:
 
@@ -68,7 +68,7 @@
 
 **11.** Und er zog aus und seine gantze Armee auf den Marsch, daß sie vor dem König Nabuchodonosor vorangiengen, und das gantze Angesicht des Landes gegen Niedergang bedeckten, mit Wagen und Reutern, und ihrem auserlesenen Fußvolck. Auch viele Untermischte kamen zu ihnen, wie Heuschrecken und wie der Sand der Erden: dann man konte sie nicht zählen von wegen ihrer Menge.
 
-**12.** Und sie zogen aus von Ninive drey Tag⸗Reysen, auf das Angesicht des Feldes Bectileth; und er schlug das Lager auf vor Bectileth, bey dem Gebirge das zur lincken Hand des obern Ciliciens ist: und er nahm sein gantzes Heer, sein Fußvolck, Reuter und Wagen, und zog von dannen auf das Gebirge.
+**12.** Und sie zogen aus von Ninive drey Tag-Reysen, auf das Angesicht des Feldes Bectileth; und er schlug das Lager auf vor Bectileth, bey dem Gebirge das zur lincken Hand des obern Ciliciens ist: und er nahm sein gantzes Heer, sein Fußvolck, Reuter und Wagen, und zog von dannen auf das Gebirge.
 
 **13.** Und er vertilgete Phud und Lud, und beraubte alle Kinder Rases, und die Kinder Ismaels, die an der Wüsten, gegen Mittag des Landes Chellon wohnten.
 
@@ -78,7 +78,7 @@
 
 **16.** Und er umringete alle Kinder Midians, und verbrannte ihre Hütten, und beraubete ihre Stallungen.
 
-**17.** Und er zog hinab ins Feld Damasci in den Tagen der Weitzen⸗Erndte, und zündete alle ihre Aecker an, und die Heerden des grosen und kleinen Viehs gab er in die Vertilgung, und ihre Städte plünderte er, und worffelte ihre Felder; und alle ihre Jünglinge schlug er mit der Schärffe des Schwerdts.
+**17.** Und er zog hinab ins Feld Damasci in den Tagen der Weitzen-Erndte, und zündete alle ihre Aecker an, und die Heerden des grosen und kleinen Viehs gab er in die Vertilgung, und ihre Städte plünderte er, und worffelte ihre Felder; und alle ihre Jünglinge schlug er mit der Schärffe des Schwerdts.
 
 **18.** Und eine Furcht und Zittern vor ihm fiel über alle die am Meer wohneten, die in Sidon und Tyro waren, und die Sur und Ocina bewohnten; und alle die in Jemnaan wohnten: und die zu Azot und Ascalon wohnten, förchteten ihn sehr.
 
@@ -92,7 +92,7 @@
 
 **3.** Gehe mit uns um wie es deinem Angesicht gefällig ist!
 
-**4.** Siehe unsere Meyerhöffe und alle unsere Oerter, und alle Weitzen⸗Felder, und die Heerden des kleinen und grosen Viehs, und alle die Ställe unserer Hütten, liegen da für deinem Angesicht: thue darmit, wie es dir nur gefallen mag!
+**4.** Siehe unsere Meyerhöffe und alle unsere Oerter, und alle Weitzen-Felder, und die Heerden des kleinen und grosen Viehs, und alle die Ställe unserer Hütten, liegen da für deinem Angesicht: thue darmit, wie es dir nur gefallen mag!
 
 **5.** Siehe auch unsere Städte und die in denselben wohnen sind deine Knechte. Komme und handele mit ihnen, wie es gut ist in deinen Augen!
 
@@ -118,7 +118,7 @@
 
 *Des Jüdischen Volcks Verhalten und Bereitung gegen Holofernem.*
 
-**1.** Und die Kinder Israels, die im Jüdischen Lande wohnten, höreten alles, was Holofernes, der Kriegs⸗Oberste Nabuchodonosors, des Königs der Assyrer, den Völckern gethan, und welchergestalt er alle ihre Tempel geplündert, und dieselben in die Zerstörung übergeben hatte.
+**1.** Und die Kinder Israels, die im Jüdischen Lande wohnten, höreten alles, was Holofernes, der Kriegs-Oberste Nabuchodonosors, des Königs der Assyrer, den Völckern gethan, und welchergestalt er alle ihre Tempel geplündert, und dieselben in die Zerstörung übergeben hatte.
 
 **2.** Und sie förchteten sich sehr für seinem Angesicht, und waren bis zur Verwirrung bekümmert um Jerusalem und um den Tempel des HErrn ihres GOttes. Denn sie waren erst kürtzlich aus der Gefangenschafft heraufgekommen, und das gantze Volck aus Judäa war erst neulich versammlet worden, da die Gefässe und der Altar und das Haus von der Entheiligung geheiligt worden waren.
 
@@ -154,15 +154,15 @@
 
 ### Das V. Capitel
 
-*Holofernis Kriegs⸗Rath wegen der Juden.*
+*Holofernis Kriegs-Rath wegen der Juden.*
 
 **1.** Und es wurde Holoferni, dem General der Assyrischen Armee, verkündiget, daß die Kinder Israels sich zum Krieg rüsteten, und die Pässe des Gebirges verschlossen, und alle Spitzen der hohen Berge vermauret, und in den Feldern Anstösse gesetzt hätten.
 
-**2.** Und er ward sehr ergrimmet, und rief alle Fürsten Moabs und die Kriegs⸗Obersten der Ammoniter, und alle Statthalter der Landschafften an der See, und sprach zu ihnen:
+**2.** Und er ward sehr ergrimmet, und rief alle Fürsten Moabs und die Kriegs-Obersten der Ammoniter, und alle Statthalter der Landschafften an der See, und sprach zu ihnen:
 
 **3.** Saget mir doch ihr Söhne Canaans, was diß für ein Volck sey, das das Gebirge besetzt hat; und was sind es für Städte die sie bewohnen? und wie starck ist ihre Armee? und worin bestehet ihre Stärcke und ihr Vermögen? und was für ein König oder General ihrer Armee hat sich unter ihnen aufgeworffen?
 
-**4.** Und warum haben sie beschlossen mir nicht entgegen zu kommen, vor allen die in den Abend⸗Ländern wohnen?
+**4.** Und warum haben sie beschlossen mir nicht entgegen zu kommen, vor allen die in den Abend-Ländern wohnen?
 
 **5.** Und Achior, der Fürst aller Söhne Ammons, sprach zu ihm: Mein Herr höre doch ein Wort aus dem Munde seines Knechts, so will ich dir die Wahrheit verkündigen von diesem Volck, das dieses Gebirge bewohnet, und nahe bey dir wohnet, und es soll keine Lügen aus dem Mund deines Knechts gehen.
 
@@ -172,7 +172,7 @@
 
 **8.** Und sie giengen aus von dem Weg ihrer Väter, und beteten den GOtt des Himmels an, den GOtt den sie erkannt hatten: und sie trieben sie aus von dem Angesicht ihrer Götter, und sie flohen in Mesopotamien, und wohneten daselbst eine lange Zeit als Fremdlinge. Und ihr GOtt sprach, daß sie sollten ausgehen aus ihrer Fremdlingschafft, und in das Land Canaan ziehen. Und sie wohneten daselbst, und wurden reich an Gold und Silber und sehr vielem Vieh.
 
-**9.** Es bedeckte aber eine Hungers⸗Noth das Angesicht des Landes Canaan, und sie zogen hinab in Egypten, und wohneten daselbst als Fremdlinge, bis sie wieder umkehreten: und sie wurden daselbst zu einer grosen Menge, daß ihr Geschlecht nicht konte gezählet werden.
+**9.** Es bedeckte aber eine Hungers-Noth das Angesicht des Landes Canaan, und sie zogen hinab in Egypten, und wohneten daselbst als Fremdlinge, bis sie wieder umkehreten: und sie wurden daselbst zu einer grosen Menge, daß ihr Geschlecht nicht konte gezählet werden.
 
 **10.** Und der König in Egypten stund wider sie auf und überlistigte sie, und demüthigte sie mit Arbeit und mit Ziegeln, und machte sie zu Knechten.
 
@@ -204,7 +204,7 @@
 
 **24.** Wo aber keine Ungerechtigkeit in ihrem Volck ist, so gehe ietzt mein Herr vorbey, damit nicht etwa ihr HErr und ihr GOtt vor sie streite: sonst werden wir zu Spott werden vor dem gantzen Lande.
 
-**25.** Und es geschahe, als Achior aufgehöret hatte diese Worte zu reden, murrete alles Volck, das rund⸗herum im Kreys um die Zelt stund.
+**25.** Und es geschahe, als Achior aufgehöret hatte diese Worte zu reden, murrete alles Volck, das rund-herum im Kreys um die Zelt stund.
 
 **26.** Und die Grosen Holofernis, und alle die das Land am Meer bewohnten, und das Land Moab, sprachen; man sollte ihn in Stücken zerhauen. Dann wir wollen uns nicht förchten vor dem Angesicht der Kinder Israels! Dann siehe es ist ein Volck in welchem kein Vermögen ist, noch Stärcke zu einem tapffern Gegenstand.
 
@@ -214,7 +214,7 @@
 
 *Schicksal Achiors über seinem aufrichtigen Zeugniß.*
 
-**1.** Wie sich nun der Tumult geleget bey den Männern, die den Kreys zur Raths⸗Versammlung geschlossen hatten; da sprach Holofernes, der General der Assyrischen Armee, auch zu Achior, vor dem gantzen Volck der Ausländer:
+**1.** Wie sich nun der Tumult geleget bey den Männern, die den Kreys zur Raths-Versammlung geschlossen hatten; da sprach Holofernes, der General der Assyrischen Armee, auch zu Achior, vor dem gantzen Volck der Ausländer:
 
 **2.** Wer bist du wol Achior, vor dem gantzen Volck der Ausländer, und gegen alle Söhne Moabs, und die ihr von Efraim gedingt seyt, daß du unter uns heute geweissaget hast und gesagt; wir sollen das Geschlecht Israels nicht bekriegen, weil ihr GOtt sie beschützen werde. Wer ist denn GOtt als Nabuchodonosor?
 
@@ -238,7 +238,7 @@
 
 **12.** Und sie beriefen zusammen alle Aeltesten der Stadt, und es liefen zusammen alle ihre Jünglinge und die Weiber zu der Versammlung, und sie stellten den Achior mitten unter all ihr Volck. Und Osias fragte ihn, was sich zugetragen hätte.
 
-**13.** Und er antwortete und erzehlte ihnen die Worte der Raths⸗Versammlung Holofernis, und alle Worte die er gesprochen hätte mitten unter den Assyrischen Fürsten, und wie gros Holofernes gesprochen hätte wider das Haus Israel.
+**13.** Und er antwortete und erzehlte ihnen die Worte der Raths-Versammlung Holofernis, und alle Worte die er gesprochen hätte mitten unter den Assyrischen Fürsten, und wie gros Holofernes gesprochen hätte wider das Haus Israel.
 
 **14.** Und das Volck fiel nieder, betete GOtt an, und schrye zu GOtt, sprechende:
 
@@ -256,29 +256,29 @@
 
 **1.** Des andern Tags hernach aber deutete Holofernes seiner gantzen Armee und allem seinem Volck, das gekommen war den Streit mit ihm zu führen, an, daß sie sich aufmachen sollten gegen Betulia, und die Zugänge des Gebirges vor allen Dingen einnehmen, und den Krieg anfangen gegen die Söhne Israels.
 
-**2.** Und alle tapffere Männer unter ihnen brachen auf an demselbigen Tage; und ihre Armee von streitbaren Männern war hundert und siebenzig tausend zu Fuß und zwölff⸗tausend zu Pferd, ohne die Kriegsrüstung, und die Männer so zu Fuß unter ihnen waren, eine sehr grose Menge.
+**2.** Und alle tapffere Männer unter ihnen brachen auf an demselbigen Tage; und ihre Armee von streitbaren Männern war hundert und siebenzig tausend zu Fuß und zwölff-tausend zu Pferd, ohne die Kriegsrüstung, und die Männer so zu Fuß unter ihnen waren, eine sehr grose Menge.
 
 **3.** Und sie schlugen das Lager im Thal nahe bey Betulia oberhalb dem Brunnen, und streckten sich aus in die Breite über Dothaim bis Belbaim, und in die Länge von Betulia bis gen Kyamon, welches gegen Esdrelom lieget.
 
 **4.** Als aber die Kinder Israel ihre Menge sahen, wurden sie sehr bestürtzt; und sprach einer zum andern: Nun werden diese das Angesicht der gantzen Erde einnehmen, und weder die hohen Berge noch die Thäler noch die Hügel werden ihre Last ertragen können.
 
-**5.** Und sie nahmen ein ieglicher sein Kriegs⸗Gewehr, und zündeten Feur an auf ihren Thürnen, und blieben dieselbige gantze Nacht auf der Hut.
+**5.** Und sie nahmen ein ieglicher sein Kriegs-Gewehr, und zündeten Feur an auf ihren Thürnen, und blieben dieselbige gantze Nacht auf der Hut.
 
 **6.** Des andern Tags aber führte Holofernes seine gantze Reuterey aus vor das Angesicht der Kinder Israels, die in Betulia waren, und besichtigte die Zugänge nach ihrer Stadt.
 
 **7.** Und er kam an ihre Wasserbrunnen, und nahm sie zuvorderst ein, und stellte Wachten dazu von streitbaren Männern, und er selbst begab sich wieder zu seinem Volck.
 
-**8.** Und es kamen zu ihm alle Fürsten der Kinder Esaus, und alle Fürsten des Volcks Moab, und die Kriegs⸗Obersten der Länder am Meer, und sprachen: Unser Herr höre doch ein Wort, damit kein Bruch geschehe in deiner Armee.
+**8.** Und es kamen zu ihm alle Fürsten der Kinder Esaus, und alle Fürsten des Volcks Moab, und die Kriegs-Obersten der Länder am Meer, und sprachen: Unser Herr höre doch ein Wort, damit kein Bruch geschehe in deiner Armee.
 
 **9.** Dann diß Volck der Kinder Israels verläßt sich nicht auf ihre Spiesse, sondern auf die Höhen der Berge, auf welchen sie wohnen. Dann es ist nicht leicht, an die Gipffel ihrer Berge zu kommen.
 
-**10.** Und nun Herr laß dich nur in keinen Streit mit ihnen ein, wie ein Treffen mit Schlacht⸗Ordnung geschicht; so wird auch nicht ein Mann aus deinem Volck fallen. Bleibe in deinem Lager, und bewahre einen ieden Mann von deiner Armee: und laß deine Knechte sich des Wasserbrunnens bemächtigen, der unten aus dem Berg hervorkommt; weilen alle die zu Betulia wohnen daselbst ihr Wasser holen: so wird der Durst sie umbringen, und sie werden ihre Stadt übergeben. Und wir und unser Volck wollen auf die nächsten Höhen der Berge steigen, und auf denselbigen ein Lager schlagen zu einer Wacht, daß aus der Stadt nicht ein Mann herausgehen möge. Und sie und ihre Weiber und ihre Kinder werden durch Hunger verschmachten: und ehe das Schwerdt über sie kommt, werden sie aufgerieben werden auf den Strassen ihrer Wohnung: und du wirst ihnen eine schlimme Vergeltung bezahlen, dafür daß sie sich widersetzet, und deinem Angesicht nicht im Frieden gehorchet haben.
+**10.** Und nun Herr laß dich nur in keinen Streit mit ihnen ein, wie ein Treffen mit Schlacht-Ordnung geschicht; so wird auch nicht ein Mann aus deinem Volck fallen. Bleibe in deinem Lager, und bewahre einen ieden Mann von deiner Armee: und laß deine Knechte sich des Wasserbrunnens bemächtigen, der unten aus dem Berg hervorkommt; weilen alle die zu Betulia wohnen daselbst ihr Wasser holen: so wird der Durst sie umbringen, und sie werden ihre Stadt übergeben. Und wir und unser Volck wollen auf die nächsten Höhen der Berge steigen, und auf denselbigen ein Lager schlagen zu einer Wacht, daß aus der Stadt nicht ein Mann herausgehen möge. Und sie und ihre Weiber und ihre Kinder werden durch Hunger verschmachten: und ehe das Schwerdt über sie kommt, werden sie aufgerieben werden auf den Strassen ihrer Wohnung: und du wirst ihnen eine schlimme Vergeltung bezahlen, dafür daß sie sich widersetzet, und deinem Angesicht nicht im Frieden gehorchet haben.
 
 **11.** Und ihre Worte gefielen dem Holoferni und allen seinen Dienern, und er verordnete zu thun wie sie geredet hatten.
 
 **12.** Und das Lager der Kinder Ammon brach auf, und mit ihnen fünff tausend Söhne Assur: und sie schlugen ihr Lager in dem Thal, und besetzten zuvorderst die Wasser und Wasserbrunnen der Kinder Israels. Und die Kinder Esaus und die Kinder Ammons stiegen hinauf, und schlugen ihr Lager auf dem Gebirge gegen Dothaim über, und sandten einige aus ihnen nach Mittag und Morgen gegen Ecrebel über, welches nahe bey Chusi ist, welches über dem Bach Mochmur liegt. Und das übrige Kriegsheer der Assyrer schlug das Lager im Feld, und sie bedeckten das gantze Angesicht des Landes. Und dero Gezelte und ihr Getroß schlugen das Lager in einer sehr grosen Menge.
 
-**13.** Und die Kinder Israel schryen zu dem HErrn ihrem GOtt, weil ihr Geist muthlos worden war, da alle ihre Feinde sie umringet hatten, und kein Entfliehen war aus ihrer Mitte. Und die gantze Assyrische Versammlung blieb rings um sie her, ihr Fußvolck, Wagen und Reuter, vier und dreyssig Tage lang. Und es giengen allen die zu Betulia wohnten alle ihre Wasser⸗Behältnisse ab, und die Cisternen wurden ausgelärt, und sie hatten nicht einen Tag zur Sättigung Wasser zu trincken, weil man ihnen nach dem Maß zu trincken gab. Und ihre junge Kinder verschmachteten, und die Weiber und Jünglinge waren matt von Durst: und sie fielen darnieder auf den Gassen der Stadt und in den Durchgängen der Thore; und es war keine Krafft mehr in ihnen. Und es versammlete sich alles Volck zu Osia und den Regenten der Stadt, Jünglinge, Weiber und Kinder, und schryen mit groser Stimm, und sprachen vor allen den Aeltesten: GOtt richte zwischen uns und euch! weil ihr an uns grose Ungerechtigkeit gethan habt, daß ihr nicht friedliche Dinge mit den Kindern Assur geredet habt.
+**13.** Und die Kinder Israel schryen zu dem HErrn ihrem GOtt, weil ihr Geist muthlos worden war, da alle ihre Feinde sie umringet hatten, und kein Entfliehen war aus ihrer Mitte. Und die gantze Assyrische Versammlung blieb rings um sie her, ihr Fußvolck, Wagen und Reuter, vier und dreyssig Tage lang. Und es giengen allen die zu Betulia wohnten alle ihre Wasser-Behältnisse ab, und die Cisternen wurden ausgelärt, und sie hatten nicht einen Tag zur Sättigung Wasser zu trincken, weil man ihnen nach dem Maß zu trincken gab. Und ihre junge Kinder verschmachteten, und die Weiber und Jünglinge waren matt von Durst: und sie fielen darnieder auf den Gassen der Stadt und in den Durchgängen der Thore; und es war keine Krafft mehr in ihnen. Und es versammlete sich alles Volck zu Osia und den Regenten der Stadt, Jünglinge, Weiber und Kinder, und schryen mit groser Stimm, und sprachen vor allen den Aeltesten: GOtt richte zwischen uns und euch! weil ihr an uns grose Ungerechtigkeit gethan habt, daß ihr nicht friedliche Dinge mit den Kindern Assur geredet habt.
 
 **14.** Und nun ist für uns kein Helffer, sondern GOtt hat uns verkaufft in ihre Hände, daß wir vor ihnen niedergeschlagen werden durch Durst und groses Verderben!
 
@@ -300,21 +300,21 @@
 
 **1.** Und in denselbigen Tagen hörte es Judith, eine Tochter Merari, des Sohns Or, des Sohns Josefs, des Sohns Oziels, des Sohns Elkiä, des Sohns Ananiä, des Sohns Gedeon, des Sohns Rafaim, des Sohns Akitho, des Sohns Eliu, des Sohns Eliab, des Sohns Nathanaels, des Sohns Samaliels, des Sohns Saladai, des Sohns Israels.
 
-**2.** Und ihr Mann Manasses war von ihrem Stamm und von ihrem Geschlecht; und war gestorben in den Tagen der Gersten⸗Erndte.
+**2.** Und ihr Mann Manasses war von ihrem Stamm und von ihrem Geschlecht; und war gestorben in den Tagen der Gersten-Erndte.
 
 **3.** Denn er stund bey denen die die Garben auf dem Felde bunden, und die Hitze kam auf sein Haupt, und er fiel auf sein Bett, und starb in der Stadt Betulia: und sie begruben ihn bey seine Väter auf dem Acker der zwischen Dothaim und Balamo ist.
 
-**4.** Und Judith war in ihrem Haus im Widwen⸗Stand drey Jahr und vier Monat.
+**4.** Und Judith war in ihrem Haus im Widwen-Stand drey Jahr und vier Monat.
 
 **5.** Und sie hatte sich eine Hütte gemacht auf dem Dach ihres Hauses, und ihre Lenden mit einem Sack bedecket, und hatte die Kleider ihrer Widwenschafft drüber an.
 
-**6.** Und sie fastete alle die Tage ihrer Widwenschafft, ausser den Vorsabbathen und Sabbathen und Vor⸗Neumonden und Festen und Feyrtagen des Hauses Israel.
+**6.** Und sie fastete alle die Tage ihrer Widwenschafft, ausser den Vorsabbathen und Sabbathen und Vor-Neumonden und Festen und Feyrtagen des Hauses Israel.
 
 **7.** Und sie war schön von Gestalt, und sehr hübsch von Ansehen: und ihr Mann Manasses hatte ihr Gold und Silber hinterlassen, und Knechte und Mägde, und Vieh und Aecker, und auf denselbigen hielt sie sich auf.
 
 **8.** Und es war niemand der ein böses Wort wider dieselbe aufbringen konte, dieweil sie GOtt sehr förchtete.
 
-**9.** Und sie hatte gehöret die bösen Worte des Volcks, die sie gegen den Regenten ausgestossen, weil sie kleinmüthig waren bey dem Wasser⸗Mangel. Auch hatte Judith gehört alle Worte, die Osias zu ihnen geredet hat, wie er ihnen geschworen, nach fünff Tagen den Assyrern die Stadt zu übergeben. Und sie schickte ihre Magd, die über alle ihre Güter gesetzet war, und rief Osiam und Chabrin und Charmin, die Eltesten ihrer Stadt: und sie kamen zu ihr.
+**9.** Und sie hatte gehöret die bösen Worte des Volcks, die sie gegen den Regenten ausgestossen, weil sie kleinmüthig waren bey dem Wasser-Mangel. Auch hatte Judith gehört alle Worte, die Osias zu ihnen geredet hat, wie er ihnen geschworen, nach fünff Tagen den Assyrern die Stadt zu übergeben. Und sie schickte ihre Magd, die über alle ihre Güter gesetzet war, und rief Osiam und Chabrin und Charmin, die Eltesten ihrer Stadt: und sie kamen zu ihr.
 
 **10.** Und sie sprach zu ihnen: Höret mich doch ihr Regenten derer die zu Betulia wohnen! weil euer Wort nicht recht ist, das ihr vor dem Volck geredet habt an diesem Tage, und habt diesen Eyd gesetzt, den ihr ausgesprochen zwischen GOtt und uns, und zugesagt, daß ihr die Stadt unsern Feinden übergeben wollt, wann in denselbigen (Tagen, die ihr bestimmt,) sich der HErr nicht herwenden wird uns zu helffen.
 
@@ -356,11 +356,11 @@
 
 **29.** Ihr aber sollt mein Geschäfft nicht ausforschen: dann ich werde es euch nicht kund machen, bis es vollbracht sey was ich thue.
 
-**30.** Und Osias und die Regenten sprachen zu ihr: Gehe hin im Frieden, und GOtt der HErr sey vor dir her zur Rache an unseren Feinden. Und sie kehreten wieder aus der Hütte, und giengen hin zu ihren bestimmten Kriegs⸗Ordnungen.
+**30.** Und Osias und die Regenten sprachen zu ihr: Gehe hin im Frieden, und GOtt der HErr sey vor dir her zur Rache an unseren Feinden. Und sie kehreten wieder aus der Hütte, und giengen hin zu ihren bestimmten Kriegs-Ordnungen.
 
 ### Das IX. Capitel
 
-*Der Judith Vorbereitungs⸗Gebeth.*
+*Der Judith Vorbereitungs-Gebeth.*
 
 **1.** Judith aber fiel auf das Angesicht, und legte Asche auf ihr Haupt, und zog den Sack aus, womit sie angethan war: und es war (um die Zeit, da man) in Jerusalem in dem Haus des HErrn eben das Rauchwerck desselbigen Abends geopffert. Und Judith schrye mit groser Stimm, und sprach:
 
@@ -408,9 +408,9 @@
 
 **2.** So rief sie ihrer Magd, und gieng herunter ins Haus, da sie sich aufhielt an den Sabbathtagen und an ihren Festen: und sie that weg den Sack den sie anhatte, und zog die Kleider ihrer Widwenschafft aus.
 
-**3.** Und sie wusch den Leib mit Wasser, und salbete ihn mit fetter Salbe, und flochte die Haare ihres Haupts, und setzte eine Haube auf dasselbe, und zog ihre Freuden⸗Kleider an, mit welchen sie bekleidet war in den Tagen da ihr Mann Manasse lebte.
+**3.** Und sie wusch den Leib mit Wasser, und salbete ihn mit fetter Salbe, und flochte die Haare ihres Haupts, und setzte eine Haube auf dasselbe, und zog ihre Freuden-Kleider an, mit welchen sie bekleidet war in den Tagen da ihr Mann Manasse lebte.
 
-**4.** Und sie nahm Pantoffel an ihre Füsse, und legte um die Arm⸗Zierathen und die Hals⸗Bande und die Ringe und die Ohr⸗gehänge und all ihren Schmuck: Und sie zierte sich sehr, die Augen der Männer zu betrügen, so viel sie nur ansehen würden.
+**4.** Und sie nahm Pantoffel an ihre Füsse, und legte um die Arm-Zierathen und die Hals-Bande und die Ringe und die Ohr-gehänge und all ihren Schmuck: Und sie zierte sich sehr, die Augen der Männer zu betrügen, so viel sie nur ansehen würden.
 
 **5.** Und sie gab ihrer Magd einen Schlauch mit Wein und ein Gefäß mit Oel: und einen Sack füllte sie mit Mähl und Feigen und reinen Broden: und sie band alle ihre Gefässe wol zu, und legte ihrs auf.
 
@@ -430,7 +430,7 @@
 
 **13.** Und ich komme vor das Angesicht Holofernis, des Generals eurer Armee, Worte der Wahrheit zu verkündigen. Und ich will einen Weg zeigen vor seinem Angesicht, welchen er nur gehen darff, so wird er sich alles Gebirges bemächtigen, und wird von seinen Männern nicht ein Fleisch umkommen, noch etwas das ein Leben hat.
 
-**14.** Als aber die Männer ihre Worte höreten, betrachteten sie ihr Angesicht, und sie war vor ihnen sehr verwunderns⸗würdig an Schönheit.
+**14.** Als aber die Männer ihre Worte höreten, betrachteten sie ihr Angesicht, und sie war vor ihnen sehr verwunderns-würdig an Schönheit.
 
 **15.** Und sie sprachen zu ihr: Du hast deine Seele erhalten, dieweil du geeilet hast herabzukommen vor das Angesicht unsers Herrn. Und nun komm herbey zu seiner Zelte, und es sollen dich von uns (einige) begleiten, bis sie dich in seine Hände werden übergeben haben.
 
@@ -458,9 +458,9 @@
 
 **5.** Denn (so wahr als) Nabuchodonosor der König der gantzen Erde lebet, und (so wahr als) seine Stärcke lebet, der dich gesandt hat um alle Seelen in Ordnung zu bringen; es werden ihm nicht allein die Menschen durch dich dienen, sondern auch die Thiere des Feldes und das Vieh und die Vögel des Himmels, werden durch deine Stärcke unter Nabuchodonosor und seinem gantzen Haus leben.
 
-**6.** Dann wir haben von deiner Weißheit gehöret, und von den listigen Anschlägen deiner Seele: und es ist der gantzen Erde kund worden, daß du allein gut bist in dem gantzen Königreich, und mächtig in Wissenschafft, und wunderbar in Kriegs⸗Verrichtungen.
+**6.** Dann wir haben von deiner Weißheit gehöret, und von den listigen Anschlägen deiner Seele: und es ist der gantzen Erde kund worden, daß du allein gut bist in dem gantzen Königreich, und mächtig in Wissenschafft, und wunderbar in Kriegs-Verrichtungen.
 
-**7.** Und nun, was die Rede betrifft, die Achior geredet hat in deiner Raths⸗Versammlung: wir haben seine Worte gehöret, weil ihn die Männer von Betulia gekriegt haben, und er ihnen alles verkündiget hat, was er bey dir hat ausgesaget. Darum Herr Herr so gehe nicht für seiner Rede fürüber, sondern laß sie in deinem Hertzen Platz finden, dieweil sie wahrhafftig ist.
+**7.** Und nun, was die Rede betrifft, die Achior geredet hat in deiner Raths-Versammlung: wir haben seine Worte gehöret, weil ihn die Männer von Betulia gekriegt haben, und er ihnen alles verkündiget hat, was er bey dir hat ausgesaget. Darum Herr Herr so gehe nicht für seiner Rede fürüber, sondern laß sie in deinem Hertzen Platz finden, dieweil sie wahrhafftig ist.
 
 **8.** Dann an unserm Geschlecht wird keine Rache geübt. Dann das Schwerdt vermag nichts wider sie, es seye dann daß sie wider ihren GOtt gesündiget haben.
 
@@ -504,7 +504,7 @@
 
 **5.** Und die Diener Holofernis führten sie in die Zelt: und sie schlief bis um Mitternacht, und stund auf gegen die Morgenwache.
 
-**6.** Und sie sandte zu Holoferne, und sprach: Mein Herr befehle doch, daß man deine Magd zum Gebeht lasse hinausgehen. Und Holofernes befahl den Leib⸗Wächtern, daß man sie nicht hindern sollte.
+**6.** Und sie sandte zu Holoferne, und sprach: Mein Herr befehle doch, daß man deine Magd zum Gebeht lasse hinausgehen. Und Holofernes befahl den Leib-Wächtern, daß man sie nicht hindern sollte.
 
 **7.** Und sie blieb drey Tage im Lager. Und des nachts gieng sie hinaus in das Thal Betulia, und badete sich im Wasserbrunnen im Lager.
 
@@ -574,7 +574,7 @@
 
 **18.** Lobet GOtt, lobet, lobet GOtt! weil er seine Barmhertzigkeit nicht abgewendet hat von dem Haus Israel, sondern unsere Feinde durch meine Hand in dieser Nacht zerbrochen.
 
-**19.** Und sie zog das Haupt aus dem Sack, zeigte es, und sprach zu ihnen: Sehet das Haupt Holofernis, des Generals der Assyrischen Kriegs⸗Macht! und sehet den Vorhang, hinter welchem er gelegen ist in seiner Trunckenheit! und der HErr hat ihn geschlagen durch die Hand eines Weibsbilds.
+**19.** Und sie zog das Haupt aus dem Sack, zeigte es, und sprach zu ihnen: Sehet das Haupt Holofernis, des Generals der Assyrischen Kriegs-Macht! und sehet den Vorhang, hinter welchem er gelegen ist in seiner Trunckenheit! und der HErr hat ihn geschlagen durch die Hand eines Weibsbilds.
 
 **20.** Und der HErr lebet, der mich bewahret hat auf meinem Weg, den ich gegangen bin! daß mein Angesicht ihn hat betrogen zu seinem Verderben, und er keine Sünde mit mir begangen hat zur Befleckung und Schande.
 
@@ -596,7 +596,7 @@
 
 **1.** Und Judith sprach zu ihnen: Höret mich doch meine Brüder, und nehmet dieses Haupt, und hänget dasselbe über die Zinne unserer Maur.
 
-**2.** Und sobald die Morgenröthe wird angebrochen, und die Sonn wird aufgegangen seyn über die Erde, so soll ein ieglicher von euch seine Kriegs⸗Waffen nehmen, und ein ieder starcker Mann vor die Stadt hinausgehen. Und ihr sollet einen Hauptmann über sie setzen, als wann ihr ins Feld hinab gehen wolltet gegen die Vorwacht der Kinder Assur: doch sollt ihr nicht hinab gehen.
+**2.** Und sobald die Morgenröthe wird angebrochen, und die Sonn wird aufgegangen seyn über die Erde, so soll ein ieglicher von euch seine Kriegs-Waffen nehmen, und ein ieder starcker Mann vor die Stadt hinausgehen. Und ihr sollet einen Hauptmann über sie setzen, als wann ihr ins Feld hinab gehen wolltet gegen die Vorwacht der Kinder Assur: doch sollt ihr nicht hinab gehen.
 
 **3.** Und diese werden ihre gantze Waffenrüstung ergreiffen, und in ihre Läger gehen, und werden die Hauptleute der Assyrischen Armee aufwecken.
 
@@ -604,7 +604,7 @@
 
 **5.** Und ihr sollt ihnen nachfolgen, und alle die in allen Grentzen Israels wohnen, und sollt sie darniederschlagen auf ihren Wegen.
 
-**6.** Ehe ihr aber dieses thut, so rufet mir Achior den Ammoniten, daß er den sehe und erkenne, der das Haus Israels gering geachtet, und ihn als in Tod zu uns geschicket hat. Und sie riefen dem Achior aus dem Hause Osia. Als er aber kam und das Haupt Holofernis sahe in der Hand eines Manns unter der Versammlung des Volcks; fiel er auf sein Angesicht und sanck in Ohnmacht. Als sie ihn aber aufgerichtet hatten, fiel er der Judith zun Füssen, und betete an vor ihrem Angesicht, und sprach: Gesegnet seyst du in allen Zelten Juda und unter allen Völckern! Wer nur deinen Namen hören wird, der wird sich entsetzen. Und nun verkündige mir doch alles was du gethan hast in diesen Tagen. Und Judith verkündigte ihm mitten unter dem Volck alles was sie gethan hatte, von dem Tage an da sie ausgegangen, bis sie mit ihnen geredet hat. Als sie aber aufgehöret hatte zu reden, jauchzete das Volck mit groser Stimme, und machten ein Freuden⸗Geschrey in ihrer Stadt.
+**6.** Ehe ihr aber dieses thut, so rufet mir Achior den Ammoniten, daß er den sehe und erkenne, der das Haus Israels gering geachtet, und ihn als in Tod zu uns geschicket hat. Und sie riefen dem Achior aus dem Hause Osia. Als er aber kam und das Haupt Holofernis sahe in der Hand eines Manns unter der Versammlung des Volcks; fiel er auf sein Angesicht und sanck in Ohnmacht. Als sie ihn aber aufgerichtet hatten, fiel er der Judith zun Füssen, und betete an vor ihrem Angesicht, und sprach: Gesegnet seyst du in allen Zelten Juda und unter allen Völckern! Wer nur deinen Namen hören wird, der wird sich entsetzen. Und nun verkündige mir doch alles was du gethan hast in diesen Tagen. Und Judith verkündigte ihm mitten unter dem Volck alles was sie gethan hatte, von dem Tage an da sie ausgegangen, bis sie mit ihnen geredet hat. Als sie aber aufgehöret hatte zu reden, jauchzete das Volck mit groser Stimme, und machten ein Freuden-Geschrey in ihrer Stadt.
 
 **7.** Als aber Achior sahe alles was der GOtt Israels gethan hatte, glaubete er GOtt sehr, und ließ das Fleisch seiner Vorhaut beschneiden, und ward hinzu gesetzt zu dem Haus Israels bis auf diesen Tag.
 
@@ -624,7 +624,7 @@
 
 **15.** Und er gieng in die Zelt, wo die Judith ihren Aufenthalt hatte, und fand sie nicht. Und er sprang heraus unter das Volck, und schrye: Die Knechte haben treulos gehandelt! Ein einziges Weib der Hebräer hat Schande über das Haus des Königs Nabuchodonosors gebracht! Denn siehe Holofernes liegt auf der Erde, und sein Haupt ist nicht auf ihm.
 
-**16.** Als aber die Generals der Assyrischen Kriegs⸗Macht diese Worte höreten, zerrissen sie ihre Röcke, und ihre Seele ward sehr verwirret.
+**16.** Als aber die Generals der Assyrischen Kriegs-Macht diese Worte höreten, zerrissen sie ihre Röcke, und ihre Seele ward sehr verwirret.
 
 **17.** Und ihr Geschrey und Rufen ward sehr gros mitten in dem Lager.
 
@@ -656,7 +656,7 @@
 
 **12.** Und das Volck plünderte das Lager dreysig Tage lang.
 
-**13.** Und sie gaben der Judith des Holofernis Zelt, und alles Silber⸗ und Bettwerck, und die Becken, und allen seinen Hausrath. Und sie nahm es an, und legte es auf ihren Maulesel, und spannte ihre Wagen an, und lud es auf dieselben.
+**13.** Und sie gaben der Judith des Holofernis Zelt, und alles Silber- und Bettwerck, und die Becken, und allen seinen Hausrath. Und sie nahm es an, und legte es auf ihren Maulesel, und spannte ihre Wagen an, und lud es auf dieselben.
 
 **14.** Und alle Weiber Israels liefen zusammen, um sie zu sehen, und segneten sie, und machten ihr einen Reigen aus ihnen.
 
@@ -664,7 +664,7 @@
 
 ### Das XVI. Capitel
 
-*Der Judith Lobgesang und kurtzer Lebens⸗Lauff.*
+*Der Judith Lobgesang und kurtzer Lebens-Lauff.*
 
 **1.** Und Judith fieng an (zu singen) diese Bekenntniß in gantz Israel, und alles Volck sung diesen Lobgesang;
 
@@ -780,7 +780,7 @@
 
 **24.** Und es vergiengen nicht fünff und fünffzig Tage, so tödteten ihn seine zwey Söhne; und sie flohen auf das Gebirge Ararat. Und Achirdon sein Sohn regirte an seine statt: und er setzte Achiacharum, den Sohn Anaels, meines Bruders, über alle Rechnung seines Vaters und über alle Verwaltung.
 
-**25.** Und Achiachar bat für mich, und ich kam (wieder) gen Ninive. Achiacharus aber war Weinschenck und Sigel⸗Bewahrer und Hof⸗ und Rechenmeister: und Achirdon setzte ihn an den zweyten Platz; er war aber meines Bruders Sohn.
+**25.** Und Achiachar bat für mich, und ich kam (wieder) gen Ninive. Achiacharus aber war Weinschenck und Sigel-Bewahrer und Hof- und Rechenmeister: und Achirdon setzte ihn an den zweyten Platz; er war aber meines Bruders Sohn.
 
 **26.** Als ich aber wieder in mein Haus gekommen war, wurde mir auch mein Weib Anna und mein Sohn Tobias wieder gegeben.
 
@@ -852,7 +852,7 @@
 
 **16.** Ich sprach: du wollest mich erlösen von der Erde, und mich nicht weiter so Schmachreden hören lassen.
 
-**17.** HErr du weissest, daß ich rein bin von aller Manns⸗Sünde;
+**17.** HErr du weissest, daß ich rein bin von aller Manns-Sünde;
 
 **18.** Und daß ich nicht beflecket habe meinen Namen, noch auch den Namen meines Vaters, in dem Lande meiner Gefangenschafft.
 
@@ -872,7 +872,7 @@
 
 ### Das IV. Capitel
 
-*Ermahnungs⸗Regeln Tobiä an seinen Sohn.*
+*Ermahnungs-Regeln Tobiä an seinen Sohn.*
 
 **1.** An demselbigen Tage erinnerte sich Tobias des Gelts, welches er dem Gabael zu Rages in Medien zugestellt.
 
@@ -970,9 +970,9 @@
 
 **24.** Und sein Sohn bereitete, was er auf den Weg mitzunehmen hatte. Und sein Vater sprach zu ihm: Zeuch mit diesem Menschen hin. GOtt aber, der im Himmel wohnet, segne euren Weg, und der Engel GOttes ziehe mit euch!
 
-**25.** Und sie giengen beyde aus um wegzugehen, und der Hund des Knaben (lief) mit ihnen. Anna aber seine Mutter weynte, und sprach zu Tobia: Warum hast du unser Kind weggesandt? Ist er nicht der Stecken unserer Hand, indem er ein⸗ und ausgehet vor uns?
+**25.** Und sie giengen beyde aus um wegzugehen, und der Hund des Knaben (lief) mit ihnen. Anna aber seine Mutter weynte, und sprach zu Tobia: Warum hast du unser Kind weggesandt? Ist er nicht der Stecken unserer Hand, indem er ein- und ausgehet vor uns?
 
-**26.** Daß doch ein Gelt dem andern nicht vorgekommen wäre, sondern (nur) das Zusammen⸗gescharrte unserm Kind werden mögte.
+**26.** Daß doch ein Gelt dem andern nicht vorgekommen wäre, sondern (nur) das Zusammen-gescharrte unserm Kind werden mögte.
 
 **27.** Dann was uns gegeben ist von dem HErrn zu leben, das ist uns genug.
 
@@ -1006,7 +1006,7 @@
 
 **11.** Als sie aber nahe zu Rages gekommen waren, sprach der Engel zu dem Knaben:
 
-**12.** Bruder, heute werden wir bey Raguel zur Herberg bleiben, und derselbe ist dein Verwandter. Und er hat eine eingebohrne Tochter, mit Namen Sara. Ich will ihret⸗wegen reden, daß dir dieselbe zum Weib gegeben werde.
+**12.** Bruder, heute werden wir bey Raguel zur Herberg bleiben, und derselbe ist dein Verwandter. Und er hat eine eingebohrne Tochter, mit Namen Sara. Ich will ihret-wegen reden, daß dir dieselbe zum Weib gegeben werde.
 
 **13.** Dann ihre Erbschafft gehöret dir an, und du bist allein (übrig) aus ihrem Geschlecht: und das Mägdlein ist schön und verständig.
 
@@ -1078,7 +1078,7 @@
 
 *Tobias fängt seinen Ehestand mit Gebeht an, und entgehet dem Tod und Grab, das ihm gemacht worden.*
 
-**1.** Als sie aber mit der Abend⸗Mahlzeit fertig waren, führten sie Tobiam zu ihr ein.
+**1.** Als sie aber mit der Abend-Mahlzeit fertig waren, führten sie Tobiam zu ihr ein.
 
 **2.** Er aber erinnerte sich im Gehen der Reden Rafaels, und nahm die Asche vom Rauchwerck, und legte das Hertz und die Leber des Fisches drauf, und machte einen Rauch (davon).
 
@@ -1106,7 +1106,7 @@
 
 **14.** Und Raguel lobete GOtt und sprach: Gelobet seyst du o GOtt, mit allem reinen und heiligen Lob; und dich müssen deine Heiligen loben, und alle deine Creaturen: und alle deine Engel und deine Auserwählten müssen dich loben in alle Ewigkeiten! Gebenedeyet seyst du, daß du mich erfreuet hast, und mir nicht geschehen ist wie ich vermuthete, sondern nach deiner grosen Barmhertzigkeit hast du mit uns gehandelt.
 
-**15.** Gelobet seyst du, daß du dich der zwey Eingebohrnen erbarmet hast! Erzeige ihnen, HErr, Barmhertzigkeit; vollende ihr Leben in Gesundheit mit Frölich⸗ und Barmhertzigkeit.
+**15.** Gelobet seyst du, daß du dich der zwey Eingebohrnen erbarmet hast! Erzeige ihnen, HErr, Barmhertzigkeit; vollende ihr Leben in Gesundheit mit Frölich- und Barmhertzigkeit.
 
 **16.** Er hieß aber die Knechte das Grab mit Erde ausfüllen (oder wieder zuwerffen).
 
@@ -1160,7 +1160,7 @@
 
 **11.** Sein Schwiegervater aber sprach zu ihm: Bleib bey mir, so will ich zu deinem Vater (Boten) senden, und die sollen ihm kund machen, wie es um dich stehe. Und Tobias sprach: Nein, sondern laß mich zu meinem Vater ziehen. Raguel aber stund auf, und gab ihm Sara sein Weib, und die Hälffte seiner Güter, Leiber und Vieh und Gelt.
 
-**12.** Und er segnete sie, ließ sie gehen, und sprach: Der GOtt des Himmels laß es euch wolgehen, Kinder, ehe dann ich sterbe! Und zu seiner Tochter sprach er: Ehre deine Schwieger⸗Eltern; die sind ietzt deine Eltern. Ach daß ich doch was Gutes von dir hören möge! Und er küßte sie (beyde).
+**12.** Und er segnete sie, ließ sie gehen, und sprach: Der GOtt des Himmels laß es euch wolgehen, Kinder, ehe dann ich sterbe! Und zu seiner Tochter sprach er: Ehre deine Schwieger-Eltern; die sind ietzt deine Eltern. Ach daß ich doch was Gutes von dir hören möge! Und er küßte sie (beyde).
 
 **13.** Und Edna sprach zu Tobia: Lieber Bruder, der HErr des Himmels bringe dich wieder zurück, und gebe mir deine Kinder aus Sara meiner Tochter zu sehen, daß ich vor dem HErrn erfreuet werden möge! Und siehe ich vertraue dir meine Tochter als eine Beylage, und (lebe der Hoffnung,) du werdest sie nicht betrüben.
 
@@ -1336,7 +1336,7 @@
 
 **14.** Und als Anna seine Mutter gestorben war, begrub er dieselbe bey seinen Vater. Tobias aber zog von dannen mit seinem Weib und Söhnen, gen Ecbatana, zu Raguel seinem Schwiegervater, und ward mit Ehren alt.
 
-**15.** Und als seine Schwieger⸗Eltern gestorben waren, begrub er sie herrlich, und erbte ihr Gut, und Tobiä seines Vaters (Gut auch).
+**15.** Und als seine Schwieger-Eltern gestorben waren, begrub er sie herrlich, und erbte ihr Gut, und Tobiä seines Vaters (Gut auch).
 
 **16.** Er starb aber auch, als er hundert und sieben und zwantzig Jahr alt war, zu Ecbatana in Medien.
 
@@ -1372,11 +1372,11 @@
 
 **37.** Denn wir HErr sind vermindert worden mehr als alle Heyden, und sind heutiges Tages gering auf der gantzen Erde um unserer Sünden willen.
 
-**38.** Und ist dieser Zeit kein Fürst noch Profet noch Vorsteher, noch Brand⸗Opffer noch Schlacht⸗Opffer, noch Speis⸗Opffer, noch Rauchwerck, noch ein Ort, wohin man die Erstlinge vor dich bringe,
+**38.** Und ist dieser Zeit kein Fürst noch Profet noch Vorsteher, noch Brand-Opffer noch Schlacht-Opffer, noch Speis-Opffer, noch Rauchwerck, noch ein Ort, wohin man die Erstlinge vor dich bringe,
 
 **39.** Um Barmhertzigkeit zu finden: Du wollest uns aber doch annehmen in einer zerknirschten Seele und einem gedemüthigten Geist.
 
-**40.** Gleichwie in Brand⸗Opffern der Widder und Stiere, und wie in viel tausend fetten Schaafen: also müsse unser Opffer heute vor deinem Angesicht werden, und es bey dir vollkömmlich ausmachen; weil die nicht zu schanden werden, die auf dich vertrauen.
+**40.** Gleichwie in Brand-Opffern der Widder und Stiere, und wie in viel tausend fetten Schaafen: also müsse unser Opffer heute vor deinem Angesicht werden, und es bey dir vollkömmlich ausmachen; weil die nicht zu schanden werden, die auf dich vertrauen.
 
 **41.** Und nun folgen wir dir mit gantzem Hertzen, und förchten dich, und suchen dein Angesicht.
 
@@ -1396,21 +1396,21 @@
 
 **49.** Aber der Engel des HErrn stieg zugleich hinab, mit denen die bey Azaria waren, in den Ofen,
 
-**50.** Und schüttelte die Flamme des Feuers aus dem Ofen, und machte das Mittelste des Ofens wie einen sanft⸗wähenden Thau⸗Wind; und das Feuer berührte sie gar nicht, kränckte sie auch nicht, und machte ihnen gar keine Beschwerung.
+**50.** Und schüttelte die Flamme des Feuers aus dem Ofen, und machte das Mittelste des Ofens wie einen sanft-wähenden Thau-Wind; und das Feuer berührte sie gar nicht, kränckte sie auch nicht, und machte ihnen gar keine Beschwerung.
 
 ### Gesang der drey Männer
 
 **51.** Da sungen die drey wie aus einem Munde, und verherrlichten und priesen GOtt in dem Ofen, und sprachen:
 
-**52.** Gebenedeyet seyst du HErr, der GOtt unserer Väter, und gelobet und sehr erhöhet in die Ewigkeiten: und gebenedeyet sey der heilige Name deiner Herrlichkeit, der über⸗löblich und überhoch zu erhöhen ist in die Ewigkeiten!
+**52.** Gebenedeyet seyst du HErr, der GOtt unserer Väter, und gelobet und sehr erhöhet in die Ewigkeiten: und gebenedeyet sey der heilige Name deiner Herrlichkeit, der über-löblich und überhoch zu erhöhen ist in die Ewigkeiten!
 
-**53.** Gebenedeyet seyst du in dem Tempel deiner heiligen Herrlichkeit, und höchst⸗preislich und überherrlich in die Ewigkeiten!
+**53.** Gebenedeyet seyst du in dem Tempel deiner heiligen Herrlichkeit, und höchst-preislich und überherrlich in die Ewigkeiten!
 
-**54.** Gebenedeyet seyst du, der du die Abgründe anschauest, der du auf den Cherubim sitzest, und höchst⸗preislich und überhoch zu erhöhen in die Ewigkeiten!
+**54.** Gebenedeyet seyst du, der du die Abgründe anschauest, der du auf den Cherubim sitzest, und höchst-preislich und überhoch zu erhöhen in die Ewigkeiten!
 
 **55.** Gebenedeyet seyst du auf dem Thron der Herrlichkeit deines Reichs, und höchstgepriesen und überherrlich in die Ewigkeiten!
 
-**56.** Gebenedeyet seyst du in der Veste des Himmels, und höchst⸗gepriesen und verherrlicht in die Ewigkeiten!
+**56.** Gebenedeyet seyst du in der Veste des Himmels, und höchst-gepriesen und verherrlicht in die Ewigkeiten!
 
 **57.** Benedeyet den HErrn alle ihr Werke des HErrn: preiset und erhöhet ihn über alle masen in die Ewigkeiten!
 
@@ -1516,7 +1516,7 @@
 
 **17.** Und sie sprach zu ihren Mägdlein: Holet mir doch Oel und Seiffe, und schliesset die Thüren des Gartens zu, daß ich mich waschen möge.
 
-**18.** Und sie thaten wie sie gesagt hatte, und schlossen die Thüren des Gartens zu, und giengen durch die Seit⸗Thüren hinaus, daß sie brächten was ihnen befohlen war; und sie sahen die Eltesten nicht, weil sie sich versteckt hatten.
+**18.** Und sie thaten wie sie gesagt hatte, und schlossen die Thüren des Gartens zu, und giengen durch die Seit-Thüren hinaus, daß sie brächten was ihnen befohlen war; und sie sahen die Eltesten nicht, weil sie sich versteckt hatten.
 
 **19.** Und es geschah, als die Mägdlein hinausgegangen waren, stunden die zwey Eltesten auf, und liefen zu ihr, und sprachen:
 
@@ -1532,7 +1532,7 @@
 
 **25.** Und der eine lief hin und machte die Thüren des Gartens auf.
 
-**26.** Als aber die aus dem Hause das Geschrey in dem Garten höreten, sprungen sie durch die Seiten⸗Thür hinein, um zu sehen, was ihr begegnet wäre.
+**26.** Als aber die aus dem Hause das Geschrey in dem Garten höreten, sprungen sie durch die Seiten-Thür hinein, um zu sehen, was ihr begegnet wäre.
 
 **27.** Als aber die Eltesten ihre Reden führten, schämten sich die Knechte sehr, weil niemalen dergleichen Wort von Susanna war gesaget worden.
 
@@ -1580,7 +1580,7 @@
 
 **49.** Kehret wieder um zum Gericht! Dann diese haben falsche Dinge wider sie gezeuget.
 
-**50.** Und alles Volck kehrete eilig wieder um; und die Eltesten sprachen zu ihm: Komm, setze dich in unsere Mitten, und berichte uns, weil dir GOtt das Eltesten⸗Amt hat anvertrauet.
+**50.** Und alles Volck kehrete eilig wieder um; und die Eltesten sprachen zu ihm: Komm, setze dich in unsere Mitten, und berichte uns, weil dir GOtt das Eltesten-Amt hat anvertrauet.
 
 **51.** Und Daniel sprach zu ihnen: Scheidet sie weit von einander, so will ich sie examiniren (verhören).
 
@@ -1588,11 +1588,11 @@
 
 **53.** Da du ungerechte Urtheile abfaßtest, und die Unschuldigen verurtheiltest, die Schuldigen aber frey sprachest; da doch der HErr spricht: den Unschuldigen und Gerechten sollt du nicht tödten.
 
-**54.** Nun wolan, hast du diese gesehen, so sage an, unter was für einem Baum hast du sie gesehen mit einander zu thun haben? Er aber sprach: Unter einem Mastix⸗Baum.
+**54.** Nun wolan, hast du diese gesehen, so sage an, unter was für einem Baum hast du sie gesehen mit einander zu thun haben? Er aber sprach: Unter einem Mastix-Baum.
 
 **55.** Daniel aber sprach: Recht; du hast auf deinen Kopff gelogen! Dann ietzt wird der Engel GOttes, der das Urtheil von GOtt empfangen hat, dich mitten von einander hauen!
 
-**56.** Und er brachte ihn auf die Seite, und hieß den andern herzubringen, und sprach zu ihm: Du Canaans⸗Saamen, und nicht Juda, die Schönheit hat dich verführet, und die Lust hat dein Hertz verkehret!
+**56.** Und er brachte ihn auf die Seite, und hieß den andern herzubringen, und sprach zu ihm: Du Canaans-Saamen, und nicht Juda, die Schönheit hat dich verführet, und die Lust hat dein Hertz verkehret!
 
 **57.** Also habt ihr mit den Töchtern Israels gehandelt, und dieselben haben aus Forcht mit euch zugehalten. Allein die Tochter Juda hat eure Ungerechtigkeit (oder Bosheit) nicht vertragen (oder an sich kommen lassen).
 
@@ -1680,13 +1680,13 @@
 
 **32.** Und Habacuc der Profet war in Judäa; und er hatte einen Brey gekocht, und Brod in eine tiefe Schüssel eingebrockt, und gieng hin ins Feld es den Schnittern zu bringen.
 
-**33.** Und der Engel des HErrn sprach zu Habacuc: Bringe das Mittag⸗Essen, das du hast, dem Daniel gen Babylon, in den Graben der Löwen.
+**33.** Und der Engel des HErrn sprach zu Habacuc: Bringe das Mittag-Essen, das du hast, dem Daniel gen Babylon, in den Graben der Löwen.
 
 **34.** Und Habacuc sprach: Herr, ich habe Babylon nicht gesehen, und weiß nicht wo der Graben ist.
 
 **35.** Und der Engel des HErrn ergrieff ihn bey der Scheitel, und trug ihn bey dem Haar seines Haupts, und setzte ihn in Babylon über den Graben, durch den Trieb seines Geistes.
 
-**36.** Und Habacuc rief und sprach: Daniel, Daniel, nimm hin das Mittags⸗Essen, das dir GOtt gesandt hat!
+**36.** Und Habacuc rief und sprach: Daniel, Daniel, nimm hin das Mittags-Essen, das dir GOtt gesandt hat!
 
 **37.** Und Daniel sprach: So hast du o GOtt an mich gedacht, und verlässest nicht, die dich heraussuchen und lieben!
 
@@ -1794,7 +1794,7 @@
 
 **3.** Und der König erforschete (durch eine Untersuchung) seine zween Kämmerlinge; und nachdem sie bekannt hatten, wurden sie aufgehangen.
 
-**4.** Und der König schrieb diese Sachen in ein Gedenck⸗Buch; und Mardochäus schrieb auch von diesen Dingen.
+**4.** Und der König schrieb diese Sachen in ein Gedenck-Buch; und Mardochäus schrieb auch von diesen Dingen.
 
 **5.** Und der König befahl, daß Mardochäus am Hof dienen sollte, und gab ihm Geschencke wegen dieser Sach.
 
@@ -1844,9 +1844,9 @@
 
 *Der Esther wehmüthiges Gebeht und Zuflucht zu GOtt.*
 
-**1.** Und die Königin Esther nahm ihre Zuflucht auch zum HErrn, weil sie in Todes⸗Kampff gerathen war,
+**1.** Und die Königin Esther nahm ihre Zuflucht auch zum HErrn, weil sie in Todes-Kampff gerathen war,
 
-**2.** Und legte ihre herrliche Kleider ab, und zog Traur⸗Kleider an, und anstatt der prächtigen und wol⸗riechenden Salben erfüllte sie ihr Haupt mit Asche und Koth, und demüthigte ihren Leib sehr; und alle Oerter, da sie zuvor frölich gewesen war, erfüllte sie mit ihren ausgeraufften Haaren,
+**2.** Und legte ihre herrliche Kleider ab, und zog Traur-Kleider an, und anstatt der prächtigen und wol-riechenden Salben erfüllte sie ihr Haupt mit Asche und Koth, und demüthigte ihren Leib sehr; und alle Oerter, da sie zuvor frölich gewesen war, erfüllte sie mit ihren ausgeraufften Haaren,
 
 **3.** Und betete zum HErrn, dem GOtt Israels, und sprach:
 
@@ -1876,7 +1876,7 @@
 
 **16.** Du weissest, daß ichs thun muß, und daß ich eine Abscheu habe an dem Zeichen meiner Hoffart, welches auf meinem Haupt ist, in den Tagen wann ich mich muß sehen lassen; ja ich habe ein Abscheuen davor als vor einem besudelten Tuch (oder befleckten Lumpen), und trags nicht in den Tagen meiner Ruhe (wann ich in der Stille bin)!
 
-**17.** Auch hat deine Magd nicht gegessen an Hamans Tisch, noch die Mahlzeit des Königs gerühmet, noch getruncken vom Opffer⸗Wein.
+**17.** Auch hat deine Magd nicht gegessen an Hamans Tisch, noch die Mahlzeit des Königs gerühmet, noch getruncken vom Opffer-Wein.
 
 **18.** Und deine Magd hat sich nie gefreuet von dem Tag an daß ich hieher gebracht bin bis auf diese Zeit, ohn allein deiner, o HErr, du GOtt Abrahams!
 
@@ -1918,15 +1918,15 @@
 
 *Zweytes Ausschreiben Artaxerxis, vor die Juden.*
 
-**1.** Der grose König Artaxerxes den hundert und sieben und zwantzig Fürsten, die von Indien bis an Morenland als Land⸗Regenten bestellt sind, und denen die unsere Sachen besorgen, unsern Gruß.
+**1.** Der grose König Artaxerxes den hundert und sieben und zwantzig Fürsten, die von Indien bis an Morenland als Land-Regenten bestellt sind, und denen die unsere Sachen besorgen, unsern Gruß.
 
-**2.** Viele, die durch allzu⸗milde Gütigkeit der Wolthäter zum öfftern geehret worden, sind nur stoltzer davon worden;
+**2.** Viele, die durch allzu-milde Gütigkeit der Wolthäter zum öfftern geehret worden, sind nur stoltzer davon worden;
 
 **3.** Und suchen nicht allein denjenigen, die uns unterthänig sind, Leyds zu thun, sondern unterstehen sich auch, weil sie den Wolstand nicht tragen können, ihren Wolthätern selbst Unglück anzustifften;
 
 **4.** Und nehmen nicht allein die Danckbarkeit von den Menschen weg, sondern erheben sich auch durch Aufgeblasenheit, weil sie sich in die Güter nicht schicken können, und meynen gleichwol, GOttes, der allezeit alles siehet, Urtheil, so das Böse hasset, zu entfliehen.
 
-**5.** Und offtmals hat auch die Vermahnung, die sie zu Gesellen von unschuldiger Bluts⸗Vergiessung bestellt hat, viele derjenigen die in Macht gestellet, und denen der Freunde Sachen zu verrichten anvertrauet sind, in unheylbares Unglück verwickelt;
+**5.** Und offtmals hat auch die Vermahnung, die sie zu Gesellen von unschuldiger Bluts-Vergiessung bestellt hat, viele derjenigen die in Macht gestellet, und denen der Freunde Sachen zu verrichten anvertrauet sind, in unheylbares Unglück verwickelt;
 
 **6.** Indem sie die einfältige Gutwilligkeit ihrer Herren durch boshafftige Lügen betrüglich verkehren.
 
@@ -1962,9 +1962,9 @@
 
 **22.** Derohalben sollt auch ihr unter euren namhafften Festen diesen berühmten Tag mit aller Freude feyren;
 
-**23.** Aufdaß es beydes ietzt und nach diesem uns, und denen die den Persen günstig sind, wolgehe; denen aber die uns nachstellen, es ein Gedenck⸗Zeichen des Untergangs sey.
+**23.** Aufdaß es beydes ietzt und nach diesem uns, und denen die den Persen günstig sind, wolgehe; denen aber die uns nachstellen, es ein Gedenck-Zeichen des Untergangs sey.
 
-**24.** Eine iegliche Stadt oder Land aber, so nicht nach diesem wird gethan haben, die soll mit Feur und Schwerdt im Zorn gäntzlich vertilget werden; und soll nicht allein von Menschen nicht bewandelt werden, sondern auch den wilden Thieren und Vögeln auf alle Zeit höchst⸗feindselig gemacht werden!
+**24.** Eine iegliche Stadt oder Land aber, so nicht nach diesem wird gethan haben, die soll mit Feur und Schwerdt im Zorn gäntzlich vertilget werden; und soll nicht allein von Menschen nicht bewandelt werden, sondern auch den wilden Thieren und Vögeln auf alle Zeit höchst-feindselig gemacht werden!
 
 ## Baruch
 
@@ -1990,7 +1990,7 @@
 
 **9.** Nachdem Nabuchodonosor, der König zu Babel, den Jechonia und die Fürsten, und die Gefangenen, und die Mächtigen, und das Volck des Landes, von Jerusalem weggeführet, und sie nach Babylon gebracht hatte.
 
-**10.** Und sie sprachen (im Brief also): Siehe wir senden euch Gelt, kaufet vor das Gelt Brandopffer und Sünd⸗opffer, und Weihrauch; und machet Manna, und bringet es auf den Altar des HErrn unsers GOttes.
+**10.** Und sie sprachen (im Brief also): Siehe wir senden euch Gelt, kaufet vor das Gelt Brandopffer und Sünd-opffer, und Weihrauch; und machet Manna, und bringet es auf den Altar des HErrn unsers GOttes.
 
 **11.** Und bittet vor das Leben Nabuchodonosors, des Königs zu Babel, und für das Leben Baltasars seines Sohns, daß ihre Tage seyn mögen wie die Tage des Himmels über der Erden.
 
@@ -2018,7 +2018,7 @@
 
 ### Das II. Capitel
 
-*Aufrichtige Sünden⸗Bekenntniß und zuversichtliche Hoffnung des Glaubens.*
+*Aufrichtige Sünden-Bekenntniß und zuversichtliche Hoffnung des Glaubens.*
 
 **1.** Und der HErr hat sein Wort bestätiget, das er über uns geredet hat und über unsere Richter, die Israel gerichtet haben, und über unsere Könige, und über unsere Fürsten, und über die Männer Israels und Juda;
 
@@ -2138,7 +2138,7 @@
 
 **22.** Auch in Canaan ist sie nicht (oder man hat nichts von ihr) gehöret, und in Theman ist sie nicht gesehen worden.
 
-**23.** Und die Kinder Agar forschen aus (und durchsuchen wol) den Verstand (die Klugheit und Wissenschafft) auf Erden (oder die irdische Weißheit; deßgleichen) die Kauffleute von Meran und Theman, und die Fabel⸗krämer, und die Ausforscher des Verstands (oder andere Untersucher der Wissenschafften): aber den Weg der Weißheit haben sie nicht erkannt, noch ihrer Fußpfade sich erinnert.
+**23.** Und die Kinder Agar forschen aus (und durchsuchen wol) den Verstand (die Klugheit und Wissenschafft) auf Erden (oder die irdische Weißheit; deßgleichen) die Kauffleute von Meran und Theman, und die Fabel-krämer, und die Ausforscher des Verstands (oder andere Untersucher der Wissenschafften): aber den Weg der Weißheit haben sie nicht erkannt, noch ihrer Fußpfade sich erinnert.
 
 **24.** O Israel, wie gros ist das Haus GOttes, und der Ort seiner Wohnung so weitläufig (und hoch)!
 
@@ -2160,7 +2160,7 @@
 
 **33.** Der das Licht sendet, und es gehet hin: Er rufet dasselbe, und es gehorchet ihm mit Zittern.
 
-**34.** Die Sternen aber leuchten in ihren Schild⸗Wachten, und erfreuen sich.
+**34.** Die Sternen aber leuchten in ihren Schild-Wachten, und erfreuen sich.
 
 **35.** Er hat sie gerufen, und sie sprachen: Da sind wir. Sie leuchten mit Frölichkeit dem (zu Ehren) der sie gemacht hat.
 
@@ -2172,7 +2172,7 @@
 
 ### Das IV. Capitel
 
-*Trost⸗ und Ermahnungs⸗Worte. Die Verheissung wird kommen: man verhalte sich nur gebührend.*
+*Trost- und Ermahnungs-Worte. Die Verheissung wird kommen: man verhalte sich nur gebührend.*
 
 **1.** Diß (diese Weißheit) ist das Buch der Gebote GOttes, und das Gesetz das in Ewigkeit bestehet. Alle die es vest halten, (thuns) zum Leben; (es gereicht ihnen dazu:) die aber dasselbe verlassen, werden sterben.
 
@@ -2230,7 +2230,7 @@
 
 **28.** Denn wie euer Sinn dahin gieng, daß ihr von GOtt abirretet; also thut nun zehenmal mehr darin, daß ihr euch bekehret und ihn suchet.
 
-**29.** Denn der das Böse (oder Straf⸗Uebel) über euch gebracht hat, der wird die ewige Freude mit eurem Heyl über euch bringen.
+**29.** Denn der das Böse (oder Straf-Uebel) über euch gebracht hat, der wird die ewige Freude mit eurem Heyl über euch bringen.
 
 **30.** Sey gutes Muths Jerusalem! Der dich genennt hat, wird dich trösten.
 
@@ -2340,7 +2340,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **32.** Von ihren Kleidern nehmen die Priester weg, und kleiden ihre Weiber und Kinder damit.
 
-**33.** Es sey daß sie Uebels von iemand leiden, oder ihnen Gutes geschicht, so können sie es nicht vergelten: sie können auch weder einen König ein⸗ noch absetzen.
+**33.** Es sey daß sie Uebels von iemand leiden, oder ihnen Gutes geschicht, so können sie es nicht vergelten: sie können auch weder einen König ein- noch absetzen.
 
 **34.** Deßgleichen können sie auch weder Reichthum noch Ertz (oder Gelt) geben. Wenn einer ihnen ein Gelübde thut, und hält es nicht, so werden sie es nicht fordern.
 
@@ -2374,7 +2374,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **49.** Wie sollte es denn nicht zu mercken seyn, daß es keine Götter sind; die (oder weil sie) sich selbst weder von Krieg noch anderm Uebel retten mögen?
 
-**50.** Dieweil es nur höltzerne und vergüldete und übersilberte Sachen (oder Götzen) sind, so soll es nach diesem allen Völckern bekannt werden, daß es falsche Dinge sind: und den Königen wird es offenbar werden, daß sie nicht Götter sind, sondern Wercke von Menschen⸗Händen, und daß kein Werck GOttes in ihnen ist.
+**50.** Dieweil es nur höltzerne und vergüldete und übersilberte Sachen (oder Götzen) sind, so soll es nach diesem allen Völckern bekannt werden, daß es falsche Dinge sind: und den Königen wird es offenbar werden, daß sie nicht Götter sind, sondern Wercke von Menschen-Händen, und daß kein Werck GOttes in ihnen ist.
 
 **51.** Woran soll man dann erkennen, daß sie nicht Götter sind?
 
@@ -2412,7 +2412,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **68.** Es ist uns also offenbar, daß sie auf keinerley Weise Götter seyen. Darum förchtet sie nicht.
 
-**69.** Denn wie in einem Kürbis⸗Garten ein Schröckbild (oder Butzemann) nichts verwahren kan, also sind auch ihre höltzerne und vergüldete und versilberte Götter.
+**69.** Denn wie in einem Kürbis-Garten ein Schröckbild (oder Butzemann) nichts verwahren kan, also sind auch ihre höltzerne und vergüldete und versilberte Götter.
 
 **70.** Eben auf die Weise (sind sie gleich) dem Dornstrauch in dem Garten, auf welchen sich allerley Vögel setzen. Deßgleichen auch einem Todten, der in die Finsterniß hingeworffen ist, sind ihre höltzerne und vergüldete und versilberte Götter gleich.
 
@@ -2428,7 +2428,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **1.** Und Josias hielte seinem HErrn das Pascha zu Jerusalem, und schlachtete das Pascha am vierzehenden Tag des ersten Monats;
 
-**2.** Und stellte die Priester, die mit langen Röcken angethan waren, nach ihrer Tag⸗Ordnung in den Tempel des HErrn;
+**2.** Und stellte die Priester, die mit langen Röcken angethan waren, nach ihrer Tag-Ordnung in den Tempel des HErrn;
 
 **3.** Und sprach zu den Leviten, die das Heilige Israels bedienten, daß sie sich selber dem HErrn sollten heiligen, da sie die heilige Lade des HErrn in das Haus zu setzen hätten, das Salomo, der Sohn Davids, der König, gebauet hatte.
 
@@ -2438,15 +2438,15 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **6.** Und schlachtet das Pascha nach der Ordnung, und bereitet die Opffer vor eure Brüder; und haltet das Pascha nach dem Befehl des HErrn, den er Mosi gegeben hat.
 
-**7.** Und Josias schenckte dem Volck, das da gefunden ward, dreyssig⸗tausend Lämmer und Böcklein, und drey⸗tausend Kälber.
+**7.** Und Josias schenckte dem Volck, das da gefunden ward, dreyssig-tausend Lämmer und Böcklein, und drey-tausend Kälber.
 
 **8.** Diß ward aus den königlichen Gütern, nach Versprechen, dem Volck und den Priestern und Leviten gegeben.
 
-**9.** Aber Chelkias und Zacharias und Suelus, die Vorsteher des Tempels, (schenckten) den Priestern zu dem Pascha zwey⸗tausend sechshundert Schafe und dreyhundert Kälber. Jechonias aber und Semaja, und Nathanael sein Bruder, und Hasabja, und Ochiel und Joram, Oberste über tausend, gaben den Leviten zum Pascha fünff⸗tausend Schafe und sieben⸗hundert Kälber.
+**9.** Aber Chelkias und Zacharias und Suelus, die Vorsteher des Tempels, (schenckten) den Priestern zu dem Pascha zwey-tausend sechshundert Schafe und dreyhundert Kälber. Jechonias aber und Semaja, und Nathanael sein Bruder, und Hasabja, und Ochiel und Joram, Oberste über tausend, gaben den Leviten zum Pascha fünff-tausend Schafe und sieben-hundert Kälber.
 
 **10.** Und als diese Dinge geschehen waren wie sichs geziemte, stunden die Priester und Leviten und hatten ungesäurt Brod nach den Stämmen und nach den Abtheilungen der Obersten der Väter, vor dem Volck:
 
-**11.** Um dem HErrn zu opffern, nach dem was in dem Buch Mosis geschrieben war. Und also geschahe das Früh⸗Opffer.
+**11.** Um dem HErrn zu opffern, nach dem was in dem Buch Mosis geschrieben war. Und also geschahe das Früh-Opffer.
 
 **12.** Und sie brieten das Pascha (oder Osterlamm) am Feur, wie sichs gebührte; und die (andern) Opffer kochten sie in kupffernen Kesseln und Töpffen, mit gutem Geruch:
 
@@ -2456,7 +2456,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **15.** Und die heiligen Sänger, die Kinder Asafs, waren in ihrer Ordnung, nach dem wie es David geordnet hatte, und Asaf, und Zacharias, und Eddinus, der von dem König (gesetzt war).
 
-**16.** Deßgleichen (stunden) die Thorhüter an einem ieglichen Thor: da durffte keiner von seiner Tag⸗Ordnung abtreten; dann ihre Brüder, die Leviten, bereiteten zu für sie.
+**16.** Deßgleichen (stunden) die Thorhüter an einem ieglichen Thor: da durffte keiner von seiner Tag-Ordnung abtreten; dann ihre Brüder, die Leviten, bereiteten zu für sie.
 
 **17.** Also ward vollendet (alles) was zum Opffer des HErrn gehörte auf denselbigen Tag,
 
@@ -2558,25 +2558,25 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **6.** Soviel nun an den Oertern wohnen, die sollen demselben (oder einem ieden derselben), welche (nämlich) an seinem Ort sind, helffen, mit Gold und Silber,
 
-**7.** Mit Gaben, mit Pferden und Last⸗Vieh, samt den andern Dingen, die man nach den Gelübden darzubringen pflegt in den Tempel des HErrn, der zu Jerusalem ist.
+**7.** Mit Gaben, mit Pferden und Last-Vieh, samt den andern Dingen, die man nach den Gelübden darzubringen pflegt in den Tempel des HErrn, der zu Jerusalem ist.
 
 **8.** Da stunden auf die Vornehmsten aus den väterlichen Stämmen Juda und Benjamin, und die Priester und Leviten, und alle deren Geist der HErr erweckte hinaufzuziehen, und dem HErrn das Haus zu bauen das zu Jerusalem seyn sollte.
 
-**9.** Und die um sie her waren, halffen ihnen mit allerley Dingen, mit Silber und Gold, mit Pferden und (andern) Last⸗Vieh, und mit sehr viel Gelübd⸗Gaben von vielen, deren Gemüth (dazu) erweckt war.
+**9.** Und die um sie her waren, halffen ihnen mit allerley Dingen, mit Silber und Gold, mit Pferden und (andern) Last-Vieh, und mit sehr viel Gelübd-Gaben von vielen, deren Gemüth (dazu) erweckt war.
 
-**10.** Und der König Cyrus bracht heraus die heiligen Gefässe des HErrn, welche Nabuchodonosor von Jerusalem weggeführt, und dieselbigen in seinen Götzen⸗Tempel gesetzet hatte.
+**10.** Und der König Cyrus bracht heraus die heiligen Gefässe des HErrn, welche Nabuchodonosor von Jerusalem weggeführt, und dieselbigen in seinen Götzen-Tempel gesetzet hatte.
 
 **11.** Als sie aber Cyrus, der König der Persen, herausgebracht hatte, übergab er dieselben dem Mithridati, seinem Schatzmeister.
 
 **12.** Durch diesen aber wurden sie überliefert an den Abassar, den Statthalter in Judäa.
 
-**13.** Die Zahl aber derselben war: tausend göldene Tranck⸗Opffer⸗Schaalen, tausend silberne Tranck⸗Opffer⸗Schaalen, neun und zwantzig silberne Rauch⸗Pfannen, dreyssig göldene Becher, zwey⸗tausend vierhundert und zehen silberne (Becher), und tausend andere Gefässe.
+**13.** Die Zahl aber derselben war: tausend göldene Tranck-Opffer-Schaalen, tausend silberne Tranck-Opffer-Schaalen, neun und zwantzig silberne Rauch-Pfannen, dreyssig göldene Becher, zwey-tausend vierhundert und zehen silberne (Becher), und tausend andere Gefässe.
 
-**14.** Alle Gefässe aber, die (nach Jerusalem) gebracht wurden, göldene und silberne, waren fünff⸗tausend vierhundert neun und sechzig.
+**14.** Alle Gefässe aber, die (nach Jerusalem) gebracht wurden, göldene und silberne, waren fünff-tausend vierhundert neun und sechzig.
 
 **15.** Sie wurden aber hinaufgebracht von Abassar (oder Schesbazar), samt denen die aus der babylonischen Gefängniß nach Jerusalem (heraufzogen).
 
-**16.** Zur Zeit aber da Artaxerxes in Persien König war, schrieben an ihn, gegen die so in Judäa und zu Jerusalem wohnten, Belemus und Mithridates, und Tabellius, und Rathymus, und Beeltethmus, und Samellius der Schreiber, und die übrigen die mit diesen verordnet waren (oder sich zu ihnen geselleten), und zu Samaria und in den andern Oertern wohnten, den unten⸗geschriebenen (oder nachfolgenden) Brief.
+**16.** Zur Zeit aber da Artaxerxes in Persien König war, schrieben an ihn, gegen die so in Judäa und zu Jerusalem wohnten, Belemus und Mithridates, und Tabellius, und Rathymus, und Beeltethmus, und Samellius der Schreiber, und die übrigen die mit diesen verordnet waren (oder sich zu ihnen geselleten), und zu Samaria und in den andern Oertern wohnten, den unten-geschriebenen (oder nachfolgenden) Brief.
 
 **17.** Dem König Artaxerxi, (unserm) Herrn, deine Diener, Rathymus, der über die vorfallende Sachen (gestellt ist), und Samellius der Schreiber, und die andern aus ihrem Rath, und Richter in Cölesyrien und Phönice.
 
@@ -2588,7 +2588,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **21.** Sondern dem Herrn König solches zu wissen thäten; aufdaß, wann es dich sollte gut düncken, in den Büchern (die hinterlassen sind) von deinen Vätern, Untersuchung geschehen mögte.
 
-**22.** Da wirst du in den Gedenck⸗Büchern geschriebene Sachen hievon finden, und erfahren, daß solche Stadt aufrührisch war, und Königen und Städten Müh gemacht hat:
+**22.** Da wirst du in den Gedenck-Büchern geschriebene Sachen hievon finden, und erfahren, daß solche Stadt aufrührisch war, und Königen und Städten Müh gemacht hat:
 
 **23.** Und daß die Juden darinnen von alters her (allezeit) sich rebellisch und aufrührisch erzeiget haben; um welcher Ursach willen denn auch diese Stadt ist verwüstet worden.
 
@@ -2604,7 +2604,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **29.** Und daß die Bosheit keinen weitern Fortgang gewinne, den Königen Mühe zu machen.
 
-**30.** Da sie nun gelesen hatten, was vom König Artaxerxes geschrieben war; so spannten Rathymus und Samellius der Schreiber, und die mit diesen verordnet waren, an, (und zogen) eilends nach Jerusalem, mit einem Lager von Reuterey und (Fuß⸗) Volck.
+**30.** Da sie nun gelesen hatten, was vom König Artaxerxes geschrieben war; so spannten Rathymus und Samellius der Schreiber, und die mit diesen verordnet waren, an, (und zogen) eilends nach Jerusalem, mit einem Lager von Reuterey und (Fuß-) Volck.
 
 **31.** Und sie fiengen an zu wehren denen die da baueten. Also stunde der Bau des Tempels zu Jerusalem still, bis ins zweyte Jahr des Königreichs Darii, des Königs der Persen.
 
@@ -2614,17 +2614,17 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **1.** Und als Darius das Königreich erlangt hatte, machte er ein groses Gastmahl vor alle die unter ihm stunden, und vor alle seine Hausgenossen, und vor alle die Grosen in Medien und Persien:
 
-**2.** Und vor alle die Fürsten und Kriegs⸗Obersten und Landvögte die unter ihm waren, von Indien an bis an Morenland, in den hundert und sieben und zwantzig Provintzen.
+**2.** Und vor alle die Fürsten und Kriegs-Obersten und Landvögte die unter ihm waren, von Indien an bis an Morenland, in den hundert und sieben und zwantzig Provintzen.
 
 **3.** Als sie nun gegessen und getruncken hatten, und wol gesättiget waren; giengen sie wieder aus einander. Der König Darius aber gieng in seine Schlafkammer, und schlief ein, und erwachte wieder.
 
-**4.** Da sprachen die drey Jünglinge, die Leib⸗Wächter, die des Königs Leib bewahrten, einer zu dem andern:
+**4.** Da sprachen die drey Jünglinge, die Leib-Wächter, die des Königs Leib bewahrten, einer zu dem andern:
 
-**5.** Lasset ieden von uns einen Spruch sagen, wer der Stärckste sey. Und wessen Wort dann weiser scheinen wird als des andern, dem soll der König Darius grose Geschencke und grose Sieges⸗Zeichen geben:
+**5.** Lasset ieden von uns einen Spruch sagen, wer der Stärckste sey. Und wessen Wort dann weiser scheinen wird als des andern, dem soll der König Darius grose Geschencke und grose Sieges-Zeichen geben:
 
 **6.** Daß er (nämlich) mit Purpur gekleidet werde, und aus Gold (oder göldenem Gefäß) trincke, und auf Gold (oder göldenem Bettwerck) schlafe; und (soll ihm) einen Wagen (geben der von Pferden) mit göldenen Zäumen (gezogen wird), und einen Hut von feiner Seide, und eine (göldene) Kette um den Hals:
 
-**7.** Und soll als der zweyte nächst an Dario sitzen, vonwegen seiner Weißheit, und ein Bluts⸗Freund (oder Vetter) Darii genennt werden.
+**7.** Und soll als der zweyte nächst an Dario sitzen, vonwegen seiner Weißheit, und ein Bluts-Freund (oder Vetter) Darii genennt werden.
 
 **8.** Da schrieb nun ein ieglicher seinen eigenen Spruch, und versigelte ihn, und sie legten es unter das Hauptküssen des Königs Darii:
 
@@ -2638,7 +2638,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **13.** Nachdem nun der König aufgestanden war, nahmen sie die Schrifft und gaben sie ihm; und er las es.
 
-**14.** Und er sandte aus und ließ rufen alle die Grosen in Persien und Medien, und die Fürsten und Kriegs⸗Obersten und Statthalter und Bürgermeister.
+**14.** Und er sandte aus und ließ rufen alle die Grosen in Persien und Medien, und die Fürsten und Kriegs-Obersten und Statthalter und Bürgermeister.
 
 **15.** Und er setzte sich nieder in dem Rath, und die Schrifft wurde vor ihnen gelesen.
 
@@ -2656,7 +2656,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **22.** Er macht auch alle Hertzen reich (und freygebig), daß man weder an den König noch Fürsten gedencket; und macht daß man (oder ein ieder) von lauter Talenten spricht.
 
-**23.** Und wann (die Menschen) Wein getruncken haben, so gedencken sie nicht freundlich zu seyn gegen Freunde und Brüder, (sondern vergessen aller Freund⸗ und Brüderschafft,) und ziehen nicht lang hernach (oder leichtlich kurtz darauf) die Schwerdter aus.
+**23.** Und wann (die Menschen) Wein getruncken haben, so gedencken sie nicht freundlich zu seyn gegen Freunde und Brüder, (sondern vergessen aller Freund- und Brüderschafft,) und ziehen nicht lang hernach (oder leichtlich kurtz darauf) die Schwerdter aus.
 
 **24.** Und wann sie von dem Wein aufgestanden (oder nüchtern worden) sind, so erinnern sie sich nicht, was sie gethan haben
 
@@ -2748,7 +2748,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **41.** Und er schwieg still (und hörte auf) zu sprechen. Und da rief alles Volck, und sprach da: Gros ist die Wahrheit, und starck über alles!
 
-**42.** Da sprach der König zu ihm: Begehre was du willst, (auch) mehr als geschrieben (und in der Schrifft bestimmet) ist, so wollen wir dirs geben; darum daß du weiser erfunden bist (dann die andern): und du sollt der nächste an mir sitzen, und mein Bluts⸗Freund (oder Vetter) genennet werden.
+**42.** Da sprach der König zu ihm: Begehre was du willst, (auch) mehr als geschrieben (und in der Schrifft bestimmet) ist, so wollen wir dirs geben; darum daß du weiser erfunden bist (dann die andern): und du sollt der nächste an mir sitzen, und mein Bluts-Freund (oder Vetter) genennet werden.
 
 **43.** Da sagte er zum König: Gedencke an das Gelübd, das du gelobet hast, Jerusalem zu bauen, an dem Tag da du dein Königreich angenommen hast;
 
@@ -2758,17 +2758,17 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **46.** Und nun, diß ist dann was ich von dir bitte Herr König, und was ich von dir begehre; und diß ist die Herrlichkeit, die von dir (gesuchet und erwartet wird von mir). So bitte ich nun, daß du das Gelübde vollbringest, welches du dem König des Himmels mit deinem Mund gelobet hast zu vollbringen.
 
-**47.** Da stund der König Darius auf, und küßte ihn; und schrieb ihm die Briefe an alle die Rentmeister und Land⸗Vögte, und Kriegs⸗Obersten und Fürsten, daß sie ihn begleiteten (oder auf der Reyse förderlich wären), und alle die mit ihm hinaufzögen, um Jerusalem zu bauen.
+**47.** Da stund der König Darius auf, und küßte ihn; und schrieb ihm die Briefe an alle die Rentmeister und Land-Vögte, und Kriegs-Obersten und Fürsten, daß sie ihn begleiteten (oder auf der Reyse förderlich wären), und alle die mit ihm hinaufzögen, um Jerusalem zu bauen.
 
 **48.** Und an alle Landvögte in Cölesyrien und Phönice, und denen auf (oder an) dem Libano schrieb er Briefe, daß sie Cedernholtz von dem Libano nach Jerusalem sollten überbringen, und daß sie die Stadt mit ihm bauen sollten.
 
-**49.** Und er schrieb an alle Juden, die aus dem Königreich in Judäam hinaufzogen, in Ansehung der Freyheit, daß kein Mächtiger, noch Land⸗Vogt, noch Fürst, noch Rentmeister, sollte zu ihren Thüren eingehen (oder über ihre Schwelle kommen).
+**49.** Und er schrieb an alle Juden, die aus dem Königreich in Judäam hinaufzogen, in Ansehung der Freyheit, daß kein Mächtiger, noch Land-Vogt, noch Fürst, noch Rentmeister, sollte zu ihren Thüren eingehen (oder über ihre Schwelle kommen).
 
 **50.** Und daß das gantze Land, das sie inne hätten, vor sie ohne Schatzung seyn sollte: und daß die Idumäer die Flecken der Juden verlassen sollten, die sie eingenommen hatten.
 
 **51.** Und zu dem Bau des Tempels sollten jährlich zwantzig Talente gegeben werden, bis daß er würde ausgebauet seyn.
 
-**52.** Und auf dem Altar Brand⸗opffer alle Tage zu opffern, gleichwie sie ein Gebot hatten siebenzehen zu opffern, noch zehen andere Talente jährlich.
+**52.** Und auf dem Altar Brand-opffer alle Tage zu opffern, gleichwie sie ein Gebot hatten siebenzehen zu opffern, noch zehen andere Talente jährlich.
 
 **53.** Und alle die sich von Babylon würden aufmachen, die Stadt zu bauen, sollten Freyheit haben, beyde sie und ihre Nachkommen, auch alle Priester, die (mit) würden hinaufziehen.
 
@@ -2790,7 +2790,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **62.** Und sie lobeten den GOtt ihrer Väter, daß er ihnen Erquickung und Erlassung gegeben hatte,
 
-**63.** Hinaufzuziehen und zu bauen Jerusalem und den Tempel, da sein Name über angerufen wurde. Und sie stellten ein Freuden⸗Fest an mit Saytenspiel und Frölichkeit sieben Tage lang.
+**63.** Hinaufzuziehen und zu bauen Jerusalem und den Tempel, da sein Name über angerufen wurde. Und sie stellten ein Freuden-Fest an mit Saytenspiel und Frölichkeit sieben Tage lang.
 
 ### Das V. Capitel
 
@@ -2812,19 +2812,19 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **8.** Und sie seynd wieder nach Jerusalem gekehrt, und nach den übrigen Theilen des Jüdischen Landes, ein ieder in seine eigene Stadt, und kamen mit Zorobabel und Jesu (oder Josua, und mit) Nehemia, Saraja (oder Zacharia), Resaja, Enenio, Mardochäo, Belsaro, Asfaraso, Rheelio, Roimo (und) Baana, ihren Obersten (und Führern).
 
-**9.** Die Zahl (nun) deren, die von dem Volck waren mit ihren Obersten, war: Die Kinder Pharos zwey⸗tausend, hundert und zwey und siebenzig.
+**9.** Die Zahl (nun) deren, die von dem Volck waren mit ihren Obersten, war: Die Kinder Pharos zwey-tausend, hundert und zwey und siebenzig.
 
-**10.** Die Kinder Safats vierhundert zwey und siebenzig: Die Kinder Ares sieben⸗hundert sechs und fünffzig.
+**10.** Die Kinder Safats vierhundert zwey und siebenzig: Die Kinder Ares sieben-hundert sechs und fünffzig.
 
-**11.** Die Kinder Phaath Moab, unter den Kindern Jesu und Joabs, zwey⸗tausend achthundert und zwölff.
+**11.** Die Kinder Phaath Moab, unter den Kindern Jesu und Joabs, zwey-tausend achthundert und zwölff.
 
-**12.** Die Kinder Elams tausend zweyhundert vier und fünffzig: Die Kinder Zathui neun⸗hundert fünff und siebenzig: Die Kinder Chorbe sieben⸗hundert und fünff.
+**12.** Die Kinder Elams tausend zweyhundert vier und fünffzig: Die Kinder Zathui neun-hundert fünff und siebenzig: Die Kinder Chorbe sieben-hundert und fünff.
 
-**13.** Die Kinder Bani sechs⸗hundert acht und vierzig: Die Kinder Bibai sechs⸗hundert drey und dreyssig: Die Kinder Arge tausend dreyhundert zwey und zwantzig.
+**13.** Die Kinder Bani sechs-hundert acht und vierzig: Die Kinder Bibai sechs-hundert drey und dreyssig: Die Kinder Arge tausend dreyhundert zwey und zwantzig.
 
-**14.** Die Kinder Adonicans sechs hundert sieben und dreyssig: Die Kinder Bagoi zweytausend sechs⸗hundert und sechs: Die Kinder Adinu vier⸗hundert vier und fünffzig.
+**14.** Die Kinder Adonicans sechs hundert sieben und dreyssig: Die Kinder Bagoi zweytausend sechs-hundert und sechs: Die Kinder Adinu vier-hundert vier und fünffzig.
 
-**15.** Die Kinder Ater (aus) Ezekia (oder Aterezekiä) zwey und neunzig: Die Kinder Cilans und Azenans sieben und sechzig: Die Kinder Azaru (oder Azurans) vier⸗hundert zwey und dreyssig.
+**15.** Die Kinder Ater (aus) Ezekia (oder Aterezekiä) zwey und neunzig: Die Kinder Cilans und Azenans sieben und sechzig: Die Kinder Azaru (oder Azurans) vier-hundert zwey und dreyssig.
 
 **16.** Die Kinder Annis (oder Ananiä) hundert und eins: Die Kinder Aroms zwey und dreyssig: Die Kinder Bassä dreyhundert drey und zwantzig: Die Kinder Arsifurith hundert und zwey.
 
@@ -2832,13 +2832,13 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **18.** Die aus Netofa fünff und fünffzig: Die aus Anathoth hundert acht und fünffzig: Die aus Bethasmon (oder Bethsamos) zwey und vierzig.
 
-**19.** Die von Kariathiri fünff und zwantzig: Die von Cafiras und Beroth (oder Berog) sieben⸗hundert drey und vierzig: Die von Piras sieben⸗hundert.
+**19.** Die von Kariathiri fünff und zwantzig: Die von Cafiras und Beroth (oder Berog) sieben-hundert drey und vierzig: Die von Piras sieben-hundert.
 
-**20.** Die Gadiasithen und Ammidien vierhundert zwey und zwantzig: Die von Kiramas und Gabbes sechs⸗hundert ein und zwantzig.
+**20.** Die Gadiasithen und Ammidien vierhundert zwey und zwantzig: Die von Kiramas und Gabbes sechs-hundert ein und zwantzig.
 
 **21.** Die von Makalon hundert zwey und zwantzig: Die von Betolien zwey und fünffzig: Die Kinder Nisis hundert sechs und fünffzig.
 
-**22.** Die Kinder Calamolali und Onus sieben⸗hundert fünff und zwantzig: Die Kinder Jerechu zweyhundert fünff und vierzig.
+**22.** Die Kinder Calamolali und Onus sieben-hundert fünff und zwantzig: Die Kinder Jerechu zweyhundert fünff und vierzig.
 
 **23.** Die Kinder Sanaas (oder Annaas) dreytausend dreyhundert und eins.
 
@@ -2870,25 +2870,25 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **37.** Diese waren hinaufgezogen von Thermeleth und Thelersas: (und) ihr Oberster war Charaathalan und Aalar. Sie konten aber ihre Familien (oder Vaterland) und Geschlechte nicht anzeigen, daß (und wie) sie aus Israel wären.
 
-**38.** Die Kinder Dalan, des Sohns Baenan, die Kinder Nekodan, sechs⸗hundert zwey und fünffzig.
+**38.** Die Kinder Dalan, des Sohns Baenan, die Kinder Nekodan, sechs-hundert zwey und fünffzig.
 
 **39.** Und aus den Priestern, die das Priesterthum bedienten, und (welcher Geschlecht) nicht gefunden wurde, die Kinder Obdiä, die Kinder Akbos, die Kinder Jaddu, der Augiam zum Weib nahm, aus den Töchtern Phaezeldai, und nach seinem Namen genennt ist worden.
 
-**40.** Und als dieser ihre Geschlecht⸗Schrifft in dem Register gesucht, und nicht gefunden wurde; so sind sie von der Bedienung des Priester⸗Amts abgesondert (und abgedanckt) worden.
+**40.** Und als dieser ihre Geschlecht-Schrifft in dem Register gesucht, und nicht gefunden wurde; so sind sie von der Bedienung des Priester-Amts abgesondert (und abgedanckt) worden.
 
 **41.** Und Nehemias und Attarias sprach zu ihnen; daß sie nicht sollten Theil haben an den geheiligten Dingen, bis daß ein Hoherpriester würde aufstehen, der angethan wäre mit Offenbahrung und Wahrheit.
 
-**42.** Alle die Israeliten nun waren, von zwölff Jahren und drüber, ohne die Knechte und Mägde, zwey und vierzig⸗tausend dreyhundert und sechzig.
+**42.** Alle die Israeliten nun waren, von zwölff Jahren und drüber, ohne die Knechte und Mägde, zwey und vierzig-tausend dreyhundert und sechzig.
 
-**43.** Dieser ihre Knechte und Mägde waren sieben⸗tausend dreyhundert und sieben und dreyssig: die Sänger und Sängerinnen zweyhundert und fünff und vierzig.
+**43.** Dieser ihre Knechte und Mägde waren sieben-tausend dreyhundert und sieben und dreyssig: die Sänger und Sängerinnen zweyhundert und fünff und vierzig.
 
-**44.** Kamele waren vierhundert fünff und dreyssig, und Pferde sieben⸗tausend sechs und dreyssig, Maul⸗Esel zweyhundert fünff und vierzig, Esel (oder Lastvieh) fünff⸗tausend fünffhundert und fünff und zwantzig.
+**44.** Kamele waren vierhundert fünff und dreyssig, und Pferde sieben-tausend sechs und dreyssig, Maul-Esel zweyhundert fünff und vierzig, Esel (oder Lastvieh) fünff-tausend fünffhundert und fünff und zwantzig.
 
 **45.** Und einige aus den Obersten von ihren Familien, als sie nun in den Tempel GOttes zu Jerusalem kamen, gelobeten das Haus aufzurichten an seinem Platz nach ihrem Vermögen,
 
-**46.** Und zu der heiligen Schatzkiste der Wercke zu geben tausend Talente Golds und fünff⸗tausend Talente Silbers, und hundert priesterliche Kleider.
+**46.** Und zu der heiligen Schatzkiste der Wercke zu geben tausend Talente Golds und fünff-tausend Talente Silbers, und hundert priesterliche Kleider.
 
-**47.** Und die Priester und die Leviten, und die aus demselben Volck waren, setzten sich zu Jerusalem und in dem Land, und die heiligen Sänger, und die Thor⸗Wächter, und gantz Israel, in ihre Flecken.
+**47.** Und die Priester und die Leviten, und die aus demselben Volck waren, setzten sich zu Jerusalem und in dem Land, und die heiligen Sänger, und die Thor-Wächter, und gantz Israel, in ihre Flecken.
 
 **48.** Da nun der siebende Monat kam, und die Kinder Israel ein ieglicher in ihren Wohnungen (oder ihrem Eigenen) waren, versammleten sie sich einmüthig in dem Vorhoff der ersten Pforte, die gegen Morgen war.
 
@@ -2896,7 +2896,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **50.** Und es versammleten sich zu ihnen (oder vielmehr wider sie) aus den andern Völckern des Landes.
 
-**51.** Und richteten den Altar auf an seinem Ort, weil sie in Feindschafft waren gegen sie. Und alle Völcker, die auf Erden waren, sich gegen sie verstärckten (oder erhuben, und sie unterdrückten): und sie brachten Opffer nach der Zeit, und Brand⸗Opffer dem HErrn (nämlich) das Früh⸗Opffer und das Spat⸗Opffer.
+**51.** Und richteten den Altar auf an seinem Ort, weil sie in Feindschafft waren gegen sie. Und alle Völcker, die auf Erden waren, sich gegen sie verstärckten (oder erhuben, und sie unterdrückten): und sie brachten Opffer nach der Zeit, und Brand-Opffer dem HErrn (nämlich) das Früh-Opffer und das Spat-Opffer.
 
 **52.** Und sie hielten das Fest der Lauberhütten, wie im Gesetz geboten war, und (opfferten) täglich Opffer, wie sichs geziemte: und darnach beständige Opffer und Opffer der Sabbathen und Neumonden und aller geheiligten Feste.
 
@@ -2904,7 +2904,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **54.** Und sie gaben den Steinmetzen und Zimmerleuten Gelt, auch Speis und Tranck;
 
-**55.** Und den Sidoniern und Tyriern (gaben sie) Karren, daß sie ihnen Cedern⸗Holtz vom Libano sollten zuführen, das mit Flösen nach dem Hafen zu Joppe übergebracht würde, nach dem Befehl der von Cyro, dem König der Perser, an sie geschrieben worden.
+**55.** Und den Sidoniern und Tyriern (gaben sie) Karren, daß sie ihnen Cedern-Holtz vom Libano sollten zuführen, das mit Flösen nach dem Hafen zu Joppe übergebracht würde, nach dem Befehl der von Cyro, dem König der Perser, an sie geschrieben worden.
 
 **56.** Und im andern Jahr, nachdem er zu dem Tempel GOttes zu Jerusalem gekommen war, im andern Monat, fieng Zorobabel, der Sohn Salathiels, und Jesus der Sohn Josedeks, und ihre Brüder, und die Priester (und) die Leviten, und alle die aus der Gefangenschafft nach Jerusalem gekommen waren, an,
 
@@ -2940,11 +2940,11 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **72.** Die Völcker des Landes aber drungen auf die in Judäa, (oder thaten ihnen Ueberdrang), und besetzten sie und hielten sie ab, (wehreten und störeten sie) im Bauen.
 
-**73.** Und sie machten hinterlistige Nachstellungen (oder Anschläge) und Aufruhren und Zusammenrottungen, und verhinderten sie, daß in der gantzen Lebens⸗Zeit des Königs Cyri der Bau nicht vollendet wurde; und sie wurden zwey Jahr vom Bau abgehalten, bis an das Königreich Darii.
+**73.** Und sie machten hinterlistige Nachstellungen (oder Anschläge) und Aufruhren und Zusammenrottungen, und verhinderten sie, daß in der gantzen Lebens-Zeit des Königs Cyri der Bau nicht vollendet wurde; und sie wurden zwey Jahr vom Bau abgehalten, bis an das Königreich Darii.
 
 ### Das VI. Capitel
 
-*Der Tempel⸗Bau zu Jerusalem findet an Dario einen Beförderer.*
+*Der Tempel-Bau zu Jerusalem findet an Dario einen Beförderer.*
 
 **1.** Im andern Jahr aber des Königreichs Darii weissagten die Profeten Aggäus und Zacharias, der Sohn Addo, über die Jüden die in Judäa und Jerusalem waren, im Namen des HErrn des GOttes Israels, (der) über ihnen (war).
 
@@ -2990,7 +2990,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **22.** Und dafern befunden wird, daß der Bau des Hauses des HErrn zu Jerusalem mit Bewilligung des Königs Cyri geschehen ist, und es unsern Herrn König gut düncket; so antworte er uns von dieser Sache.
 
-**23.** Da befahl der König Darius, daß man in den Bücher⸗Registern, die (in dem Archiv oder der Cantzley) zu Babylon lagen, nachsuchen sollte: und da befand sich zu Ecbatana (welches eine Vestung in dem Land Medien ist) ein (gewisser) Ort, da diese Nachricht enthalten war:
+**23.** Da befahl der König Darius, daß man in den Bücher-Registern, die (in dem Archiv oder der Cantzley) zu Babylon lagen, nachsuchen sollte: und da befand sich zu Ecbatana (welches eine Vestung in dem Land Medien ist) ein (gewisser) Ort, da diese Nachricht enthalten war:
 
 **24.** Im ersten Jahr als Cyrus regirte, befahl der König Cyrus, daß man das Haus des HErrn zu Jerusalem bauen sollte, wo man durch beständig Feur opfferte:
 
@@ -3000,7 +3000,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **27.** Er befahl auch Sisinni, dem Statthalter in Syrien und Phönice, und Sathrabuzani, und ihren Mitgesellen, und den (andern) verordneten Obersten (oder Landvögten) in Syrien und Phönice, Sorge zu tragen, daß man sich des Orts enthielte; und daß sie den Knecht des HErrn Zorobabel, den Statthalter in Judäa, und die Eltesten der Juden, dasselbe Haus des HErrn sollten lassen bauen an seinem Ort.
 
-**28.** So habe ich nun auch (schrieb er) befohlen, daß sie es gäntzlich sollen auf⸗ (und aus⸗) bauen, und daß man wol zusehe, daß man den Juden, die aus der Gefangenschafft sind, Hülffe erzeige, bis daß das Haus des HErrn gantz verfertiget ist:
+**28.** So habe ich nun auch (schrieb er) befohlen, daß sie es gäntzlich sollen auf- (und aus-) bauen, und daß man wol zusehe, daß man den Juden, die aus der Gefangenschafft sind, Hülffe erzeige, bis daß das Haus des HErrn gantz verfertiget ist:
 
 **29.** Daß auch von den Einkünfften Cölesyriens und Phönice diesen Leuten fleissig ein Gewisses (ein jährlicher Beytrag) gegeben werde an den Landvogt (oder Statthalter) Zorobabel, zum Opffer dem HErrn, (nämlich) zu Stieren, Widdern und Lämmern:
 
@@ -3016,7 +3016,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 ### Das VII. Capitel
 
-*Guter Fortgang und Verfertigung des Tempel⸗Baus. Opffer und Oster⸗Feyr darauf.*
+*Guter Fortgang und Verfertigung des Tempel-Baus. Opffer und Oster-Feyr darauf.*
 
 **1.** Da waren Sisinnes, der Statthalter in Cölesyrien und Phönice, und Sathrabuzanes und ihre Mitgesellen, demjenigen gehorsam, was von dem König Dario verordnet war.
 
@@ -3034,7 +3034,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **8.** Vor die Sünden des gantzen Israels zwölff Böcke, nach der Zahl der Obersten der zwölff Geschlechter Israels.
 
-**9.** Und die Priester und die Leviten stunden nach den Stämmen (oder Geschlechten), angethan mit langen Röcken, zu den Wercken des HErrn des GOttes Israels, zufolge dem Buch Mosis: und die Thor⸗Wächter (stunden) an ieglicher Pforte.
+**9.** Und die Priester und die Leviten stunden nach den Stämmen (oder Geschlechten), angethan mit langen Röcken, zu den Wercken des HErrn des GOttes Israels, zufolge dem Buch Mosis: und die Thor-Wächter (stunden) an ieglicher Pforte.
 
 **10.** Und die Kinder Israels, die aus der Gefangenschafft waren, hielten das Pascha, am vierzehenden Tag des ersten Monats, als die Priester und Leviten gereinigt (und geheiliget) waren.
 
@@ -3056,17 +3056,17 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **2.** Des Sohns Sadduck, des Sohns Achitobs, des Sohns Amariä, des Sohns Oziä, des Sohns Bocca, des Sohns Abisai, des Sohns Phinees, des Sohns Eleazars, des Sohns Aarons, des ersten Priesters.
 
-**3.** Dieser Esdras zog hinauf aus Babylon, als ein Schrifftgelehrter der verständig (und wol⸗geübt) war im Gesetz Mosis, das von dem GOtt Israels gegeben war.
+**3.** Dieser Esdras zog hinauf aus Babylon, als ein Schrifftgelehrter der verständig (und wol-geübt) war im Gesetz Mosis, das von dem GOtt Israels gegeben war.
 
 **4.** Und der König hatte ihm Herrlichkeit gegeben, dieweil er Gnade vor ihm fand in allem was er von ihm begehrte.
 
-**5.** Und mit ihm zogen nach Jerusalem hinauf einige aus den Kindern Israels und aus den Priestern und Leviten, und von den heiligen Sängern und Thor⸗Wächtern und Dienern des Heiligthums;
+**5.** Und mit ihm zogen nach Jerusalem hinauf einige aus den Kindern Israels und aus den Priestern und Leviten, und von den heiligen Sängern und Thor-Wächtern und Dienern des Heiligthums;
 
 **6.** Im siebenden Jahr, als Artaxerxes regirte, im fünfften Monat: (diß ist das siebende Jahr des Königs.) Dann sie giengen aus Babylon am Neumond des ersten Monats;
 
 **7.** Und kamen (wie gedacht, im 5ten Monat) nach Jerusalem vermittelst einer glücklichen Reyse, die ihnen vom HErrn gegeben war, unter ihm.
 
-**8.** Dann Esdras hatte grose Wissenschafft erlangt, also daß er nichts nach⸗ (oder unter⸗) ließ von den Dingen die das Gesetz GOttes betraffen und die Gebote, um gantz Israel alle die Rechte und Gerichte zu lehren.
+**8.** Dann Esdras hatte grose Wissenschafft erlangt, also daß er nichts nach- (oder unter-) ließ von den Dingen die das Gesetz GOttes betraffen und die Gebote, um gantz Israel alle die Rechte und Gerichte zu lehren.
 
 **9.** Hierbey kam auch der schrifftliche Befehl von dem König Artaxerxe an Esdra den Priester und Lehrer des Gesetzes des HErrn, dessen Abschrifft folgende ist:
 
@@ -3096,11 +3096,11 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **22.** Alles werde sorgfältig vollbracht nach dem Gesetz GOttes dem allerhöchsten GOtt (zu Ehren); aufdaß nicht ein Zorn komme über das Königreich des Königs und seiner Kinder.
 
-**23.** Auch wird euch ferner gesagt (und geboten), daß man keinem einigen Priester und Leviten und heiligen Sänger und Thor⸗Wächter und Diener des Heiligthums, und der (sonst) bey diesem Tempel zu schaffen hat, weder mit einigem Tribut (oder Schatzung) noch anderer Last beschwere; und daß niemand Macht haben soll, denselben etwas aufzulegen.
+**23.** Auch wird euch ferner gesagt (und geboten), daß man keinem einigen Priester und Leviten und heiligen Sänger und Thor-Wächter und Diener des Heiligthums, und der (sonst) bey diesem Tempel zu schaffen hat, weder mit einigem Tribut (oder Schatzung) noch anderer Last beschwere; und daß niemand Macht haben soll, denselben etwas aufzulegen.
 
 **24.** Und du Esdra setze Richter und Schiedsleute, nach der Weißheit GOttes (die in dir ist), daß sie Gericht halten in gantz Syrien und Phönice, (und ziehe dazu) alle die das Gesetz deines GOttes verstehen: die es aber nicht verstehen, die wollest du (selber) es lehren.
 
-**25.** Und alle die nur das Gesetz deines GOttes und des Königs übertreten, die sollen scharff gestraft werden, es sey mit dem Tod, oder mit (anderer) Leibes⸗Strafe, oder mit Gelt⸗Strafe, oder mit Wegführung (das ist, Lands⸗Verweisung).
+**25.** Und alle die nur das Gesetz deines GOttes und des Königs übertreten, die sollen scharff gestraft werden, es sey mit dem Tod, oder mit (anderer) Leibes-Strafe, oder mit Gelt-Strafe, oder mit Wegführung (das ist, Lands-Verweisung).
 
 **26.** Und Esdras der Schrifftgelehrte sprach: Gelobet sey allein der HErr, der GOtt meiner Väter, der diß in das Hertz des Königs gegeben hat, sein Haus zu verherrlichen das zu Jerusalem ist;
 
@@ -3142,7 +3142,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **45.** Und sagte ihnen; daß sie zu Loddäo, dem Obersten, der an dem Ort der Schatzkammer war, kommen sollten:
 
-**46.** Und befahl ihnen, daß sie Loddäo und seinen Brüdern, und den Schatz⸗Bewahrern an dem Ort, sollten ansagen, daß sie uns (einige) sollten zusenden, die das Priesterthum in dem Hause unsers HErrn mögten bedienen.
+**46.** Und befahl ihnen, daß sie Loddäo und seinen Brüdern, und den Schatz-Bewahrern an dem Ort, sollten ansagen, daß sie uns (einige) sollten zusenden, die das Priesterthum in dem Hause unsers HErrn mögten bedienen.
 
 **47.** Und sie brachten uns, nach der starcken Hand unsers HErrn, (einige) verständige Männer von den Kindern Moli, des Sohns Levi, des Sohns Israels: (nämlich) Asebebiam und seine Söhne und Brüder, deren (zusammen) achtzehen waren;
 
@@ -3194,7 +3194,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **71.** Und sobald als ich das hörete, zerriß ich meine Kleider und meinen heiligen Rock, und rauffte die Haare von Haupt und Bart aus, und ich saß voll Gedancken und sehr traurig.
 
-**72.** Und es versammleten sich zu mir alle die da bewegt wurden durch das Wort des HErrn, des GOttes Israels, als ich traurig war über diese Missethat: und ich saß höchstbetrübt bis an das Abend⸗Opffer.
+**72.** Und es versammleten sich zu mir alle die da bewegt wurden durch das Wort des HErrn, des GOttes Israels, als ich traurig war über diese Missethat: und ich saß höchstbetrübt bis an das Abend-Opffer.
 
 **73.** Und ich stund auf von dem Fasten, da ich die zerrissene Kleider hatte und den heiligen Rock, und kniete nieder, und streckte meine Hände aus zu dem HErrn, und sprach:
 
@@ -3268,7 +3268,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **10.** Da rief die gantze Menge, und sprachen mit groser Stimme: Wie du gesaget hast, so wollen wir thun!
 
-**11.** Aber des Volcks ist viel, und es ist Winters⸗Zeit, und wir können (so lang) nicht stehen unter dem freyen Himmel. Es ist auch nicht ein Werck, daran wir (nur) einen oder zween Tage zubringen: dann wir haben gar viel hierin gesündiget.
+**11.** Aber des Volcks ist viel, und es ist Winters-Zeit, und wir können (so lang) nicht stehen unter dem freyen Himmel. Es ist auch nicht ein Werck, daran wir (nur) einen oder zween Tage zubringen: dann wir haben gar viel hierin gesündiget.
 
 **12.** Man bestelle aber die Vorgänger (oder Obersten) des Volcks, und alle die unter uns wohnen, so viel deren fremde Weiber haben, lasse man herzukommen, und Zeit nehmen, (oder zu bestimmten Zeiten, wie es andere geben,)
 
@@ -3296,7 +3296,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **24.** Von den heiligen Sängern Eliasab (und) Bacchur.
 
-**25.** Von den Thor⸗Wächtern Salum und Tolbanes.
+**25.** Von den Thor-Wächtern Salum und Tolbanes.
 
 **26.** Von Israel (oder den übrigen Israeliten); aus den Kindern Phoros Hiermas und Jezias, und Melchias, und Mael, und Eleazar, und Asebias, und Banäas.
 
@@ -3374,7 +3374,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **4.** Das Wort des HErrn geschahe zu mir, und sprach:
 
-**5.** Gehe hin, und verkündige meinem Volck ihre Bosheiten, und ihren Kindern ihre Ungerechtigkeiten, die sie an mir begangen haben, daß sie es ihren Kinds⸗Kindern verkündigen;
+**5.** Gehe hin, und verkündige meinem Volck ihre Bosheiten, und ihren Kindern ihre Ungerechtigkeiten, die sie an mir begangen haben, daß sie es ihren Kinds-Kindern verkündigen;
 
 **6.** Daß (oder dieweil) die Sünden ihrer Väter in ihnen gewachsen sind (oder zugenommen haben): dann sie haben meiner vergessen, und fremden Göttern geopffert.
 
@@ -3392,7 +3392,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **13.** Ich habe euch durchs Meer geführet, und habe euch im Anfang veste Strassen gemacht (oder von Anfang her veste Städte eingeraumet), Mosen habe ich euch zum Hauptmann (oder Führer), und Aharon zum Priester, gegeben.
 
-**14.** Ich habe euch Licht gegeben durch eine Feur⸗Seule, und habe grose Wunder euch gethan; ihr aber habt meiner vergessen: spricht der HErr.
+**14.** Ich habe euch Licht gegeben durch eine Feur-Seule, und habe grose Wunder euch gethan; ihr aber habt meiner vergessen: spricht der HErr.
 
 **15.** Diß sagt der allmächtige HErr: Die Wachtel ist euch zu einem Zeichen gewesen; das Lager hab ich euch zu einer Beschirmung gegeben; und daselbst habt ihr gemurret.
 
@@ -3412,7 +3412,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **23.** So habe ich euch kein Feur vor eure Lästerungen gegeben, sondern ich legte Holtz in das Wasser, und machte den Fluß (oder Brunnen) süß.
 
-**24.** Was soll ich dir thun, du Jacobs⸗Geschlecht? Du willt nicht gehorsam seyn Juda! Ich will mich zu andern Völckern kehren, und will ihnen meinen Namen geben, aufdaß sie meine Rechte bewahren.
+**24.** Was soll ich dir thun, du Jacobs-Geschlecht? Du willt nicht gehorsam seyn Juda! Ich will mich zu andern Völckern kehren, und will ihnen meinen Namen geben, aufdaß sie meine Rechte bewahren.
 
 **25.** Dieweil ihr mich verlassen habt, so will ich euch auch verlassen. Wann ihr mich schon um Barmhertzigkeit bittet, so will ich euch doch nicht barmhertzig seyn.
 
@@ -3466,13 +3466,13 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **8.** Wehe dir Assur, der du die Ungerechten bey dir verbirgest! Du böses Volck, gedenck, was ich Sodom und Gomorra gethan habe!
 
-**9.** Welcher Land in Pech⸗Schollen und Aschen⸗Haufen liegt. So will ich denen thun, die mir nicht gehorchet haben, spricht der HErr, der Allmächtige.
+**9.** Welcher Land in Pech-Schollen und Aschen-Haufen liegt. So will ich denen thun, die mir nicht gehorchet haben, spricht der HErr, der Allmächtige.
 
 **10.** Diß sagt der HErr zu Esdra: Verkündige meinem Volck, daß ich ihnen das Königreich Jerusalems geben will, welches ich Israel wollte gegeben haben (wenn es bey rechter Art geblieben wäre).
 
 **11.** Und ich will ihre Herrlichkeit zu mir nehmen, und ihnen ewige Hütten geben, die ich jenen bereitet hatte.
 
-**12.** Sie werden den Baum des Lebens haben mit wol⸗riechendem Geruch: sie sollen weder arbeiten noch müde werden.
+**12.** Sie werden den Baum des Lebens haben mit wol-riechendem Geruch: sie sollen weder arbeiten noch müde werden.
 
 **13.** Gehet hin, so werdet ihrs empfangen (oder erlangen): bittet euch wenige Tage aus, daß es noch möge anstehen; (betet für euch, daß es sich etliche Tage verweile:) das Königreich ist ietzt (oder schon) für euch bereitet: Wachet!
 
@@ -3528,19 +3528,19 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **39.** Die sich von dem Schatten der Welt abgezogen, und herrliche (zierliche) Kleider vom HErrn empfangen haben.
 
-**40.** Sion nimm deine Zahl zu dir, und verschliesse in dir deine Weiß⸗gekleidete, die das Gesetz des HErrn vor Augen gehabt (und hochgehalten) haben!
+**40.** Sion nimm deine Zahl zu dir, und verschliesse in dir deine Weiß-gekleidete, die das Gesetz des HErrn vor Augen gehabt (und hochgehalten) haben!
 
 **41.** Die Zahl deiner Kinder, die du gewünschet hast, ist voll. Bitte die Majestät des HErrn, daß dein Volck geheiliget werde, welches von Anfang berufen ist.
 
-**42.** Ich Esdras sahe auf dem Berg Sion eine so grose Menge, daß ich sie nicht zählen konte: und sie lobten den HErrn alle zusammen mit Lob⸗Gesängen.
+**42.** Ich Esdras sahe auf dem Berg Sion eine so grose Menge, daß ich sie nicht zählen konte: und sie lobten den HErrn alle zusammen mit Lob-Gesängen.
 
 **43.** Und in ihrer Mitten war ein Jüngling von ansehnlicher Gröse, der mit seiner Länge über sie alle hinausgieng; und er setzte einem ieglichen unter ihnen eine Crone auf sein Haupt, und ward ie mehr und mehr erhöhet (oder immer groser).
 
 **44.** Darüber verwunderte ich mich sehr, fragte den Engel und sprach: Wer sind diese, mein Herr?
 
-**45.** Er aber antwortete und sprach zu mir: Diese sinds, die den sterblichen Rock abgelegt, und den unsterblichen angethan, und den Namen GOttes bekannt haben. Nun werden sie gekrönet, und empfangen Palm⸗Zweige.
+**45.** Er aber antwortete und sprach zu mir: Diese sinds, die den sterblichen Rock abgelegt, und den unsterblichen angethan, und den Namen GOttes bekannt haben. Nun werden sie gekrönet, und empfangen Palm-Zweige.
 
-**46.** Darauf sagte ich zu dem Engel: Wer ist aber der Jüngling, der ihnen Cronen aufsetzet, und Palm⸗Zweige in die Hände gibt?
+**46.** Darauf sagte ich zu dem Engel: Wer ist aber der Jüngling, der ihnen Cronen aufsetzet, und Palm-Zweige in die Hände gibt?
 
 **47.** Und er antwortete mir und sagte: Es ist der Sohn GOttes, den sie in der Welt bekannt haben. Da fieng ich an sie höchlich zu loben, die so tapffer vor den Namen des HErrn gestanden hätten.
 
@@ -3560,9 +3560,9 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **5.** Und hast (oder da du) dem Adam einen leblosen Leib gegeben, der doch auch ein Gemächt deiner Hände war; und hast ihm einen Geist des Lebens eingeblasen:
 
-**6.** Und, nachdem er lebendig vor dir worden, hast du ihn in den Baum⸗Garten (des Paradises) eingeführt, welchen deine Rechte gepflantzet hatte, ehe die Erde noch gegründet (oder ehe er auf die Erde oder aus der Erde gekommen) war.
+**6.** Und, nachdem er lebendig vor dir worden, hast du ihn in den Baum-Garten (des Paradises) eingeführt, welchen deine Rechte gepflantzet hatte, ehe die Erde noch gegründet (oder ehe er auf die Erde oder aus der Erde gekommen) war.
 
-**7.** Diesem (sag ich) hast du befohlen, deinen Weg (des Lebens, der ihm von dir vorgeschrieben war,) zu lieben. Als er aber den übertreten (und aus der Acht gelassen) hatte, hast du alsobald den Tod auf ihn und seine Nachkommen gelegt (durch das über sie ausgesprochene Todes⸗Urtheil). Daher sind (dann bey und nach solcher Beschaffenheit) Völcker und Stämme und Leute und Geschlechter ohne Zahl entsprungen.
+**7.** Diesem (sag ich) hast du befohlen, deinen Weg (des Lebens, der ihm von dir vorgeschrieben war,) zu lieben. Als er aber den übertreten (und aus der Acht gelassen) hatte, hast du alsobald den Tod auf ihn und seine Nachkommen gelegt (durch das über sie ausgesprochene Todes-Urtheil). Daher sind (dann bey und nach solcher Beschaffenheit) Völcker und Stämme und Leute und Geschlechter ohne Zahl entsprungen.
 
 **8.** Da nun ein iegliches Volck wandelte nach seinem Willen, und, mit Verachtung deiner Gebote, abscheuliche Dinge vor dir thaten;
 
@@ -3596,7 +3596,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **23.** Also verliefen die Zeiten, und die Jahre wurden erfüllet. Mittlerweil (und nach Verlauff einer gewissen Zeit) erwecktest du dir einen Knecht, mit Namen David;
 
-**24.** Welchem du befahlest, daß er deinem Namen (oder nach demselben) eine Stadt bauen sollte, in welcher dir Weihrauch und Brand⸗Opffer (oder Gaben) geopffert würden.
+**24.** Welchem du befahlest, daß er deinem Namen (oder nach demselben) eine Stadt bauen sollte, in welcher dir Weihrauch und Brand-Opffer (oder Gaben) geopffert würden.
 
 **25.** Da nun diß viel Jahre geschehen war, die Inwohner der Stadt aber (gleichwol gegen dich) sündigten,
 
@@ -3662,7 +3662,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **17.** Deßgleichen auch (ward zunicht) der Anschlag der Wellen des Meers: dann der Sand stund vest (oder widerstund) und verhinderte sie.
 
-**18.** Wenn du nun ein Richter wärst von diesen, welchen wolltest du recht⸗ oder unrecht geben?
+**18.** Wenn du nun ein Richter wärst von diesen, welchen wolltest du recht- oder unrecht geben?
 
 **19.** Da antwortete ich und sprach: Sie haben freylich (beyderseits) eitele Anschläge gehabt. Dann die Erde ist dem Wald gegeben, und dem Meer ein Ort, der seine Wellen trage.
 
@@ -3698,7 +3698,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **35.** Haben nicht auch die Seelen der Gerechten in ihren Gemächern (oder Kammern und Behältnissen) von diesen Dingen gefragt, und gesagt: Wie lang soll ich so hoffen? und wann kommt die Frucht der Tenne unsers Lohns?
 
-**36.** Und Jeremiel der Ertz⸗Engel antwortete hierauf und sagte: (Alsdann,) wann die Zahl der Samen unter euch wird voll seyn; (so wird das geschehen, wornach du fragest.)
+**36.** Und Jeremiel der Ertz-Engel antwortete hierauf und sagte: (Alsdann,) wann die Zahl der Samen unter euch wird voll seyn; (so wird das geschehen, wornach du fragest.)
 
 **37.** Dann er (GOtt) hat die Welt mit einer Wage gewogen, und die Zeiten mit einer Maß gemessen, auch die Zeiten mit einer Zahl gezählt; und er bewegt und kränckt es nicht (verändert und hebt es nicht auf) bis das vorbesagte Maß erfüllet sey.
 
@@ -3710,7 +3710,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **41.** Und ich sagte: Nein Herr, das kan sie nicht. Und er sprach zu mir: In der Hölle (oder der unterirdischen Gegend) sind die Behältnisse der Seelen der Mutter gleich.
 
-**42.** Dann gleichwie diejenige, welche gebähret, eilet, um der Geburts⸗Noth zu entfliehen (oder entschlagen zu werden und abzukommen): also eilet diese auch, dasjenige wieder herauszugeben, was ihr anbefohlen ist.
+**42.** Dann gleichwie diejenige, welche gebähret, eilet, um der Geburts-Noth zu entfliehen (oder entschlagen zu werden und abzukommen): also eilet diese auch, dasjenige wieder herauszugeben, was ihr anbefohlen ist.
 
 **43.** Von Anfang wird dir (also) gezeigt, was du zu sehen (oder wissen) begehrest.
 
@@ -3724,7 +3724,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **48.** Und ich stund (oder stellete mich dahin), und sahe: und siehe ein glühender Ofen gieng vor mich vorbey; und als die Flamme vergangen war, so sahe ich, daß Rauch überblieb.
 
-**49.** Darnach gieng eine Wolcke voll Wassers vor mich vorbey, und ließ einen Platz⸗Regen fallen mit groser Ungestümme: und als die Ungestümmigkeit des Regens vorbey war, so blieben Tropffen darin übrig.
+**49.** Darnach gieng eine Wolcke voll Wassers vor mich vorbey, und ließ einen Platz-Regen fallen mit groser Ungestümme: und als die Ungestümmigkeit des Regens vorbey war, so blieben Tropffen darin übrig.
 
 **50.** Und er sprach zu mir: Denck ihm nach bey dir selbst: Gleichwie des Regens mehr ist dann der Tropffen, und das Feur den Rauch übertrifft; so viel gröser ist die Maß so vorbey ist: aber Tropffen und Rauch sind noch übergeblieben.
 
@@ -3750,7 +3750,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **7.** Und das Sodomitische Meer wird seine Fische auswerffen, und des nachts eine Stimme von sich geben, die viel nicht kennen (noch verstehen werden): alle aber werden (gleichwol) seine Stimme hören.
 
-**8.** Die Erde soll sich aufthun an vielen Orten, und es wird offt Feur entstehen (zum Vorschein kommen, herabgeworffen werden); und die wilden Thiere werden wegziehen; und Weiber, die ihren Monat⸗Fluß haben, werden seltzame Mißgeburten gebähren.
+**8.** Die Erde soll sich aufthun an vielen Orten, und es wird offt Feur entstehen (zum Vorschein kommen, herabgeworffen werden); und die wilden Thiere werden wegziehen; und Weiber, die ihren Monat-Fluß haben, werden seltzame Mißgeburten gebähren.
 
 **9.** Und in den süssen Wassern werden bittere gefunden werden; und alle Freunde werden sich selbst einander bekriegen: alsdann wird die Erkenntniß (der rechte Sinn) sich verbergen, und der Verstand wird beyseits in seine Kammer gehen.
 
@@ -3792,7 +3792,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **28.** Und nun HErr, warum hast du das einige (Volck) an viele übergeben, und über eine Wurtzel andere bereitet, und hast das einige, das dein ist, unter viele zerstreuet?
 
-**29.** Und sie haben das zertreten, die deinen Verheissungen widersprachen, und die deinen Bunds⸗Zusagen nicht glaubeten.
+**29.** Und sie haben das zertreten, die deinen Verheissungen widersprachen, und die deinen Bunds-Zusagen nicht glaubeten.
 
 **30.** Wann du aber schon dein Volck hassetest, so müßte es (doch wol) durch deine Hände gezüchtiget werden.
 
@@ -3802,7 +3802,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **33.** Und ich sprach: Rede mein Herr. Und er sagte zu mir: Dein Geist ist zu sehr bekümmert über Israel. Hast du ihn (oder das Volck) lieber als der so ihn (oder es) gemacht hat?
 
-**34.** Und ich sprach zu ihm: Nein Herr, sondern ich habe aus Betrübniß also gesprochen. Dann meine Nieren drücken mich alle Stund, indem ich den Weg des Allerhöchsten suche zu begreiffen, und ein Theil seines Gerichts zu erforschen (oder dasselbe etlicher⸗masen zu ergründen).
+**34.** Und ich sprach zu ihm: Nein Herr, sondern ich habe aus Betrübniß also gesprochen. Dann meine Nieren drücken mich alle Stund, indem ich den Weg des Allerhöchsten suche zu begreiffen, und ein Theil seines Gerichts zu erforschen (oder dasselbe etlicher-masen zu ergründen).
 
 **35.** Und er sprach zu mir: Das kanst du nicht. Und ich sprach: Warum Herr? Wozu bin ich dann gebohren? Oder warum ist mir nicht meiner Mutter Leib zum Grab worden? aufdaß ich nicht därffte sehen den Kummer Jacobs und die Mühe des Geschlechts Israels.
 
@@ -3966,7 +3966,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **57.** Und nun HErr siehe, dieselbigen Völker, die für nichts gerechnet sind, haben angefangen über uns zu herrschen und uns zu verschlingen.
 
-**58.** Wir aber, dein Volck, welches du deinen Erstgebohrnen, deinen Eingebohrnen, das Deinige worüber du eiferst (oder an dem du deine Hertzens⸗Lust hast), sind übergeben in ihre Hände!
+**58.** Wir aber, dein Volck, welches du deinen Erstgebohrnen, deinen Eingebohrnen, das Deinige worüber du eiferst (oder an dem du deine Hertzens-Lust hast), sind übergeben in ihre Hände!
 
 **59.** Ist die Welt nun um unsert willen geschaffen, warum besitzen wir dann nicht ein Erbtheil mit der Welt? Wie lang soll diß währen?
 
@@ -4108,9 +4108,9 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **67.** Denn wenn er seine manchfaltige Barmhertzigkeit nicht bewiese, so würde die Welt nicht lebendig gemacht (oder im Stand erhalten) werden, mit denen die darin ein Erbtheil haben sollen.
 
-**68.** Er schencket (und vergibt) auch. Denn wenn er nicht gäbe von seiner Gütigkeit (oder nach derselben vergäbe), aufdaß die, so Ungerechtigkeit gethan haben, von ihren Ungerechtigkeiten erleichtert würden; so würde (oder könte) der zehen⸗tausendste Theil der Menschen nicht lebendig gemacht (oder zum Leben erhalten) werden.
+**68.** Er schencket (und vergibt) auch. Denn wenn er nicht gäbe von seiner Gütigkeit (oder nach derselben vergäbe), aufdaß die, so Ungerechtigkeit gethan haben, von ihren Ungerechtigkeiten erleichtert würden; so würde (oder könte) der zehen-tausendste Theil der Menschen nicht lebendig gemacht (oder zum Leben erhalten) werden.
 
-**69.** Und wenn der Richter denen nicht verzeihen würde, die durch sein Wort geheylet sind, und die Menge der Streit⸗Processe nicht auslöschete;
+**69.** Und wenn der Richter denen nicht verzeihen würde, die durch sein Wort geheylet sind, und die Menge der Streit-Processe nicht auslöschete;
 
 **70.** So würden vielleicht von einer unzähligen Menge gar wenig übergelassen werden.
 
@@ -4156,7 +4156,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **19.** Darum höre meine Stimme, und verstehe (oder mercke auf) meine Rede, so will ich vor dir reden.
 
-**20.** Der Anfang der Worte Esdrä / ehe er aufgenommen wurde. Und ich sprach: HErr, der du die Ewigkeit bewohnst; dessen Augen in die Höhe erhaben sind, und durch die Lufft (durch⸗ oder in dieselbe niedersehen):
+**20.** Der Anfang der Worte Esdrä / ehe er aufgenommen wurde. Und ich sprach: HErr, der du die Ewigkeit bewohnst; dessen Augen in die Höhe erhaben sind, und durch die Lufft (durch- oder in dieselbe niedersehen):
 
 **21.** Dessen Thron unschätzbar, und dessen Herrlichkeit unbegreifflich ist; vor dem das Heerlager der Engel mit Zittern stehet, deren Aufmercken (und Sorge) sich kehret (und beschäfftiget ist) mit dem Wind und Feur:
 
@@ -4276,7 +4276,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **14.** Und ich antwortete und sprach: Ich habe vormals gesagt, und sags noch, und ich werde es auch nachmals sagen;
 
-**15.** Daß deren mehr seyen die verlohren gehen, als deren die erhalten werden, gleichwie eine Wasser⸗Welle mehr ist denn ein Tropffen.
+**15.** Daß deren mehr seyen die verlohren gehen, als deren die erhalten werden, gleichwie eine Wasser-Welle mehr ist denn ein Tropffen.
 
 **16.** Und er antwortete mir und sprach:
 
@@ -4288,13 +4288,13 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **20.** Und ich habe die Welt betrachtet, und siehe da war Gefahr, (ich sahe daß es sehr gefährlich darinnen stund,) wegen der Gedancken (und bösen Anschläge), die darin waren hervorgekommen.
 
-**21.** Und ich habe es gesehen, und ihrer sehr verschonet, und habe mir (gleichsam) eine Weinbeer vom (gantzen) Trauben, und eine Pflantze aus vielen Geschlechten (und einem grosen Pflantz⸗Garten) erhalten.
+**21.** Und ich habe es gesehen, und ihrer sehr verschonet, und habe mir (gleichsam) eine Weinbeer vom (gantzen) Trauben, und eine Pflantze aus vielen Geschlechten (und einem grosen Pflantz-Garten) erhalten.
 
 **22.** So mag dann die Menge der vielen immerhin verlohren gehen, die ohne Ursach gebohren (oder vergebens gewachsen und hervorgekommen) ist; und mein Weinbeerlein und meine Pflantze werde nur erhalten: dann ich habe sie (oder die ich) mit vieler Arbeit so weit gebracht habe.
 
 **23.** Wann du aber noch andere sieben Tage wirst verziehen, (doch sollt du nicht an denselbigen fasten;
 
-**24.** (Sondern) du sollt in ein Blumen⸗Feld gehen, da kein Haus gebauet ist, und sollt nur allein von den Blumen des Feldes essen, und kein Fleisch kosten, und keinen Wein trincken, sondern allein die Blumen (essen):)
+**24.** (Sondern) du sollt in ein Blumen-Feld gehen, da kein Haus gebauet ist, und sollt nur allein von den Blumen des Feldes essen, und kein Fleisch kosten, und keinen Wein trincken, sondern allein die Blumen (essen):)
 
 **25.** (Dabey) bitte den Allerhöchsten ohn unterlaß: so will ich kommen, und mit dir reden.
 
@@ -4370,7 +4370,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **12.** Wann du nun zu mir sagtest: Mein Trauren ist nicht der Erde (ihrem) gleich. Dann ich habe die Frucht meines Leibs verlohren, die ich mit Kummer gebohren, und mit Schmertzen hervorgebracht habe.
 
-**13.** Die Erde aber (thut) nach Art der Erde, und die gegenwärtige Menge ist auf derselben dahin⸗gegangen, wie sie gekommen ist.
+**13.** Die Erde aber (thut) nach Art der Erde, und die gegenwärtige Menge ist auf derselben dahin-gegangen, wie sie gekommen ist.
 
 **14.** So sage ich dir: Gleichwie du mit Schmertzen gebohren hast, also gibt auch die Erde ihre Frucht dem Menschen, der sie von Anfang gebauet hat.
 
@@ -4458,7 +4458,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **56.** Und darnach wirst du hören, soviel das Gehör deiner Ohren zu hören fassen kan.
 
-**57.** Dann du bist vor vielen (andern glück⸗) und bey (oder von) dem Allerhöchsten berufen, welchergestalt wenig berufen sind.
+**57.** Dann du bist vor vielen (andern glück-) und bey (oder von) dem Allerhöchsten berufen, welchergestalt wenig berufen sind.
 
 **58.** Die Nacht nun, die morgen seyn wird, sollt du hier bleiben:
 
@@ -4542,7 +4542,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **36.** Und ich hörete eine Stimme, die sprach zu mir: Siehe gegen dir über, und betrachte was du siehest!
 
-**37.** Und ich sahe, und siehe (da war) ein Löw, als wann er aus dem Wald schnell gelaufen käme (oder getrieben würde) und brüllte: und ich sahe, daß er eine Menschen⸗Stimme zu dem Adler ausließ, (oder denselben mit einer menschlichen Stimm anredete,) und sprach ernstlich:
+**37.** Und ich sahe, und siehe (da war) ein Löw, als wann er aus dem Wald schnell gelaufen käme (oder getrieben würde) und brüllte: und ich sahe, daß er eine Menschen-Stimme zu dem Adler ausließ, (oder denselben mit einer menschlichen Stimm anredete,) und sprach ernstlich:
 
 **38.** Höre du, so will ich zu dir reden, und der Allerhöchste spricht zu dir:
 
@@ -4688,7 +4688,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **8.** Und darnach sahe ich, und siehe alle die wider ihn versammlet waren, um ihn zu bekriegen, förchteten sich sehr; und gleichwol unterstunden sie sich zu streiten.
 
-**9.** Und siehe, als er die Gewalt der ankommenden Menge sahe, so hub er seine Hand nicht (einmal) auf, hielt (oder brauchte) auch kein Schwerdt (oder Schild), noch einig Kriegs⸗Gewehr; als nur (so viel that er,) wie ich sahe,
+**9.** Und siehe, als er die Gewalt der ankommenden Menge sahe, so hub er seine Hand nicht (einmal) auf, hielt (oder brauchte) auch kein Schwerdt (oder Schild), noch einig Kriegs-Gewehr; als nur (so viel that er,) wie ich sahe,
 
 **10.** Daß er aus seinem Mund wie einen feurigen Blast gehen ließ, und aus seinen Lippen einen flammenden Athem, und von seiner Zunge ließ er Funcken und Ungewitter ausgehen, und alles wurde zusammen vermängt; (nämlich) der feurige Blast, und der flammende Athem, und das grose Ungewitter.
 
@@ -4726,7 +4726,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **27.** Und daß du aus seinem Munde wie einen Blast, und Feur, und Ungewitter, hast sehen gehen;
 
-**28.** Und daß er kein Schwerdt hielt, noch einig Kriegs⸗Gewehr; und seine Gewalt gleichwol die gantze Menge verderbte, die gekommen war ihn zu bestreiten; davon ist diß die Auslegung:
+**28.** Und daß er kein Schwerdt hielt, noch einig Kriegs-Gewehr; und seine Gewalt gleichwol die gantze Menge verderbte, die gekommen war ihn zu bestreiten; davon ist diß die Auslegung:
 
 **29.** Siehe die Tage kommen, da der Allerhöchste wird anfangen zu retten, die auf Erden sind.
 
@@ -4808,7 +4808,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **8.** Die Zeichen die ich gezeiget habe, und die Träume die du gesehen hast, und die Auslegungen die du gehöret hast, die sollst du in deinem Hertzen verwahrlich beylegen.
 
-**9.** Dann du wirst auf⸗(und weg⸗) genommen werden von (und unter) allen, (oder dich hab ich von allen ausgesondert,) du sollst fortan umgehen mit meinem Rath und mit deines gleichen, (oder daß du samt deines gleichen mit meinem Rath sollt übrig bleiben,) bis die Zeiten geendiget (und geändert) werden.
+**9.** Dann du wirst auf-(und weg-) genommen werden von (und unter) allen, (oder dich hab ich von allen ausgesondert,) du sollst fortan umgehen mit meinem Rath und mit deines gleichen, (oder daß du samt deines gleichen mit meinem Rath sollt übrig bleiben,) bis die Zeiten geendiget (und geändert) werden.
 
 **10.** Dann die Welt (und Zeit) hat ihre Jugend verlohren, und die Zeiten nahen sich zum Alter.
 
@@ -4818,7 +4818,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **13.** Darum so bestelle dein Haus, und bestrafe dein Volck, und tröste die Erniedrigten unter ihnen, und laß die Verderbniß von nun an fahren (oder künde ihr auf).
 
-**14.** Und thue von dir weg die sterblichen Gedancken (und fleischlichen Anschläge), wirff von dir die menschlichen Lasten (der Geschäffte), und ziehe die schwache Natur aus, und lege auf die Seite die Gedancken (und Rathschläge), die dir höchst⸗beschwerlich sind, und eile von diesen Zeiten (aus⸗ und) überzugehen.
+**14.** Und thue von dir weg die sterblichen Gedancken (und fleischlichen Anschläge), wirff von dir die menschlichen Lasten (der Geschäffte), und ziehe die schwache Natur aus, und lege auf die Seite die Gedancken (und Rathschläge), die dir höchst-beschwerlich sind, und eile von diesen Zeiten (aus- und) überzugehen.
 
 **15.** Denn das Böse, das du gesehen hast, daß es geschehen, werden sie noch ärger machen (in den folgenden Zeiten,) als diß.
 
@@ -4858,7 +4858,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **33.** Und nun seyt ihr hie, und eure Brüder sind unter euch.
 
-**34.** Wann ihr nun über eure Gemüths⸗Neigungen werdet herrschen, und euer Hertz zum Verstand richten (oder von demselben unterrichten lassen); so werdet ihr lebendig erhalten werden, und nach dem Tod Barmhertzigkeit erlangen.
+**34.** Wann ihr nun über eure Gemüths-Neigungen werdet herrschen, und euer Hertz zum Verstand richten (oder von demselben unterrichten lassen); so werdet ihr lebendig erhalten werden, und nach dem Tod Barmhertzigkeit erlangen.
 
 **35.** Denn nach dem Tod wird das Gericht kommen, wann wir wieder werden lebendig werden: und alsdann werden der Gerechten Namen bekannt, und die Wercke der Gottlosen offenbar werden.
 
@@ -4888,7 +4888,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 ### Das XV. Capitel
 
-*Esrä Weissagung und Gerichts⸗Verkündigung auf die letzte Zeiten.*
+*Esrä Weissagung und Gerichts-Verkündigung auf die letzte Zeiten.*
 
 **1.** Siehe du sollt in die Ohren meines Volcks die Worte der Weissagung reden, die ich in deinen Mund legen werde, spricht der HErr.
 
@@ -4948,7 +4948,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **29.** Da werden Völcker der Drachen aus Arabien (oder Arabischer Drachen, die in den Wüsteneyen wohnen) kommen mit vielen Wagen, und wie ein Wind wird ihre Menge über die Erde getrieben werden, also daß sich alle werden fürchten und entsetzen, die sie hören werden.
 
-**30.** (Nämlich) die Carmanier, welche rasen in ihrem Zorn: und sie werden ausgehen als wilde Schweine aus dem Wald, und mit groser (Heers⸗) Krafft ankommen, und werden sich in Streit mit ihnen einlassen, und ein Theil des Landes der Assyrer verwüsten.
+**30.** (Nämlich) die Carmanier, welche rasen in ihrem Zorn: und sie werden ausgehen als wilde Schweine aus dem Wald, und mit groser (Heers-) Krafft ankommen, und werden sich in Streit mit ihnen einlassen, und ein Theil des Landes der Assyrer verwüsten.
 
 **31.** Und nach diesem werden die Drachen die Oberhand kriegen, und sich ihrer Geburt (oder Natur) erinnern, und werden sich umkehren, und zusammen spannen mit groser Krafft, um dieselben zu verfolgen.
 
@@ -4964,9 +4964,9 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **37.** Und es werden sich entsetzen, die denselben Zorn sehen werden, und Zittern wird sie ergreiffen.
 
-**38.** Und darnach werden viele (und grose) Platz⸗Regen kommen, von Mittag und Mitternacht, und noch ein ander Theil von Abend.
+**38.** Und darnach werden viele (und grose) Platz-Regen kommen, von Mittag und Mitternacht, und noch ein ander Theil von Abend.
 
-**39.** Und die Ostwinde werden die Oberhand gewinnen, und werden das öffnen mit der Wolcke, die ich (oder es) im Zorn erweckt hatte: und das Gestirn wird Schaden leiden, das aufgieng dem Ost⸗ und West⸗Wind (oder dem Land gegen Auf⸗ und Niedergang) einen Schrecken zu machen.
+**39.** Und die Ostwinde werden die Oberhand gewinnen, und werden das öffnen mit der Wolcke, die ich (oder es) im Zorn erweckt hatte: und das Gestirn wird Schaden leiden, das aufgieng dem Ost- und West-Wind (oder dem Land gegen Auf- und Niedergang) einen Schrecken zu machen.
 
 **40.** Und es werden sich grose und starcke Wolcken, die voll Zorns sind, mit dem Gestirn erheben; aufdaß sie den gantzen Erdboden, und die darauf wohnen, erschröcken: und sie werden über alle hohe und erhabene Oerter ein erschröcklich Gestirn ausgiessen;
 
@@ -4976,7 +4976,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **43.** Und sie werden standvest gehen bis nach Babel zu, (vor solche Stadt rucken,) und dieselbe verstören.
 
-**44.** Sie werden sich versammlen bey derselben, und sie umringen, und werden das Gestirn und allen Zorn über dieselbe ausgiessen, und der Staub und Rauch wird bis an den Himmel hinaufsteigen, und alle (Nachbaren) rund⸗umher werden sie betrauren.
+**44.** Sie werden sich versammlen bey derselben, und sie umringen, und werden das Gestirn und allen Zorn über dieselbe ausgiessen, und der Staub und Rauch wird bis an den Himmel hinaufsteigen, und alle (Nachbaren) rund-umher werden sie betrauren.
 
 **45.** Und die in ihr werden überbleiben, die werden denen dienen (müssen), die sie in Schrecken gesetzt (und verstört) haben.
 
@@ -5008,7 +5008,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **59.** O Unglückselige, du wirst übers Meer weichen, und da wird dir wiederum viel übels begegnen!
 
-**60.** Und im Durch⸗ (oder Fürüber⸗) ziehen werden sie die zerschlagene Stadt in Stücke zerstossen, und ein Theil deines Landes verwüsten, und ein Theil von deiner Herrlichkeit ausrotten, und also zu dem zerstörten Babylon wiederkehren.
+**60.** Und im Durch- (oder Fürüber-) ziehen werden sie die zerschlagene Stadt in Stücke zerstossen, und ein Theil deines Landes verwüsten, und ein Theil von deiner Herrlichkeit ausrotten, und also zu dem zerstörten Babylon wiederkehren.
 
 **61.** Und wann du darniedergeworffen bist so wirst du ihnen seyn wie eine Stoppel, und sie werden dir ein Feur seyn.
 
@@ -5018,7 +5018,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 ### Das XVI. Capitel
 
-*Fortsetzung der Gerichts⸗Verkündigung Esrä. Wie sich die Glaubigen darunter zu verhalten.*
+*Fortsetzung der Gerichts-Verkündigung Esrä. Wie sich die Glaubigen darunter zu verhalten.*
 
 **1.** Wehe dir Babylon und Asien! Wehe dir Egypten und Syrien!
 
@@ -5050,7 +5050,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **15.** Das Feur wird angezündet, und nicht ausgelöscht werden, bis es die Fundamenten der Erde wird verzehrt haben.
 
-**16.** Gleichwie ein Pfeil nicht wiederkehret, der von einem starcken Schützen abgeschossen ist: also werden die Unglücks⸗Pfeile nicht wieder umkehren, die auf die Erde werden gesandt werden.
+**16.** Gleichwie ein Pfeil nicht wiederkehret, der von einem starcken Schützen abgeschossen ist: also werden die Unglücks-Pfeile nicht wieder umkehren, die auf die Erde werden gesandt werden.
 
 **17.** Weh mir! weh mir! wer wird mich erretten in denselbigen Tagen?
 
@@ -5064,7 +5064,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **22.** Siehe es wird eine solche Wolfeile an Korn auf Erden seyn, daß sie meynen werden, es seye mit ihrem Frieden richtig (es stehe sehr wol): aber alsdann wird alles Unglück auf Erden ausschlagen, Schwerdt, Hunger, und grose Verwirrung.
 
-**23.** Denn viele, die auf Erden wohnen, werden von Hunger sterben: und das Schwerdt wird die übrigen verderben, die von der Hungers⸗Noth werden übergeblieben seyn.
+**23.** Denn viele, die auf Erden wohnen, werden von Hunger sterben: und das Schwerdt wird die übrigen verderben, die von der Hungers-Noth werden übergeblieben seyn.
 
 **24.** Und die Todten wird man wie Koth hinwerffen, und wird niemand fürhanden seyn, der sie tröste. Denn das Land wird wüst gelassen, und ihre Städte werden darniedergeworffen werden.
 
@@ -5078,9 +5078,9 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **29.** Denn von einer (gantzen) Stadt werden etwa zehen, und vom Land (oder aus einem Dorff) zween, übrig bleiben, die sich werden versteckt haben in dicken Wäldern und in den Hölen der Felsen.
 
-**30.** Gleichwie in einem Oel⸗Garten an einem ieglichen Baum drey oder vier Oliven übrig bleiben werden;
+**30.** Gleichwie in einem Oel-Garten an einem ieglichen Baum drey oder vier Oliven übrig bleiben werden;
 
-**31.** Oder wie in einem Wein⸗Garten, der abgelesen (oder abzulesen) ist, etliche Trauben übrig gelassen werden, von denen die den Wein⸗Garten fleissig durchsuchen (oder nachlesen):
+**31.** Oder wie in einem Wein-Garten, der abgelesen (oder abzulesen) ist, etliche Trauben übrig gelassen werden, von denen die den Wein-Garten fleissig durchsuchen (oder nachlesen):
 
 **32.** Also werden in denselben Tagen drey oder vier übrig gelassen werden, von denen die ihre Häuser mit dem Schwerdt durchsuchen werden.
 
@@ -5096,7 +5096,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **38.** Siehe die bösen Dinge nahen sich, und werden nicht säumen!
 
-**39.** Gleichwie sichs mit einer schwangern Frau zuträgt, die im neunten Monat ihr Kind gebiehret, wann die Stunde ihrer Geburt vorhanden ist, so gehen zwey oder drey Stunden vorher die Schmertzen (der Kinds⸗Wehen) in ihrem Leib herum: und wenn das Kind nun in der Geburt ist (oder aus dem Leib hervorkommt), so lassen sie nicht einen Augenblick nach.
+**39.** Gleichwie sichs mit einer schwangern Frau zuträgt, die im neunten Monat ihr Kind gebiehret, wann die Stunde ihrer Geburt vorhanden ist, so gehen zwey oder drey Stunden vorher die Schmertzen (der Kinds-Wehen) in ihrem Leib herum: und wenn das Kind nun in der Geburt ist (oder aus dem Leib hervorkommt), so lassen sie nicht einen Augenblick nach.
 
 **40.** Also werden die bösen Dinge nicht verweilen hervorzukommen über die Erde, und die Welt wird seuffzen, und viel Schmertzen werden sie umfangen.
 
@@ -5106,13 +5106,13 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **43.** Der Kauffmannschafft (oder Gewerb) treibet, als einer der keinen Nutzen daraus ziehen wird: und wer bauet, als einer der es nicht bewohnen wird.
 
-**44.** Wer da säet, als einer der nicht wird erndten: also auch, wer einen Wein⸗Garten schneidet, als einer der nicht wird die Trauben lesen.
+**44.** Wer da säet, als einer der nicht wird erndten: also auch, wer einen Wein-Garten schneidet, als einer der nicht wird die Trauben lesen.
 
 **45.** Die da freyen (oder sich in die Ehe begeben), als die keine Kinder wollen zeugen: und die nicht heurathen, seyen als die Widwer.
 
 **46.** Darum, die da arbeiten, die arbeiten vergebens.
 
-**47.** Denn die Fremden werden ihre Früchte schneiden (und einerndten), und ihre Güter rauben, und ihre Häuser zerstören, und ihre Kinder gefangen nehmen, also daß sie ihre Kinder zum Gefängniß und zur Hungers⸗Noth zeugen werden.
+**47.** Denn die Fremden werden ihre Früchte schneiden (und einerndten), und ihre Güter rauben, und ihre Häuser zerstören, und ihre Kinder gefangen nehmen, also daß sie ihre Kinder zum Gefängniß und zur Hungers-Noth zeugen werden.
 
 **48.** Und die mit Raub ihren Handel treiben, ie mehr sie ihre Städte und Häuser, Güter und Personen, auszieren,
 
@@ -5226,7 +5226,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **22.** Und zog hinauf wider Israel und Jerusalem mit einer grosen Menge Volcks.
 
-**23.** Und er gieng mit grosem Uebermuth in das Heiligthum hinein, und nahm den göldenen Altar, und den Leuchter des Lichts samt allen seinen Geschirren, und den Tisch der Schaubrode, und die Spreng⸗Becken und Schaalen, und die göldenen Mörsel und den Vorhang, und die Cronen, und den göldenen Schmuck, der für dem Tempel war, und zerschlugs alles.
+**23.** Und er gieng mit grosem Uebermuth in das Heiligthum hinein, und nahm den göldenen Altar, und den Leuchter des Lichts samt allen seinen Geschirren, und den Tisch der Schaubrode, und die Spreng-Becken und Schaalen, und die göldenen Mörsel und den Vorhang, und die Cronen, und den göldenen Schmuck, der für dem Tempel war, und zerschlugs alles.
 
 **24.** Und er nahm das Silber und das Gold, und die köstlichen Gefässe: auch nahm er die verborgenen Schätze, die er fand: und nachdem er alles genommen hatte, zog er davon in sein Land.
 
@@ -5236,7 +5236,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **27.** Und die Fürsten und Eltesten seuffzten, die Jungfrauen und Jünglinge wurden schwach, und die Schönheit der Weiber ward verändert.
 
-**28.** Jeder Bräutigam begab sich zum Weynen; und die in der Braut⸗Kammer saß, war in Traur.
+**28.** Jeder Bräutigam begab sich zum Weynen; und die in der Braut-Kammer saß, war in Traur.
 
 **29.** Und das Land ward erschüttert über seinen Inwohnern, und das gantze Haus Jacobs war mit Schmach angezogen.
 
@@ -5246,7 +5246,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **32.** Und er überfiel die Stadt plötzlich, und schlug sie mit einer grosen Niederlag, und verderbte viel Volck aus Israel.
 
-**33.** Und er plünderte die Stadt, und zündete sie mit Feur an, und rieß ihre Häuser und die Mauren derselben rings⸗herum nieder.
+**33.** Und er plünderte die Stadt, und zündete sie mit Feur an, und rieß ihre Häuser und die Mauren derselben rings-herum nieder.
 
 **34.** Und sie nahmen die Weiber und Kinder gefangen, und das Vieh nahmen sie zu sich als eine Erbschafft.
 
@@ -5280,7 +5280,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **49.** Und daß sie das Heiligthum und die heiligen (Priester) verunreinigen sollten:
 
-**50.** Daß sie Altäre und Götzen⸗Wälder und Götzen⸗Tempel bauen, und Ferckeln und gemeine Thiere opffern sollten:
+**50.** Daß sie Altäre und Götzen-Wälder und Götzen-Tempel bauen, und Ferckeln und gemeine Thiere opffern sollten:
 
 **51.** Und daß sie ihre Söhne sollten unbeschnitten lassen, ihre Seelen zum Gräuel machen mit allerley Unreinigkeit und Befleckung; also daß sie des Gesetzes vergessen, und alle Rechte verändern sollten.
 
@@ -5294,7 +5294,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **56.** Und setzten den Israel ins Verborgene in aller ihrer Zuflucht.
 
-**57.** Und am fünffzehenden Tag Chasleu, im hundert und fünff und vierzigsten Jahr, bauten sie einen Gräuel der Verwüstung auf den Altar, und rund⸗umher in den Städten Juda baueten sie Altäre:
+**57.** Und am fünffzehenden Tag Chasleu, im hundert und fünff und vierzigsten Jahr, bauten sie einen Gräuel der Verwüstung auf den Altar, und rund-umher in den Städten Juda baueten sie Altäre:
 
 **58.** Und an den Thüren der Häuser und auf den Strassen räucherten sie.
 
@@ -5380,9 +5380,9 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **30.** Um sich alda zu setzen, sie und ihre Kinder und ihre Weiber, und ihr Vieh; weil das Böse über ihnen sich vermanchfaltiget hatte.
 
-**31.** Und es wurde den Männern des Königs und den Kriegs⸗Machten, die zu Jerusalem, in der Stadt Davids, waren, kund gethan, daß Männer, die des Königs Gebot vernichtiget hätten, in verborgene Oerter hingegangen wären in der Wüsten, und ihnen viel nachgelaufen wären.
+**31.** Und es wurde den Männern des Königs und den Kriegs-Machten, die zu Jerusalem, in der Stadt Davids, waren, kund gethan, daß Männer, die des Königs Gebot vernichtiget hätten, in verborgene Oerter hingegangen wären in der Wüsten, und ihnen viel nachgelaufen wären.
 
-**32.** Und sie holten sie ein, und schlugen ihr Lager auf gegen sie, und fiengen den Krieg wider sie an auf den Sabbath⸗Tag.
+**32.** Und sie holten sie ein, und schlugen ihr Lager auf gegen sie, und fiengen den Krieg wider sie an auf den Sabbath-Tag.
 
 **33.** Und sie sprachen zu ihnen: Jetzt ist es noch Zeit, daß ihr herausgehet und nach dem Wort des Königs thut; so sollt ihr leben!
 
@@ -5406,7 +5406,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **43.** Und alle die von den Bösen entflohen waren, thaten sich zu ihnen, und wurden ihnen zu einer Bevestigung.
 
-**44.** Und sie brachten eine Kriegs⸗Macht zusammen, und schlugen die Sünder in ihrem Zorn, und die gottlosen Männer in ihrem Grimm; und die übrigen flohen unter die Heyden, daß sie erhalten würden.
+**44.** Und sie brachten eine Kriegs-Macht zusammen, und schlugen die Sünder in ihrem Zorn, und die gottlosen Männer in ihrem Grimm; und die übrigen flohen unter die Heyden, daß sie erhalten würden.
 
 **45.** Und Mattathias und seine Freunde zogen herum, und riessen die Altäre nieder,
 
@@ -5450,7 +5450,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **65.** Und siehe da ist euer Bruder Simeon: ich weiß, daß er ein Mann des Raths ist: höret ihn alle Tage; er wird euch zu einem Vater seyn.
 
-**66.** Und Judas Maccabäus der ist starck an Kräfften von seiner Jugend auf: dieser soll euer Kriegs⸗Oberster seyn, und ihr sollt den Krieg der Völcker führen.
+**66.** Und Judas Maccabäus der ist starck an Kräfften von seiner Jugend auf: dieser soll euer Kriegs-Oberster seyn, und ihr sollt den Krieg der Völcker führen.
 
 **67.** Und ihr werdet an euch bringen alle Thäter des Gesetzes, und die Rache eures Volcks ausführen mögen.
 
@@ -5462,13 +5462,13 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 ### Das III. Capitel
 
-*Judä Maccabäi Tapfferkeit und Kriegs⸗Anstalten.*
+*Judä Maccabäi Tapfferkeit und Kriegs-Anstalten.*
 
 **1.** Und Judas, genannt Maccabäus, sein Sohn, stund auf an seine Statt.
 
 **2.** Und alle seine Brüder, und alle die seinem Vater angehangen hatten, halffen ihm, und führten den Krieg Israels mit Freuden.
 
-**3.** Und er breitete die Ehre seines Volcks aus, und zog seinen Harnisch an wie ein Ris, und umgürtete sich mit seinen Kriegs⸗Waffen: die Kriege ordnete er an, und beschützte das Lager mit dem Schwerdt.
+**3.** Und er breitete die Ehre seines Volcks aus, und zog seinen Harnisch an wie ein Ris, und umgürtete sich mit seinen Kriegs-Waffen: die Kriege ordnete er an, und beschützte das Lager mit dem Schwerdt.
 
 **4.** Und er ist in seinen Wercken einem Löwen gleich worden, und wie ein junger Löwe, der da brüllet, wann er etwas jaget.
 
@@ -5488,7 +5488,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **12.** Und er nahm ihren Raub; auch nahm Judas des Apollonii Schwerdt, und stritte mit demselben sein lebenlang.
 
-**13.** Und Seron, der Oberste der Kriegs⸗Macht von Syrien, hörete, daß Judas eine Versammlung und Gemeine der Glaubigen bey sich zusammengebracht hätte, die mit ihm in den Streit auszögen, und sprach:
+**13.** Und Seron, der Oberste der Kriegs-Macht von Syrien, hörete, daß Judas eine Versammlung und Gemeine der Glaubigen bey sich zusammengebracht hätte, die mit ihm in den Streit auszögen, und sprach:
 
 **14.** Ich will mir einen Namen machen, und verherrlichet werden in dem Königreich, und will den Judam und die mit ihm sind, und die das Wort des Königs verachten, bekriegen!
 
@@ -5512,17 +5512,17 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **24.** Und sie verfolgten dieselben in dem Niedergang von Bethoron bis ins Feld: und es fielen von ihnen bey achthundert Mann, die übrigen aber flohen in der Philister Land
 
-**25.** Und die Furcht vor Juda und seinen Brüdern und Schrecken fieng an zu fallen auf die Völcker rund⸗umher.
+**25.** Und die Furcht vor Juda und seinen Brüdern und Schrecken fieng an zu fallen auf die Völcker rund-umher.
 
 **26.** Und sein Name kam bis vor den König, und alle Völcker erzehlten von den Schlachten Juda.
 
-**27.** Als aber der König Antiochus diese Reden hörete, ergrimmete er sehr; und er sandte hin, und versammlete alle Kriegs⸗Machten seines Königreichs, ein sehr starckes Lager.
+**27.** Als aber der König Antiochus diese Reden hörete, ergrimmete er sehr; und er sandte hin, und versammlete alle Kriegs-Machten seines Königreichs, ein sehr starckes Lager.
 
-**28.** Und er eröffnete seine Schatzkammer, und gab seinen Kriegs⸗Machten Sold vor ein Jahr, und befahl ihnen, daß sie sollten gerüstet seyn auf ein Jahr lang zu aller Nothdurfft.
+**28.** Und er eröffnete seine Schatzkammer, und gab seinen Kriegs-Machten Sold vor ein Jahr, und befahl ihnen, daß sie sollten gerüstet seyn auf ein Jahr lang zu aller Nothdurfft.
 
 **29.** Und er sahe, daß das Gelt aus den Schätzen abgenommen hatte, und daß derjenigen, die die Schatzungen im Lande sammleten, wenig waren, vonwegen der Uneinigkeit und Zerrüttung, die er im Lande angerichtet hatte, indem er die Bräuche des Gesetzes, die von den ersten Tagen an gewesen waren, hatte weggenommen;
 
-**30.** Und besorgete, er mögte nicht haben, daß er noch ein⸗ oder zweymal die Unkosten tragen, und die Geschencke geben könte, die er zuvor mit milder Hand gegeben, und die vorigen Könige in Mildigkeit übertroffen hatte.
+**30.** Und besorgete, er mögte nicht haben, daß er noch ein- oder zweymal die Unkosten tragen, und die Geschencke geben könte, die er zuvor mit milder Hand gegeben, und die vorigen Könige in Mildigkeit übertroffen hatte.
 
 **31.** Und er wurde sehr zweifelmüthig in seiner Seele, und ward Raths, in Persien zu ziehen, und die Schatzungen der Landschafften zu erheben, und viel Gelt zusammen zu bringen.
 
@@ -5536,23 +5536,23 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **36.** Und daß er fremde Kinder sollte wohnen lassen in allen ihren Grentzen, und ihr Land durch das Loos austheilen.
 
-**37.** Und der König nahm die Hälffte der Kriegs⸗Machten die übrig waren zu sich, und brach auf von Antiochien, seiner königlichen Stadt, im hundert und sieben und vierzigsten Jahr: und er passirte über den Fluß Eufrat, und durchzog die oberen Länder.
+**37.** Und der König nahm die Hälffte der Kriegs-Machten die übrig waren zu sich, und brach auf von Antiochien, seiner königlichen Stadt, im hundert und sieben und vierzigsten Jahr: und er passirte über den Fluß Eufrat, und durchzog die oberen Länder.
 
 **38.** Und Lysias erwählte Ptolemäum, den Sohn Dorymenis, und Nicanor und Gorgiam, mächtige Männer, von des Königs Freunden;
 
-**39.** Und sandte mit ihnen vierzig⸗tausend Mann und sieben⸗tausend zu Pferd, um ins Land Juda zu gehen, und dasselbe nach dem Wort des Königs zu verderben.
+**39.** Und sandte mit ihnen vierzig-tausend Mann und sieben-tausend zu Pferd, um ins Land Juda zu gehen, und dasselbe nach dem Wort des Königs zu verderben.
 
 **40.** Und sie brachen auf mit ihrer gantzen Macht, und kamen und lagerten sich nahe bey Emmaus, in dem flachen Feld.
 
 **41.** Und die Kauffleute des Landes höreten ihren Namen, und nahmen sehr viel Silber und Gold, und Knechte, und kamen in das Lager, die Kinder Israels zu Knechten zu bekommen: und die Macht von Syrien und dem Land der Fremdlinge that sich zu ihnen.
 
-**42.** Und Judas und seine Brüder sahen, daß das Böse sich vermanchfaltigte, und die Kriegs⸗Machten sich in ihren Grentzen lagerten. So hatten sie auch vernommen die Worte des Königs, wodurch er befohlen hatte, das Volck gäntzlich zu verderben.
+**42.** Und Judas und seine Brüder sahen, daß das Böse sich vermanchfaltigte, und die Kriegs-Machten sich in ihren Grentzen lagerten. So hatten sie auch vernommen die Worte des Königs, wodurch er befohlen hatte, das Volck gäntzlich zu verderben.
 
 **43.** Und ein ieglicher sprach zu seinem Nächsten: Lasset uns unser Volck aus der Niederwerffung wieder aufrichten, und für unser Volck und für das Heiligthum streiten.
 
 **44.** Und die Gemeine versammlete sich, daß sie bereit wären zum Streit, und daß sie beteten, und um Gnade und Barmhertzigkeit bäten.
 
-**45.** Und Jerusalem war unbewohnt wie eine Wüste: da war niemand der ein⸗ und ausgieng, von denen die da gebohren waren: und das Heiligthum war zertreten, und die Kinder der Fremdlinge waren auf der Burg, es war eine Wohnung unter den Heyden, und die Lustbarkeit war aus Jacob weggenommen, und die Flöt und die Cither haben aufgehört.
+**45.** Und Jerusalem war unbewohnt wie eine Wüste: da war niemand der ein- und ausgieng, von denen die da gebohren waren: und das Heiligthum war zertreten, und die Kinder der Fremdlinge waren auf der Burg, es war eine Wohnung unter den Heyden, und die Lustbarkeit war aus Jacob weggenommen, und die Flöt und die Cither haben aufgehört.
 
 **46.** Und sie versammleten sich und kamen gen Maspha, gegen Jerusalem über; weil der Ort des Gebehts vormals zu Maspha vor Israel gewesen war.
 
@@ -5588,17 +5588,17 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 *Judä Sieg und Reformation.*
 
-**1.** Und Gorgias nahm fünff⸗tausend Mann zu sich, und tausend auserlesene Reuter, und das Lager brach bey der Nacht auf;
+**1.** Und Gorgias nahm fünff-tausend Mann zu sich, und tausend auserlesene Reuter, und das Lager brach bey der Nacht auf;
 
 **2.** Daß sie in der Juden Lager fallen, und sie plötzlich schlagen mögten: und die Männer der Burg waren seine Wegweiser.
 
-**3.** Und Judas hörte es, und brach selber auf, er und (seine) Mächtigen, um die Kriegs⸗Macht des Königs, die zu Emmaus war, zu schlagen;
+**3.** Und Judas hörte es, und brach selber auf, er und (seine) Mächtigen, um die Kriegs-Macht des Königs, die zu Emmaus war, zu schlagen;
 
-**4.** Derweil die Kriegs⸗Truppen noch zerstreut waren von dem Lager.
+**4.** Derweil die Kriegs-Truppen noch zerstreut waren von dem Lager.
 
 **5.** Und Gorgias kam in das Lager Judä bey der Nacht, und fand niemand: und er suchte sie auf dem Gebirge; denn er sprach: Diese fliehen vor uns.
 
-**6.** Und sobald es Tag war, ließ sich Judas im Feld sehen mit drey⸗tausend Mann: sie hatten aber keine Decken und Schwerdter, wie sie gern wollten.
+**6.** Und sobald es Tag war, ließ sich Judas im Feld sehen mit drey-tausend Mann: sie hatten aber keine Decken und Schwerdter, wie sie gern wollten.
 
 **7.** Und sie sahen das Lager der Heyden, daß es starck und mit Pantzern wol versehen war, und die Reuterey darum her stund; und diese waren in dem Krieg wol erfahren.
 
@@ -5616,7 +5616,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **14.** Und sie kamen an einander, und die Heyden wurden geschlagen, und flohen ins Feld.
 
-**15.** Die Letzten aber fielen alle durchs Schwerdt, und sie verfolgten sie bis gen Assaremoth, und bis zu den Feldern Idumäa und bis Azot und Jamnia: und es fielen derselben bey drey⸗tausend Mann.
+**15.** Die Letzten aber fielen alle durchs Schwerdt, und sie verfolgten sie bis gen Assaremoth, und bis zu den Feldern Idumäa und bis Azot und Jamnia: und es fielen derselben bey drey-tausend Mann.
 
 **16.** Und Judas und sein Kriegsvolck kehrte wieder um von ihrem Nachjagen.
 
@@ -5632,7 +5632,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **22.** Flohen sie alle in das Land der Fremdlinge.
 
-**23.** Und Judas kehrte wieder um zur Plünderung des Lagers; und sie bekamen viel Gold und Silber und Hyacinthen und See⸗Purpur, und grosen Reichthum.
+**23.** Und Judas kehrte wieder um zur Plünderung des Lagers; und sie bekamen viel Gold und Silber und Hyacinthen und See-Purpur, und grosen Reichthum.
 
 **24.** Und nachdem sie wieder umgekehrt waren, sungen sie ein Lobgesang und Dancksagung (die sie liessen aufsteigen zu GOtt) in den Himmel: dieweil es gut ist; dieweil seine Barmhertzigkeit in die Ewigkeit (währet und sich erstrecket).
 
@@ -5642,9 +5642,9 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **27.** Als er es aber hörete, ward er bestürtzt und verlohr den Muth, daß dem Israel dergleichen nicht widerfahren war, wie er gewollt hatte, und es nicht so ausgeschlagen war, wie ihm der König befohlen hatte.
 
-**28.** Und im folgenden Jahr versammlete Lysias sechzig⸗tausend auserlesene Mann und fünff⸗tausend Reuter, um sie zu bestreiten.
+**28.** Und im folgenden Jahr versammlete Lysias sechzig-tausend auserlesene Mann und fünff-tausend Reuter, um sie zu bestreiten.
 
-**29.** Und sie kamen in Idumäam, und lagerten sich zu Bethsura: und Judas zog ihnen entgegen mit zehen⸗tausend Mann.
+**29.** Und sie kamen in Idumäam, und lagerten sich zu Bethsura: und Judas zog ihnen entgegen mit zehen-tausend Mann.
 
 **30.** Und er sahe das starcke Lager, und betete und sprach: Gebenedeyet seyst du du Heyland Israels, der du durch die Hand deines Knechts Davids den Anfall des Gewaltigen zerbrochen hast, und das Lager der Fremdlinge in die Hände Jonathans, des Sohns Sauls, und seines Waffenträgers, übergeben hast!
 
@@ -5654,7 +5654,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **33.** Wirff sie darnieder durch das Schwerdt deren so dich lieb haben, und laß alle, die deinen Namen kennen, dich mit Lobgesängen preisen!
 
-**34.** Und sie griffen einander an, und von dem Lager Lysiä fielen bey fünff⸗tausend Mann, und fielen vor ihnen darnieder.
+**34.** Und sie griffen einander an, und von dem Lager Lysiä fielen bey fünff-tausend Mann, und fielen vor ihnen darnieder.
 
 **35.** Da aber Lysias sahe, daß die Flucht erfolget war bey seiner in Ordnung gestellten Armee, bey des Judä (Mannschafft) aber die behertzte Standvestigkeit, die sich dargelegt, und wie sie bereit waren, entweder ehrlich zu leben oder zu sterben; brach er auf gen Antiochien, und nahm fremd Volck an: und als er die Armee, welche er hatte, dadurch vermehrt hatte; gedachte er, nachdem er sich so in Stand gesetzt, wieder in Judäam zu kommen.
 
@@ -5684,7 +5684,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **48.** Sie bauten auch das Heiligthum, und was inwendig im Haus war, und heiligten die Vorhöfe.
 
-**49.** Auch machten sie neue heilige Gefässe, und trugen den Leuchter und den Brandopffer⸗Altar und den Rauch⸗Altar und den Tisch hinein in den Tempel.
+**49.** Auch machten sie neue heilige Gefässe, und trugen den Leuchter und den Brandopffer-Altar und den Rauch-Altar und den Tisch hinein in den Tempel.
 
 **50.** Und sie räucherten auf dem Altar, und zündeten die Lampen auf dem Leuchter an, und sie leuchteten im Tempel.
 
@@ -5706,7 +5706,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **59.** Und Judas und seine Brüder und die gantze Gemeine Israels verordneten, daß die Tage der Einweihung des Altars zu ihren Zeiten jährlich acht Tage lang vom fünff und zwantzigsten des Monats Chasleu an mit Frölichkeit und Freude sollten gehalten werden.
 
-**60.** Und sie baueten zu derselben Zeit rings⸗umher auf dem Berg Sion hohe Mauren und starcke Thürne; damit nicht etwa die Heyden mögten herbeykommen, und dasselbe zertreten, wie sie zuvor gethan hatten.
+**60.** Und sie baueten zu derselben Zeit rings-umher auf dem Berg Sion hohe Mauren und starcke Thürne; damit nicht etwa die Heyden mögten herbeykommen, und dasselbe zertreten, wie sie zuvor gethan hatten.
 
 **61.** Und sie setzten Kriegsvolck dahin, um denselben zu bewahren; und bevestigten ihn, um Bethsura zu bewahren, damit das Volck eine Vestung innen hätte gegen Idumäa.
 
@@ -5734,7 +5734,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **10.** Und sie flohen auf die Vestung Dathema, und sandten Briefe an Judas und seine Brüder, und sprachen:
 
-**11.** Die Heyden rings⸗herum haben sich wider uns zusammen gethan, um uns auszurotten, und rüsten sich zu kommen, und die Vestung einzunehmen, worein wir geflohen sind; und Timotheus führet ihr Lager.
+**11.** Die Heyden rings-herum haben sich wider uns zusammen gethan, um uns auszurotten, und rüsten sich zu kommen, und die Vestung einzunehmen, worein wir geflohen sind; und Timotheus führet ihr Lager.
 
 **12.** So komm nun und rette uns aus ihrer Hand: dann es sind viel aus uns gefallen.
 
@@ -5752,7 +5752,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **19.** Und er befahl ihnen und sprach: Stehet diesem Volck vor, und fangt keinen Streit an mit den Heyden, bis wir wiederkommen.
 
-**20.** Und es wurden dem Simon dreytausend Mann zugetheilt, nach Galiläa zu ziehen: dem Juda aber acht⸗tausend, ins Galaaditische.
+**20.** Und es wurden dem Simon dreytausend Mann zugetheilt, nach Galiläa zu ziehen: dem Juda aber acht-tausend, ins Galaaditische.
 
 **21.** Und Simon zog in Galiläam, und that viel Schlachten mit den Heyden, und die Heyden wurden aufgerieben für seinem Angesicht, und er verfolgte sie bis an die Thore von Ptolemais.
 
@@ -5780,7 +5780,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **33.** Und er zog aus in drey Ordnungen hinter ihnen her, und sie bliesen die Trompeten, und schryen laut im Gebeht.
 
-**34.** Und das Lager Timothei erkannte, daß es Maccabäus war, und flohen vor seinem Angesicht: und er schlug sie mit einer grosen Niederlage, und fielen aus ihnen an demselben Tag bey acht⸗tausend Mann.
+**34.** Und das Lager Timothei erkannte, daß es Maccabäus war, und flohen vor seinem Angesicht: und er schlug sie mit einer grosen Niederlage, und fielen aus ihnen an demselben Tag bey acht-tausend Mann.
 
 **35.** Und er lenckete sich nach Maspha, und bestritt dieselbe, und nahm sie ein, und tödtete alles Männliche derselben, und nahm ihren Raub weg, und verbrannte sie mit Feur.
 
@@ -5832,7 +5832,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **59.** Und Gorgias zog heraus aus der Stadt und seine Männer, ihnen entgegen zum Streit.
 
-**60.** Und Josef und Azarias wurden in die Flucht geschlagen und verfolget bis an die Grentzen des Jüdischen Landes; und es fielen an demselbigen Tag aus dem Volck Israel bey zwey⸗tausend Mann, und ward da ein groses Flüchten in dem Volck Israel:
+**60.** Und Josef und Azarias wurden in die Flucht geschlagen und verfolget bis an die Grentzen des Jüdischen Landes; und es fielen an demselbigen Tag aus dem Volck Israel bey zwey-tausend Mann, und ward da ein groses Flüchten in dem Volck Israel:
 
 **61.** Darum daß sie Judam und seine Brüder nicht gehört hatten, und meynten, sie wollten auch männliche Thaten thun.
 
@@ -5844,7 +5844,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **65.** Und Judas zog aus mit seinen Brüdern, und bekriegten die Kinder Esau in dem Land gegen Mittag; und er schlug Chebron und ihre Töchter.
 
-**66.** Und er rieß ihre Vestung nieder; und verbrannte ihre Thürne rund⸗umher, und brach auf daß er in das Land der Fremdlingen zöge, und zog durch Samarien.
+**66.** Und er rieß ihre Vestung nieder; und verbrannte ihre Thürne rund-umher, und brach auf daß er in das Land der Fremdlingen zöge, und zog durch Samarien.
 
 **67.** An demselbigen Tag fielen die Priester der Städte, da dieselben wollten männliche Thaten thun, und unbedachtsamer weis in den Streit ausgezogen waren.
 
@@ -5892,7 +5892,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **19.** Und Judas nahm sich vor dieselben auszurotten, und rief das gantze Volck zusammen, um sie zu belagern.
 
-**20.** Und sie wurden sämtlich zusammengebracht, und belagerten sie im hundert und fünffzigsten Jahr; und er machte Sturm⸗Geräthschafft und Kriegs⸗Maschinen gegen sie.
+**20.** Und sie wurden sämtlich zusammengebracht, und belagerten sie im hundert und fünffzigsten Jahr; und er machte Sturm-Geräthschafft und Kriegs-Maschinen gegen sie.
 
 **21.** Und es kamen von denen die beschlossen waren heraus, und einige der Gottlosen aus Israel fügten sich bey dieselben, und sie giengen zum König, und sprachen:
 
@@ -5908,29 +5908,29 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **27.** Und wo du ihnen nicht geschwind zuvorkommest, so werden sie noch grösere Dinge ausrichten, dann diese, und du wirst sie nicht im Zaum halten können.
 
-**28.** Und der König ward zornig, als ers hörte, und versammlete alle seine Freunde, die Obersten über seine Kriegs⸗Macht, und die über die Reuterey waren.
+**28.** Und der König ward zornig, als ers hörte, und versammlete alle seine Freunde, die Obersten über seine Kriegs-Macht, und die über die Reuterey waren.
 
 **29.** Und von andern Königen und von den Inseln des Meers kam Kriegsvolck zu ihm das um Lohn gedingt war.
 
-**30.** Und die Zahl seines Kriegsvolcks war hundert⸗tausend Fußgänger und zwantzigtausend Reuter, und zwey und dreyssig Elefanten, die zum Krieg abgerichtet waren.
+**30.** Und die Zahl seines Kriegsvolcks war hundert-tausend Fußgänger und zwantzigtausend Reuter, und zwey und dreyssig Elefanten, die zum Krieg abgerichtet waren.
 
 **31.** Und sie kamen durch Idumäam, und lagerten sich gegen Bethsura, und bestritten sie viel Tage lang, und machten Geräthschafft zum Sturm. Und sie (die in der Vestung) fielen heraus, und verbrannten dieselbe mit Feur, und stritten männlich.
 
 **32.** Und Judas brach auf von der Burg, und lagerte sich in Bethzacharia, gegen des Königs Lager über.
 
-**33.** Und der König machte sich des morgens früh vor Tag auf, und hub das Lager auf (und brachte) dasselbe in gröster Eil an den Weg bey Bethzacharia: und die Kriegs⸗Trouppen wurden vertheilt zum Streit, und bliesen die Trompeten.
+**33.** Und der König machte sich des morgens früh vor Tag auf, und hub das Lager auf (und brachte) dasselbe in gröster Eil an den Weg bey Bethzacharia: und die Kriegs-Trouppen wurden vertheilt zum Streit, und bliesen die Trompeten.
 
 **34.** Und sie zeigten den Elefanten Blut von Weintrauben und Maulbeeren, um sie zum Streit (muthig) darzustellen.
 
-**35.** Und sie vertheilten die Thiere unter die Haufen der Schlacht⸗Ordnung, und stellten bey einen ieden Elefanten tausend Mann, mit eisernen Harnischen versehen, und eherne Helme waren auf ihren Häuptern; und fünffhundert zu Pferd wurden einem ieden Thier zugeordnet und ausgelesen.
+**35.** Und sie vertheilten die Thiere unter die Haufen der Schlacht-Ordnung, und stellten bey einen ieden Elefanten tausend Mann, mit eisernen Harnischen versehen, und eherne Helme waren auf ihren Häuptern; und fünffhundert zu Pferd wurden einem ieden Thier zugeordnet und ausgelesen.
 
 **36.** Diese waren nach Gelegenheit der Zeit da wo das Thier war: und wo es hingieng, da giengen sie mit, und wiechen nicht von ihm.
 
-**37.** Und auf denselben waren höltzerne veste Thürne, die ein iedes Thier bedeckten, und auf dasselbe gegürtet waren mit Kriegs⸗Geräthschafft; und auf einem ieden waren zwey und dreyssig streitbare Männer in denselben, und der Indianer desselben.
+**37.** Und auf denselben waren höltzerne veste Thürne, die ein iedes Thier bedeckten, und auf dasselbe gegürtet waren mit Kriegs-Geräthschafft; und auf einem ieden waren zwey und dreyssig streitbare Männer in denselben, und der Indianer desselben.
 
 **38.** Und die übrige Reuterey stellten sie da und dort auf beyde Seiten des Lagers, Bewegung zu machen, da sie in den Thälern eingeschlossen waren.
 
-**39.** Wie aber die Sonne auf die göldenen Schilde schiene, gläntzten die Berge von denselben, und leuchteten wie Feur⸗Fackeln.
+**39.** Wie aber die Sonne auf die göldenen Schilde schiene, gläntzten die Berge von denselben, und leuchteten wie Feur-Fackeln.
 
 **40.** Und ein Theil von des Königs Lager ward ausgebreitet auf die hohen Berge, und einige an niedrige Oerter: und sie zogen gewiß und in guter Ordnung.
 
@@ -5942,29 +5942,29 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **44.** Und er gab sich dahin, um sein Volck zu erhalten, und ihm selbst einen ewigen Namen zu erwerben.
 
-**45.** Und er lief gantz kühn auf dasselbe, mitten unter den geordneten Haufen, und schlug todt zur rechten und lincken Hand, und sie wurden von ihm diß⸗ und jenseits getrennt.
+**45.** Und er lief gantz kühn auf dasselbe, mitten unter den geordneten Haufen, und schlug todt zur rechten und lincken Hand, und sie wurden von ihm diß- und jenseits getrennt.
 
 **46.** Und er gieng unter den Elefanten, und setzte sich unter denselben, und tödtete ihn: und er fiel auf die Erde über ihn, und er starb daselbst.
 
-**47.** Und sie (die Juden) sahen die Stärcke des Königreichs, und den Anfall der Kriegs⸗Trouppen, so wiechen sie von ihnen ab.
+**47.** Und sie (die Juden) sahen die Stärcke des Königreichs, und den Anfall der Kriegs-Trouppen, so wiechen sie von ihnen ab.
 
 **48.** Aber die von des Königs Lager zogen hinauf ihnen entgegen gen Jerusalem, und der König schlug sein Lager in Judäa, und auf dem Berg Sion.
 
-**49.** Und er machte Frieden mit denen aus Bethsura; und sie zogen aus der Stadt, weil sie keinen Lebens⸗Unterhalt daselbst mehr hatten, daß sie in derselben hätten mögen verschlossen bleiben, weil das Land seinen Sabbath hielt.
+**49.** Und er machte Frieden mit denen aus Bethsura; und sie zogen aus der Stadt, weil sie keinen Lebens-Unterhalt daselbst mehr hatten, daß sie in derselben hätten mögen verschlossen bleiben, weil das Land seinen Sabbath hielt.
 
 **50.** Und der König nahm Bethsura ein, und legte eine Besatzung darein, um dieselbe zu bewahren.
 
-**51.** Und er schlug sein Lager gegen das Heiligthum viel Tage, und stellte alda zurecht Geschütz und Sturm⸗Geräthschafft, und Instrumente um Feur und Steine zu werffen, und Scorpionen um Pfeile zu schiessen, und Schleudern.
+**51.** Und er schlug sein Lager gegen das Heiligthum viel Tage, und stellte alda zurecht Geschütz und Sturm-Geräthschafft, und Instrumente um Feur und Steine zu werffen, und Scorpionen um Pfeile zu schiessen, und Schleudern.
 
 **52.** Und sie (die Juden) machten auch Maschinen gegen ihre Maschinen, und stritten viel Tage.
 
-**53.** Sie hatten aber keine Eß⸗Waaren in den Gefässen, dieweil es das siebende Jahr war, und die Erhaltenen, so von den Heyden in Judäa (gebracht worden), hatten den übrigen Vorrath, der hintergelegt war, verzehret.
+**53.** Sie hatten aber keine Eß-Waaren in den Gefässen, dieweil es das siebende Jahr war, und die Erhaltenen, so von den Heyden in Judäa (gebracht worden), hatten den übrigen Vorrath, der hintergelegt war, verzehret.
 
 **54.** Und es waren wenig Männer übrig in den heiligen Orten, weil der Hunger ihrer sich bemächtiget hatte, und sie waren zerstreut, ein ieglicher an seinen Ort.
 
 **55.** Und Lysias hörte, daß Philippus, welchen der König Antiochus, als er noch lebte, bestellet hatte, seinen Sohn Antiochum aufzuziehen, bis daß er als König regiren könte,
 
-**56.** Aus Persien und Meden wiedergekommen wäre, und die Kriegs⸗Trouppen des Königs die mit ihm gezogen waren, und daß er (das Reich) suchte an sich zu bringen mit den Geschäfften.
+**56.** Aus Persien und Meden wiedergekommen wäre, und die Kriegs-Trouppen des Königs die mit ihm gezogen waren, und daß er (das Reich) suchte an sich zu bringen mit den Geschäfften.
 
 **57.** Und sie eileten sehr, und wurden aus der Burg wie mit Stacheln angetrieben, daß sie sollten hingehen und zum König und den Obersten des Kriegsvolcks und den Männern sagen: Wir nehmen täglich ab, und haben wenig zu essen, und der Ort welchen wir belagern ist vest, und uns liegen die Sachen des Königreichs ob.
 
@@ -5976,13 +5976,13 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **61.** Und der König und die Obersten schwuren ihnen: darauf zogen sie aus der Vestung.
 
-**62.** Und der König gieng hinein auf den Berg Sion, und besahe die Vestung des Orts, und hub den Eyd auf, den er geschworen, und befahl, daß man die Maur rund⸗umher wegnehmen sollte.
+**62.** Und der König gieng hinein auf den Berg Sion, und besahe die Vestung des Orts, und hub den Eyd auf, den er geschworen, und befahl, daß man die Maur rund-umher wegnehmen sollte.
 
 **63.** Und er brach auf mit Eil, und kehrte zurück nach Antiochien, und fand Philippum, der über die Stadt regirte: und er stritte wider ihn, und nahm die Stadt mit Gewalt ein.
 
 ### Das VII. Capitel
 
-*Demetrius ein neuer König, und Bacchides, Alcimus und Nicanor, die Haupt⸗Personen unter ihm, können Judam nicht unterdrücken.*
+*Demetrius ein neuer König, und Bacchides, Alcimus und Nicanor, die Haupt-Personen unter ihm, können Judam nicht unterdrücken.*
 
 **1.** Im hundert und ein und fünffzigsten Jahr gieng Demetrius, Seleuci Sohn, von Rom aus, und kam mit wenig Männern hinauf in eine Stadt am Meer, und regirte da als König.
 
@@ -5992,7 +5992,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **4.** Und das Kriegsvolck tödtete sie. Und Demetrius setzte sich auf den Thron seines Königreichs.
 
-**5.** Und es kamen zu ihm alle gesetz⸗ und gottlose Männer aus Israel; und Alcimus war ihr Führer, der gern Hoherpriester seyn wollte.
+**5.** Und es kamen zu ihm alle gesetz- und gottlose Männer aus Israel; und Alcimus war ihr Führer, der gern Hoherpriester seyn wollte.
 
 **6.** Und sie verklagten das Volck bey dem König, und sprachen: Judas und seine Brüder haben alle deine Freunde zu Grund gerichtet, und haben uns aus unserm Lande zerstreut.
 
@@ -6002,9 +6002,9 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **9.** Und er sandte denselben und den gottlosen Alcimum, und bestätigte ihm das Priesterthum, und befahl ihm, Rache zu üben an den Kindern Israel.
 
-**10.** Und sie zogen hin, und kamen mit einer grosen Kriegs⸗Macht in das Land Juda: und er sandte Boten zu Juda und seinen Brüdern, unter friedlichen Worten mit Betrug.
+**10.** Und sie zogen hin, und kamen mit einer grosen Kriegs-Macht in das Land Juda: und er sandte Boten zu Juda und seinen Brüdern, unter friedlichen Worten mit Betrug.
 
-**11.** Und sie achteten nicht auf ihre Reden: dann sie sahen, daß sie mit einer grosen Kriegs⸗Macht gekommen waren.
+**11.** Und sie achteten nicht auf ihre Reden: dann sie sahen, daß sie mit einer grosen Kriegs-Macht gekommen waren.
 
 **12.** Und es versammelte sich eine Versammlung von Schrifftgelehrten bey Alcimo und Bacchide, zu untersuchen was die Rechte mit sich brächten.
 
@@ -6024,13 +6024,13 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **20.** Und er bestellte Alcimum über das Land, und ließ Kriegsvolck bey ihm, das ihm sollte helffen: und Bacchides zog hin zum König.
 
-**21.** Und Alcimus stritte um das Hohe⸗Priesterthum.
+**21.** Und Alcimus stritte um das Hohe-Priesterthum.
 
 **22.** Und es versammleten sich zu ihm alle die ihr Volck verwirrten, und bemächtigten sich des Landes Juda, und richteten eine grose Niederlage in Jerusalem an.
 
 **23.** Und Judas sahe alle die Bosheit, welche Alcimus und die mit ihm waren unter den Kindern Israels verübten, mehr als die Heyden.
 
-**24.** Und er zog aus in alle Grentzen des Jüdischen Landes rund⸗umher, und übete Rache aus an den Männern die übergelaufen waren: und es wurde ihnen gewehret, ins Land zu gehen.
+**24.** Und er zog aus in alle Grentzen des Jüdischen Landes rund-umher, und übete Rache aus an den Männern die übergelaufen waren: und es wurde ihnen gewehret, ins Land zu gehen.
 
 **25.** Da aber Alcimus sahe, daß Judas und die mit ihm waren zimlich starck worden, und erkannte, daß er denselbigen nicht widerstehen könte, so kehrte er wieder zu dem König, und verklagte dieselben wegen böser Stücke.
 
@@ -6046,7 +6046,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **31.** Und Nicanor merckte, daß sein Anschlag entdecket war, und zog aus dem Juda entgegen bey Cafarsarama.
 
-**32.** Und es fielen von des Nicanors Leuten bey fünff⸗tausend Mann, und sie flohen in die Stadt Davids.
+**32.** Und es fielen von des Nicanors Leuten bey fünff-tausend Mann, und sie flohen in die Stadt Davids.
 
 **33.** Und nach diesen Geschichten gieng Nicanor auf den Berg Sion; und es kamen einige heraus von den Priestern aus dem Heiligthum und von den Eltesten des Volcks, ihn friedlich zu begrüssen, und ihm das Brandopffer zu zeigen, das vor den König geopffert würde.
 
@@ -6062,7 +6062,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **39.** Und Nicanor zog aus Jerusalem weg, und lagerte sich zu Bethhoron, und es kam ihm eine Armee aus Syrien entgegen.
 
-**40.** Und Judas lagerte sich in Adasa mit drey⸗tausend Mann; und Judas betete und sprach:
+**40.** Und Judas lagerte sich in Adasa mit drey-tausend Mann; und Judas betete und sprach:
 
 **41.** Als diejenigen, die von dem König Senacherib ehemals (gesandt waren) lästerlich sprachen; so gieng dein Engel aus, und schlug unter ihnen hundert und fünff und achtzig tausend.
 
@@ -6072,9 +6072,9 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **44.** Als aber sein Lager sahe, daß Nicanor todt war; warffen sie ihre Waffen weg, und flohen.
 
-**45.** Und sie verfolgten sie eine Tagreyse, von Adasa an bis man gen Gazera kommt, und bliesen hinter ihnen her die Alarm⸗Trompeten.
+**45.** Und sie verfolgten sie eine Tagreyse, von Adasa an bis man gen Gazera kommt, und bliesen hinter ihnen her die Alarm-Trompeten.
 
-**46.** Und sie kamen heraus aus allen Flecken des Jüdischen Landes rings⸗umher, und stiessen sie darnieder wie mit Hörnern: und es kehrten sich diese wieder gegen jene, und fielen alle durchs Schwerdt, und ward von ihnen auch nicht einer übrig gelassen.
+**46.** Und sie kamen heraus aus allen Flecken des Jüdischen Landes rings-umher, und stiessen sie darnieder wie mit Hörnern: und es kehrten sich diese wieder gegen jene, und fielen alle durchs Schwerdt, und ward von ihnen auch nicht einer übrig gelassen.
 
 **47.** Und sie nahmen den Raub und die Beute, und das Haupt Nicanors hieben sie ab, und seine rechte Hand, die er mit Uebermuth ausgestreckt hatte, und brachten sie mit, und hiengen sie auf bey Jerusalem.
 
@@ -6106,7 +6106,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **9.** Und daß die aus Griechenland sich berathschlagt hätten zu kommen und sie auszurotten; und die Sache ihnen kund worden:
 
-**10.** Und daß sie einen Kriegs⸗Obersten wider sie gesandt, und Krieg wider sie geführt hätten; und viel Verwundete aus denselben gefallen, und sie viele gefangen genommen, ihre Weiber und ihre Kinder, sie auch geplündert, und sich ihres Landes bemächtiget, und ihre Vestungen niedergerissen, und sie geplündert und in Dienstbarkeit gebracht bis auf diesen Tag.
+**10.** Und daß sie einen Kriegs-Obersten wider sie gesandt, und Krieg wider sie geführt hätten; und viel Verwundete aus denselben gefallen, und sie viele gefangen genommen, ihre Weiber und ihre Kinder, sie auch geplündert, und sich ihres Landes bemächtiget, und ihre Vestungen niedergerissen, und sie geplündert und in Dienstbarkeit gebracht bis auf diesen Tag.
 
 **11.** Daß sie auch die übrigen Königreiche und Inseln, soviel derselbigen iemals sich ihnen widersetzt hatten, verwüstet und zur Sclaverey gebracht hätten.
 
@@ -6114,7 +6114,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **13.** Und daß alle diejenigen regirten, denen sie wollten helffen und sie regiren lassen; daß sie auch hingegen absetzten wen sie wollten: also daß sie sehr erhöhet wären.
 
-**14.** Und daß bey diesem allem keiner von ihnen einen königlichen Hut aufsetzte, noch ein Purpur⸗Kleid anlegte, um in demselben hoch geachtet zu werden.
+**14.** Und daß bey diesem allem keiner von ihnen einen königlichen Hut aufsetzte, noch ein Purpur-Kleid anlegte, um in demselben hoch geachtet zu werden.
 
 **15.** Und daß sie sich selber einen Rath gemacht hätten, und täglich dreyhundert und zwantzig zu Rath giengen, die immer über das gemeine Volck rathschlagten, um dieselben wol zu regiren.
 
@@ -6134,7 +6134,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **23.** Es müsse den Römern und dem Volck der Juden zu Wasser und zu Land wol gehen in Ewigkeit! und das Schwerdt und der Feind müsse fern von ihnen bleiben!
 
-**24.** Wenn aber zuerst ein Krieg entstehen würde wider Rom, oder einige ihre Bunds⸗Genossen, in ihrem gantzen Gebiet:
+**24.** Wenn aber zuerst ein Krieg entstehen würde wider Rom, oder einige ihre Bunds-Genossen, in ihrem gantzen Gebiet:
 
 **25.** So soll das Volck der Juden mit voller Geneigtheit des Hertzens in dem Krieg beystehen, nachdem es ihnen die Gelegenheit der Zeit wird vorschreiben.
 
@@ -6162,7 +6162,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **3.** Und im ersten Monat des hundert und zwey und fünffzigsten Jahrs schlugen sie ihr Lager bey Jerusalem auf.
 
-**4.** Und sie brachen auf und zogen nach Berea mit zwantzig⸗tausend Mann (zu Fuß) und zwey⸗tausend zu Pferd.
+**4.** Und sie brachen auf und zogen nach Berea mit zwantzig-tausend Mann (zu Fuß) und zwey-tausend zu Pferd.
 
 **5.** Und Judas hatte sein Lager zu Eleasa geschlagen, und dreytausend auserlesene Mann mit ihm.
 
@@ -6214,7 +6214,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **29.** Von der Zeit, daß dein Bruder Judas gestorben ist, so findet sich kein Mann der ihm gleich sey, auszuziehen wider die Feinde und Bacchidem, und wider die so Feinde sind unsers Volcks.
 
-**30.** So haben wir nun heute dich erwählet, daß du an seine statt unser Fürst und Feld⸗Oberster seyest, der unsern Krieg führe.
+**30.** So haben wir nun heute dich erwählet, daß du an seine statt unser Fürst und Feld-Oberster seyest, der unsern Krieg führe.
 
 **31.** Und Jonathan nahm zu derselbigen Zeit das Regiment an, und stund auf an seines Bruders Judä statt.
 
@@ -6240,7 +6240,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **42.** Und sie rächeten (hiedurch) das Blut ihres Bruders, und kehrten wieder um an das Ufer des Jordans.
 
-**43.** Und Bacchides hörte es, und kam auf den Sabbath⸗Tag bis an das Ufer des Jordans mit viel Kriegsvolck.
+**43.** Und Bacchides hörte es, und kam auf den Sabbath-Tag bis an das Ufer des Jordans mit viel Kriegsvolck.
 
 **44.** Und Jonathan sprach zu denen die bey ihm waren: Laßt uns nun aufstehen, und für unsere Seelen streiten! Dann es ist heute nicht wie gestern und vorgestern.
 
@@ -6274,7 +6274,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **59.** Und sie reysten hin, und berathschlagten sich mit ihm.
 
-**60.** Und er machte sich auf, mit einer grosen Kriegs⸗Macht zu kommen, und sandte heimlich Briefe an alle seine Mitstreiter in Judäa, daß sie den Jonathan und die mit ihm waren greiffen sollten: und sie konten nicht, dieweil ihr Rath ihnen kund wurde.
+**60.** Und er machte sich auf, mit einer grosen Kriegs-Macht zu kommen, und sandte heimlich Briefe an alle seine Mitstreiter in Judäa, daß sie den Jonathan und die mit ihm waren greiffen sollten: und sie konten nicht, dieweil ihr Rath ihnen kund wurde.
 
 **61.** Sondern sie grieffen von den Männern des Landes, den Rädelsführern der Bosheit, bey fünffzig Mann, und tödteten sie.
 
@@ -6282,13 +6282,13 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **63.** Und Bacchides vernahm es, und versammlete sein gantzes Volck, und bot auch die aus Judäa auf.
 
-**64.** Und er kam, und lagerte sich vor Bethbasi, und bestritte dieselbe viel Tage, und machte Kriegs⸗Maschinen.
+**64.** Und er kam, und lagerte sich vor Bethbasi, und bestritte dieselbe viel Tage, und machte Kriegs-Maschinen.
 
 **65.** Und Jonathan hinterließ seinen Bruder Simon in der Stadt, und er zog aus ins Land, und kam mit einer Anzahl.
 
 **66.** Und er schlug Odomer und seine Brüder, und die Söhne Phasiron, in ihrer Wohnung; und fieng an zu schlagen, und zog hinauf mit dem Kriegsvolck.
 
-**67.** Und Simon und die mit ihm waren giengen aus der Stadt heraus, und verbrennte die Kriegs⸗Maschinen.
+**67.** Und Simon und die mit ihm waren giengen aus der Stadt heraus, und verbrennte die Kriegs-Maschinen.
 
 **68.** Und sie fochten gegen Bacchidem, und er ward von ihnen geschlagen, und sie trieben ihn sehr in die Enge, so daß sein Anschlag und Auszug vergeblich war.
 
@@ -6308,7 +6308,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **1.** Und im hundert und sechzigsten Jahr kam Alexander, des Antiochi, (der den Zunamen hat) Epiphanes, (vorgegebener Sohn,) herauf, und nahm Ptolemais ein, und sie nahmen ihn auf, und er regirte daselbst als König.
 
-**2.** Und der König Demetrius hörte es, und versammlete eine sehr grose Kriegs⸗Macht, und zog aus ihm entgegen zum Streit.
+**2.** Und der König Demetrius hörte es, und versammlete eine sehr grose Kriegs-Macht, und zog aus ihm entgegen zum Streit.
 
 **3.** Und Demetrius sandte an Jonathan Briefe mit friedsamen Worten, um ihn gros zu machen.
 
@@ -6326,7 +6326,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **10.** Und Jonathan wohnete zu Jerusalem, und fieng an zu bauen und die Stadt zu erneuern.
 
-**11.** Und er sprach zu den Werckleuten, daß sie die Mauren sollten bauen, und den Berg Sion rings⸗umher aus Quader⸗Steinen, zur Bevestigung. Und sie thaten also.
+**11.** Und er sprach zu den Werckleuten, daß sie die Mauren sollten bauen, und den Berg Sion rings-umher aus Quader-Steinen, zur Bevestigung. Und sie thaten also.
 
 **12.** Und die Fremdlinge, die in den Vestungen waren, die Bacchides gebauet hatte, flohen:
 
@@ -6336,7 +6336,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **15.** Und der König Alexander hörte die Verheissungen, die Demetrius dem Jonathan gesandt hatte; und man hatte ihm auch die Kriege und männliche Thaten erzehlt, die er und seine Brüder gethan hatten, und die Arbeit, die sie ausgestanden hatten.
 
-**16.** Und er sprach: Sollten wir einen solchen Mann wol finden? So wollen wir ihn nun zu unserm Freund und Bunds⸗Genossen machen.
+**16.** Und er sprach: Sollten wir einen solchen Mann wol finden? So wollen wir ihn nun zu unserm Freund und Bunds-Genossen machen.
 
 **17.** Und er schrieb Briefe, und sandte sie an ihn, mit diesem Inhalt:
 
@@ -6344,7 +6344,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **19.** Wir haben von dir gehöret, daß du ein mächtiger Mann seyest an Stärcke, und daß du bequem seyest unser Freund zu seyn.
 
-**20.** Und nun setzen wir dich heute zum Hohenpriester deines Volcks, und daß man dich des Königs Freund nennen soll. Und er sandte ihm ein Purpur⸗Kleid und eine göldene Crone; (dabey sagend:) daß du es mit uns haltest, und Freundschafft mit uns unterhaltest.
+**20.** Und nun setzen wir dich heute zum Hohenpriester deines Volcks, und daß man dich des Königs Freund nennen soll. Und er sandte ihm ein Purpur-Kleid und eine göldene Crone; (dabey sagend:) daß du es mit uns haltest, und Freundschafft mit uns unterhaltest.
 
 **21.** Und Jonathan zog den heiligen Rock an im siebenden Monat des hundert und sechzigsten Jahrs, auf das Fest der Lauberhütten: und er versammlete Kriegsvolck, und machte viel Waffen bereit.
 
@@ -6364,19 +6364,19 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **29.** Und nun spreche ich euch frey, und entschlage euch zu gefallen alle die Juden von den Zöllen und der Aufflag auf das Saltz, und von den Cronen, und vor das dritte Theil der Saat:
 
-**30.** Und vor die Hälffte der Baum⸗Früchten, die mir zu empfangen gebührt, erlasse ich von dem heutigen Tag an und hinfort, um sie zu empfangen von dem Lande Juda, und von den drey Gerichten, die darbey gefügt sind, von dem Land Samarien und Galiläa: und (das) von dem heutigen Tag an bis zu ewiger Zeit.
+**30.** Und vor die Hälffte der Baum-Früchten, die mir zu empfangen gebührt, erlasse ich von dem heutigen Tag an und hinfort, um sie zu empfangen von dem Lande Juda, und von den drey Gerichten, die darbey gefügt sind, von dem Land Samarien und Galiläa: und (das) von dem heutigen Tag an bis zu ewiger Zeit.
 
 **31.** Und Jerusalem soll heilig und frey seyn mit ihren Grentzen und Zehenden und Zöllen.
 
-**32.** Ich lasse auch die Macht über die Burg zu Jerusalem, und gebe sie dem Hohen⸗Priester, daß er mag Männer in dieselbige stellen, die er selber wird ausgelesen haben, um sie zu bewahren.
+**32.** Ich lasse auch die Macht über die Burg zu Jerusalem, und gebe sie dem Hohen-Priester, daß er mag Männer in dieselbige stellen, die er selber wird ausgelesen haben, um sie zu bewahren.
 
 **33.** Und alle Seele der Juden, die aus dem Land Juda gefangen weggeführet worden in mein gantzes Königreich, lasse ich frey umsonst. Und allen sollen die Schatzungen nachgelassen werden, auch von ihrem Vieh.
 
-**34.** Und alle Festtage und Sabbathe und Neumonden, und (andere) bestimmte Tage, und drey Tage vor dem Fest, und drey Tage nach dem Fest, alle diese Tage sollen allen Juden, die in meinem Reich sind, Tage der Zoll⸗Freyheit und Erlassung seyn.
+**34.** Und alle Festtage und Sabbathe und Neumonden, und (andere) bestimmte Tage, und drey Tage vor dem Fest, und drey Tage nach dem Fest, alle diese Tage sollen allen Juden, die in meinem Reich sind, Tage der Zoll-Freyheit und Erlassung seyn.
 
 **35.** Und niemand soll Macht haben etwas (wider sie) zu handeln, oder iemand von ihnen zu verunruhigen, über einigerley Sache.
 
-**36.** Und aus den Juden sollen bis dreyssig⸗tausend Mann zu Kriegsleuten des Königs angeschrieben werden; und man soll ihnen Geschencke geben, wie es allen Kriegsleuten des Königs zukommt: und aus ihnen sollen einige in die grose Vestungen des Königs gestellt werden.
+**36.** Und aus den Juden sollen bis dreyssig-tausend Mann zu Kriegsleuten des Königs angeschrieben werden; und man soll ihnen Geschencke geben, wie es allen Kriegsleuten des Königs zukommt: und aus ihnen sollen einige in die grose Vestungen des Königs gestellt werden.
 
 **37.** Und aus denselben sollen gestellt werden über die Geschäffte des Königreichs, da es an Treue gelegen ist. Und die über sie sind und die Obersten sollen aus ihnen seyn, und nach ihren Gesetzen wandeln, gleichwie der König auch im Land Juda befohlen hat.
 
@@ -6388,19 +6388,19 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **41.** Und allen Ueberschuß (Rückstand), so (die Verwalter noch) nicht gegeben haben von den Gebühren, wie in den ersten Jahren, sollen sie von nun an geben zu den Wercken des Hauses.
 
-**42.** Und über dieses die fünff⸗tausend Seckel Silbers, die sie empfiengen von den Einkünfften, wie in den ersten Jahren, von den jährlichen Rechnungen des Heiligthums, diese werden auch nachgelassen; dieweil dieselbigen den Priestern zugehören, die den Dienst thun.
+**42.** Und über dieses die fünff-tausend Seckel Silbers, die sie empfiengen von den Einkünfften, wie in den ersten Jahren, von den jährlichen Rechnungen des Heiligthums, diese werden auch nachgelassen; dieweil dieselbigen den Priestern zugehören, die den Dienst thun.
 
 **43.** Und alle die in den Tempel fliehen werden, der zu Jerusalem ist, und in allen Grentzen desselben das Recht des Königs, und was es für Sachen seyn mögen, schuldig sind; die sollen frey gesprochen seyn, und alles was sie haben in meinem Königreich.
 
 **44.** Und zu dem Aufbauen und Erneuern der Wercke des Heiligthums sollen auch aus der Rechnung des Königs die Kosten gegeben werden.
 
-**45.** Und zu dem Aufbauen der Mauren Jerusalems, und sie rings⸗umher zu bevestigen, sollen auch aus der Rechnung des Königs die Kosten gegeben werden: deßgleichen auch daß die Mauren die in Judäa sind gebauet werden.
+**45.** Und zu dem Aufbauen der Mauren Jerusalems, und sie rings-umher zu bevestigen, sollen auch aus der Rechnung des Königs die Kosten gegeben werden: deßgleichen auch daß die Mauren die in Judäa sind gebauet werden.
 
 **46.** Als aber Jonathan und das Volck diese Worte gehöret hatten, glaubten sie denselben nicht, und nahmen sie auch nicht an; weil sie der grosen Bosheit eingedenck waren, die er in Israel verübet, und wie sehr er sie gedränget hatte.
 
 **47.** Und sie hatten ein Wolgefallen an Alexandro, dieweil derselbe ihnen der erste Anleiter zu friedlichen Worten gewesen: und sie hielten es mit ihm vor allezeit.
 
-**48.** Und der König Alexander versammlete eine grose Kriegs⸗Macht, und lagerte sich gegen Demetrium über.
+**48.** Und der König Alexander versammlete eine grose Kriegs-Macht, und lagerte sich gegen Demetrium über.
 
 **49.** Und die zwey Könige kamen an einander im Streit, und das Lager Demetrii nahm die Flucht, und Alexander verfolgte ihn, und ward ihnen überlegen.
 
@@ -6428,13 +6428,13 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **61.** Und es versammleten sich wider ihn gifftige Männer aus Israel, gottlose Männer, um wider ihn einzukommen: und der König achtete nicht auf sie.
 
-**62.** Ja der König befahl, daß man dem Jonathan seine Kleider ausziehen, und ihm ein Purpur⸗Kleid anthun sollte: und sie thaten also. Und der König setzte ihn bey sich.
+**62.** Ja der König befahl, daß man dem Jonathan seine Kleider ausziehen, und ihm ein Purpur-Kleid anthun sollte: und sie thaten also. Und der König setzte ihn bey sich.
 
 **63.** Und er sprach zu seinen Fürsten: Gehet mit ihm hinaus mitten in die Stadt, und rufet aus, daß niemand klagend wider ihn einkomme wegen einiger Sache, daß ihn auch niemand verunruhige wegen einiges Dings.
 
 **64.** Und es geschahe, als die Verkläger seine Herrlichkeit sahen, wie man ausgerufen, und daß ihm ein Purpurkleid angethan worden, so flohen sie alle.
 
-**65.** Und der König machte ihn herrlich, und schrieb ihn unter seine fürnehmste Freunde, und setzte ihn zu einem Kriegs⸗Obersten und Theilhaber der Regirung.
+**65.** Und der König machte ihn herrlich, und schrieb ihn unter seine fürnehmste Freunde, und setzte ihn zu einem Kriegs-Obersten und Theilhaber der Regirung.
 
 **66.** Und Jonathan kehrte wieder nach Jerusalem mit Friede und Freude.
 
@@ -6442,7 +6442,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **68.** Und der König Alexander hörte es, und wurde sehr betrübt, und kehrte wieder nach Antiochien.
 
-**69.** Und Demetrius bestellte Apollonium, der über Cölesyrien gesetzt war, und versammlete eine grose Kriegs⸗Macht, und lagerte sich zu Jamnia; und sandte zu Jonathan dem Hohenpriester, und sprach:
+**69.** Und Demetrius bestellte Apollonium, der über Cölesyrien gesetzt war, und versammlete eine grose Kriegs-Macht, und lagerte sich zu Jamnia; und sandte zu Jonathan dem Hohenpriester, und sprach:
 
 **70.** Willt du allein dich wider uns erheben? Ich aber bin zum Gelächter und zum Spott worden um deinet willen. Und warum masest du dir Gewalt an wider uns in den Bergen?
 
@@ -6450,15 +6450,15 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **72.** Frage und lerne, wer ich bin, und die andern, die uns helffen! und sie (werden zur Antwort) sagen: Euer Fuß wird keinen vesten Stand haben für unserm Angesicht; dann deine Väter sind in ihrem eigenen Land zweymal in die Flucht geschlagen worden.
 
-**73.** Und nun wirst du nicht bestehen können gegen die Reuterey und eine so grose Kriegs⸗Macht in dem flachen Feld, da kein Stein noch Fels ist, noch ein Ort zu fliehen.
+**73.** Und nun wirst du nicht bestehen können gegen die Reuterey und eine so grose Kriegs-Macht in dem flachen Feld, da kein Stein noch Fels ist, noch ein Ort zu fliehen.
 
-**74.** Als aber Jonathan die Worte Apollonii hörte, ward er in seinem Gemüth beweget; und er erwählete zehen⸗tausend Mann, und zog aus von Jerusalem: und Simon sein Bruder begegnete ihm, um ihm zu helffen.
+**74.** Als aber Jonathan die Worte Apollonii hörte, ward er in seinem Gemüth beweget; und er erwählete zehen-tausend Mann, und zog aus von Jerusalem: und Simon sein Bruder begegnete ihm, um ihm zu helffen.
 
 **75.** Und er lagerte sich vor Joppe: und sie schlossen ihn von der Stadt aus, dieweil eine Besatzung Apollonii in Joppe war; und sie bestürmten sie.
 
 **76.** Und die von der Stadt thaten auf, dieweil sie sich fürchteten: und Jonathan bemächtigte sich (also) Joppe.
 
-**77.** Und Apollonius hörte es, und kam mit einem Lager von drey⸗tausend Reutern und vielem Kriegsvolck.
+**77.** Und Apollonius hörte es, und kam mit einem Lager von drey-tausend Reutern und vielem Kriegsvolck.
 
 **78.** Und er zog nach Azot, als ob er dadurch wollte reysen; und auf einmal zog er in das flache Feld, dieweil er eine Menge an Reuterey hatte, und sich darauf verließ.
 
@@ -6470,11 +6470,11 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **82.** Und Simon brachte sein Kriegsvolck hervor, und grieff den Haufen des Fußvolcks an; dann die Reuterey war abgemattet: und sie wurden von ihm geschlagen, und flohen.
 
-**83.** Und die Reuterey ward zerstreuet in dem flachen Feld, und sie flohen nach Azot, und giengen in Bethdagon, ihr Götzen⸗Haus, ein, um errettet zu werden.
+**83.** Und die Reuterey ward zerstreuet in dem flachen Feld, und sie flohen nach Azot, und giengen in Bethdagon, ihr Götzen-Haus, ein, um errettet zu werden.
 
-**84.** Und Jonathan verbrannte Azot und die Städte rings⸗umher, und nahm ihren Raub weg: auch verbrennte er den Tempel Dagons, und die zusammen in denselben geflohen waren, mit Feur.
+**84.** Und Jonathan verbrannte Azot und die Städte rings-umher, und nahm ihren Raub weg: auch verbrennte er den Tempel Dagons, und die zusammen in denselben geflohen waren, mit Feur.
 
-**85.** Und deren die durchs Schwerdt gefallen sind, samt denen die verbrannt worden, waren bey acht⸗tausend Mann.
+**85.** Und deren die durchs Schwerdt gefallen sind, samt denen die verbrannt worden, waren bey acht-tausend Mann.
 
 **86.** Und Jonathan brach von dannen auf, und lagerte sich vor Ascalon: und die von der Stadt kamen heraus ihm entgegen, mit groser Herrlichkeit.
 
@@ -6486,7 +6486,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 ### Das XI. Capitel
 
-*Ptolemäi Einfluß in die Syrischen Händel: Demetrius und Antiochus, zwey neu⸗einkommende Könige in Syrien.*
+*Ptolemäi Einfluß in die Syrischen Händel: Demetrius und Antiochus, zwey neu-einkommende Könige in Syrien.*
 
 **1.** Und der König in Egypten versammlete viel Kriegsvolck, wie da ist der Sand am Ufer des Meers, und viel Schiffe, und suchte das Königreich Alexandri mit List zu bemächtigen, und dasselbige zu seinem Reich hinzuzuthun.
 
@@ -6526,7 +6526,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **19.** Und Demetrius regirte als König im hundert und sieben und sechzigsten Jahr.
 
-**20.** In denselbigen Tagen versammlete Jonathan die aus Judäa, um die Burg zu Jerusalem einzunehmen, und machte viel Kriegs⸗Maschinen gegen dieselbe.
+**20.** In denselbigen Tagen versammlete Jonathan die aus Judäa, um die Burg zu Jerusalem einzunehmen, und machte viel Kriegs-Maschinen gegen dieselbe.
 
 **21.** Und einige gottlose Männer, die ihr eigen Volck haßten, reyseten hin zum König, und verkündigten ihm, daß Jonathan die Burg belagerte.
 
@@ -6540,7 +6540,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **26.** Und der König that ihm, wie ihm die (Könige) gethan hatten, die vor ihm gewesen waren, und erhöhete ihn in Gegenwart aller seiner Freunde.
 
-**27.** Und er bestätigte ihm das Hohe⸗Priesterthum, und alle andere Sachen, womit er zuvor war geehrt gewesen, und machte ihn zum Obersten von seinen vornehmsten Freunden.
+**27.** Und er bestätigte ihm das Hohe-Priesterthum, und alle andere Sachen, womit er zuvor war geehrt gewesen, und machte ihn zum Obersten von seinen vornehmsten Freunden.
 
 **28.** Und Jonathan ersuchte den König, daß er Judäam und die drey Herrschafften und die Landschafft Samarien vom Tribut mögte frey machen, und verhieß ihm dreyhundert Talente.
 
@@ -6554,9 +6554,9 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **33.** Wir haben beschlossen, dem Volck der Juden, die unsere Freunde sind, und beobachten was gegen uns recht ist, Gutes zu thun, vonwegen ihrer Gutwilligkeit gegen uns.
 
-**34.** (Darum) haben wir ihnen bestätigt zu Grentzen Judäa die drey Gerichtbarkeiten (oder Vogteyen), Afärema und Lydda und Ramathem, welche dem Jüdischen Land zugelegt worden von der Landschafft Samariä: und alles was zu denselbigen gehört, (geben wir) an alle die zu Jerusalem opffern: (und das) anstatt der königlichen Renten, welche der König zuvor von ihnen jährlich empfieng, von den Gewächsen der Erde und von den Baum⸗Früchten.
+**34.** (Darum) haben wir ihnen bestätigt zu Grentzen Judäa die drey Gerichtbarkeiten (oder Vogteyen), Afärema und Lydda und Ramathem, welche dem Jüdischen Land zugelegt worden von der Landschafft Samariä: und alles was zu denselbigen gehört, (geben wir) an alle die zu Jerusalem opffern: (und das) anstatt der königlichen Renten, welche der König zuvor von ihnen jährlich empfieng, von den Gewächsen der Erde und von den Baum-Früchten.
 
-**35.** Auch die andern Dinge, die uns zukommen, von Zehenden, und von Zöllen, die uns zukommen, und die Saltz⸗Lachen, und die uns zukommende Cronen, alles wollen wir ihnen von nun an vergönnet (und nachgelassen) haben.
+**35.** Auch die andern Dinge, die uns zukommen, von Zehenden, und von Zöllen, die uns zukommen, und die Saltz-Lachen, und die uns zukommende Cronen, alles wollen wir ihnen von nun an vergönnet (und nachgelassen) haben.
 
 **36.** Und auch nicht ein einiges von diesen Dingen soll von nun an bis zu aller Zeit zunichtgemacht werden.
 
@@ -6574,7 +6574,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **43.** Du wirst dann nun wol thun, wann du mir Männer schicken wirst, die mir helffen streiten, dieweil all mein Kriegsvolck abgefallen ist.
 
-**44.** Und Jonathan sandte ihm drey⸗tausend tapffere Männer nach Antiochien: und sie kamen zum König, und der König ward erfreuet über ihrer Ankunfft.
+**44.** Und Jonathan sandte ihm drey-tausend tapffere Männer nach Antiochien: und sie kamen zum König, und der König ward erfreuet über ihrer Ankunfft.
 
 **45.** Und die aus der Stadt versammleten sich mitten in der Stadt, bey hundert und zwantzig tausend Mann, und wollten den König aus dem Weg räumen.
 
@@ -6582,7 +6582,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **47.** Und der König rief die Juden zu hülff; und sie versammleten sich allesamt zu ihm, und zerstreueten sich durch die Stadt.
 
-**48.** Und sie tödteten an demselbigen Tag bey hundert⸗tausend in der Stadt, und steckten die Stadt in Brand, bekamen auch eine grose Beute an demselbigen Tag, und retteten den König.
+**48.** Und sie tödteten an demselbigen Tag bey hundert-tausend in der Stadt, und steckten die Stadt in Brand, bekamen auch eine grose Beute an demselbigen Tag, und retteten den König.
 
 **49.** Und da die von der Stadt sahen, daß die Juden sich der Stadt bemächtiget hatten, wie sie wollten; waren sie schwach in ihren Gedancken, und schryen zum König mit Flehen, und sprachen:
 
@@ -6602,7 +6602,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **57.** Und der junge Antiochus schrieb an Jonathan, und sprach: Ich bestätige dir das Hohepriesterthum, und setze dich über die vier Herrschafften, daß du von des Königs Freunden seyest.
 
-**58.** Und er sandte ihm göldene Gefässe zum Dienst, und gab ihm Macht aus göldenen Geschirren zu trincken, und ein Purpur⸗Kleid zu tragen, und eine göldene Spange zu haben.
+**58.** Und er sandte ihm göldene Gefässe zum Dienst, und gab ihm Macht aus göldenen Geschirren zu trincken, und ein Purpur-Kleid zu tragen, und eine göldene Spange zu haben.
 
 **59.** Und seinen Bruder Simon setzte er zum Obersten von der Leiter Tyri an bis an die Grentzen Egypti.
 
@@ -6634,7 +6634,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **73.** Und die Flüchtigen so bey ihm waren sahen es, und kehrten wieder um zu ihm, und verfolgten sie mit ihm bis gen Kades, bis zu ihrem Lager, und sie lagerten sich alda.
 
-**74.** Und es fielen an demselben Tag von den Fremden bey drey⸗tausend Mann: und Jonathan kehrte wieder nach Jerusalem.
+**74.** Und es fielen an demselben Tag von den Fremden bey drey-tausend Mann: und Jonathan kehrte wieder nach Jerusalem.
 
 ### Das XII. Capitel
 
@@ -6692,7 +6692,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **26.** Und er sandte Kundschaffter in sein (oder ihr) Lager, und sie kamen wieder, und verkündigten ihm, daß sie es also anordnen, um sie des nachts zu überfallen.
 
-**27.** Als nun die Sonne untergegangen war, befahl Jonathan denen die bey ihm waren, daß sie wacheten, und sich in den Waffen die gantze Nacht zum Streit bereit hielten: und er stellte Vor⸗Wachten aus rings um das Lager.
+**27.** Als nun die Sonne untergegangen war, befahl Jonathan denen die bey ihm waren, daß sie wacheten, und sich in den Waffen die gantze Nacht zum Streit bereit hielten: und er stellte Vor-Wachten aus rings um das Lager.
 
 **28.** Und die Feinde höreten, daß Jonathan und die bey ihm waren zum Streit bereit wären, und furchten sich, und wurden zaghafft in ihren Hertzen: und sie zündeten grose Feur an in ihrem Lager, (und zogen darvon.)
 
@@ -6704,7 +6704,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **32.** Und er brach auf, und kam gen Damascum, und zog durch das gantze Land herum.
 
-**33.** Und Simon zog aus und durchzog (das Land) bis gen Ascalon und die nächst⸗gelegenen Vestungen; und er lenckete sich aus gen Joppe, und nahm sie ein.
+**33.** Und Simon zog aus und durchzog (das Land) bis gen Ascalon und die nächst-gelegenen Vestungen; und er lenckete sich aus gen Joppe, und nahm sie ein.
 
 **34.** Dann er hatte gehört, daß sie die Vestung an die, so es mit Demetrio hielten, übergeben wollten: und er legte eine Besatzung dahin, daß sie dieselbe bewahreten.
 
@@ -6720,9 +6720,9 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **40.** Und er besorgte, daß Jonathas ihm (solches) wol vielleicht nicht mögte zulassen, und daß er etwa mögte wider ihn mit Krieg angehen; und suchte Gelegenheit den Jonathan zu greiffen, daß er ihn ums Leben bringen mögte.
 
-**41.** Und er brach auf, und kam gen Bethsan: und Jonathas zog aus ihm entgegen, mit vierzig⸗tausend Mann, die zum Streit ausgelesen waren, und kam (auch) gen Bethsan.
+**41.** Und er brach auf, und kam gen Bethsan: und Jonathas zog aus ihm entgegen, mit vierzig-tausend Mann, die zum Streit ausgelesen waren, und kam (auch) gen Bethsan.
 
-**42.** Und als Tryfon sahe, daß er mit einer grosen Kriegs⸗Macht da war, förchtete er sich, die Hände an ihn zu legen.
+**42.** Und als Tryfon sahe, daß er mit einer grosen Kriegs-Macht da war, förchtete er sich, die Hände an ihn zu legen.
 
 **43.** Und er empfieng ihn herrlich, und befahl ihn allen seinen Freunden, und gab ihm Geschencke, und befahl seinen Freunden und seinem Kriegsvolck, daß sie ihm gehorchen sollten wie ihm selbst.
 
@@ -6732,7 +6732,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **46.** Und er glaubte ihm, und that wie er sagte; und schickte das Kriegsvolck fort, und sie zogen ins Land Juda.
 
-**47.** Er behielt aber drey⸗tausend Mann bey sich zurück, wovon er zwey⸗tausend nach Galiläa gehen ließ, tausend aber zogen mit ihm.
+**47.** Er behielt aber drey-tausend Mann bey sich zurück, wovon er zwey-tausend nach Galiläa gehen ließ, tausend aber zogen mit ihm.
 
 **48.** Als aber Jonathas in Ptolemais eingekommen war, schlossen die von Ptolemais die Thore zu, und grieffen ihn, und tödteten mit dem Schwerdt alle die mit ihm hineingekommen waren.
 
@@ -6752,7 +6752,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 *Jonathas Tod, und Simons Nachfolge und Thaten.*
 
-**1.** Und Simon hörete, daß Tryfon eine grose Kriegs⸗Macht versammlete, um ins Land Juda zu kommen, und dasselbige unterzudrucken.
+**1.** Und Simon hörete, daß Tryfon eine grose Kriegs-Macht versammlete, um ins Land Juda zu kommen, und dasselbige unterzudrucken.
 
 **2.** Und da er sahe, daß das Volck voller Furcht und Zittern war, gieng er hinauf gen Jerusalem, und versammlete das Volck,
 
@@ -6772,7 +6772,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **10.** Und er versammlete alle streitbare Männer, und eilete die Mauren Jerusalems zu vollführen, und bevestigte dieselbe ringsumher.
 
-**11.** Und er sandte Jonathan, den Sohn Absaloms, und mit ihm eine hinlängliche Kriegs⸗Macht, nach Joppe: und er vertrieb aus derselben die darin waren, und blieb alda in derselben.
+**11.** Und er sandte Jonathan, den Sohn Absaloms, und mit ihm eine hinlängliche Kriegs-Macht, nach Joppe: und er vertrieb aus derselben die darin waren, und blieb alda in derselben.
 
 **12.** Und Tryfon brach auf von Ptolemais mit einer grosen Macht, willens in das Land Juda einzumarschiren; und Jonathas war in der Bewahrung bey ihm.
 
@@ -6808,7 +6808,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **28.** Und er setzte darauf sieben zugespitzte Seulen, eine gegen der andern, dem Vater, und der Mutter, und den vier Brüdern.
 
-**29.** Und bey dieselbigen machte er Gebäue, da er grose Pfeiler umher setzte, und machte auf die Pfeiler allerley Kriegs⸗Waffen, zu einem ewigen Namen, und neben den Waffen eingehauene Schiffe, daß sie von allen mögten gesehen werden, die auf dem Meer führen.
+**29.** Und bey dieselbigen machte er Gebäue, da er grose Pfeiler umher setzte, und machte auf die Pfeiler allerley Kriegs-Waffen, zu einem ewigen Namen, und neben den Waffen eingehauene Schiffe, daß sie von allen mögten gesehen werden, die auf dem Meer führen.
 
 **30.** Diß ist das Grab, das er zu Modin gemacht hat, (welches noch ist) bis auf diesen Tag.
 
@@ -6822,9 +6822,9 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **35.** Und der König Demetrius sandte ihm nach diesen Worten; und antwortete ihm, und schrieb ihm diesen Brief:
 
-**36.** Der König Demetrius wünschet Simon dem Hohen⸗Priester und Freund der Könige, und den Eltesten, und dem Jüdischen Volck, alles Wolergehen!
+**36.** Der König Demetrius wünschet Simon dem Hohen-Priester und Freund der Könige, und den Eltesten, und dem Jüdischen Volck, alles Wolergehen!
 
-**37.** Die göldene Crone und das braune Purpur⸗Kleid, so ihr gesandt habt, haben wir empfangen; und sind bereit einen grosen Frieden mit euch zu machen, und denen zu schreiben die über die Schatzungen gesetzt sind, daß sie euch erlassen was wir erlassen.
+**37.** Die göldene Crone und das braune Purpur-Kleid, so ihr gesandt habt, haben wir empfangen; und sind bereit einen grosen Frieden mit euch zu machen, und denen zu schreiben die über die Schatzungen gesetzt sind, daß sie euch erlassen was wir erlassen.
 
 **38.** Und alles was wir euch zugesagt haben, das soll vest seyn: und die Vestungen, die ihr gebauet habt, sollen euer seyn.
 
@@ -6834,11 +6834,11 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **41.** Im hundert und siebenzigsten Jahr ward das Joch der Heyden von Israel weggenommen.
 
-**42.** Und das Volck Israels fieng an zu schreiben in ihren Handschrifften und Contract⸗Briefen: Im ersten Jahr unter Simon dem grosen Hohenpriester und Feld⸗Obersten und Fürsten der Juden.
+**42.** Und das Volck Israels fieng an zu schreiben in ihren Handschrifften und Contract-Briefen: Im ersten Jahr unter Simon dem grosen Hohenpriester und Feld-Obersten und Fürsten der Juden.
 
-**43.** In denselbigen Tagen lagerte sich (Simon) vor Gaza, und belagerte dieselbe ringsumher: und er machte einen Sturm⸗Thurn, und bracht den an die Stadt hinan, und schlug (stürmete, brach damit) einen Thurn, und nahm ihn ein.
+**43.** In denselbigen Tagen lagerte sich (Simon) vor Gaza, und belagerte dieselbe ringsumher: und er machte einen Sturm-Thurn, und bracht den an die Stadt hinan, und schlug (stürmete, brach damit) einen Thurn, und nahm ihn ein.
 
-**44.** Und die in dem Sturm⸗Thurn waren, sprungen heraus in die Stadt: und es entstund eine grose Bewegung in der Stadt.
+**44.** Und die in dem Sturm-Thurn waren, sprungen heraus in die Stadt: und es entstund eine grose Bewegung in der Stadt.
 
 **45.** Und die in der Stadt kamen mit Weibern und Kindern auf die Mauren, und zerriessen ihre Kleider, und schryen mit groser Stimm, und baten Simon, daß er ihnen die rechte Hand geben mögte;
 
@@ -6848,23 +6848,23 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **48.** Und er schaffte aus derselben alle Unreinigkeit, und setzte Männer darein zu wohnen, die das Gesetz hielten: und er bevestigte dieselbe, und baute sich selbst eine Wohnung darin.
 
-**49.** Die aber auf der Burg zu Jerusalem waren, wurden verhindert aus⸗ und einzugehen ins Land, zu kauffen und zu verkauffen: und sie lidten grose Hungers⸗Noth, daß ihrer viel Hungers starben.
+**49.** Die aber auf der Burg zu Jerusalem waren, wurden verhindert aus- und einzugehen ins Land, zu kauffen und zu verkauffen: und sie lidten grose Hungers-Noth, daß ihrer viel Hungers starben.
 
 **50.** Und sie schryen zu Simon, daß sie seine rechte Hand empfangen mögten: und er gab sie ihnen, und trieb sie von dar aus, und reinigte die Burg von den Befleckungen.
 
-**51.** Und er hielt seinen Einzug in dieselbige am drey und zwantzigsten des zweyten Monats im hundert und ein und siebenzigsten Jahr mit Loben und Palm⸗Zweigen, und mit Citharen und mit Cymbeln und mit Lauten, und mit Lobgesängen und mit Liedern, dieweil ein groser Feind aus Israel war vertilget worden.
+**51.** Und er hielt seinen Einzug in dieselbige am drey und zwantzigsten des zweyten Monats im hundert und ein und siebenzigsten Jahr mit Loben und Palm-Zweigen, und mit Citharen und mit Cymbeln und mit Lauten, und mit Lobgesängen und mit Liedern, dieweil ein groser Feind aus Israel war vertilget worden.
 
 **52.** Er verordnete auch, daß man diesen Tag jährlich mit Freuden begehen sollte.
 
 **53.** Und er bevestigte den Berg des Tempels, der neben der Burg war, und wohnete alda, beydes er selbst und die bey ihm waren.
 
-**54.** Und Simon sahe, daß sein Sohn Johannes nun ein Mann worden war, und setzte ihn zum Feld⸗Obersten über alles Kriegsvolck; und er wohnete in Gazara.
+**54.** Und Simon sahe, daß sein Sohn Johannes nun ein Mann worden war, und setzte ihn zum Feld-Obersten über alles Kriegsvolck; und er wohnete in Gazara.
 
 ### Das XIV. Capitel
 
-*Glückseliges Regiment Simons, des Fürsten und Hohen⸗Priesters der Juden.*
+*Glückseliges Regiment Simons, des Fürsten und Hohen-Priesters der Juden.*
 
-**1.** Und im hundert und zwey und siebenzigsten Jahr versammlete der König Demetrius seine Kriegs⸗Macht, und zog in Medien, um Hülffe an sich zu ziehen, daß er den Tryfon bekriegen könte.
+**1.** Und im hundert und zwey und siebenzigsten Jahr versammlete der König Demetrius seine Kriegs-Macht, und zog in Medien, um Hülffe an sich zu ziehen, daß er den Tryfon bekriegen könte.
 
 **2.** Und Arsaces, der König in Persien und Medien, hörete, daß Demetrius in seine Grentzen gekommen wäre, und sandte einen seiner Fürsten, daß er ihn lebendig greiffen sollte.
 
@@ -6880,7 +6880,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **8.** Und man bauete sein Land mit Frieden, und das Land gab seine Gewächse, und die Bäume des Feldes ihre Frucht.
 
-**9.** Die Alten sassen auf den Strassen; alle sprachen mit einander von guten Dingen: und die Jünglinge thaten herrliche und Kriegs⸗Kleider an.
+**9.** Die Alten sassen auf den Strassen; alle sprachen mit einander von guten Dingen: und die Jünglinge thaten herrliche und Kriegs-Kleider an.
 
 **10.** Den Städten schaffte er Proviant, und versahe sie mit Geräthschafft einer Vestung: so daß der Name seiner Herrlichkeit genennet wurde bis ans Aeusserste der Erden.
 
@@ -6896,13 +6896,13 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **16.** Und man hörete zu Rom, daß Jonathan gestorben wäre, und bis zu Sparta wurde es gehört: und sie wurden sehr betrübt.
 
-**17.** Da sie aber höreten, daß Simon an seine Statt war Hoher⸗Priester worden, und sich des Landes bemächtiget hätte, und der Städte die darin waren:
+**17.** Da sie aber höreten, daß Simon an seine Statt war Hoher-Priester worden, und sich des Landes bemächtiget hätte, und der Städte die darin waren:
 
 **18.** Schrieben sie an ihn auf ehernen Tafeln, die Freundschafft und Gemeinschafft der Waffen mit ihm zu erneuern, die sie mit Juda und Jonathan seinen Brüdern gemacht hatten.
 
 **19.** Und (diese Briefe) wurden für der Gemeinde zu Jerusalem verlesen. Und diß ist die Abschrifft des Briefs, den die Spartaner gesandt haben:
 
-**20.** Die Regenten und die Stadt der Spartaner wünschen Simon dem Hohen⸗Priester und den Eltesten und den Priestern und dem übrigen Volck der Juden, ihren Brüdern, alles Wolergehen.
+**20.** Die Regenten und die Stadt der Spartaner wünschen Simon dem Hohen-Priester und den Eltesten und den Priestern und dem übrigen Volck der Juden, ihren Brüdern, alles Wolergehen.
 
 **21.** Die Gesandten, die an unser Volck sind abgesandt worden, haben uns Nachricht gebracht von eurer Herrlichkeit und Ehre; und wir wurden erfreuet über ihre Ankunfft.
 
@@ -6922,7 +6922,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **29.** Daß Simon, der Sohn Mattathiä, von den Kindern Jaribs, und seine Brüder sich selbst in die Gefahr begeben, und den Feinden ihres Volcks Widerstand gethan haben, damit ihr Heiligthum und das Gesetz im Stand erhalten würden, und ihrem Volck grose Ehre erlanget haben.
 
-**30.** Und Jonathan versammlete ihr Volck, und ward ihr Hoher⸗Priester, und (hernach) zu seinem Volck hinzugethan.
+**30.** Und Jonathan versammlete ihr Volck, und ward ihr Hoher-Priester, und (hernach) zu seinem Volck hinzugethan.
 
 **31.** Und ihre Feinde wollten in ihr Land einfallen, um ihr Land zu verwüsten, und die Hände an ihr Heiligthum zu legen.
 
@@ -6930,23 +6930,23 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **33.** Er bevestigte auch die Städte des Jüdischen Landes, und Bethsura, die an den Grentzen des Jüdischen Landes war, da die Waffen der Feinde zuvor gewest waren, und er legte daselbst eine Besatzung hin von Jüdischen Männern.
 
-**34.** Er bevestigte auch Joppe, so am Meer gelegen, und Gazara, die an den Grentzen von Azot liegt, in welcher zuvor die Feinde gewohnet hatten, und er setzte Juden drein, um da zu wohnen, und alles, was zu Wieder⸗aufrichtung derselben dienlich war, das richtete er darinnen an.
+**34.** Er bevestigte auch Joppe, so am Meer gelegen, und Gazara, die an den Grentzen von Azot liegt, in welcher zuvor die Feinde gewohnet hatten, und er setzte Juden drein, um da zu wohnen, und alles, was zu Wieder-aufrichtung derselben dienlich war, das richtete er darinnen an.
 
-**35.** Und das Volck sahe die Treue Simons, und die Herrlichkeit, die er seinem Volck gedachte zuwegenzubringen, und sie setzten ihn zu ihrem Fürsten und Hohen⸗Priester, dieweil er alle diese Dinge gethan hatte, und vonwegen der Gerechtigkeit und Treue, die er seinem Volck bewiesen hatte, und daß er auf alle Weise sein Volck zu erhöhen gesucht hat.
+**35.** Und das Volck sahe die Treue Simons, und die Herrlichkeit, die er seinem Volck gedachte zuwegenzubringen, und sie setzten ihn zu ihrem Fürsten und Hohen-Priester, dieweil er alle diese Dinge gethan hatte, und vonwegen der Gerechtigkeit und Treue, die er seinem Volck bewiesen hatte, und daß er auf alle Weise sein Volck zu erhöhen gesucht hat.
 
-**36.** Es ist auch in seinen Tagen glücklich unter seinen Händen gegangen, daß die Heyden aus ihrem Land weggeschafft worden, und die in der Stadt Davids waren zu Jerusalem, die ihnen selbst eine Burg gemacht hatten, aus welcher sie herausfielen, und (alles) rund⸗um das Heiligthum verunreinigten, und eine grose Plage unter die Geheiligten brachten.
+**36.** Es ist auch in seinen Tagen glücklich unter seinen Händen gegangen, daß die Heyden aus ihrem Land weggeschafft worden, und die in der Stadt Davids waren zu Jerusalem, die ihnen selbst eine Burg gemacht hatten, aus welcher sie herausfielen, und (alles) rund-um das Heiligthum verunreinigten, und eine grose Plage unter die Geheiligten brachten.
 
 **37.** Und (Simon) setzte Jüdische Männer in dieselbe (Burg) zu wohnen, und bevestigte sie zur Sicherheit des Landes und der Stadt, und bauete die Mauren zu Jerusalem höher.
 
-**38.** Und der König Demetrius bestätigte ihm das Hohe⸗Priesterthum in allen Stücken.
+**38.** Und der König Demetrius bestätigte ihm das Hohe-Priesterthum in allen Stücken.
 
 **39.** Und er machte ihn zu einem von seinen Freunden, und verherrlichte ihn mit groser Herrlichkeit.
 
-**40.** Dann er hatte gehöret, daß die Juden von den Römern Freunde und Bunds⸗Genossen genennet wurden, und daß sie auch Simons Gesandten herrlich entgegen⸗gezogen wären.
+**40.** Dann er hatte gehöret, daß die Juden von den Römern Freunde und Bunds-Genossen genennet wurden, und daß sie auch Simons Gesandten herrlich entgegen-gezogen wären.
 
 **41.** Und daß es den Juden und den Priestern gefallen hätte, daß Simon ihr Fürst und Hoherpriester seyn sollte in Ewigkeit, bis daß der getreue Profet aufstehen würde.
 
-**42.** Daß er auch sollte über sie Feld⸗Oberster seyn; und daß er auch sollte Sorge tragen für das Heiligthum, daß durch ihn bestellet würden die desselben Dienste thun sollten: und (auch solche die die Aufsicht führten) über das Land, und über die Waffen, und über die Vestungen.
+**42.** Daß er auch sollte über sie Feld-Oberster seyn; und daß er auch sollte Sorge tragen für das Heiligthum, daß durch ihn bestellet würden die desselben Dienste thun sollten: und (auch solche die die Aufsicht führten) über das Land, und über die Waffen, und über die Vestungen.
 
 **43.** Und daß er für das Heiligthum (insonderheit, auch in dem übrigen,) Sorge tragen sollte: und daß ihm von allen Gehorsam sollte geleistet werden: und daß alle Handschrifften im Land unter seinem Namen sollten geschrieben werden: und daß er sich in Purpur zu kleiden und Gold zu tragen sollte berechtiget seyn.
 
@@ -6956,7 +6956,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **46.** Und das gantze Volck hielte vor gut, vestzusetzen, daß man dem Simon nach allen diesen Worten thun sollte.
 
-**47.** Und Simon nahm es an, und ließ sichs gefallen, Hoher⸗Priester und Feld⸗Oberster und Lands⸗Fürst über die Juden und Priester zu seyn, und allen vorzustehen.
+**47.** Und Simon nahm es an, und ließ sichs gefallen, Hoher-Priester und Feld-Oberster und Lands-Fürst über die Juden und Priester zu seyn, und allen vorzustehen.
 
 **48.** Und sie sagten, daß man diese Schrifft auf eherne Tafeln setzen, und dieselbigen im Umgang des Heiligthums an einem ansehnlichen Ort aufstellen sollte.
 
@@ -6966,11 +6966,11 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 *Antiochi und der Römer ungleiches Betragen gegen die Juden.*
 
-**1.** Und Antiochus der Sohn des Königs Demetrii sandte Briefe aus den Inseln des Meers an Simon, den Priester und Lands⸗Fürsten der Juden, und an das gantze Volck.
+**1.** Und Antiochus der Sohn des Königs Demetrii sandte Briefe aus den Inseln des Meers an Simon, den Priester und Lands-Fürsten der Juden, und an das gantze Volck.
 
-**2.** Und sie waren von diesem Inhalt: Der König Antiochus wünschet Simon, dem grosen Priester und Lands⸗Fürsten, und dem Volck der Juden, alles Wolergehen.
+**2.** Und sie waren von diesem Inhalt: Der König Antiochus wünschet Simon, dem grosen Priester und Lands-Fürsten, und dem Volck der Juden, alles Wolergehen.
 
-**3.** Dieweil (einige) schädliche Männer sich des Königreichs unserer Väter bemächtiget haben, so bin ich willens das Königreich wieder an mich zu bringen, damit ich es wieder herstelle, wie es zuvor war. Ich habe dann (zu dem Ende) eine Menge fremder Kriegsleute angenommen, und Kriegs⸗Schiffe zugerüstet.
+**3.** Dieweil (einige) schädliche Männer sich des Königreichs unserer Väter bemächtiget haben, so bin ich willens das Königreich wieder an mich zu bringen, damit ich es wieder herstelle, wie es zuvor war. Ich habe dann (zu dem Ende) eine Menge fremder Kriegsleute angenommen, und Kriegs-Schiffe zugerüstet.
 
 **4.** Ich will aber ausziehen durch (euer) Land, aufdaß ich diejenigen bekommen möge, die unser Land verderbet, und viele Städte in dem Königreich verwüstet haben.
 
@@ -6978,7 +6978,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **6.** Ich lasse dir auch zu, eine eigene Müntze vor dein Land zu schlagen.
 
-**7.** Jerusalem aber und das Heiligthum sollen frey seyn. Und alle Waffen (oder Kriegs⸗Rüstung) die du zubereitet hast, und die Vestungen die du gebauet hast, welche du innhast, die sollen dein verbleiben.
+**7.** Jerusalem aber und das Heiligthum sollen frey seyn. Und alle Waffen (oder Kriegs-Rüstung) die du zubereitet hast, und die Vestungen die du gebauet hast, welche du innhast, die sollen dein verbleiben.
 
 **8.** Und alles was man dem König schuldig ist, und alles was dem König zukommen soll, das soll dir erlassen seyn, von nun an und zu aller Zeit.
 
@@ -6992,13 +6992,13 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **13.** Und Antiochus lagerte sich für Dora, und mit ihm waren hundert und zwantzigtausend streitbare Männer, und acht tausend Reuter.
 
-**14.** Und er umringete die Stadt, und brachte die Schiffe vom Meer zusammen, und bedrängete die Stadt zu Land und zu Wasser, und ließ niemand aus⸗ oder eingehen.
+**14.** Und er umringete die Stadt, und brachte die Schiffe vom Meer zusammen, und bedrängete die Stadt zu Land und zu Wasser, und ließ niemand aus- oder eingehen.
 
 **15.** Und Numenius und die mit ihm waren kamen von Rom, die hatten Briefe an die Könige und an die Landschafften, in welchen diese Dinge geschrieben waren:
 
 **16.** Lucius, Bürgermeister der Römer, wünschet dem König Ptolemäo alles Wolergehen.
 
-**17.** Die Gesandten der Juden sind zu uns gekommen, die unsere Freunde und Bundsgenossen sind, die alte Freundschafft und Gemeinschafft der Waffen zu erneuern, welche von Simon dem Hohen⸗Priester und dem Volck der Juden gesandt worden.
+**17.** Die Gesandten der Juden sind zu uns gekommen, die unsere Freunde und Bundsgenossen sind, die alte Freundschafft und Gemeinschafft der Waffen zu erneuern, welche von Simon dem Hohen-Priester und dem Volck der Juden gesandt worden.
 
 **18.** Sie haben (uns) aber auch einen göldenen Schild gebracht von tausend Pfunden.
 
@@ -7006,17 +7006,17 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **20.** Wir haben aber gut gefunden, den Schild von ihnen anzunehmen.
 
-**21.** Wo nun einige schädliche Leute aus ihrem Land zu euch geflohen wären, so überliefert dieselben an Simon den Hohen⸗Priester, daß er dieselben abstrafe nach ihrem Gesetz.
+**21.** Wo nun einige schädliche Leute aus ihrem Land zu euch geflohen wären, so überliefert dieselben an Simon den Hohen-Priester, daß er dieselben abstrafe nach ihrem Gesetz.
 
 **22.** Diese Dinge hat er auch geschrieben an den König Demetrium, und an Attalum, und an Arathen, und an Arsacen:
 
 **23.** Und in alle Landschafften, auch Sampsaci, und an die Spartaner, und in Delos, und in Myndos, und in Sicyon, und in Carien, und in Samos, und in Pamfylien, und in Lycien, und in Halicarnassum, und in Rhodus, und in Faselis, und in Cos, und in Siden, und in Gortyna, und Cnidus, und Cypern, und Cyrenen.
 
-**24.** Die Abschrifft aber davon schrieben sie an Simon den Hohen⸗Priester.
+**24.** Die Abschrifft aber davon schrieben sie an Simon den Hohen-Priester.
 
-**25.** Aber der König Antiochus belagerte Dora zum andern mal, und setzte ihr mit aller Macht ohn Unterlaß zu, und machte Maschinen, und schloß den Tryfon ein, daß er weder ein⸗ noch ausgehen konte.
+**25.** Aber der König Antiochus belagerte Dora zum andern mal, und setzte ihr mit aller Macht ohn Unterlaß zu, und machte Maschinen, und schloß den Tryfon ein, daß er weder ein- noch ausgehen konte.
 
-**26.** Und Simon sandte ihm zwey⸗tausend auserlesene Männer, die ihm sollten helffen streiten, auch Silber und Gold, und viel Gefässe (oder Waffen, Gewehr).
+**26.** Und Simon sandte ihm zwey-tausend auserlesene Männer, die ihm sollten helffen streiten, auch Silber und Gold, und viel Gefässe (oder Waffen, Gewehr).
 
 **27.** Und er wollte solches nicht annehmen, sondern hebte alles auf was er zuvor mit ihm gemacht hatte, und kehrte sich von ihm ab.
 
@@ -7028,7 +7028,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **31.** Wo aber nicht, so gebet an dessen statt fünffhundert Talente Silbers, und für die Verwüstung, die ihr angerichtet habt, und für die Zölle der Oerter, noch andere fünffhundert Talente. Wo aber nicht, so wollen wir kommen, und euch mit Krieg überziehen.
 
-**32.** Und Athenobius, der Freund des Königs, kam gen Jerusalem, und sahe die Herrlichkeit Simons, und das Tresor mit Gold⸗ und Silberwerck, und viele Zurüstung, und kam ausser sich selbst (vor Verwunderung), und verkündigte ihm die Worte des Königs.
+**32.** Und Athenobius, der Freund des Königs, kam gen Jerusalem, und sahe die Herrlichkeit Simons, und das Tresor mit Gold- und Silberwerck, und viele Zurüstung, und kam ausser sich selbst (vor Verwunderung), und verkündigte ihm die Worte des Königs.
 
 **33.** Und Simon antwortete und sprach zu ihm: Wir haben weder ein fremd Land eingenommen, noch fremde Oerter innbehalten; sondern das Erbe unserer Väter. Von unsern Feinden aber ist es unrechtmässiger weise bey einiger Gelegenheit in ihre Gewalt gebracht worden.
 
@@ -7040,7 +7040,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **37.** Tryfon aber stieg in ein Schiff, und flohe nach Orthosias.
 
-**38.** Und der König setzte Cendebäum zu einem Kriegs⸗Obersten des Landes am Meer, und gab ihm Kriegsvolck zu Fuß und zu Pferd.
+**38.** Und der König setzte Cendebäum zu einem Kriegs-Obersten des Landes am Meer, und gab ihm Kriegsvolck zu Fuß und zu Pferd.
 
 **39.** Und er befahl ihm, daß er sich gegen Judäa lagern sollte; und er befahl ihm auch, daß er Cedron aufbauen sollte, und die Thore bevestigen, und daß er das Volck (der Juden) bekriegen sollte. Der König aber verfolgte den Tryfon.
 
@@ -7058,7 +7058,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **3.** Nun aber bin ich alt worden, und ihr seyt in den Jahren bequem zu (dem Werck) der Barmhertzigkeit. Seyt ihr an meiner und meines Bruders Statt, und ziehet aus, und streitet für unser Volck. Die Hülffe aber aus dem Himmel seye mit euch!
 
-**4.** Und er erwählete aus dem Land zwanzig⸗tausend streitbare Männer, und (einige) Reuter: und sie zogen auf Cendebäum los, und schliefen zu Modin.
+**4.** Und er erwählete aus dem Land zwanzig-tausend streitbare Männer, und (einige) Reuter: und sie zogen auf Cendebäum los, und schliefen zu Modin.
 
 **5.** Und nachdem sie des morgens früh aufgestanden, zogen sie ins flache Feld: und siehe eine grose Macht zu Fuß und zu Pferd kam ihnen entgegen; und zwischen ihnen war ein Bach.
 
@@ -7070,11 +7070,11 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **9.** Damals ward Judas, der Bruder Joannis, (auch) verwundt: Joannes aber verfolgte sie, bis er gen Cedron kam, welche (Cendebäus) gebauet hatte.
 
-**10.** Und sie flohen bis in die Thürne, die in dem Land von Azot waren; und er steckte dieselbe (Stadt) mit Feur in Brand: und es fielen aus ihnen (den Feinden) bey zwey⸗tausend Mann: und er kehrete wieder in das Land Juda mit Frieden.
+**10.** Und sie flohen bis in die Thürne, die in dem Land von Azot waren; und er steckte dieselbe (Stadt) mit Feur in Brand: und es fielen aus ihnen (den Feinden) bey zwey-tausend Mann: und er kehrete wieder in das Land Juda mit Frieden.
 
-**11.** Und Ptolemäus, der Sohn Abubi, war zum Kriegs⸗Obersten gesetzt über das Feld Jericho: und er hatte viel Silber und Gold.
+**11.** Und Ptolemäus, der Sohn Abubi, war zum Kriegs-Obersten gesetzt über das Feld Jericho: und er hatte viel Silber und Gold.
 
-**12.** Dann er war des Hohen⸗Priesters Tochtermann.
+**12.** Dann er war des Hohen-Priesters Tochtermann.
 
 **13.** Und sein Hertz erhub sich, und er wollte sich des Landes bemächtigen, und gieng mit listigen Gedancken um wider Simon und seine Söhne, um sie aus dem Weg zu räumen.
 
@@ -7098,7 +7098,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **23.** Und das übrige von den Geschichten Joannis, und von seinen Kriegen und seinen männlichen Thaten, die er mit Tapfferkeit ausgerichtet hat, und von dem Bau der Mauren, die er aufgeführet hat, und seinen (andern) Handlungen;
 
-**24.** Siehe das ist beschrieben in dem Buch von den Tagen seines Hohen⸗Priesterthums, von der Zeit an daß er nach seinem Vater Hoher⸗Priester worden.
+**24.** Siehe das ist beschrieben in dem Buch von den Tagen seines Hohen-Priesterthums, von der Zeit an daß er nach seinem Vater Hoher-Priester worden.
 
 ## Das II. Buch der Maccabäer
 
@@ -7120,7 +7120,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **7.** Als Demetrius König war, im hundert und neun und sechzigsten Jahr, haben wir Juden an euch geschrieben in der Drangsal und äussersten Noth, die über uns gekommen ist in diesen Jahren, von der Zeit an da Jason und die mit ihm waren von dem heiligen Land und Königreich sind abtrünnig worden:
 
-**8.** Und verbrannten die Vor⸗Pforte (oder den Vorhof), und vergossen unschuldig Blut. Und wir baten den HErrn, und wurden erhöret, und opfferten Schlacht⸗Opffer und Semmelmähl, und zündeten die Lampen an, und legten die (Schau⸗) Brode auf.
+**8.** Und verbrannten die Vor-Pforte (oder den Vorhof), und vergossen unschuldig Blut. Und wir baten den HErrn, und wurden erhöret, und opfferten Schlacht-Opffer und Semmelmähl, und zündeten die Lampen an, und legten die (Schau-) Brode auf.
 
 **9.** So haltet dann nun die Tage der Lauberhütten, im Monat Chasleu.
 
@@ -7130,17 +7130,17 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **12.** Dann er hat diejenigen, die (uns) in der heiligen Stadt bestritten, (von uns) ausgetrieben.
 
-**13.** Denn als der Oberste und seine Kriegs⸗Macht, die unüberwindlich zu seyn schien, in Persien gekommen war; sind sie erschlagen worden in dem Tempel (der Göttin) Nanaä, da die Priester Nanaä betrügliche Worte gebrauchten.
+**13.** Denn als der Oberste und seine Kriegs-Macht, die unüberwindlich zu seyn schien, in Persien gekommen war; sind sie erschlagen worden in dem Tempel (der Göttin) Nanaä, da die Priester Nanaä betrügliche Worte gebrauchten.
 
-**14.** Denn Antiochus war an den Ort gekommen, und seine Freunde mit ihm, als wollte er sie freyen (oder sich mit der Nanaä vermählen), aufdaß er das Gelt (aus dem Tempel) zur Morgen⸗Gabe (oder Heuraths⸗Gut) nehmen mögte.
+**14.** Denn Antiochus war an den Ort gekommen, und seine Freunde mit ihm, als wollte er sie freyen (oder sich mit der Nanaä vermählen), aufdaß er das Gelt (aus dem Tempel) zur Morgen-Gabe (oder Heuraths-Gut) nehmen mögte.
 
-**15.** Und als die Priester der Nanaä dasselbe hervor gelegt, und er mit etlich⸗wenigen in den Umgang des Tempels herbeygekommen war, schlossen sie den Tempel zu, nachdem Antiochus hineingegangen war.
+**15.** Und als die Priester der Nanaä dasselbe hervor gelegt, und er mit etlich-wenigen in den Umgang des Tempels herbeygekommen war, schlossen sie den Tempel zu, nachdem Antiochus hineingegangen war.
 
 **16.** Und sie thaten die verborgene Thür des Gewölbs auf, und wurffen mit Steinen, und tödteten den Obersten (mit den Seinen) wie durch einen Blitz, und hieben sie in Stücken, und hieben ihnen die Köpffe ab, und wurffen sie denen dar die draussen waren.
 
 **17.** In allem sey unser GOtt gepriesen, der die Gottlosen (zur Strafe) gegeben hat!
 
-**18.** Weil wir dann auf den fünff und zwantzigsten des Monats Chasleu die Reinigung des Tempels halten wollen, haben wir der Nothdurfft erachtet es euch bekannt zu machen, damit auch ihr es haltet wie das Fest der Lauberhütten und des Feurs: da Nehemias, nachdem er den Tempel und Altar gebauet hatte, ein Schlacht⸗Opffer geopffert hat.
+**18.** Weil wir dann auf den fünff und zwantzigsten des Monats Chasleu die Reinigung des Tempels halten wollen, haben wir der Nothdurfft erachtet es euch bekannt zu machen, damit auch ihr es haltet wie das Fest der Lauberhütten und des Feurs: da Nehemias, nachdem er den Tempel und Altar gebauet hatte, ein Schlacht-Opffer geopffert hat.
 
 **19.** Denn als unsere Väter in Persien geführet wurden, haben die gottsförchtigen Priester, so damals waren, heimlich vom Feur des Altars genommen, und haben es in der Höle eines Brunnens, der einen trockenen Grund (oder Boden) hatte, verborgen, worin sie es verwahret haben, so daß derselbe Ort iedermann unbekannt war.
 
@@ -7164,11 +7164,11 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **29.** Pflantze dein Volck (wieder) an deinen heiligen Ort, wie Moses gesagt hat.
 
-**30.** Die Priester aber sungen Lob⸗Gesänge (darunter, bis daß das Opffer verzehret war, hat Lutherus und die Lateinische Uebersetzung noch dabey).
+**30.** Die Priester aber sungen Lob-Gesänge (darunter, bis daß das Opffer verzehret war, hat Lutherus und die Lateinische Uebersetzung noch dabey).
 
 **31.** Wie aber das was zum Opffer gehörte verzehret war, hieß Nehemias das Wasser, so übergeblieben war, auf grose Steine giessen.
 
-**32.** Als aber dieses geschehen war, so ward eine Flamme angezündet: sie ward aber verzehret von dem Licht, welches vom Altar gegen⸗über schiene.
+**32.** Als aber dieses geschehen war, so ward eine Flamme angezündet: sie ward aber verzehret von dem Licht, welches vom Altar gegen-über schiene.
 
 **33.** Als aber die Sache offenbar, und dem König der Perser verkündiget wurde, daß an dem Ort, da die hinweggeführte Priester das Feur verborgen hatten, Wasser zum Vorschein gekommen wäre, von welchem auch die bey Nehemia gewesen das was zum Opffer gehöret geheiliget hätten:
 
@@ -7180,7 +7180,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 ### Das II. Capitel
 
-*Einige Nachricht aus gewissen Schrifften, auch von Verbergung verschiedener Tempel⸗Sachen. Eingang oder Vorrede des Buchs.*
+*Einige Nachricht aus gewissen Schrifften, auch von Verbergung verschiedener Tempel-Sachen. Eingang oder Vorrede des Buchs.*
 
 **1.** Man findet aber (auch) in den Schrifften, daß Jeremias der Profet, die so weggeführt wurden, geheissen habe, daß sie vom Feur sollten nehmen, wie angezeigt ist, und wie es der Profet denen die weggeführt sollten werden, befohlen hatte;
 
@@ -7190,7 +7190,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **4.** Es war aber (auch diß) in der Schrifft, daß der Profet, nachdem er durch eine göttliche Ansprach unterrichtet ward, geheissen habe, daß die Hütte und die Lade sollte mitfolgen: und wie er ausgieng auf den Berg, auf welchen Moses gestiegen war, und das Erbtheil GOttes beschauete.
 
-**5.** Und als Jeremias (dahin) kam, fand er ein Haus von einer Höle, und brachte die Hütte und die Lade und den Rauch⸗Altar dahinein, und verschloß die Thür.
+**5.** Und als Jeremias (dahin) kam, fand er ein Haus von einer Höle, und brachte die Hütte und die Lade und den Rauch-Altar dahinein, und verschloß die Thür.
 
 **6.** Und etliche von denen, die mitfolgten, kamen herbey, daß sie den Weg zeichneten (oder merckten); und konten (den Ort) nicht finden.
 
@@ -7238,7 +7238,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **28.** Gleichwie es einem, der eine grose Mahlzeit zubereitet, und den andern wolzuthun suchet, eben nichts leichtes ist: so wollen wir doch, um des Dancks willen von vielen, (die es mit Danck annehmen werden,) die Mühe gern auf uns nehmen.
 
-**29.** Die genaue Erzehlung (und breitere Verhandlung) einer ieglichen Sache (nach allen und ieden Umständen) wollen wir dann dem (Geschicht⸗) Schreiber überlassen, und dahin arbeiten, daß wir dem Entwurff des kurtzen Begriffs (oder Auszugs) nachfolgen.
+**29.** Die genaue Erzehlung (und breitere Verhandlung) einer ieglichen Sache (nach allen und ieden Umständen) wollen wir dann dem (Geschicht-) Schreiber überlassen, und dahin arbeiten, daß wir dem Entwurff des kurtzen Begriffs (oder Auszugs) nachfolgen.
 
 **30.** Dann gleichwie ein Zimmermann, der ein neues Haus bauen will, vor das gantze Gebäu Sorge tragen muß; der es aber zu erneuern und zu mahlen vornimmt, dasjenige aus (dencken und) forschen muß, was zur Auszierung dienlich ist: also dünckt mich, daß wir auch thun müssen.
 
@@ -7262,7 +7262,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **5.** Und weil er den Oniam nicht überwinden konte, so kam er zu Apollonio des Trasät Sohn, der zu derselben Zeit in Cölesyrien und Phönicien Statthalter war;
 
-**6.** Und gab (ihm) Nachricht, daß die Schatz⸗Kiste (oder Kammer) zu Jerusalem mit unsäglichem Gelt erfüllet wäre; so daß die Menge der vortrefflichen Dinge unzählig wäre, und dieselben zur Rechnung der Opffer nicht gehörten (noch angewendet würden): es wäre aber möglich (oder wol thunlich), daß solches unter des Königs Gewalt fiele (und gebracht würde).
+**6.** Und gab (ihm) Nachricht, daß die Schatz-Kiste (oder Kammer) zu Jerusalem mit unsäglichem Gelt erfüllet wäre; so daß die Menge der vortrefflichen Dinge unzählig wäre, und dieselben zur Rechnung der Opffer nicht gehörten (noch angewendet würden): es wäre aber möglich (oder wol thunlich), daß solches unter des Königs Gewalt fiele (und gebracht würde).
 
 **7.** Da nun Apollonius mit dem König zu reden kam, entdeckte er ihm, was ihm von dem Gelt angezeiget war. Er aber bestellte Heliodorum, der über das Gelt gesetzt war, und sandte ihn mit dem Befehl, daß er dasselbe Gelt von dannen bringen sollte.
 
@@ -7292,11 +7292,11 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **20.** Alle aber streckten die Hände gen Himmel aus, und verrichteten das Gebeht.
 
-**21.** Es war wol erbärmlich (zu sehen), wie das gemeine Volck unter einander vermischt darnieder lag, und in welcher Erwartung (der göttlichen Hülffe) der grose Hohe⸗Priester in seinen Aengsten war.
+**21.** Es war wol erbärmlich (zu sehen), wie das gemeine Volck unter einander vermischt darnieder lag, und in welcher Erwartung (der göttlichen Hülffe) der grose Hohe-Priester in seinen Aengsten war.
 
 **22.** So riefen sie nun den allmächtigen HErrn an, daß er dasjenige, welches (ihnen) anvertrauet war, denen die es anvertrauet hatten, in aller Sicherheit unversehrt bewahren wollte.
 
-**23.** Heliodorus aber suchte zu vollbringen was beschlossen war. Als er aber bereits alda bey der Schatz⸗Kiste (oder Kammer) mit den Trabanten (oder Hellebardirern) gegenwärtig war;
+**23.** Heliodorus aber suchte zu vollbringen was beschlossen war. Als er aber bereits alda bey der Schatz-Kiste (oder Kammer) mit den Trabanten (oder Hellebardirern) gegenwärtig war;
 
 **24.** So ließ der Printz der Geister und aller Macht (oder der dieselben unter seiner Gewalt hat) eine grose Erscheinung sehen: dergestalt daß alle diejenigen, die sich erkühnt hatten (da) zusammenzukommen, durch die Krafft GOttes darniedergeschlagen, in eine Ohnmacht und Furcht fielen.
 
@@ -7304,7 +7304,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **26.** Es erschienen auch für ihm noch zween andere Jünglinge, von besonderer Stärcke und sehr schön in Herrlichkeit, wie auch zierlich in Kleidung: die stunden auch (dem Heliodoro) zu beyden Seiten, und geisselten ihn unaufhörlich, so daß sie ihm viel Wunden schlugen.
 
-**27.** Als er aber plötzlich zur Erden fiel, und mit groser Finsterniß umfangen war; so rafften sie ihn zusammen auf, und setzten ihn auf einen Trag⸗Sessel:
+**27.** Als er aber plötzlich zur Erden fiel, und mit groser Finsterniß umfangen war; so rafften sie ihn zusammen auf, und setzten ihn auf einen Trag-Sessel:
 
 **28.** Der so eben kurtz vorher mit grosem Zulauf und allen Trabanten (oder Hellebardirern) in vorbesagte Schatzkammer eingegangen war, den trugen sie weg, als einen mit dem es so bestellt war, daß ihm mit keinen Waffen konte geholffen werden, und man die (Macht und) Herrschafft GOttes offenbarlich erkannte.
 
@@ -7312,13 +7312,13 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **30.** Sie (die Juden) aber preiseten den HErrn, daß er seinen eigenen Ort (dergestalt) verherrlicht hatte. Und der Tempel, der kurtz vorher voll Furcht und Verwirrung war, der ward, nachdem der allmächtige HErr (also) erschienen war, mit Freude und Frohlocken erfüllet.
 
-**31.** Etliche aber von des Heliodori Freunden baten Oniam alsobald, daß er den Allerhöchsten anrufen mögte, damit er ihm, der (bereits) in den letzten Athem⸗Zügen lag, das Leben mögte schencken.
+**31.** Etliche aber von des Heliodori Freunden baten Oniam alsobald, daß er den Allerhöchsten anrufen mögte, damit er ihm, der (bereits) in den letzten Athem-Zügen lag, das Leben mögte schencken.
 
 **32.** Weil nun auch der Hohepriester in Besorgung kam, der König mögte wol etwa auf den Argwohn kommen, als ob von den Juden ein böser Streich an dem Heliodoro wäre verübet (und vollbracht) worden, so brachte er ein Opffer vor des Manns Gesundheit.
 
-**33.** Da nun der Hohe⸗Priester die Versöhnung that, erschienen eben dieselbigen Jünglinge dem Heliodoro wieder, mit eben derselben Kleidung bekleidet, und sagten im Stehen: Sage dem Hohen⸗Priester Onia grosen Danck! dann um seinet willen hat dir der HErr das Leben geschencket.
+**33.** Da nun der Hohe-Priester die Versöhnung that, erschienen eben dieselbigen Jünglinge dem Heliodoro wieder, mit eben derselben Kleidung bekleidet, und sagten im Stehen: Sage dem Hohen-Priester Onia grosen Danck! dann um seinet willen hat dir der HErr das Leben geschencket.
 
-**34.** Du aber, der du aus dem Himmel bist gegeisselt worden, verkündige iedermann die mächtig⸗grose Krafft GOttes. Und als sie diß gesagt hatten, wurden sie unsichtbar.
+**34.** Du aber, der du aus dem Himmel bist gegeisselt worden, verkündige iedermann die mächtig-grose Krafft GOttes. Und als sie diß gesagt hatten, wurden sie unsichtbar.
 
 **35.** Heliodorus aber opfferte dem HErrn (auch), und that sehr grose Gelübde an den, der ihm das Leben erhalten hatte: und nachdem er den Oniam gegrüßt, (ihm gedancket, und Abschied von ihm genommen hatte,) zog er mit seinem Kriegsheer wieder zum König.
 
@@ -7326,7 +7326,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **37.** Als aber der König Heliodorum fragte; was für einer wol etwa mögte tüchtig (und bequem) seyn, um noch einmal nach Jerusalem gesandt zu werden? sprach er:
 
-**38.** Wann du einen Feind hast, oder der den Sachen (deines Reichs) heimlich nachstellt; so schicke ihn dahin: und du wirst denselben wol gegeisselt wieder bekommen, wenn er anderst noch das Leben darvon⸗bringt; darum daß wahrhafftig eine Krafft GOttes an dem Ort ist.
+**38.** Wann du einen Feind hast, oder der den Sachen (deines Reichs) heimlich nachstellt; so schicke ihn dahin: und du wirst denselben wol gegeisselt wieder bekommen, wenn er anderst noch das Leben darvon-bringt; darum daß wahrhafftig eine Krafft GOttes an dem Ort ist.
 
 **39.** Dann selbst der, so die himmlische Wohnung inne hat, ist ein Aufseher und Helffer desselbigen Orts: und schlägt und verderbet die, so dahin kommen Böses zu thun.
 
@@ -7334,7 +7334,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 ### Das IV. Capitel
 
-*Onias muß weichen, hat 2 schlimme Nachfolger im Hohen⸗Priesterthum an Jason und Menelao, und kommt elend ums Leben.*
+*Onias muß weichen, hat 2 schlimme Nachfolger im Hohen-Priesterthum an Jason und Menelao, und kommt elend ums Leben.*
 
 **1.** Vorbesagter Simon aber, der von dem Gelt und seinem Vaterland ein Verräther worden war, redete übel von Onia, als ob er selber Heliodorum geschlagen hätte, und ein Anstiffter gewesen wäre von den bösen Händeln;
 
@@ -7348,13 +7348,13 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **6.** Dann er sahe, daß ohne des Königs Vorsorge (wann der nicht würde dazu thun) es nicht möglich wäre, daß die Sachen länger im Frieden sollten bestehen können; und daß Simon von seiner Tohrheit nicht ablassen würde.
 
-**7.** Als aber Seleucus das Leben (mit dem Tod) verändert hatte, und Antiochus mit dem Zunamen Epiphanes (der Edle) das Königreich hatte angenommen; trachtete Jason, der Bruder Oniä, nach dem Hohen⸗Priesterthum.
+**7.** Als aber Seleucus das Leben (mit dem Tod) verändert hatte, und Antiochus mit dem Zunamen Epiphanes (der Edle) das Königreich hatte angenommen; trachtete Jason, der Bruder Oniä, nach dem Hohen-Priesterthum.
 
 **8.** Und verhieß dem König, um es zu erhalten, (noch) dreyhundert und sechzig Talente Silbers, und achtzig Talente von einem andern Einkommen.
 
 **9.** Ueber dieses aber versprach er auch noch andere hundert und fünffzig Talente zu verschreiben, wann ihm durch seine Macht zugelassen würde, daß er sich eine (heydnische) Schule und Uebung der Jugend mögte anrichten, und die zu Jerusalem unter die Antiochener rechnen.
 
-**10.** Als ihm nun der König solches hatte zugestanden, und er das Regiment bekommen hatte, brachte er seine Stamms⸗Genossen alsobald auf die Griechische Art:
+**10.** Als ihm nun der König solches hatte zugestanden, und er das Regiment bekommen hatte, brachte er seine Stamms-Genossen alsobald auf die Griechische Art:
 
 **11.** Und die freundliche Satzungen (oder Privilegien), die der König den Juden ertheilet hatte, durch Joannem den Vater Eupolemi, der die Gesandschafft verrichtet hat, um mit den Römern einen Bund der Freundschafft und Gemeinschafft der Waffen zu machen, schaffte er ab. Also hub er auf der Bürger Rechte (und die Bräuche), die nach dem Gesetz gehalten wurden; und führte neue Bräuche ein, die wider das Gesetz waren.
 
@@ -7362,7 +7362,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **13.** Also war nun (da unter den Juden) eine grose Lust zu den Griechischen (oder heydnischen) Sitten und (ein rechtes Zunehmen derselben bis auf den Gipffel, nicht nur ein Anfang, sondern ein groser) Fortgang der fremden Weisen (Manieren und Gebräuche), durch des Gottlosen, und nicht Hohenpriesters, überschwänglichen Muthwillen (und übergrose Unreinigkeit).
 
-**14.** Also daß die Priester nicht mehr freudig (geneigt und fertig) waren, den Dienst des Altars zu verrichten; sondern sie verachteten den Tempel, und liessen die Opffer aus der Acht, und eileten, daß sie des wider das Gesetz laufenden (ungebührlichen) Schauspiels auf dem Fecht⸗Platz mögten theilhafftig werden, nachdem sie mit der Scheibe waren herfürgerufen worden.
+**14.** Also daß die Priester nicht mehr freudig (geneigt und fertig) waren, den Dienst des Altars zu verrichten; sondern sie verachteten den Tempel, und liessen die Opffer aus der Acht, und eileten, daß sie des wider das Gesetz laufenden (ungebührlichen) Schauspiels auf dem Fecht-Platz mögten theilhafftig werden, nachdem sie mit der Scheibe waren herfürgerufen worden.
 
 **15.** Und indem sie also die ehrlichen Gebräuche der Väter für nichts achteten, hielten sie das herrliche Wesen der Griechen für das Beste.
 
@@ -7370,7 +7370,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **17.** Dann es ist keine leichte Sache, gottlos zu handeln gegen die göttlichen Gesetze. Doch dieses wird die folgende Zeit offenbahren.
 
-**18.** Als aber der fünffjährige Kampff (eines Streit⸗Spiels) zu Tyro gehalten wurde, und der König (selbst da) gegenwärtig war;
+**18.** Als aber der fünffjährige Kampff (eines Streit-Spiels) zu Tyro gehalten wurde, und der König (selbst da) gegenwärtig war;
 
 **19.** Sandte der gottlose Jason Zuschauer, als wären sie Antiochener, von Jerusalem, welche dreyhundert Drachmen Silbers mitbrachten zum Opffer Herculis: wobey selbst die sie brachten baten, daß sie nicht zum Opffer mögten gebraucht (oder angewendet) werden, weil sich das nicht schickte; man sollte sie aber zu andern Ausgaben verordnen.
 
@@ -7378,7 +7378,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **21.** Als aber Apollonius, der Sohn Mnesthei, in Egypten war gesandt worden vonwegen der ersten Berufung des Königs Philometors, und Antiochus vernahm, daß er (der Philometor) von seinen (des Antiochi) Sachen fremd worden war; so trug er Sorge vor seine eigene Sicherheit, und kam derowegen gen Joppe, (und von dannen) gieng er nach Jerusalem.
 
-**22.** Er wurde aber sehr herrlich von Jason und der (gantzen) Stadt empfangen, und mit Fackeln und Zurufungen (oder Freuden⸗Geschrey) eingeholt: darnach ist er also mit seinem Kriegs⸗Heer nach Phönicien gezogen.
+**22.** Er wurde aber sehr herrlich von Jason und der (gantzen) Stadt empfangen, und mit Fackeln und Zurufungen (oder Freuden-Geschrey) eingeholt: darnach ist er also mit seinem Kriegs-Heer nach Phönicien gezogen.
 
 **23.** Nach einer Zeit von drey Jahren aber sandte Jason Menelaum, des vorgemeldten Simons Bruder, daß er dem König die Gelter brächte, und wegen einiger nothwendigen Sachen Erinnerung thäte.
 
@@ -7392,7 +7392,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **28.** Dann dieser war gesetzt das Gelt der Schatzung zu erheben. Um solcher Ursach willen wurden die zwey vom König berufen.
 
-**29.** Und Menelaus hinterließ zu einem Stellvertweser des Hohen⸗Priesterthums seinen Bruder Lysimachum; Sostratus aber (an seine Stelle) den Crates, den (Obersten) über die in Cypern.
+**29.** Und Menelaus hinterließ zu einem Stellvertweser des Hohen-Priesterthums seinen Bruder Lysimachum; Sostratus aber (an seine Stelle) den Crates, den (Obersten) über die in Cypern.
 
 **30.** Als nun diese Dinge so bestellt waren, so trug sich zu, daß die Tharser und Malloter eine Aufruhr anrichteten, darum daß sie der Antiochis, des Königs Kebsweib (oder Concubin) zu einem Geschenck gegeben waren.
 
@@ -7410,15 +7410,15 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **37.** (Hierüber) ward dann Antiochus von Hertzen betrübt, und zur Barmhertzigkeit gekehrt, und weynete, vonwegen des Verstorbenen Mässigkeit und groser Bescheidenheit.
 
-**38.** Und er wurde glüend von Grimm, und nahm dem Andronico alsobald das Purpur⸗Kleid ab, und ließ ihm die Kleider zerreissen (oder abreissen), und ihn durch die gantze Stadt herumführen, an eben denselben Ort, wo er so gottlos an Onia gehandelt: daselbst ließ er den Mörder auch vom Leben bringen; so daß der HErr ihm die verdiente Strafe wieder vergolten.
+**38.** Und er wurde glüend von Grimm, und nahm dem Andronico alsobald das Purpur-Kleid ab, und ließ ihm die Kleider zerreissen (oder abreissen), und ihn durch die gantze Stadt herumführen, an eben denselben Ort, wo er so gottlos an Onia gehandelt: daselbst ließ er den Mörder auch vom Leben bringen; so daß der HErr ihm die verdiente Strafe wieder vergolten.
 
-**39.** Als aber von Lysimacho viel Kirchen⸗Räubereyen durch die Stadt geschehen waren, mit des Menelai Rath, und das Geschrey davon offentlich ausgebreitet ward; versammlete sich die Menge (des Volcks) wider Lysimachum, da der göldenen Gefässe schon viele weggebracht waren.
+**39.** Als aber von Lysimacho viel Kirchen-Räubereyen durch die Stadt geschehen waren, mit des Menelai Rath, und das Geschrey davon offentlich ausgebreitet ward; versammlete sich die Menge (des Volcks) wider Lysimachum, da der göldenen Gefässe schon viele weggebracht waren.
 
 **40.** Da aber die Schaaren (des Volcks) wider ihn aufstunden, und mit Zorn erfüllet waren; bewaffnete Lysimachus bey dreytausend Mann, und fieng an mit ungerechten Händen, durch einen gewissen Obersten der ein Tyrann und alt von Jahren war, aber auch nicht weniger an Verstand.
 
 **41.** Da sie nun auch den Anfall (oder das Unternehmen) Lysimacht sahen, grieffen einige nach Steinen, andere aber nach dicken Prügeln, und einige machten Ballen aus der Asche die daselbst lag, und warffen die damit die bey Lysimacho waren.
 
-**42.** Welches dann machte, daß sie ihrer viel verwundeten, und einige auch darniederwarffen (oder erlegten), alle aber in die Flucht trieben: den Kirchen⸗Räuber selbst aber schlugen sie bey der Schatzkammer (oder dem Schatzkasten) todt.
+**42.** Welches dann machte, daß sie ihrer viel verwundeten, und einige auch darniederwarffen (oder erlegten), alle aber in die Flucht trieben: den Kirchen-Räuber selbst aber schlugen sie bey der Schatzkammer (oder dem Schatzkasten) todt.
 
 **43.** Von diesen Sachen aber stund (nun noch) dem Menelao das Gericht bevor.
 
@@ -7430,7 +7430,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **47.** Und damit sprach er den Menelaum, der ein Ursächer war von aller der Bosheit, von den Beschuldigungen frey: die armen Leut aber, die, wenn sie auch bey den Scythen geredet (und ihre Sache vorgetragen) hätten, für unschuldig erkannt und frey gesprochen worden wären, diese wurden zum Tod verurtheilt.
 
-**48.** Also zogen sich die ohne Anstand die ungerechte Strafe über den Hals, die vor die Stadt und das Volck und vor die heiligen Gefässe die Rechts⸗Sache angestellt hatten.
+**48.** Also zogen sich die ohne Anstand die ungerechte Strafe über den Hals, die vor die Stadt und das Volck und vor die heiligen Gefässe die Rechts-Sache angestellt hatten.
 
 **49.** Um welcher Ursache willen auch die Tyrier, weil sie diese Bosheit hasseten, was zu ihrer Begräbniß nöthig war, reichlich darreichten.
 
@@ -7442,15 +7442,15 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **1.** Um dieselbige Zeit aber nahm Antiochus den zweyten Zug in Egypten vor.
 
-**2.** Es trug sich aber zu, daß man durch die gantze Stadt (Jerusalem) beynahe vierzig Tage lang in der Lufft sahe Reuter rennen mit göldenen Röcken Truppen⸗weis, mit Spiessen gewaffnet und mit blosen Schwerdtern;
+**2.** Es trug sich aber zu, daß man durch die gantze Stadt (Jerusalem) beynahe vierzig Tage lang in der Lufft sahe Reuter rennen mit göldenen Röcken Truppen-weis, mit Spiessen gewaffnet und mit blosen Schwerdtern;
 
-**3.** Und Haufen Pferde in Ordnung gestellt, und Treffen die auf einander geschahen, und wie sie gegen⸗einander anliefen und sich die Schilde bewegten, und eine Menge von Wurff⸗Spiessen, und wie die Pfeile geschosen wurden, und den Glantz des göldenen Kleiderschmucks, und allerley Brust⸗Harnische.
+**3.** Und Haufen Pferde in Ordnung gestellt, und Treffen die auf einander geschahen, und wie sie gegen-einander anliefen und sich die Schilde bewegten, und eine Menge von Wurff-Spiessen, und wie die Pfeile geschosen wurden, und den Glantz des göldenen Kleiderschmucks, und allerley Brust-Harnische.
 
 **4.** Deßwegen baten alle, daß die Erscheinung zum Guten gereichen mögte.
 
 **5.** Da aber ein falsch Geschrey auskam, als ob Antiochus das Leben (mit dem Tod) verändert hätte; nahm Jason nicht weniger als tausend Mann zu sich, und that plötzlich einen Anfall auf die Stadt. Als sie nun auf die Mauren getrieben waren, auch endlich die Stadt bereits eingenommen war; da flohe Menelaus auf die Burg.
 
-**6.** Jason aber richtete ein Schlachten (oder Blutbad) seiner eigenen Bürger an ohne Schonen, und bedachte nicht, daß das Glück gegen die Verwandten das gröste Unglück wäre; sondern ließ sich bedüncken, daß er über seine Feinde, nicht über seine Landsleute, Siegs⸗Zeichen aufrichtete.
+**6.** Jason aber richtete ein Schlachten (oder Blutbad) seiner eigenen Bürger an ohne Schonen, und bedachte nicht, daß das Glück gegen die Verwandten das gröste Unglück wäre; sondern ließ sich bedüncken, daß er über seine Feinde, nicht über seine Landsleute, Siegs-Zeichen aufrichtete.
 
 **7.** Er kriegte aber das Regiment gleichwol nicht, sondern er bekam Schande zum Ende (und Ausgang) seiner listigen Betrüglichkeit, wurde flüchtig, und gieng wieder hin in der Ammoniter Land.
 
@@ -7466,7 +7466,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **13.** Es geschahe aber ein groses Morden von Jungen und Alten, und ein Aufreiben der Männer und Weiber und Kinder, und ein Schlachten der Jungfrauen und kleinen Kinder.
 
-**14.** Es wurden aber in drey gantzen Tagen achtzig⸗tausend umgebracht: vierzig⸗tausend wurden mit der Hand gefangen; und wurden auch nicht weniger verkaufft, als getödtet worden waren.
+**14.** Es wurden aber in drey gantzen Tagen achtzig-tausend umgebracht: vierzig-tausend wurden mit der Hand gefangen; und wurden auch nicht weniger verkaufft, als getödtet worden waren.
 
 **15.** Weil ihm aber das noch nicht genug war, so erkühnte er sich auch in den allerheiligsten Tempel auf der gantzen Erde hineinzugehen, und hatte den Menelaum zum Führer, der beydes an den Gesetzen und dem Vaterland zum Verräther worden war.
 
@@ -7480,13 +7480,13 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **20.** Darum auch eben derselbe Ort, der der Unfällen war theilhafftig worden, die über diß Volck gekommen waren, hernach auch der Wolthaten von dem HErrn ist theilhafftig worden: und der (oder das Volck so) in dem Zorn des Allmächtigen war verlassen gewesen, ist in des grosen HErrn Versöhnung wiederum mit aller Herrlichkeit aufgerichtet worden.
 
-**21.** Antiochus nahm also tausend und achthundert Talente aus dem Tempel hinweg, und zog alsobald nach Antiochien, in der Einbildung, die von dem Uebermuth herkam, er wollte die Erde noch schiffbar⸗ und das Meer (so zur trockenen Erde) machen daß man (zu Fuß) darauf gehen könte, durch die Hoffärtigkeit seines Hertzens.
+**21.** Antiochus nahm also tausend und achthundert Talente aus dem Tempel hinweg, und zog alsobald nach Antiochien, in der Einbildung, die von dem Uebermuth herkam, er wollte die Erde noch schiffbar- und das Meer (so zur trockenen Erde) machen daß man (zu Fuß) darauf gehen könte, durch die Hoffärtigkeit seines Hertzens.
 
 **22.** Er ließ aber auch Vorsteher hinter sich, das Volck zu quälen: zu Jerusalem zwar Philippum, einen Phrygier von Geschlecht (und Herkommen), der aber von (Art und) Sitten noch viel barbarischer war, als der so ihn bestellt hatte.
 
 **23.** Zu Garizim aber Andronicum; und neben diesen (beyden) Menelaum, der sich gegen die Bürger viel ärger als die andern erhub, aber ein feindselig Gemüth gegen die Jüdischen Bürger hatte.
 
-**24.** Er (Antiochus) sandte aber (ferner) den verhaßten Fürsten Apollonium mit einer Armee von zwey und zwantzig⸗tausend Mann, und gab den Befehl, daß man alle, die zum männlichen Alter gekommen wären, tödten, die Weiber und Jünglinge aber verkauffen sollte.
+**24.** Er (Antiochus) sandte aber (ferner) den verhaßten Fürsten Apollonium mit einer Armee von zwey und zwantzig-tausend Mann, und gab den Befehl, daß man alle, die zum männlichen Alter gekommen wären, tödten, die Weiber und Jünglinge aber verkauffen sollte.
 
 **25.** Als aber dieser gen Jerusalem gekommen war, stellte er sich friedfertig, und hielt an sich bis auf den heiligen Sabbathtag: und als er da die Juden müssig fand, gebot er denen die unter ihm stunden, daß sie sich in die Waffen begeben sollten.
 
@@ -7496,7 +7496,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 ### Das VI. Capitel
 
-*Antichristischer Gewissens⸗Zwang Antiochi. Schönes Exempel Eleazars als eines Märtyrers.*
+*Antichristischer Gewissens-Zwang Antiochi. Schönes Exempel Eleazars als eines Märtyrers.*
 
 **1.** Nicht lang darnach sandte der König einen alten Mann von Athen, (oder, namens Athenaeum,) daß er die Juden zwingen sollte, von den väterlichen Gesetzen abzutreten, und nach den Gesetzen GOttes nicht zu wandeln.
 
@@ -7510,7 +7510,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **6.** Man durffte da weder Sabbath feyren, noch die väterlichen Festtage beobachten, noch schlechterdings bekennen, daß man ein Jud wäre.
 
-**7.** Sie wurden aber mit einem bittern Nothzwang auf des Königs Geburts⸗Tag, der alle Monat gehalten wurde, geführet, da zu essen von dem aufgeopfferten Eingeweyd. Wann aber das Bacchus⸗Fest gehalten wurde, da wurden die Juden gezwungen, in Kräntzen von Epheu dem Baccho zu Ehren umherzugehen.
+**7.** Sie wurden aber mit einem bittern Nothzwang auf des Königs Geburts-Tag, der alle Monat gehalten wurde, geführet, da zu essen von dem aufgeopfferten Eingeweyd. Wann aber das Bacchus-Fest gehalten wurde, da wurden die Juden gezwungen, in Kräntzen von Epheu dem Baccho zu Ehren umherzugehen.
 
 **8.** Es war auch aus des Ptolemäi Angeben ein Befehl ausgegangen an die nächstgelegenen Griechischen Städte, daß sie eben dieselbe Weise wider die Juden halten, (oder auch auf die Art gegen sie verfahren,) und sie vom Ingeweyd (der den Götzen aufgeopfferten Bestien) essen lassen sollten.
 
@@ -7532,13 +7532,13 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **17.** Diß sey uns aber gesagt zu einer Erinnerung. Mit wenigem müssen wir nun wieder auf die Erzehlung kommen.
 
-**18.** Ein gewisser Eleazarus, einer von den vornehmsten Schrifftgelehrten, ein Mann der schon bey Jahren, und von Gestalt des Angesichts sehr schön war, ward gezwungen den Mund zu öffnen, und Schweinen⸗Fleisch zu essen:
+**18.** Ein gewisser Eleazarus, einer von den vornehmsten Schrifftgelehrten, ein Mann der schon bey Jahren, und von Gestalt des Angesichts sehr schön war, ward gezwungen den Mund zu öffnen, und Schweinen-Fleisch zu essen:
 
-**19.** Er aber nahm lieber einen Tod mit Ehren an, als ein Leben mit Haß, und kam freywillig herbey zur Marter (an die Gerichts⸗Stätte).
+**19.** Er aber nahm lieber einen Tod mit Ehren an, als ein Leben mit Haß, und kam freywillig herbey zur Marter (an die Gerichts-Stätte).
 
 **20.** Er speyte aber vor sich aus; (und bezeigte damit,) auf was Art sichs gebührte, daß diejenigen hinzugiengen, die da (lieber wolten) Strafe ausstehen (über Dingen, und sich solche wehren,) die nicht erlaubt ist zu kosten aus Liebe zu dem Leben.
 
-**21.** Die nun verordnet (oder bestellt) waren zu dem wider das Gesetz laufenden Essen der Eingeweyde (des Götzen⸗Opffers), weil sie den Mann von alten Zeiten her gekannt hatten, nahmen sie ihn beyseits, und ermahnten (oder baten) ihn, er sollte Fleisch bringen, das ihm zu gebrauchen zukäme, und welches durch ihn selbst zubereitet wäre; er sollte sich aber (nur) stellen, als ässe er was vom König geboten war, nämlich Fleisch vom Opffer:
+**21.** Die nun verordnet (oder bestellt) waren zu dem wider das Gesetz laufenden Essen der Eingeweyde (des Götzen-Opffers), weil sie den Mann von alten Zeiten her gekannt hatten, nahmen sie ihn beyseits, und ermahnten (oder baten) ihn, er sollte Fleisch bringen, das ihm zu gebrauchen zukäme, und welches durch ihn selbst zubereitet wäre; er sollte sich aber (nur) stellen, als ässe er was vom König geboten war, nämlich Fleisch vom Opffer:
 
 **22.** Aufdaß, wann er solches thäte, er vom Tod freygelassen würde; und vonwegen der alten Freundschafft mit ihnen Gnade erlangete.
 
@@ -7554,7 +7554,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **28.** Den jungen Leuten aber werde ich ein trefflich Exempel hinterlassen, wie sie willig und muthig vor die ehrwürdige und heilige Gesetze eines ehrlichen Todes sterben sollen.
 
-**29.** Als er aber diß gesagt hatte, gieng er alsobald nach dem Richt⸗Platz. Die ihn aber hinführeten, verkehrten ihre Gutwilligkeit, die sie kurtz zuvor gegen ihm gehabt hatten, in Haß (und Zorn), um vorbesagter Reden willen, da sie es für Unsinnigkeit hielten.
+**29.** Als er aber diß gesagt hatte, gieng er alsobald nach dem Richt-Platz. Die ihn aber hinführeten, verkehrten ihre Gutwilligkeit, die sie kurtz zuvor gegen ihm gehabt hatten, in Haß (und Zorn), um vorbesagter Reden willen, da sie es für Unsinnigkeit hielten.
 
 **30.** Als er aber nun durch Schläge sterben sollte, seuffzete er und sprach: Dem HErrn, der eine heilige Erkenntniß hat, ist es offenbar, daß, da ich hätte können vom Tod befreyet werden, ich mich (gleichwol) geisseln lasse, und grose Schmertzen an meinem Leib erdulte; nach der Seelen aber dieses um seiner Furcht willen gerne leide.
 
@@ -7564,7 +7564,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 *7 Brüder mit ihrer Mutter, die unter den Juden Märtyrer abgeben.*
 
-**1.** Es begab sich aber auch, daß sieben Brüder mit ihrer Mutter gegriffen, und von dem König gezwungen wurden, von unerlaubtem Schweinen⸗Fleisch zu kosten, (oder es anzutasten,) und wurden mit Geisseln und Besen geschlagen.
+**1.** Es begab sich aber auch, daß sieben Brüder mit ihrer Mutter gegriffen, und von dem König gezwungen wurden, von unerlaubtem Schweinen-Fleisch zu kosten, (oder es anzutasten,) und wurden mit Geisseln und Besen geschlagen.
 
 **2.** Einer aber derselben, der vor den andern redete, sprach also: Was willt du (viel) fragen, und von uns lernen (oder wissen)? Dann wir sind bereit (lieber) zu sterben, als die väterlichen Gesetze zu übertreten.
 
@@ -7576,7 +7576,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **6.** Und sprachen also: GOtt der HErr siehet es an (oder auf uns,) und wird in der Wahrheit über uns getröstet; gleichwie Moses in dem Lied, welches er gegen sie ins Angesicht bezeugt, hat erkläret, da er spricht: Und er wird über seinen Knechten getröstet werden.
 
-**7.** Als nun der erste auf diese Weise gestorben war, führten sie den andern zur Verspottung (daß sie ihren Muthwillen mit ihm trieben); und nachdem sie ihm die Haut des Haupts mit dem Haar ringsherum abgezogen, fragten sie: Willt du (dich bequemen Schweinen⸗fleisch zu) essen, (so thue es bald,) ehe der Leib von Glied zu Glied gestraft werde?
+**7.** Als nun der erste auf diese Weise gestorben war, führten sie den andern zur Verspottung (daß sie ihren Muthwillen mit ihm trieben); und nachdem sie ihm die Haut des Haupts mit dem Haar ringsherum abgezogen, fragten sie: Willt du (dich bequemen Schweinen-fleisch zu) essen, (so thue es bald,) ehe der Leib von Glied zu Glied gestraft werde?
 
 **8.** Er aber antwortete in seiner väterlichen Sprache, und sagte zu ihnen: Nein. Darum ward auch dieser der Ordnung nach gemartert wie der erste.
 
@@ -7652,7 +7652,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 *Judas Sieg wider den Nicanor.*
 
-**1.** Judas Maccabäus aber und die mit ihm waren giengen heimlich hin und wieder in die Flecken, riefen ihre Verwandten zu sich, und nahmen zu sich die im Judenthum geblieben waren, und brachten bey sechs⸗tausend Mann zusammen.
+**1.** Judas Maccabäus aber und die mit ihm waren giengen heimlich hin und wieder in die Flecken, riefen ihre Verwandten zu sich, und nahmen zu sich die im Judenthum geblieben waren, und brachten bey sechs-tausend Mann zusammen.
 
 **2.** Und sie riefen den HErrn an, daß er auf das Volck, welches von iederman geplagt ward, (in Gnaden) sehen, auch sich über den Tempel erbarmen mögte, welcher von den gottlosen Menschen entheiliget war:
 
@@ -7662,17 +7662,17 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **5.** Als nun Maccabäus ein Lager aufgerichtet hatte, ward er sodann den Heyden unerträglich; so daß der Zorn des HErrn sich in Barmhertzigkeit verändert hatte.
 
-**6.** Er kam unversehens über Städte und Flecken, und steckte sie in Brand; und die wol⸗gelegenen Oerter nahm er ein, und brachte nicht wenig von den Feinden in die Flucht.
+**6.** Er kam unversehens über Städte und Flecken, und steckte sie in Brand; und die wol-gelegenen Oerter nahm er ein, und brachte nicht wenig von den Feinden in die Flucht.
 
 **7.** Am meisten nahm er die Nacht zu hülff zu dergleichen listigen Angriffen: und das Gerücht von seiner Tapfferkeit breitete sich allenthalben aus.
 
 **8.** Da aber Philippus sahe, daß der Mann allgemach zu einem (grosen) Fortgang kam, und daß er zum öfftern in glücklichen Begebenheiten (oder Unternehmungen) fortschritte; schrieb er an Ptolemäum, den Obersten in Cölesyrien und Phönicien, daß er den Sachen des Königs mögte zu hülff kommen.
 
-**9.** Der aber erwählte und sandte alsobald den Nicanor, des Patrocli Sohn, einen von den vornehmsten Freunden, und untergab ihm von allerley Völckern nicht weniger als zwantzig⸗tausend Mann, um (damit) das gantze Geschlecht der Juden auszurotten. Er gab ihm aber auch Gorgiam zu, einen Mann der ein Oberster war, und in Kriegs⸗Sachen gute Erfahrung hatte.
+**9.** Der aber erwählte und sandte alsobald den Nicanor, des Patrocli Sohn, einen von den vornehmsten Freunden, und untergab ihm von allerley Völckern nicht weniger als zwantzig-tausend Mann, um (damit) das gantze Geschlecht der Juden auszurotten. Er gab ihm aber auch Gorgiam zu, einen Mann der ein Oberster war, und in Kriegs-Sachen gute Erfahrung hatte.
 
-**10.** Nicanor aber hatte sich vorgesetzt (oder auch versprochen), dem König den Tribut, den er den Römern schuldig war, sich belaufend auf zwey⸗tausend Talente, aus der Gefangenschafft der Juden zu erfüllen.
+**10.** Nicanor aber hatte sich vorgesetzt (oder auch versprochen), dem König den Tribut, den er den Römern schuldig war, sich belaufend auf zwey-tausend Talente, aus der Gefangenschafft der Juden zu erfüllen.
 
-**11.** Er sandte daher alsobald in die See⸗Städte, und rief sie herbey, um Jüdische Sclaven zu kauffen, und versprach neunzig Juden um ein Talent zu überlassen; und erwartete der Strafe nicht, die von dem Allmächtigen über ihn erfolgen sollte.
+**11.** Er sandte daher alsobald in die See-Städte, und rief sie herbey, um Jüdische Sclaven zu kauffen, und versprach neunzig Juden um ein Talent zu überlassen; und erwartete der Strafe nicht, die von dem Allmächtigen über ihn erfolgen sollte.
 
 **12.** Dem Juda aber kam die Nachricht zu von dem Anzug Nicanors.
 
@@ -7680,9 +7680,9 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **14.** Die andern aber verkaufften alles was noch übergeblieben war; und baten zugleich den HErrn, daß er diejenigen erretten mögte, die von dem gottlosen Nicanor verkaufft waren, ehe er sie zusammen bekommen.
 
-**15.** Und so er es nicht um ihret willen thun wollte, so mögte ers doch thun um des Bunds willen, den er mit ihren Vätern gemacht hätte, und vonwegen der Anrufung seines ehrwürdigen und gros⸗herrlichen Namens über sie (oder weil sie darnach genennet wären).
+**15.** Und so er es nicht um ihret willen thun wollte, so mögte ers doch thun um des Bunds willen, den er mit ihren Vätern gemacht hätte, und vonwegen der Anrufung seines ehrwürdigen und gros-herrlichen Namens über sie (oder weil sie darnach genennet wären).
 
-**16.** Als aber Maccabäus die bey ihm waren versammlet hatte, sechs⸗tausend an der Zahl; ermahnete er sie, daß sie sich vor den Feinden nicht sollten entsetzen, noch sich förchten vor der grosen Menge der Heyden, die ungerechter weis gegen sie heran kämen: sie sollten aber grosmüthig streiten, und sich vor Augen stellen die Schmach, welche von denselben gottloser weise gegen den heiligen Ort wäre vollbracht worden;
+**16.** Als aber Maccabäus die bey ihm waren versammlet hatte, sechs-tausend an der Zahl; ermahnete er sie, daß sie sich vor den Feinden nicht sollten entsetzen, noch sich förchten vor der grosen Menge der Heyden, die ungerechter weis gegen sie heran kämen: sie sollten aber grosmüthig streiten, und sich vor Augen stellen die Schmach, welche von denselben gottloser weise gegen den heiligen Ort wäre vollbracht worden;
 
 **17.** Auch die Mißhandlung gegen die Stadt, die von ihnen verspottet worden; noch mehr aber die Aufflösung des Regiments, das sie von ihren Voreltern empfangen hätten.
 
@@ -7690,15 +7690,15 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **19.** Er erzehlte ihnen aber auch die Hülffleistungen, die an ihren Voreltern geschehen waren; und die wider Sennacherib, da hundert und fünff und achtzig tausend Mann umgekommen:
 
-**20.** Und die in Babylonien, da die Schlacht wider die Galater geschehen: wie alle da zur Noth (Wehr) gekommen wären, (ihrer aber nicht mehr als) acht⸗tausend (gewesen), nebst vier⸗tausend Macedoniern; da die Macedonier zweifelmüthig wurden, (oder aus Furcht still gehalten, und) die acht⸗tausend (Juden) hundert und zwantzig tausend erschlagen, durch die Hülffe die ihnen vom Himmel geschehen, und grosen Vortheil erhalten.
+**20.** Und die in Babylonien, da die Schlacht wider die Galater geschehen: wie alle da zur Noth (Wehr) gekommen wären, (ihrer aber nicht mehr als) acht-tausend (gewesen), nebst vier-tausend Macedoniern; da die Macedonier zweifelmüthig wurden, (oder aus Furcht still gehalten, und) die acht-tausend (Juden) hundert und zwantzig tausend erschlagen, durch die Hülffe die ihnen vom Himmel geschehen, und grosen Vortheil erhalten.
 
 **21.** Als er sie damit überaus muthig gemacht hatte, und bereit vor die Gesetze und das Vaterland zu sterben;
 
-**22.** Theilte er die Armee in vier Haufen, und ordnete seine Brüder zu Führern auf beyde Seiten der Schlacht⸗Ordnung, (nämlich) den Simon und Josef und Jonathan, und gab einem ieden fünffzehen⸗hundert Mann zu; und dann auch noch den Eleazarum.
+**22.** Theilte er die Armee in vier Haufen, und ordnete seine Brüder zu Führern auf beyde Seiten der Schlacht-Ordnung, (nämlich) den Simon und Josef und Jonathan, und gab einem ieden fünffzehen-hundert Mann zu; und dann auch noch den Eleazarum.
 
 **23.** Als er (ihnen nun) das heilige Buch vorgelesen, und ihnen die Hülffe GOttes zur Losung gegeben hatte, da er selber Führer war von der ersten Ordnung, ließ er sich mit Nicanor in ein Treffen ein.
 
-**24.** Indem aber der Allmächtige mit ihnen stritt (und ihnen beystund), erschlugen sie von den Feinden über neun⸗tausend; und den meisten Theil von der Armee Nicanors verwundeten und zerstümmelten sie an den Gliedern, alle aber zwungen sie zu fliehen.
+**24.** Indem aber der Allmächtige mit ihnen stritt (und ihnen beystund), erschlugen sie von den Feinden über neun-tausend; und den meisten Theil von der Armee Nicanors verwundeten und zerstümmelten sie an den Gliedern, alle aber zwungen sie zu fliehen.
 
 **25.** Das Gelt aber deren die dahin gekommen waren um sie zu kaufen, nahmen sie weg.
 
@@ -7708,7 +7708,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **28.** Nach dem Sabbath aber theilten sie von der Beute aus unter die Krancken und Widwen und Waysen; das übrige theilten sie unter sich selbst und ihre Kinder.
 
-**29.** Und als sie diese Dinge ins Werck gerichtet hatten, hielten sie auch einen gemeinen Bet⸗Tag, und baten den barmhertzigen HErrn, daß er seinen Knechten bis zum Ende mögte versöhnet bleiben (oder gnädig seyn).
+**29.** Und als sie diese Dinge ins Werck gerichtet hatten, hielten sie auch einen gemeinen Bet-Tag, und baten den barmhertzigen HErrn, daß er seinen Knechten bis zum Ende mögte versöhnet bleiben (oder gnädig seyn).
 
 **30.** Und nachdem sie sich zusammen gestärckt hatten, erschlugen sie auch von denen, die bey Timotheo und Bacchide waren, über zwantzig tausend Mann, und eroberten die hohen Vestungen gantz glücklich, und theileten viel Raub aus, und machten gleiche Theile vor sich und vor die Krancken und Waysen und Widwen, und auch vor die Alten.
 
@@ -7716,9 +7716,9 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **32.** Sie erschlugen auch den Philarchen, der bey Timotheo war, einen sehr gottlosen Mann, und der den Juden viel zu leyd gethan hatte.
 
-**33.** Als sie aber im Vaterland vor den Sieg einen Danck⸗Tag (oder Freuden⸗Fest) hielten, haben sie Callisthenem, welcher die heiligen Thore in Brand gesteckt hatte, nachdem derselbe in ein Häuslein geflohen war, (auch) verbrannt; und hat er (also) den verdienten Lohn seiner Gottlosigkeit darvongetragen.
+**33.** Als sie aber im Vaterland vor den Sieg einen Danck-Tag (oder Freuden-Fest) hielten, haben sie Callisthenem, welcher die heiligen Thore in Brand gesteckt hatte, nachdem derselbe in ein Häuslein geflohen war, (auch) verbrannt; und hat er (also) den verdienten Lohn seiner Gottlosigkeit darvongetragen.
 
-**34.** Der über⸗gottlose Nicanor aber, der die tausend Kauffleute zusammen gebracht hatte, denen er die Juden verkauffen wollte,
+**34.** Der über-gottlose Nicanor aber, der die tausend Kauffleute zusammen gebracht hatte, denen er die Juden verkauffen wollte,
 
 **35.** Nachdem er von denen, die er vor die allergeringsten hielt, durch die Hülffe des HErrn gedemüthiget worden war, legte das herrliche Kleid ab; und kam, nachdem er sich selbst einsam gemacht, wie ein Sclav (oder leibeigener Knecht) der (seinem Herrn) entlaufft, durch das Mittelländische Meer (oder mitten durchs Land) nach Antiochien, der durch die Niederlag seiner Armee über alles unglücklich war.
 
@@ -7752,7 +7752,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **13.** Der Böswicht aber betete zum HErrn, der sich nun nicht mehr über ihn erbarmen wollte, und sprach also:
 
-**14.** Daß er die heilige Stadt, zu welcher er eilends heranzog, um sie der Erde gleich⸗ und zu einem Kirchhoff der Begräbniß zu machen, freystellen wollte.
+**14.** Daß er die heilige Stadt, zu welcher er eilends heranzog, um sie der Erde gleich- und zu einem Kirchhoff der Begräbniß zu machen, freystellen wollte.
 
 **15.** Und die Juden, die er vorgenommen hatte auch der Begräbniß nicht zu würdigen, sondern den Vögeln zu einem Aas und den wilden Thieren mit den kleinen Kindern vorzuwerffen, die wollte er allesamt denen von Athen gleich machen.
 
@@ -7760,13 +7760,13 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **17.** Ueber dieses wollte er auch ein Jud werden, und an alle bewohnte Oerter reysen, und die Krafft GOttes verkündigen.
 
-**18.** Als aber die Schmertzen gar nicht wollten nachlassen, (dann das gerechte Urtheil GOttes war über ihn gekommen,) gab er in Ansehung seiner die Hoffnung verlohren, und schrieb an die Juden den unten⸗geschriebenen Brief, der eine flehendliche Abbitte in sich begreifft, dieses Inhalts:
+**18.** Als aber die Schmertzen gar nicht wollten nachlassen, (dann das gerechte Urtheil GOttes war über ihn gekommen,) gab er in Ansehung seiner die Hoffnung verlohren, und schrieb an die Juden den unten-geschriebenen Brief, der eine flehendliche Abbitte in sich begreifft, dieses Inhalts:
 
-**19.** Den guten Juden, (seinen) Bürgern, wünschet viel Freude und Gesundheit und Wolfahrt der König und Kriegs⸗Oberste Antiochus.
+**19.** Den guten Juden, (seinen) Bürgern, wünschet viel Freude und Gesundheit und Wolfahrt der König und Kriegs-Oberste Antiochus.
 
 **20.** Wann ihr samt euren Kindern frisch und wol auf seyt, und eure Sachen nach Wunsch (oder nach eurem Sinn) gehen; (das ist uns angenehm.)
 
-**21.** Da ich meine Hoffnung (zu GOtt) in den Himmel habe, so gedencke ich mit hertzlicher Liebe an eure Ehre und euer Wolwollen (oder gut⸗gesinnte Gunst).
+**21.** Da ich meine Hoffnung (zu GOtt) in den Himmel habe, so gedencke ich mit hertzlicher Liebe an eure Ehre und euer Wolwollen (oder gut-gesinnte Gunst).
 
 **22.** Nachdem ich aus den Oertern Persiens wieder zurückgekommen, und in eine schwere Kranckheit gefallen bin; habe ich für nöthig erachtet, vor die gemeine Versicherung (oder Wolfahrt) aller Sorge zu tragen. Nicht daß ich verlohren gebe, was mich selbst angehet, (oder an mir selbst verzweiffle;) sondern ich habe grose Hoffnung, daß ich der Kranckheit entfliehen werde.
 
@@ -7780,7 +7780,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **27.** Denn ich bin versichert, daß er meinem Rath folgen, und sich billig (oder gelind) und freundlich gegen euch verhalten werde.
 
-**28.** Also hat dann der Menschen⸗Mörder und Gottslästerer, nachdem er das allerärgste erlidten hatte, wie er mit andern umgegangen, in einem fremden Land (und) in dem Gebirge, durch einen sehr elenden Tod, das Leben aufgegeben.
+**28.** Also hat dann der Menschen-Mörder und Gottslästerer, nachdem er das allerärgste erlidten hatte, wie er mit andern umgegangen, in einem fremden Land (und) in dem Gebirge, durch einen sehr elenden Tod, das Leben aufgegeben.
 
 **29.** Und Philippus, der mit ihm auferzogen war, führte den Leib mit sich: und weil er sich für des Antiochi Sohn fürchtete, so zog er zu Ptolemäo Philometor in Egypten.
 
@@ -7790,7 +7790,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **1.** Maccabäus aber und die mit ihm waren bekamen den Tempel und die Stadt wieder ein, weil der HErr für ihnen her gieng.
 
-**2.** Da sie dann die Altäre, die von den Fremden (Heyden) auf dem Marckt gebauet waren, und über dieses auch die Götzen⸗Tempel, zerstöreten.
+**2.** Da sie dann die Altäre, die von den Fremden (Heyden) auf dem Marckt gebauet waren, und über dieses auch die Götzen-Tempel, zerstöreten.
 
 **3.** Und als sie den Tempel gereiniget hatten, machten sie einen andern Altar: und als sie aus Steinen hatten Feur geschlagen, und das Feur daraus genommen, opfferten sie ein Schlachtopffer nach einer Zeit von zwey Jahren: und das Rauchwerck, und die Lampen, und die Schaubrode, versorgten sie (gleichfalls).
 
@@ -7808,31 +7808,31 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **10.** Nun wollen wir erklären, was sich mit (und unter) Antiocho Eupatore, dem Sohn des Gottlosen, zugetragen hat, und wollen die beständig auf einander erfolgte Uebel der Kriege kurtz zusammenfassen.
 
-**11.** Denn derselbe, nachdem er das Reich angenommen, setzte über die Geschäffte (des Reichs) einen (mit Namen) Lysias, welcher der oberste Feld⸗Oberste war über Cölesyrien und Phönicien.
+**11.** Denn derselbe, nachdem er das Reich angenommen, setzte über die Geschäffte (des Reichs) einen (mit Namen) Lysias, welcher der oberste Feld-Oberste war über Cölesyrien und Phönicien.
 
 **12.** Denn Ptolemäus, mit dem Zunamen Macron, der gegen die Juden das Recht lieber bewahren wollte, weil ihnen (bisdaher soviel Gewalt und) Unrecht geschehen war, trachtete das was sie angieng (oder mit ihnen zu handeln wäre) friedlich zu bestellen (und hinauszuführen).
 
 **13.** Daher, weil er von den Freunden bey dem Eupator verklaget ward, und offtmals hören mußte, daß er ein Verräther wäre, darum daß er (die Insel) Cypern, welche ihm vom Philometor vertrauet war, verlassen, und zu Antiocho Epifane gewichen (oder übergegangen) war, und die edle Macht nicht so edel und grosmüthig verwaltet hätte, so hat er sich selber mit Gifft vergeben, und das Leben verlassen.
 
-**14.** Da aber Gorgias Kriegs⸗Oberster über die Oerter worden war, unterhielt er fremd Kriegsvolck, und führete beständig Krieg gegen die Juden.
+**14.** Da aber Gorgias Kriegs-Oberster über die Oerter worden war, unterhielt er fremd Kriegsvolck, und führete beständig Krieg gegen die Juden.
 
-**15.** Aber auch zugleich mit ihm die Idumäer, weil sie wol⸗gelegene Vestungen inne hatten, übeten die Juden, und nahmen diejenigen auf, die aus Jerusalem verjagt waren, und unterstunden sich den Krieg zu erhalten.
+**15.** Aber auch zugleich mit ihm die Idumäer, weil sie wol-gelegene Vestungen inne hatten, übeten die Juden, und nahmen diejenigen auf, die aus Jerusalem verjagt waren, und unterstunden sich den Krieg zu erhalten.
 
-**16.** Die aber bey Maccabäo waren, hielten einen Beht⸗Tag (eine Litanie), und baten GOtt, daß er ihnen mögte helffen streiten, und thaten einen Anfall auf die Vestungen der Idumäer:
+**16.** Die aber bey Maccabäo waren, hielten einen Beht-Tag (eine Litanie), und baten GOtt, daß er ihnen mögte helffen streiten, und thaten einen Anfall auf die Vestungen der Idumäer:
 
-**17.** Welchen sie auch mit groser Gewalt zusetzten, und von den Oertern Meister wurden, und rächeten sich an allen die auf den Mauren fochten (oder sich zur Gegenwehr stellten), sie erschlugen auch alle die ihnen (sonst) vorkamen, und brachten nicht weniger als zwantzig⸗tausend Mann um.
+**17.** Welchen sie auch mit groser Gewalt zusetzten, und von den Oertern Meister wurden, und rächeten sich an allen die auf den Mauren fochten (oder sich zur Gegenwehr stellten), sie erschlugen auch alle die ihnen (sonst) vorkamen, und brachten nicht weniger als zwantzig-tausend Mann um.
 
-**18.** Als aber einige, und deren nicht weniger als neun⸗tausend, auf zween Thürne geflohen waren, die sehr starck und mit allem wol versehen waren, was da nöthig war um eine Belagerung auszustehen;
+**18.** Als aber einige, und deren nicht weniger als neun-tausend, auf zween Thürne geflohen waren, die sehr starck und mit allem wol versehen waren, was da nöthig war um eine Belagerung auszustehen;
 
 **19.** So ließ Maccabäus den Simon und Josef, und auch noch den Zachäum und viel mit ihm, zu dieser Belagerung da: er selbst aber begab sich an die Oerter die (mehr) Noth hatten.
 
-**20.** Die bey Simon aber waren Gelt⸗begierig, und liessen sich von etlichen, die auf den Thürnen waren, mit Gelt überreden (und bestechen): nachdem sie dann siebenzig⸗tausend Drachmen empfangen hatten, liessen sie zu, daß einige entkamen.
+**20.** Die bey Simon aber waren Gelt-begierig, und liessen sich von etlichen, die auf den Thürnen waren, mit Gelt überreden (und bestechen): nachdem sie dann siebenzig-tausend Drachmen empfangen hatten, liessen sie zu, daß einige entkamen.
 
 **21.** Als nun, was geschehen war, dem Maccabäo kund gethan worden; ließ er die Obersten des Volcks zusammen kommen, und verklagte sie, daß sie ihre Brüder um Gelt verkaufft, indem sie die Feinde wider sie (und zu ihrem Nachtheil) darvongelassen hätten.
 
 **22.** Diese ließ er demnach tödten, weil sie zu Verräthern worden waren, und nahm alsobald die zween Thürne ein.
 
-**23.** Und weil ihm durch die Waffen, die er in Händen hatte, alles wol von statten gieng; so bracht er in den zwo Vestungen mehr als zwantzig⸗tausend Mann um.
+**23.** Und weil ihm durch die Waffen, die er in Händen hatte, alles wol von statten gieng; so bracht er in den zwo Vestungen mehr als zwantzig-tausend Mann um.
 
 **24.** Timotheus aber, der zuvor von den Juden überwunden worden, versammlete eine sehr grose Menge von fremdem Kriegsvolck, brachte auch die Reuterey aus Asien bey einander, die nicht gering war (an der Zahl), und kam heran, als ob er das Jüdische Land mit gewaffneter Hand wollte einnehmen.
 
@@ -7850,7 +7850,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **31.** Und es wurden erschlagen zwantzigtausend und fünffhundert Mann (zu Fuß), von Reutern aber sechshundert.
 
-**32.** Timotheus selbst aber entflohe in eine wol⸗besetzte Vestung, mit Namen Gazara, alwo Chäreas der Oberste war.
+**32.** Timotheus selbst aber entflohe in eine wol-besetzte Vestung, mit Namen Gazara, alwo Chäreas der Oberste war.
 
 **33.** Da belagerten die bey Maccabäo waren die Vestung mit Lust, vier und zwantzig Tage.
 
@@ -7868,11 +7868,11 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 *Judä Sieg wider Lysiam.*
 
-**1.** Ueber eine sehr kleine Zeit aber, als Lysias, des Königs Hofmeister und Bluts⸗Verwandter, und der über die Sachen (des Königs gestellt) war, sehr übel zufrieden war mit den Dingen die sich zugetragen hatten,
+**1.** Ueber eine sehr kleine Zeit aber, als Lysias, des Königs Hofmeister und Bluts-Verwandter, und der über die Sachen (des Königs gestellt) war, sehr übel zufrieden war mit den Dingen die sich zugetragen hatten,
 
 **2.** Brachte er zusammen bey achtzig tausend Mann (zu Fuß) und die gantze Reuterey, und zog wider die Juden, in Meynung, daß er die Stadt den Griechen (oder Heyden) zur Wohnung machen wollte;
 
-**3.** Den Tempel aber zum Gelt⸗Gewinn gebrauchen, wie die übrigen Tempel der Heyden; und das Hohe⸗Priesterthum wollte er alle Jahr feil bieten.
+**3.** Den Tempel aber zum Gelt-Gewinn gebrauchen, wie die übrigen Tempel der Heyden; und das Hohe-Priesterthum wollte er alle Jahr feil bieten.
 
 **4.** (Also) überlegte er gar nicht die Stärcke GOttes, sondern war hochmüthig auf seine viel tausend zu Fuß, und auf die Tausende der Reuter, und auf die achtzig Elefanten.
 
@@ -7882,17 +7882,17 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **7.** Und Maccabäus selbst war der erste, der die Waffen ergrieff, und vermahnte die andern, daß sie zugleich mit ihm sich in Gefahr begeben mögten, um ihren Brüdern zu hülff zu kommen.
 
-**8.** So thaten sie denn samtlich einen muthigen Anfall. Und als sie da noch bey Jerusalem waren, erschien ihnen einer zu Pferd, der vor ihnen her ritt, in einem weissen Kleid, und seine göldene Waffen⸗Rüstung schüttelte.
+**8.** So thaten sie denn samtlich einen muthigen Anfall. Und als sie da noch bey Jerusalem waren, erschien ihnen einer zu Pferd, der vor ihnen her ritt, in einem weissen Kleid, und seine göldene Waffen-Rüstung schüttelte.
 
 **9.** Und sie preiseten alle samtlich den barmhertzigen GOtt, und wurden in ihren Seelen sehr gestärckt, so daß sie bereit waren, nicht allein die Menschen, sondern auch die allerwildesten Thiere und eiserne Mauren zu durchstechen.
 
 **10.** Sie zogen (also) fort in der Ordnung, da sie einen vom Himmel bey sich hatten, der ihnen sollte helffen streiten, indem der HErr sich über sie erbarmet hatte.
 
-**11.** Und sie fielen auf die Feinde an wie Löwen, und erlegten derselben elff⸗tausend (zu Fuß), und tausend und sechs⸗hundert Reuter.
+**11.** Und sie fielen auf die Feinde an wie Löwen, und erlegten derselben elff-tausend (zu Fuß), und tausend und sechs-hundert Reuter.
 
 **12.** Alle (die andern) trieben sie in die Flucht: es waren aber viele von ihnen verwundet, und entkamen (nacket und) blos: auch Lysias selbst flohe mit Schanden, und wurde (so) erhalten.
 
-**13.** Da er aber nicht unverständig war, und die Niederlag bey ihm selbsten überlegte, die ihm geschehen war; und zugleich merckete, daß die Hebräer unüberwindlich wären, weil der alles⸗vermögende GOtt mit ihnen stritte: so sandte er zu ihnen,
+**13.** Da er aber nicht unverständig war, und die Niederlag bey ihm selbsten überlegte, die ihm geschehen war; und zugleich merckete, daß die Hebräer unüberwindlich wären, weil der alles-vermögende GOtt mit ihnen stritte: so sandte er zu ihnen,
 
 **14.** Und versicherte sie, daß er auf alle billige Bedingungen mit ihnen handeln, und daß er auch den König dahin vermögen, ja nöthigen wollte, daß er ihr Freund würde.
 
@@ -7964,7 +7964,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **8.** Als er aber vernommen hatte, daß auch die zu Jamnia auf dieselbe Weise mit den Juden handeln wollten, die bey ihnen wohnten;
 
-**9.** Ueberfiel er auch die Jamniter des nachts, und verbrannte den Hafen samt der Schiff⸗Flotte, daß der Schein der Flamme bis zu Jerusalem gesehen wurde, welches zweyhundert und vierzig Stadien waren.
+**9.** Ueberfiel er auch die Jamniter des nachts, und verbrannte den Hafen samt der Schiff-Flotte, daß der Schein der Flamme bis zu Jerusalem gesehen wurde, welches zweyhundert und vierzig Stadien waren.
 
 **10.** Als sie nun von dannen neun Stadien weiter gegangen waren, und ihre Reyse gegen Timotheum richteten; so fielen ihn die Araber, deren nicht weniger waren als fünfftausend (zu Fuß) und fünffhundert Reuter, an.
 
@@ -7980,19 +7980,19 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **16.** Als sie nun die Stadt durch GOttes Willen hatten eingenommen, erschlugen sie eine unsägliche Menge (von Menschen): also daß der See, der dabey lag, und wol zwey Stadien breit war, schiene von Blut zu fliessen und damit erfüllt zu seyn.
 
-**17.** Als sie nun von dannen sieben⸗hundert und fünffzig Stadien fortgezogen waren, kamen sie gen Charak, zu den Juden die man Tubianer nennt.
+**17.** Als sie nun von dannen sieben-hundert und fünffzig Stadien fortgezogen waren, kamen sie gen Charak, zu den Juden die man Tubianer nennt.
 
 **18.** Aber sie traffen Timotheum an den Oertern nicht an: als welcher damals sich darvon gemacht hatte, ohne was ausgerichtet zu haben, und (nur) eine Besatzung da gelassen hatte an einem gewissen Ort, die sehr starck war.
 
-**19.** Dositheus aber und Sosipater, welche von den Obersten deren waren die Maccabäus um sich hatte, zogen aus, und erschlugen diejenigen die Timotheus in der Vestung gelassen hatte, mehr als zehen⸗tausend Mann.
+**19.** Dositheus aber und Sosipater, welche von den Obersten deren waren die Maccabäus um sich hatte, zogen aus, und erschlugen diejenigen die Timotheus in der Vestung gelassen hatte, mehr als zehen-tausend Mann.
 
-**20.** Maccabäus aber hatte sein Volck in Schlacht⸗Ordnung gestellt, welches in Haufen getheilt war, und setzte sie über die Haufen, und fiel auf Timotheum an, der hundert und zwantzig tausend zu Fuß und dritthalb⸗tausend zu Pferd bey sich hatte.
+**20.** Maccabäus aber hatte sein Volck in Schlacht-Ordnung gestellt, welches in Haufen getheilt war, und setzte sie über die Haufen, und fiel auf Timotheum an, der hundert und zwantzig tausend zu Fuß und dritthalb-tausend zu Pferd bey sich hatte.
 
 **21.** Da nun Timotheus vernahm, daß Judas im Anzug wäre; schickte er die Weiber und Kinder und die andere Bagasche zuvor weg, an (einen Ort) Carnion genannt. Dann der Ort war schwer zu belagern und ihm schwer beyzukommen, dieweil es an den Orten allen so eng war.
 
 **22.** Da nun der erste Haufe Judä sich sehen ließ, und eine Furcht und Schrecken auf die Feinde fiel, vonwegen der Erscheinung dessen der alle Dinge siehet; eilten sie (Hals über Kopff) auf die Flucht, und lief einer da der ander dort hinaus, so daß sie sich offt selbst unter einander beschädigten, und mit der Schwerdter Spitzen durchstachen.
 
-**23.** Judas aber verfolgte sie hefftig, und durchstach die Böswichter, und bracht bey die dreyssig⸗tausend Mann um.
+**23.** Judas aber verfolgte sie hefftig, und durchstach die Böswichter, und bracht bey die dreyssig-tausend Mann um.
 
 **24.** Und Timotheus selbst fiel denen bey Dositheo und Sosipatro in die Hände, und bat mit vielfältigem Betrug (oder Schmeicheley), daß man ihn beym Leben lassen mögte, dieweil er vieler ihre Eltern, und anderer ihre Brüder, hätte: und da würde geschehen, daß man diese auch nicht achten würde, wann er sterben müßte.
 
@@ -8000,7 +8000,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **26.** Von dar zog Maccabäus aus nach Carnion und Atargatton, und machte fünff und zwantzig tausend Menschen nieder.
 
-**27.** Und nach der Flucht und Niederlag dieser ruckte Judas auch mit seiner Armee vor die veste Stadt Efron, in welcher Lysias und eine grose Menge von allerley Volck wohnte. Starcte Jünglinge stunden vor den Mauren, und fochten sehr tapffer: und war auch alda ein groser Vorrath von Kriegs⸗Geräth und Pfeilen.
+**27.** Und nach der Flucht und Niederlag dieser ruckte Judas auch mit seiner Armee vor die veste Stadt Efron, in welcher Lysias und eine grose Menge von allerley Volck wohnte. Starcte Jünglinge stunden vor den Mauren, und fochten sehr tapffer: und war auch alda ein groser Vorrath von Kriegs-Geräth und Pfeilen.
 
 **28.** Als sie aber den Fürsten anriefen, der mit Krafft der Feinde Macht zerbricht; nahmen sie die Stadt ein, und machten sie sich unterthänig, und machten von denen darinnen bey fünff und zwantzig tausend nieder.
 
@@ -8010,9 +8010,9 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **31.** So dancketen sie ihnen, und ermahneten sie dabey, daß sie auch forthin gegen ihr Geschlecht sich günstig erzeigen mögten. Und als das Fest der Wochen vorhanden war, kamen sie zu Jerusalem wieder an.
 
-**32.** Nach besagter Pfingsten aber zogen sie wider Gorgiam, den Feld⸗Obersten von Idumäa.
+**32.** Nach besagter Pfingsten aber zogen sie wider Gorgiam, den Feld-Obersten von Idumäa.
 
-**33.** Und er zog (wider sie) aus mit drey⸗tausend zu Fuß und vierhundert Reutern.
+**33.** Und er zog (wider sie) aus mit drey-tausend zu Fuß und vierhundert Reutern.
 
 **34.** Und als sie gegen diesen stritten, geschahe es, daß (einige) wenige von den Juden fielen.
 
@@ -8032,7 +8032,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **42.** Und wendeten sich zum Gebeht, und baten, daß die begangene Sünde vollkömmlich mögte ausgewischt werden. Darneben vermahnete der edle (und grosmüthige) Judas das Volck, sich zu bewahren, damit sie ohne Sünde seyn mögten; dieweil sie vor ihren Augen gesehen hätten was geschehen war, um der Sünde willen deren die gefallen waren.
 
-**43.** Und nachdem er einigen Vorrath (oder Vorbereitung) gemacht hatte aus einer Haupt⸗Schatzung, die Mann für Mann erlegte, bey zwey⸗tausend Drachmen Silbers; sandte er die nach Jerusalem, Opffer zu thun vor die Sünde: und that gantz wol und fein daran, daß er an die Auferstehung gedachte.
+**43.** Und nachdem er einigen Vorrath (oder Vorbereitung) gemacht hatte aus einer Haupt-Schatzung, die Mann für Mann erlegte, bey zwey-tausend Drachmen Silbers; sandte er die nach Jerusalem, Opffer zu thun vor die Sünde: und that gantz wol und fein daran, daß er an die Auferstehung gedachte.
 
 **44.** (Denn wenn er nicht erwartet hätte, daß die, so gefallen waren, wieder würden auferstehen; so würde es vergeblich und töhricht gewesen seyn, für die Todten zu bitten.)
 
@@ -8042,11 +8042,11 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 ### Das XIII. Capitel
 
-*Menelai Untergang, und Antiochi Eupatoris Friedens⸗Tractat mit Juda.*
+*Menelai Untergang, und Antiochi Eupatoris Friedens-Tractat mit Juda.*
 
 **1.** Im hundert und neun und vierzigsten Jahr kam denen die bey Juda waren zu Ohren, daß Antiochus Eupator mit einem grosen Heer wider das Jüdische Land im Anzug wäre;
 
-**2.** Und mit ihm Lysias sein Hofmeister, und der über seine Sachen gestellt war: und daß ein ieder eine Griechische Macht (bey sich) hätte, von hundert und zehen⸗tausend Mann zu Fuß, und fünff⸗tausend und dreyhundert Reuter, und zwey und zwantzig Elefanten, und dreyhundert Wagen mit eisernen Zacken.
+**2.** Und mit ihm Lysias sein Hofmeister, und der über seine Sachen gestellt war: und daß ein ieder eine Griechische Macht (bey sich) hätte, von hundert und zehen-tausend Mann zu Fuß, und fünff-tausend und dreyhundert Reuter, und zwey und zwantzig Elefanten, und dreyhundert Wagen mit eisernen Zacken.
 
 **3.** Mit denselben vereinigte sich auch Menelaus, und bat Antiochum mit vieler Verstellung, nicht für die Wolfahrt des Vaterlands, sondern dieweil er meynete, daß er ins Fürstenthum würde eingesetzt werden.
 
@@ -8054,7 +8054,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **5.** Es war aber an dem Ort ein Thurn, fünffzig Ehlen hoch, voll Asche: dieser hatte ein rund Instrument (oder das herumgieng), wovon man auf allen Seiten in die Asche stürtzete.
 
-**6.** Daselbst stiessen sie allzumal einen der des Kirchen⸗Raubs schuldig war, oder auch einig⸗andere übermachte Uebelthaten begangen hatte, herab ins Verderben (oder daß er umkam).
+**6.** Daselbst stiessen sie allzumal einen der des Kirchen-Raubs schuldig war, oder auch einig-andere übermachte Uebelthaten begangen hatte, herab ins Verderben (oder daß er umkam).
 
 **7.** Eines solchen Todes, geschahe es, daß der gottlose Menelaus sterben mußte, und nicht einmal die Erde (zum Grab) bekam.
 
@@ -8072,7 +8072,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **14.** Nachdem er also die Sorge dem Schöpffer der Welt befohlen, und die mit ihm waren ermahnt hatte, ritterlich bis in Tod zu streiten, vor das Gesetz, Tempel, Stadt, Vaterland, und das Regiment; schlug er das Lager bey Modin.
 
-**15.** Da er nun denen die bey ihm waren zur Losung gegeben hatte, des Siegs GOttes (sich zu getrösten: oder; Von GOtt ist der Sieg:) fiel er mit den besten auserlesenen Jünglingen des nachts, bey dem Hoff des Königs, auf das Lager an, und machte bey zwey⸗tausend Mann nieder, und fällte auch zugleich den vornehmsten Elefanten, samt dem Volck das im Hause (darauf) war.
+**15.** Da er nun denen die bey ihm waren zur Losung gegeben hatte, des Siegs GOttes (sich zu getrösten: oder; Von GOtt ist der Sieg:) fiel er mit den besten auserlesenen Jünglingen des nachts, bey dem Hoff des Königs, auf das Lager an, und machte bey zwey-tausend Mann nieder, und fällte auch zugleich den vornehmsten Elefanten, samt dem Volck das im Hause (darauf) war.
 
 **16.** Und endlich erfülleten sie das Lager mit Furcht und Verwirrung, und zogen glücklich darvon.
 
@@ -8090,7 +8090,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **23.** Und als er vernommen hatte, daß Philippus, den er zu Antiochia über die Geschäffte (oder zum Statthalter) hinter sich gelassen hatte, abgefallen wäre; ward er bestürtzt, ersuchte die Juden bittlich, unterwarff sich ihnen, schwur auf alle billige Bedingungen, und ward (also) mit ihnen vereinigt: und er brachte ein Opffer, ehrete den Tempel, und bezeugte sich freundlich gegen den Ort.
 
-**24.** Er umhalste auch den Maccabäum, und ließ ihn hinter sich zum Feld⸗Obersten und Fürsten von Ptolemais bis an die Gerrener.
+**24.** Er umhalste auch den Maccabäum, und ließ ihn hinter sich zum Feld-Obersten und Fürsten von Ptolemais bis an die Gerrener.
 
 **25.** Als er aber gen Ptolemais gekommen war, waren die von Ptolemais übel zufrieden mit der Bündniß. Dann es verdroß sie, so daß (oder weil) sie den Vertrag wollten umstossen.
 
@@ -8112,7 +8112,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **6.** Sprach er darauf: Die unter den Juden Asidäer genennt werden, von welchen Judas Maccabäus der Oberste ist, erhalten gern Krieg und erwecken Aufruhren, und lassen das Königreich zu keinem guten ruhigen Zustand kommen.
 
-**7.** Daher bin ich auch der Herrlichkeit meiner VorEltern, ich rede von dem Hohen⸗Priesterthum, beraubt worden, und bin (eben deßwegen) ietzt hieher gekommen.
+**7.** Daher bin ich auch der Herrlichkeit meiner VorEltern, ich rede von dem Hohen-Priesterthum, beraubt worden, und bin (eben deßwegen) ietzt hieher gekommen.
 
 **8.** Vors erste zwar, weil ichs mit den Sachen, die den König angehen, aufrichtig meyne: und zum andern, damit ich auch meinen eigenen Bürgern (und Landsleuten) möge Dienste thun. Dann durch die Unbesonnenheit derjenigen, wovon zuvor gesprochen ist, leidet unser gantzes Geschlecht nicht wenig Beschwerniß.
 
@@ -8134,7 +8134,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **17.** Simon aber, der Bruder Judä, schlug mit Nicanor, und ward ein wenig bestürtzt darüber, daß die Feinde so schnell verschwunden waren.
 
-**18.** Doch Nicanor, als er hörte, was für Mannhafftigkeit diejenigen hätten, die bey Juda waren, und was für Glück (oder grosen Muth, wie andere lesen,) sie hätten in den Streiten für ihr Vaterland; so förchtete er sich, die Sache dem Blut⸗Gericht zu vertrauen (und den Ausschlag einer Schlacht zu überlassen).
+**18.** Doch Nicanor, als er hörte, was für Mannhafftigkeit diejenigen hätten, die bey Juda waren, und was für Glück (oder grosen Muth, wie andere lesen,) sie hätten in den Streiten für ihr Vaterland; so förchtete er sich, die Sache dem Blut-Gericht zu vertrauen (und den Ausschlag einer Schlacht zu überlassen).
 
 **19.** Derowegen sandte er Posidonium und Theodotum und Matthiam (oder Mattathiam), die rechte Hand zu geben und zu empfangen (oder Frieden zu machen).
 
@@ -8152,15 +8152,15 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **26.** Alcimus nun, als er sahe, daß sie so in einem guten Sinn gegen einander stunden, und den Vertrag den sie gemacht hatten, nahm den, und kam (wieder) zum Demetrio, und sagte, daß Nicanor Dinge vorhätte die fremd wären von (des Königs) Sachen (und Geschäfften): Dann er hätte den Judam, der nach dem Königreich stünde, verordnet, daß er an seinen Platz kommen sollte.
 
-**27.** Da ward der König sehr zornig, und durch des grosen Böswichts Verleumdungen aufgereitzet, daß er an Nicanor schrieb und sprach (oder des Inhalts); daß er den Friedens⸗Vertrag sehr übel nähme: worgegen er befahl, daß man den Maccabäum ohne Anstand gebunden nach Antiochien senden sollte.
+**27.** Da ward der König sehr zornig, und durch des grosen Böswichts Verleumdungen aufgereitzet, daß er an Nicanor schrieb und sprach (oder des Inhalts); daß er den Friedens-Vertrag sehr übel nähme: worgegen er befahl, daß man den Maccabäum ohne Anstand gebunden nach Antiochien senden sollte.
 
 **28.** Als dem Nicanor diese Dinge zu Ohren gekommen waren, ward er bestürtzt, und es wollte ihm nicht gefallen (oder er war übel zufrieden), daß er die Dinge die vertragen wären sollte umstossen, da doch der Mann nichts unrechts gethan (oder er von ihm war beleydiget worden).
 
-**29.** Dieweil es aber nicht thunlich war, dem König zuwider handeln, so nahm er der Gelegenheit wahr, um solches durch eine Kriegs⸗List zu vollbringen.
+**29.** Dieweil es aber nicht thunlich war, dem König zuwider handeln, so nahm er der Gelegenheit wahr, um solches durch eine Kriegs-List zu vollbringen.
 
 **30.** Da aber Maccabäus wahrnahm, daß Nicanor sich unfreundlicher gegen ihm bezeugte, und daß er ihm rauher begegnete, wie sonsten gewöhnlich, und wol mercken konte, daß solche Unfreundlichkeit nicht von der besten Ursach herkäme; versammlete er nicht wenige (oder eine zimliche Anzahl) von denen die um ihn waren, und verbarg sich vor dem Nicanor.
 
-**31.** Wie nun der andere merckte, daß ihm der Mann durch eine Kriegs⸗List edelmüthig zuvorgekommen war; kam er zu dem allergrösten und heiligen Tempel, als die Priester die gehörige Opffer opfferten, und befahl, daß man ihm den Mann überliefern sollte.
+**31.** Wie nun der andere merckte, daß ihm der Mann durch eine Kriegs-List edelmüthig zuvorgekommen war; kam er zu dem allergrösten und heiligen Tempel, als die Priester die gehörige Opffer opfferten, und befahl, daß man ihm den Mann überliefern sollte.
 
 **32.** Als sie aber eydlich bezeugten, daß sie nicht wüßten, wo der wäre, den man suchte; streckte er seine rechte Hand aus gegen dem Tempel, und schwur also:
 
@@ -8180,7 +8180,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **40.** Dann er meynte, wann er jenen greiffen würde, daß er diesen (den Juden groses) Leyd thun würde.
 
-**41.** Als aber das Volck den Thurn wollte einnehmen, und Gewalt brauchten an der Thür des Vorhoffs, und Feur hiessen herzubringen, und die Thüren in Brand stecken, und er rund⸗herum besetzt (und schon so gut als gefangen) war; setzte er sich selber das Schwerdt unter (die Brust),
+**41.** Als aber das Volck den Thurn wollte einnehmen, und Gewalt brauchten an der Thür des Vorhoffs, und Feur hiessen herzubringen, und die Thüren in Brand stecken, und er rund-herum besetzt (und schon so gut als gefangen) war; setzte er sich selber das Schwerdt unter (die Brust),
 
 **42.** Und wollte lieber grosmüthig sterben, als den gottlosen Böswichtern in die Hände fallen, und Schmach leiden die der Würdigkeit seines edlen Herkommens unanständig war.
 
@@ -8216,7 +8216,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **10.** Und da er ihre Gemüther also erwecket hatte, ermahnte er sie, und stellte ihnen zugleich vor die Untreue der Heyden und die Uebertretung der Eyde.
 
-**11.** So waffnete er einen ieglichen von ihnen, nicht mit der Versicherung von Schild⸗ und Spiessen, sondern mit Vermahnung durch gute Reden, und erzehlte ihnen dabey einen glaubwürdigen Traum, womit er sie alle höchlich erfreuete.
+**11.** So waffnete er einen ieglichen von ihnen, nicht mit der Versicherung von Schild- und Spiessen, sondern mit Vermahnung durch gute Reden, und erzehlte ihnen dabey einen glaubwürdigen Traum, womit er sie alle höchlich erfreuete.
 
 **12.** So war aber dessen Gesicht beschaffen: Onias, welcher Hoherpriester gewesen war, ein ehrlicher und guter Mann, ehrbar im Umgang, in Sitten (und Manieren) sanfftmüthig (oder eingezogen und bescheiden), und der seine Reden geziemend vorbrachte, der sich von Jugend auf geübet hatte in allen Dingen die zur Tugend gehören, der hätte die Hände ausgestreckt, und vor die gantze Versammlung der Juden gebeten.
 
@@ -8230,25 +8230,25 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **17.** Da sie nun durch des Judä Reden ermahnet worden, die sehr schön und kräfftig waren zur Tapfferkeit anzutreiben, und die Hertzen der Jünglinge mannhafftig zu machen; beschlossen sie kein Lager zu schlagen, sondern (die Feinde) grosmüthig anzufallen und mit aller männlichen Tapfferkeit anzugreiffen, und die Sachen zu schlichten (oder auszumachen, daß sie einen Ausschlag gewönnen;) dieweil beydes die Stadt und das Heiligthum und der Tempel in Gefahr stunden.
 
-**18.** Dann der Weiber und Kinder, auch der Brüder und Bluts⸗Freunde, Gefahr achteten sie nicht so hoch: die gröste und erste Furcht aber war vor den geheiligten Tempel.
+**18.** Dann der Weiber und Kinder, auch der Brüder und Bluts-Freunde, Gefahr achteten sie nicht so hoch: die gröste und erste Furcht aber war vor den geheiligten Tempel.
 
 **19.** Es waren aber auch diejenigen, die in der Stadt zurückgelassen waren, nicht in geringer Angst (und Bekümmerniß); da der Angriff, der unter dem freyen Himmel geschehen sollte, sie in Schrecken setzte (und sie in Sorgen stunden, daß er mögte verwirret werden).
 
-**20.** Da sie nun alle auf den Streit (und Ausschlag) warteten, der geschehen sollte, auch die Feinde bereits anfielen, und ihr Lager in Schlacht⸗Ordnung und die Thiere (die Elefanten) an ein bequem Ort gestellet, auch die Reuterey bey die Flügel geordnet war:
+**20.** Da sie nun alle auf den Streit (und Ausschlag) warteten, der geschehen sollte, auch die Feinde bereits anfielen, und ihr Lager in Schlacht-Ordnung und die Thiere (die Elefanten) an ein bequem Ort gestellet, auch die Reuterey bey die Flügel geordnet war:
 
 **21.** So hub Maccabäus, als er die Gegenwart der grosen Menge sahe, und die mancherley Zurüstung der Waffen, und der Bestien wildes Wesen, seine Hände auf gen Himmel, und rief den wunderthätigen HErrn an: als der da wußte, daß der Sieg nicht durch die Waffen käme, sondern daß derselbe von ihm denjenigen gegeben würde, die er würdig zu seyn urtheilet.
 
-**22.** Er sprach aber auf diese Weise, als er anrief: Du o HErr hast deinen Engel gesandt unter Ezechia, dem König in Judäa, und er hat von dem Heerlager Sennacherims bis hundert und fünff und achtzig⸗tausend Mann erschlagen.
+**22.** Er sprach aber auf diese Weise, als er anrief: Du o HErr hast deinen Engel gesandt unter Ezechia, dem König in Judäa, und er hat von dem Heerlager Sennacherims bis hundert und fünff und achtzig-tausend Mann erschlagen.
 
 **23.** So wollest du auch nun, du Printz der Himmeln, einen guten Engel vor uns her senden, zu (der Feinde ihrer) Furcht und Schrecken.
 
 **24.** Durch die Gröse deines Arms müssen darniedergeschlagen werden, die mit Gottslästerung wider dein heiliges Volck angekommen sind. Und damit hörte dieser auf (zu beten).
 
-**25.** Die aber beym Nicanor kamen heran mit Trompeten und Triumf⸗Liedern.
+**25.** Die aber beym Nicanor kamen heran mit Trompeten und Triumf-Liedern.
 
 **26.** Die bey Juda aber grieffen die Feinde an mit Anrufung und Gebeht.
 
-**27.** Sie fochten auch wol mit den Händen, aber mit den Hertzen beteten sie zu GOTT, und machten nicht weniger als fünff und dreyssig⸗tausend Mann nieder, da sie durch die Erscheinung (der hülffreichen Gegenwart) GOttes gar höchlich erfreut waren.
+**27.** Sie fochten auch wol mit den Händen, aber mit den Hertzen beteten sie zu GOTT, und machten nicht weniger als fünff und dreyssig-tausend Mann nieder, da sie durch die Erscheinung (der hülffreichen Gegenwart) GOttes gar höchlich erfreut waren.
 
 **28.** Als sie aber aus dieser Noth gekommen (und von diesem Geschäfft entledigt) waren, und mit Freuden wieder abzogen, so wurden sie gewahr, daß Nicanor zuvor (schon) gefallen war in seiner Rüstung.
 
@@ -8282,7 +8282,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 *Philopator erhält einen Sieg über Antiochum M. Kommt bey der Gelegenheit gen Jerusalem, will mit Gewalt in Tempel, worüber groser Lärmen entstehet.*
 
-**1.** Als (der König) Philopator von denen die wiedergekommen waren vernahm, daß ihm Antiochus die Oerter, die er innen gehabt hatte, wieder weggenommen hätte; so hot er seine gantze Kriegs⸗Macht zu Fuß und zu Pferd auf,
+**1.** Als (der König) Philopator von denen die wiedergekommen waren vernahm, daß ihm Antiochus die Oerter, die er innen gehabt hatte, wieder weggenommen hätte; so hot er seine gantze Kriegs-Macht zu Fuß und zu Pferd auf,
 
 **2.** Nahm seine Schwester Arsinoen mit sich, und zog mit Eil auf die Oerter zu die längst Rusia (gelegen waren), da Antiochus und seine Kriegsleute ihr Lager hatten.
 
@@ -8292,11 +8292,11 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **5.** Als aber eine grose Schlacht geschehen, und die Sachen mehr glücklich giengen (oder sich gestärckt hatten) auf der Seite Antiochi; gieng die Arsinoe viel herum, und bat (oder ermahnte) das Kriegsvolck, mit Jammern und Weynen, und mit offenem Haar, daß sie ihnen selbst, und ihren Kindern und Weibern, hertzhafftig sollten helffen, und versprach, wofern sie den Sieg erhalten würden, einem ieglichen zwey Pfund Golds zu geben.
 
-**6.** Und also geschahe es, daß die Feinde in dem Hand⸗Gefecht geschlagen, viel aber auch gefangen genommen wurden.
+**6.** Und also geschahe es, daß die Feinde in dem Hand-Gefecht geschlagen, viel aber auch gefangen genommen wurden.
 
-**7.** Nachdem aber (Ptolemäus) den betrüglichen Anschlag (oder die Nachstellung) überwunden hatte, so hielt er für gut (und beschloß), in die nächst⸗gelegene Städte zu gehen, und sie zu vermahnen.
+**7.** Nachdem aber (Ptolemäus) den betrüglichen Anschlag (oder die Nachstellung) überwunden hatte, so hielt er für gut (und beschloß), in die nächst-gelegene Städte zu gehen, und sie zu vermahnen.
 
-**8.** Als er nun dieses gethan, und den Götzen⸗Tempeln Geschencke ausgetheilet hatte, so machte er (dadurch) seine Unterthanen sehr muthig.
+**8.** Als er nun dieses gethan, und den Götzen-Tempeln Geschencke ausgetheilet hatte, so machte er (dadurch) seine Unterthanen sehr muthig.
 
 **9.** Als aber die Juden einige aus dem Rath und von den Eltesten an ihn hatten abgesandt, um ihn zu begrüssen, und Geschencke zu bringen, und über dem was geschehen war ihm Glück zu wünschen; so geschahe es, daß er ihm destomehr vornahm, auf das geschwindeste zu ihnen zu reysen.
 
@@ -8304,11 +8304,11 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **11.** Und als er so auch an den (heiligen) Ort kam, und sich über den Fleiß (der Kunst und Arbeit am Gebäu) und die Zierlichkeit entsetzte, ja auch über der schönen Ordnung des Tempels sich verwunderte; so nahm er vor und war des Sinnes, in das Innerste des Tempels einzugehen.
 
-**12.** Als man ihm aber sagte, daß solches sich nicht geziemte zu geschehen, weil auch denen aus ihrem Volck nicht erlaubt wäre hineinzugehen, noch auch allen Priestern, sondern allein dem Hohen⸗Priester, dem Obersten von allen (Priestern), und das nur einmal des Jahrs; so wollte er sich doch keineswegs bereden lassen.
+**12.** Als man ihm aber sagte, daß solches sich nicht geziemte zu geschehen, weil auch denen aus ihrem Volck nicht erlaubt wäre hineinzugehen, noch auch allen Priestern, sondern allein dem Hohen-Priester, dem Obersten von allen (Priestern), und das nur einmal des Jahrs; so wollte er sich doch keineswegs bereden lassen.
 
 **13.** Und als ihm das Gesetz vorgelesen wurde, (verachtete ers, und) ließ keineswegs nach sich selbst hineinzudringen, und sagte; er müßte einmal hineingehen: und obgleich jene dieser Ehr beraubet sind, (sprach er,) so soll doch mir solches nicht geschehen.
 
-**14.** Und er fragte; warum ihm dann keiner deren, die da gegenwärtig waren, gewehret (oder ihn verhindert) hätte, in den gantzen Tempel (oder Priester⸗hoff) einzugehen?
+**14.** Und er fragte; warum ihm dann keiner deren, die da gegenwärtig waren, gewehret (oder ihn verhindert) hätte, in den gantzen Tempel (oder Priester-hoff) einzugehen?
 
 **15.** Und da antwortete einer: (es wäre) unvorsichtig (und unbedächtlich) geschehen; und diß bedeute ihm (nichts Gutes, oder) was Böses.
 
@@ -8322,7 +8322,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **20.** Die aber auch ohnlängst waren ausgesandt (oder ausgelassen) worden, verliessen nicht allein diejenigen, die geordnet waren (dem König) entgegen zu gehen, sondern auch die gebührende Scham, und machten ein unordentlich Geläuff in der Stadt.
 
-**21.** So verliessen auch die Mütter und Säug⸗Ammen die jungen Kindlein, bey denen sie waren, hin und wieder, etliche in den Häusern, etliche auf den Strassen, und liefen ohne Aufhalten zusammen in das Höchste des Tempels.
+**21.** So verliessen auch die Mütter und Säug-Ammen die jungen Kindlein, bey denen sie waren, hin und wieder, etliche in den Häusern, etliche auf den Strassen, und liefen ohne Aufhalten zusammen in das Höchste des Tempels.
 
 **22.** Da war dann mancherley Schreyens (und Klagens) deren die darin zusammen gekommen waren, über (und gegen) das wessen sich derselbe (als König) so unheilig (und frevelhafft) unterstund.
 
@@ -8340,7 +8340,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **29.** Als nun auch die, so um ihn stunden, dieses sahen; so kehrten sie sich mit den unsern den anzurufen der alle Stärcke hat, daß er in der gegenwärtigen (Noth) mögte zuhülffkommen, und solche gottlose und hoffärtige That nicht übersehen (oder zulassen).
 
-**30.** Es ward aber aus dem sehr dicken und mühsam zusammen⸗gebrachten Geschrey des Volcks ein Geruf das nicht zu vergleichen war.
+**30.** Es ward aber aus dem sehr dicken und mühsam zusammen-gebrachten Geschrey des Volcks ein Geruf das nicht zu vergleichen war.
 
 **31.** Dann es schien, daß nicht allein die Menschen, sondern auch die Mauren, ja der gantze Boden, einen Wiederschall (und Ton) gab; eben als ob sie alle den Tod lieber hätten, als die Entheiligung des Orts.
 
@@ -8348,7 +8348,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 *Des Hohenpriesters Gebeht wegen dieser Sache, und dessen Erhörung. Der König bekommt einen Schlag, ziehet in Egypten, und sucht sich an den Juden zu rächen.*
 
-**1.** Also beugete dann Simon der Hohe⸗Priester gegen dem Tempel über die Knie, und streckte die Hände schicklich aus (gen Himmel), und that ein solch Gebeht:
+**1.** Also beugete dann Simon der Hohe-Priester gegen dem Tempel über die Knie, und streckte die Hände schicklich aus (gen Himmel), und that ein solch Gebeht:
 
 **2.** Herr Herr, du König der Himmeln und Herr aller Geschöpffe, du Heiliger in dem Heiligthum, du einiger Herrscher (und rechter Monarch), du Allmächtiger; siehe auf uns, die wir gedruckt werden von einem unheiligen und gottlosen Menschen, der aufgeblasen ist in seiner Kühnheit und Stärcke!
 
@@ -8362,7 +8362,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **7.** Und da er demselben (Volck Israel) mit Wagen und einer Menge Volcks nachjagte, hast du ihn in die Tiefe des Meers versencket.
 
-**8.** Die aber auf dich vertraueten, der du aller Geschöpffe Herr bist, die hast du unverletzt (und wol⸗behalten) dadurch geführet: welche auch, da sie die Wercke deiner Hände erkannten, dich den Allmächtigen gepriesen haben.
+**8.** Die aber auf dich vertraueten, der du aller Geschöpffe Herr bist, die hast du unverletzt (und wol-behalten) dadurch geführet: welche auch, da sie die Wercke deiner Hände erkannten, dich den Allmächtigen gepriesen haben.
 
 **9.** Du hast, o König, der du die unendliche und unermeßliche Erde geschaffen hast, diese Stadt auserkohren, und diesen Ort geheiligt dir zu einem Namen, wiewol du keines Dings bedarffst, und hast ihn herrlich gemacht mit einer sehr herrlichen Erscheinung, und denselben berühmt gemacht zu Ehren deinem grosen und ehrwürdigen Namen.
 
@@ -8390,7 +8390,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **21.** Und auf beyden Seiten geschwungen, (und gewähet) wie ein Rohr vom Wind, daß er nun krafftlos (und gestreckt) auf dem Boden lag, und lahm an seinen Gliedern, auch nicht sprechen konte; dieweil er mit dem gerechten Gericht (GOttes) gantz verstrickt war.
 
-**22.** Weßwegen beydes seine Freunde und Leib⸗Wächter, als sie die schnelle und scharfe Strafe sahen, die ihn ergriffen hatte, und beförchteten, daß er auch das Leben verliehren mögte, ihn alsobald (aus dem Tempel) herauszogen, und in sehr grosen Schrecken dadurch gesetzt waren.
+**22.** Weßwegen beydes seine Freunde und Leib-Wächter, als sie die schnelle und scharfe Strafe sahen, die ihn ergriffen hatte, und beförchteten, daß er auch das Leben verliehren mögte, ihn alsobald (aus dem Tempel) herauszogen, und in sehr grosen Schrecken dadurch gesetzt waren.
 
 **23.** Als er aber eine Weile darnach wieder zu sich selber kam, ob er schon (von GOtt also) gestraft war, so kam er doch keineswegs zu einem Leydwesen (und Bereuung), sondern er brach auf (und zog weg) mit bittern Drohungen.
 
@@ -8398,13 +8398,13 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **25.** Hat er sich nicht allein mit unzähligen Geilheiten ersättiget, sondern er ist auch zu so groser Vermessenheit fortgegangen, daß er an allen Orten Schmähworte (wider das Volck) ausstreuete (und sie dadurch gar übel recommendirte), und daß viele von den Freunden, weil sie auf des Königs Vorstellung sahen, auch selbst seinem Willen folgeten.
 
-**26.** Der König aber nahm ihm vor, dem (Jüdischen) Volck offentlich eine Schmach anzuthun; und er ließ zunächst beym Hof⸗Thurn eine Seul aufrichten, und die Schrifft einschneiden:
+**26.** Der König aber nahm ihm vor, dem (Jüdischen) Volck offentlich eine Schmach anzuthun; und er ließ zunächst beym Hof-Thurn eine Seul aufrichten, und die Schrifft einschneiden:
 
 **27.** Daß keiner, der nicht opfferte, in ihre Tempel sollte eingehen; und daß alle Juden unter das Volck aufgeschrieben, und zu einem sclavischen Stand der Knechtschafft weggeführt werden sollten: Und so iemand würde widersprechen (oder sich widerspenstig erzeigen), daß man den mit Gewalt sollte angreiffen, und des Lebens berauben.
 
-**28.** Daß man auch diejenigen, die aufgeschrieben würden, sollte zeichnen, und (das) mit Feur an ihrem Leib; nämlich das Wapen Bacchi mit einem Epheu⸗Blat: die man auch absondern sollte zu der Freyheit, die ihnen zuvor bestimmet war.
+**28.** Daß man auch diejenigen, die aufgeschrieben würden, sollte zeichnen, und (das) mit Feur an ihrem Leib; nämlich das Wapen Bacchi mit einem Epheu-Blat: die man auch absondern sollte zu der Freyheit, die ihnen zuvor bestimmet war.
 
-**29.** Damit er aber nicht scheinen mögte allen (Juden) aufsätzig zu seyn, so ließ er darunter schreiben: daß, wenn einige unter ihnen erwähleten mit den Priestern umzugehen, dieselben gleiches Bürger⸗Recht sollten haben mit den (Bürgern) zu Alexandria.
+**29.** Damit er aber nicht scheinen mögte allen (Juden) aufsätzig zu seyn, so ließ er darunter schreiben: daß, wenn einige unter ihnen erwähleten mit den Priestern umzugehen, dieselben gleiches Bürger-Recht sollten haben mit den (Bürgern) zu Alexandria.
 
 **30.** Etliche nun in der Stadt, welche die Staffeln der Gottseligkeit der Stadt hasseten, ergaben sich selbst leichtlich, als ob sie einer grosen Ehre würden theilhafftig werden, durch die Gemeinschafft (und den Umgang) so sie mit dem König haben würden.
 
@@ -8418,7 +8418,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **1.** Und als der gottlose (Tyrann) diß vernahm, kam er dermasen in Zorn, daß er nicht allein wider die zu Alexandria ergrimmete, sondern auch denen (übrigen) in dem (gantzen) Land viel härter entgegen war, und befahl, daß man eilends alle (Juden) an einen Ort versammlen, und mit dem schnödesten Tod des Lebens berauben sollte.
 
-**2.** Als nun diese Dinge so angeordnet waren, so wurde ein schlimmes Gerücht gegen diß Volck ausgestreut, (von solchen) Menschen die zum Böses⸗thun übereinstimmeten, und Anlaß gegeben zu dem Vornehmen (oder Verordnung), als ob (die Juden) sie verhinderten (und abhielten) von (Beobachtung) ihrer Gesetze.
+**2.** Als nun diese Dinge so angeordnet waren, so wurde ein schlimmes Gerücht gegen diß Volck ausgestreut, (von solchen) Menschen die zum Böses-thun übereinstimmeten, und Anlaß gegeben zu dem Vornehmen (oder Verordnung), als ob (die Juden) sie verhinderten (und abhielten) von (Beobachtung) ihrer Gesetze.
 
 **3.** Aber die Juden unterhielten (und bewahreten) wol gegen die Könige eine unveränderliche Gutwilligkeit und Treue: Weil sie aber auch GOtt dieneten (und förchteten), und in seinem Gesetz wandelten; so haben sie einige (Juden) abgesondert, und abgekehrt (von ihrer Gemeinschafft, oder auch etliche wieder angenommen).
 
@@ -8426,7 +8426,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **5.** Doch die Fremden achteten den guten Wandel unsers Geschlechts, der unter allen berühmt war, nichts; sondern machten (nur viel) ruchtbar von dem Unterschied des Anbetens und (anderer) Gebräuche, und sprachen:
 
-**6.** Die Menschen wären weder gegen den König noch die obrigkeitliche Gewalten gut⸗gesinnt, sondern gehässig, und den Sachen (des Königreichs) gar sehr zuwider. Also grieffen sie sie rings⸗herum mit keinem gemeinen Tadel an.
+**6.** Die Menschen wären weder gegen den König noch die obrigkeitliche Gewalten gut-gesinnt, sondern gehässig, und den Sachen (des Königreichs) gar sehr zuwider. Also grieffen sie sie rings-herum mit keinem gemeinen Tadel an.
 
 **7.** Die Griechen aber, die in der Stadt waren, denen gantz kein Leyd geschehen war, als sie den unvermutheten Tumult gegen diese Menschen sahen, und was für ein Zusammenlaufen unversehens geschah, konten zwar nicht helffen: (dann es war ein tyrannisches Verfügen:)
 
@@ -8438,7 +8438,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **11.** Der König Ptolemäus Philopator wünscht allen Statthaltern und Kriegsleuten in Egypten und (den andern) Orten Glück und Wolfahrt! Auch um uns und unsere Sachen stehet es noch wol.
 
-**12.** Nachdem wir unsern Kriegs⸗Zug in Asien gethan hatten, wie ihr auch selber wisset, der durch der Götter unverhinderlichen Beystand und durch unsere Stärcke nach unserm Willen zu einem erwünschten Ende gebracht ist:
+**12.** Nachdem wir unsern Kriegs-Zug in Asien gethan hatten, wie ihr auch selber wisset, der durch der Götter unverhinderlichen Beystand und durch unsere Stärcke nach unserm Willen zu einem erwünschten Ende gebracht ist:
 
 **13.** So hatten wir für gut erachtet, die Völcker (und Einwohner) in Cölesyrien und Phönicien nicht mit Gewalt der Waffen, sondern mit Gelindigkeit und vieler Freundlichkeit gütig zu tractiren, und ihnen mit allem Willen Gutes zu thun.
 
@@ -8452,9 +8452,9 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **18.** Wir aber sind ihrer Unsinnigkeit gleichwol gewichen, und, nachdem wir mit Sieg in Egypten wieder angekommen, allen Völckern mit Freundlichkeit begegnet, und haben (darin) gehandelt wie sichs geziemte.
 
-**19.** Neben diesem noch machten wir an alle bekannt bey ihren Landleuten, daß wir der Mißhandlung vergessen wollten, und, da wir theils wegen Bündniß, theils wegen unzählig vieler Sachen, die wir ihnen von alters her in Einfalt anvertraut hatten, es wagten (oder uns unterstunden und es versuchten), sie (auf einen bessern Sinn, und ihren Staat in einen bessern Zustand, zu bringen und) zu verändern, sie auch des Bürger⸗Rechts von Alexandria würdigen (und theilhafftig machen), und in die Gemeinschafft der beständig⸗bleibenden Priester aufnehmen wollten:
+**19.** Neben diesem noch machten wir an alle bekannt bey ihren Landleuten, daß wir der Mißhandlung vergessen wollten, und, da wir theils wegen Bündniß, theils wegen unzählig vieler Sachen, die wir ihnen von alters her in Einfalt anvertraut hatten, es wagten (oder uns unterstunden und es versuchten), sie (auf einen bessern Sinn, und ihren Staat in einen bessern Zustand, zu bringen und) zu verändern, sie auch des Bürger-Rechts von Alexandria würdigen (und theilhafftig machen), und in die Gemeinschafft der beständig-bleibenden Priester aufnehmen wollten:
 
-**20.** So haben sie, weil sie das Gegentheil erwarteten, aus angebohrner böser Art das Gute verworffen, und, indem sie allezeit zum Bösen geneigt sind, nicht allein das unschätzbare Bürger⸗Recht von sich gestossen;
+**20.** So haben sie, weil sie das Gegentheil erwarteten, aus angebohrner böser Art das Gute verworffen, und, indem sie allezeit zum Bösen geneigt sind, nicht allein das unschätzbare Bürger-Recht von sich gestossen;
 
 **21.** Sondern sie verabscheuen auch mit einer Abkehr (und verwerffen als einen Gräuel), beydes mit Worten und Stillschweigen, die wenige unter ihnen, die aufrichtig gegen uns gesinnet sind; und verhoffen allezeit, wir würden, durch ihr schändliches Leben (bewogen), die Dinge, die wir wol angeordnet, schnell wieder umstossen.
 
@@ -8464,7 +8464,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **24.** Denn wenn diese alle zugleich werden gestraft seyn, so achten wir, daß vor die künfftige Zeit die Sachen (des Reichs) vor uns in einen guten Stand und sehr gute Ordnung völlig gestellt werden mögen.
 
-**25.** Welcher aber einen Juden, von dem Aeltsten bis zu dem Jüngsten, ja bis zu den Säugenden, beschirmen wird; der soll mit seinem gantzen Hausgesind mit den schändlichsten Folter⸗Gattungen gepeinigt werden.
+**25.** Welcher aber einen Juden, von dem Aeltsten bis zu dem Jüngsten, ja bis zu den Säugenden, beschirmen wird; der soll mit seinem gantzen Hausgesind mit den schändlichsten Folter-Gattungen gepeinigt werden.
 
 **26.** Wer aber solches wird anzeigen wollen, der soll desjenigen Gut (oder Güter), der in die Straf verfällt, davor empfangen, und noch aus des Königs Schatzkammer zweytausend Drachmen Silbers; und soll auch die Freyheit erlangen und damit gekrönet werden.
 
@@ -8486,17 +8486,17 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **5.** Denn da gieng vornen an eine Menge alter Männer mit grauen Haaren bedeckt; und sie mißbrauchten die Füsse deren, die von Alter träg und krumm waren, und trieben die mit einem gewaltigen Fortstossen und Drohen, ohne einige Scham, geschwind fortzugehen.
 
-**6.** Darnach die jungen Weiber, die sich ohnlängst in den Ehestand begeben hatten, die empfiengen anstatt der Frölichkeit Betrübniß, und bestreueten das Haar, das (zuvor) mit wolriechender Salbe gesalbet war, mit Asche, und wurden unbedeckt hingeführet, und fiengen sämtlich anstatt der Braut⸗Lieder ein jämmerlich Geschrey an, als solche die von fremden Völckern gequält wurden.
+**6.** Darnach die jungen Weiber, die sich ohnlängst in den Ehestand begeben hatten, die empfiengen anstatt der Frölichkeit Betrübniß, und bestreueten das Haar, das (zuvor) mit wolriechender Salbe gesalbet war, mit Asche, und wurden unbedeckt hingeführet, und fiengen sämtlich anstatt der Braut-Lieder ein jämmerlich Geschrey an, als solche die von fremden Völckern gequält wurden.
 
 **7.** Sie wurden aber gebunden offentlich mit Gewalt bis an den Ort geschleifft (oder gezogen), da sie in das Schiff sollten eingesetzt werden.
 
-**8.** Und ihren Männern wurden in ihrer blühenden Jugend anstatt der Kräutze Stricke um den Hals gebunden, und sie brachten die übrigen Hochzeit⸗Tage anstatt des Wollebens und Feyrens der Jugend mit jämmerlichem Klag⸗Geschrey zu, als die das Grab schon allbereit für den Füssen liegen (oder den Tod vor Augen) sahen.
+**8.** Und ihren Männern wurden in ihrer blühenden Jugend anstatt der Kräutze Stricke um den Hals gebunden, und sie brachten die übrigen Hochzeit-Tage anstatt des Wollebens und Feyrens der Jugend mit jämmerlichem Klag-Geschrey zu, als die das Grab schon allbereit für den Füssen liegen (oder den Tod vor Augen) sahen.
 
 **9.** Sie wurden aber geführt und getrieben wie das Vieh, mit eisernen Ketten gebunden. Einige wurden mit den Hälsen an die Schiffbäncke angeknüpfft, andere aber an den Füssen mit starcken eisernen Fässeln vest gemacht.
 
-**10.** Auch noch überdas wurden sie mit dem dicken Bret, das oben über dem Schiff lag, (zugedeckt, und dadurch) von dem Tages⸗Licht (abgeschnitten und) ausgeschlossen, aufdaß ihre Augen allenthalben mit Finsterniß umgeben wären, und sie also in der gantzen Schifffahrt sich nach dem Gefallen deren, die ihnen nachstelleten, müßten führen lassen.
+**10.** Auch noch überdas wurden sie mit dem dicken Bret, das oben über dem Schiff lag, (zugedeckt, und dadurch) von dem Tages-Licht (abgeschnitten und) ausgeschlossen, aufdaß ihre Augen allenthalben mit Finsterniß umgeben wären, und sie also in der gantzen Schifffahrt sich nach dem Gefallen deren, die ihnen nachstelleten, müßten führen lassen.
 
-**11.** Als nun diese in das gemeldte Schiff gebracht waren, und die Ueberfahrt vollzogen war, wie es von dem König war befohlen worden; so gebot er, daß sie sich auf das Reut⸗ (oder Renn⸗) Feld sollten lagern vor der Stadt, das von einem grosen Begriff, und zur offentlichen Verspottung über die masen wol gelegen war vor alle diejenigen so nach der Stadt da vorbeygiengen, auch vor diejenigen unter ihnen, die (aus der Stadt) hinaus aufs Land reyseten, um diß Exempel der Strafe zu sehen: damit sie also weder mit seinem Kriegsvolck Gemeinschafft hätten, noch auch allerdings der Stadt⸗Mauren würdig geachtet (und innerhalb denselben aufgenommen) würden.
+**11.** Als nun diese in das gemeldte Schiff gebracht waren, und die Ueberfahrt vollzogen war, wie es von dem König war befohlen worden; so gebot er, daß sie sich auf das Reut- (oder Renn-) Feld sollten lagern vor der Stadt, das von einem grosen Begriff, und zur offentlichen Verspottung über die masen wol gelegen war vor alle diejenigen so nach der Stadt da vorbeygiengen, auch vor diejenigen unter ihnen, die (aus der Stadt) hinaus aufs Land reyseten, um diß Exempel der Strafe zu sehen: damit sie also weder mit seinem Kriegsvolck Gemeinschafft hätten, noch auch allerdings der Stadt-Mauren würdig geachtet (und innerhalb denselben aufgenommen) würden.
 
 **12.** Als nun diß geschehen war, und (der König) hörte, daß (der Juden) Landsleute, die aus der Stadt waren, heimlich zum öfftern hinausgiengen, das schändliche Elend ihrer Brüder zu beweynen; wurde er sehr zornig,
 
@@ -8514,7 +8514,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **19.** Als er ihnen aber hefftig dräuete, als ob sie sich mit Gaben hätten bestechen lassen, um (den Juden) zur Ausflucht darvon zu helffen; so geschahe es, daß er klärlich davon (Unterricht und) Versicherung erhielt;
 
-**20.** Als sie ihm mit Beweis sagten; daß ihnen beydes Papyr und Schreib⸗Federn, die sie gebrauchen sollten, bereits abgiengen.
+**20.** Als sie ihm mit Beweis sagten; daß ihnen beydes Papyr und Schreib-Federn, die sie gebrauchen sollten, bereits abgiengen.
 
 **21.** Doch diß war eine kräfftige Wirckung der unüberwindlichen Vorsehung dessen, der aus dem Himmel den Juden Hülffe erzeigte.
 
@@ -8524,9 +8524,9 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **1.** Da rief (der König), von grosem Zorn und bitterm Grimm gantz voll und durchaus unbeweglich, den Hermon, dem die Sorge über die Elefanten befohlen war, zu sich,
 
-**2.** Und sagte ihm, daß er den nächst⸗folgenden Tag alle die Elefanten, deren an der Zahl fünffhundert waren, mit viel Händen voll Weihrauch und viel lauterm Wein tränken sollte: und wenn sie denn durch das überflüssige Geben des Trancks würden ergrimmet seyn, so sollte man sie gegen die Juden anführen, um sie zu tödten.
+**2.** Und sagte ihm, daß er den nächst-folgenden Tag alle die Elefanten, deren an der Zahl fünffhundert waren, mit viel Händen voll Weihrauch und viel lauterm Wein tränken sollte: und wenn sie denn durch das überflüssige Geben des Trancks würden ergrimmet seyn, so sollte man sie gegen die Juden anführen, um sie zu tödten.
 
-**3.** Und als er diß befohlen hatte, begab er sich wieder zum Wolleben, und versammlete von seinen Freunden und Kriegs⸗Obersten diejenigen, die am meisten feindlich gesinnet waren gegen die Juden.
+**3.** Und als er diß befohlen hatte, begab er sich wieder zum Wolleben, und versammlete von seinen Freunden und Kriegs-Obersten diejenigen, die am meisten feindlich gesinnet waren gegen die Juden.
 
 **4.** Hermon aber, der Elefanten Oberster, richtete rechtschaffen aus, was ihm befohlen war.
 
@@ -8536,9 +8536,9 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **7.** Riefen sie alle den allmächtigen HErrn und Herrscher über alle Gewalt, ihren barmhertzigen GOtt und Vater, mit unaufhörlicher Stimme und mit Weynen, an,
 
-**8.** Und baten, daß er den gottlosen Rath gegen sie mögte ab⸗ (und um⸗) kehren, und sie durch eine herrliche Erscheinung von dem Tod, der vor ihren Füssen bereit wäre (oder ihnen augenscheinlich bevorstünde), erretten.
+**8.** Und baten, daß er den gottlosen Rath gegen sie mögte ab- (und um-) kehren, und sie durch eine herrliche Erscheinung von dem Tod, der vor ihren Füssen bereit wäre (oder ihnen augenscheinlich bevorstünde), erretten.
 
-**9.** Diß ihr ernstlich und inständig⸗anhaltendes Gebeht stieg auf in den Himmel.
+**9.** Diß ihr ernstlich und inständig-anhaltendes Gebeht stieg auf in den Himmel.
 
 **10.** Hermon aber, als er den unbarmhertzigen Elefanten zu trincken hatte gegeben, und sie mit Darreichung vieles Weins erfüllt, und mit Weihrauch gesättiget hatte, kam des morgens früh an Hof, dem König anzuzeigen, wie es um diese Sachen stünde.
 
@@ -8568,9 +8568,9 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **23.** Sobald nun als der Hahn des morgens früh krähete, waffnete Hermon auch die Bestien, und bewegte sie in dem grosen Platz.
 
-**24.** Das Volck aber aus der gantzen Stadt versammlete sich zu dem höchst⸗erbärmlichen Schauspiel, und erwartete den frühen Morgen mit Verlangen.
+**24.** Das Volck aber aus der gantzen Stadt versammlete sich zu dem höchst-erbärmlichen Schauspiel, und erwartete den frühen Morgen mit Verlangen.
 
-**25.** Die Juden aber waren dieselbe gantze Zeit in ihrem Gemüth höchst⸗bekümmert, so daß sie mit viel Thränen, mit Gebeht und wehmüthigen Gesängen, die Hände gen Himmel ausstreckten, und den allerhöchsten GOtt baten, daß er ihnen wiederum eilends Hülffe beweisen wollte.
+**25.** Die Juden aber waren dieselbe gantze Zeit in ihrem Gemüth höchst-bekümmert, so daß sie mit viel Thränen, mit Gebeht und wehmüthigen Gesängen, die Hände gen Himmel ausstreckten, und den allerhöchsten GOtt baten, daß er ihnen wiederum eilends Hülffe beweisen wollte.
 
 **26.** Die Stralen von der Sonnen waren aber noch nicht zerstreuet, so stund Hermon, als der König seine Freunde empfieng, (schon) da, und rief zum Ausgehen, und zeigete an, daß des Königs Vornehmen nun fertig (und alles dazu bereit) wäre (um das auszurichten, was der König vorhätte).
 
@@ -8582,7 +8582,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **30.** Er aber ward, über dem was gesagt wurde, mit grosem Grimm erfüllt; dieweil alle seine Gedancken, was diese Dinge betraff, durch die Vorsehung GOttes zerstreut waren: und er sahe sie (oder ihn mit grimmigem Gesicht) an, und sprach mit Bedrohung:
 
-**31.** Soviel Eltern oder Kinds⸗Kinder (deßwegen) zu mir kommen werden, die sollen (sich selbsten) diesen grausamen Thieren zu einer überflüssigen Speise bereitet haben, anstatt der unschuldigen Juden, die mir und meinen Vorfahren (vor andern) vollkommene und beständig⸗veste Treue ausnehmend bewiesen haben.
+**31.** Soviel Eltern oder Kinds-Kinder (deßwegen) zu mir kommen werden, die sollen (sich selbsten) diesen grausamen Thieren zu einer überflüssigen Speise bereitet haben, anstatt der unschuldigen Juden, die mir und meinen Vorfahren (vor andern) vollkommene und beständig-veste Treue ausnehmend bewiesen haben.
 
 **32.** Wiewol (wann ich es nicht (unterließ und deiner schonete) um der Liebe willen, weil wir mit einander auferzogen sind, und wegen deiner Dienste,) sichs gehörte, daß du (Hermon nun) an ihre Statt deines Lebens beraubet würdest.
 
@@ -8612,13 +8612,13 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **45.** Der Oberste der Elefanten aber, als er die Bestien beynahe (so zu reden) in ein unsinniges Wesen (und rasende Gestalt) gebracht hatte, mit sehr wolriechenden Träncken von Wein mit Weihrauch gemängt, und sie gantz schröcklich zugerüstet hatte;
 
-**46.** Kam bey Aufgang der Sonnen, als die Stadt bey (und längst) dem Renn⸗ (oder Reut⸗) Platz mit unzählbaren Mengen (von Menschen) allbereit erfüllt war, gen Hof, und trieb den König an zu der vorgenommenen Sache.
+**46.** Kam bey Aufgang der Sonnen, als die Stadt bey (und längst) dem Renn- (oder Reut-) Platz mit unzählbaren Mengen (von Menschen) allbereit erfüllt war, gen Hof, und trieb den König an zu der vorgenommenen Sache.
 
 **47.** Da erfüllte er sein gottlos Hertz mit grosem Grimm, und lief aus aller Macht mit den Bestien heraus, als der (selber auch) mit unbarmhertzigem Hertzen und Augenliedern den eienden und jämmerlichen Untergang derjenigen, davon zuvor gesprochen ist, anschauen wollte.
 
 **48.** Als nun die Juden den Staub von den Elefanten, die zum Thor herauskamen, und von dem gewaffaeten Heerlager, das nachfolgte, und von dem Gehen der Menge Volcks, sahen, und das gräuliche Getös und Getümmel hörten;
 
-**49.** Meynten sie, daß diß nun vor sie der letzte Augenblick ihres Lebens wäre, und das Ende der gantz jämmerlichen Erwartung, und kehrten sich in ein erbärmliches Klagen, küßten und umfiengen einander, und fielen den Verwandten, die Väter (nämlich) ihren Söhnen und die Mütter ihren Töchtern, um den Hals: andere aber hatten neu⸗gebohrne Kindlein an den Brüsten, um die letzte Milch zu saugen.
+**49.** Meynten sie, daß diß nun vor sie der letzte Augenblick ihres Lebens wäre, und das Ende der gantz jämmerlichen Erwartung, und kehrten sich in ein erbärmliches Klagen, küßten und umfiengen einander, und fielen den Verwandten, die Väter (nämlich) ihren Söhnen und die Mütter ihren Töchtern, um den Hals: andere aber hatten neu-gebohrne Kindlein an den Brüsten, um die letzte Milch zu saugen.
 
 **50.** Nichtsdestoweniger aber, wann sie an die Rettungen gedachten, die ihnen vormals aus dem Himmel geschehen waren, fielen sie einträchtig auf ihr Angesicht, und thaten die Kindlein von den Brüsten,
 
@@ -8644,7 +8644,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **8.** Du hast auch Jonam, als er in dem Bauch des Wallfisches, der sich in der Tiefe enthielt, beständig wie zerschmoltz, unverletzt allen seinen Hausgenossen (oder Verwandten) wieder gezeigt, o Vater!
 
-**9.** Nun dann (o GOtt) du Feind (und Hasser) des Ueberdrangs, du Viel⸗Barmhertziger, du Beschirmer aller Dinge, erscheine doch schnell denen die von Israels Geschlecht sind, welchen von den unreinen gottlosen Heyden Schmach angethan wird!
+**9.** Nun dann (o GOtt) du Feind (und Hasser) des Ueberdrangs, du Viel-Barmhertziger, du Beschirmer aller Dinge, erscheine doch schnell denen die von Israels Geschlecht sind, welchen von den unreinen gottlosen Heyden Schmach angethan wird!
 
 **10.** Wenn aber unser Leben, welches wir in der Fremde zugebracht, mit Gottlosigkeit behafftet ist, so befreye uns (doch) aus der Feinde Hand, und verderbe du uns selber, o HErr, mit einem Tod, wie es dir gefallen wird!
 
@@ -8658,11 +8658,11 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **15.** Laß allen Völckern kund werden, daß du mit uns bist, o HErr, und daß du dein Angesicht nicht von uns abgewendet, sondern, gleichwie du selbst gesprochen, daß du sie auch, wenn sie in dem Land ihrer Feinde seyn würden, nicht verachtet habest. Also vollbringe es, o HErr!
 
-**16.** Da nun Eleazar von seinem Gebeht aufhörte, kam der König mit den Thieren und dem gantzen gräulichen Heerlager, zum Renn⸗Platz heran.
+**16.** Da nun Eleazar von seinem Gebeht aufhörte, kam der König mit den Thieren und dem gantzen gräulichen Heerlager, zum Renn-Platz heran.
 
 **17.** Und als es die Juden sahen, erhuben sie ein gros Geschrey gen Himmel, daß auch die beyliegende Thäler mit erschalleten, und das gantze Heer zu einem unverhinderlichen Weynen bewegten.
 
-**18.** Da zeigte der gros⸗herrliche, allmächtige und wahre GOtt sein heilig Angesicht, und öffnete die Thore des Himmels; aus welchen zwey herrliche Engel, die schröcklich anzusehen waren, herabkamen, die von allen gesehen wurden neben den Juden.
+**18.** Da zeigte der gros-herrliche, allmächtige und wahre GOtt sein heilig Angesicht, und öffnete die Thore des Himmels; aus welchen zwey herrliche Engel, die schröcklich anzusehen waren, herabkamen, die von allen gesehen wurden neben den Juden.
 
 **19.** Und sie thaten Widerstand, und erfüllten das Heerlager der Feinde mit Schrecken und Zaghafftigkeit, und bunden sie mit unbeweglichen Fässeln.
 
@@ -8686,17 +8686,17 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **29.** Diß sprach nun also der (König; die Juden) aber wurden von stund an auf freyen Fuß gestellt, und lobten den heiligen GOtt, ihren Heyland, als sie nun dem Tod entrunnen waren.
 
-**30.** Darnach kehrte der König wieder um in die Stadt, und ließ den Rentmeister zu sich kommen, und befahl ihm, daß er den Juden sieben Tage lang Wein und alle nothwendige Zugehör zu einem Wolleben darreichen sollte: indem er gut fand, daß sie an dem Ort, an welchem sie das Verderben meynten zu empfangen, mit aller Frölichkeit ein Freuden⸗Fest wegen ihrer Erhaltung (oder Erlösung) halten sollten.
+**30.** Darnach kehrte der König wieder um in die Stadt, und ließ den Rentmeister zu sich kommen, und befahl ihm, daß er den Juden sieben Tage lang Wein und alle nothwendige Zugehör zu einem Wolleben darreichen sollte: indem er gut fand, daß sie an dem Ort, an welchem sie das Verderben meynten zu empfangen, mit aller Frölichkeit ein Freuden-Fest wegen ihrer Erhaltung (oder Erlösung) halten sollten.
 
-**31.** Da hielten die so zuvor Verschmähung lidten, und dem Grab nahe, ja vielmehr schon darein gekommen waren, anstatt des bittern und kläglichen Todes eine Gasterey der Erhaltung, und theilten den Ort, der ihnen zum Fall und Begräbniß zubereitet war, in Mahlzeit⸗Lager aus, und waren erfüllt mit Freuden.
+**31.** Da hielten die so zuvor Verschmähung lidten, und dem Grab nahe, ja vielmehr schon darein gekommen waren, anstatt des bittern und kläglichen Todes eine Gasterey der Erhaltung, und theilten den Ort, der ihnen zum Fall und Begräbniß zubereitet war, in Mahlzeit-Lager aus, und waren erfüllt mit Freuden.
 
-**32.** Und sie hörten auf von dem gantz jämmerlichen Klag⸗Lied, und nahmen die Gesänge, die sie in ihrem Vaterland gebraucht, wieder hervor, und lobten GOtt als den Erhalter und Wunderthäter, entschütteten sich alles Traurens und Seuffzens, und stelleten Reigen an, zum Zeichen der friedsamen Frölichkeit.
+**32.** Und sie hörten auf von dem gantz jämmerlichen Klag-Lied, und nahmen die Gesänge, die sie in ihrem Vaterland gebraucht, wieder hervor, und lobten GOtt als den Erhalter und Wunderthäter, entschütteten sich alles Traurens und Seuffzens, und stelleten Reigen an, zum Zeichen der friedsamen Frölichkeit.
 
-**33.** Deßgleichen hielte auch der König um dieser Sachen willen eine grose Gasterey, (sahe) unaufhörlich gen Himmel mit gantz herrlichem Lob⸗Bekenntniß, über die unerwartete Erhaltung (oder Errettung) die ihm widerfahren.
+**33.** Deßgleichen hielte auch der König um dieser Sachen willen eine grose Gasterey, (sahe) unaufhörlich gen Himmel mit gantz herrlichem Lob-Bekenntniß, über die unerwartete Erhaltung (oder Errettung) die ihm widerfahren.
 
-**34.** Und diejenigen, die sie (die Juden) zuvor für verlohrne Leute gehalten, und die eine Speise der Vögel werden würden, und sie mit Freuden aufgeschrieben hatten, die seuffzeten (nun), und mußten sich schämen, (eigentlich, sie waren mit Scham in sich selbsten umkleidet,) daß ihre Feur⸗blasende Frechheit so mit Unehren ausgelöschet war.
+**34.** Und diejenigen, die sie (die Juden) zuvor für verlohrne Leute gehalten, und die eine Speise der Vögel werden würden, und sie mit Freuden aufgeschrieben hatten, die seuffzeten (nun), und mußten sich schämen, (eigentlich, sie waren mit Scham in sich selbsten umkleidet,) daß ihre Feur-blasende Frechheit so mit Unehren ausgelöschet war.
 
-**35.** Die Juden aber, gleichwie wir vorher gesagt haben, stellten den vorbesagten Reigen an mit Wolleben (und einem Freuden⸗Mahl), und brachten die Zeit über zu mit frölichen Dancksagungen und Psalmen (oder Lobgesängen).
+**35.** Die Juden aber, gleichwie wir vorher gesagt haben, stellten den vorbesagten Reigen an mit Wolleben (und einem Freuden-Mahl), und brachten die Zeit über zu mit frölichen Dancksagungen und Psalmen (oder Lobgesängen).
 
 **36.** Und sie machten ein gemein Gesetz hievon, und beschlossen, daß man in allen ihren Wohnungen zu ewigen Zeiten die vorbenannte Tage in Freuden halten sollte, nicht um Sauffens und Fressens willen, sondern vonwegen des Heyls (und der Errettung), die ihnen von GOtt widerfahren war.
 
@@ -8724,7 +8724,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **5.** Wir aber haben sie hierüber hart bedräuet, und nach der Gelindigkeit, die wir gegen alle Menschen tragen, ihnen kaum das Leben können schencken.
 
-**6.** Und als wir erkannt, daß der GOtt des Himmels die Juden kräfftiglich beschirmte, und allezeit vor sie stritte, wie ein Vater vor seine Kinder; auch die Freundschafft, womit sie uns und unsern Vor⸗Eltern eine veste Gutwilligkeit bewiesen, erwogen:
+**6.** Und als wir erkannt, daß der GOtt des Himmels die Juden kräfftiglich beschirmte, und allezeit vor sie stritte, wie ein Vater vor seine Kinder; auch die Freundschafft, womit sie uns und unsern Vor-Eltern eine veste Gutwilligkeit bewiesen, erwogen:
 
 **7.** So haben wir sie mit Recht frey gesprochen (und sprechen sie frey) von aller Beschuldigung, wie die auch sey.
 
@@ -8742,17 +8742,17 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **14.** Und straften da ihre Landsleute, die sich beflecket hatten, und die ihnen auf dem Weg in (ihre Hände) fielen, und nach vieler offenbaren Schmach, die sie ihnen anthaten, schlugen sie sie todt.
 
-**15.** So brachten sie an demselbigen Tag über dreyhundert Mann um, und hielten Freuden⸗Fest (darüber), daß sie die Unheiligen hingerichtet hatten.
+**15.** So brachten sie an demselbigen Tag über dreyhundert Mann um, und hielten Freuden-Fest (darüber), daß sie die Unheiligen hingerichtet hatten.
 
 **16.** Sie aber, die bis zum Tod an GOtt gehalten hatten, nachdem sie die vollkommene Geniessung des Heyls (oder ihrer Erhaltung) empfangen hatten, zogen aus der Stadt mit allerley sehr wolriechenden Blumen gekrönt, mit Freuden und Jauchzen, und dancketen mit Lobgesängen und gantz lieblichen Liedern dem GOtt ihrer Väter, dem heiligen (oder ewigen) Erretter Israels.
 
-**17.** Als sie aber gen Ptolemais gekommen waren, die man vonwegen der Eigenschafft des Orts rosenfrüchtig nennet, alwo eine Schiff⸗Flotte nach ihrem gemeinen Gutfinden sieben Tag auf sie gewartet hatte;
+**17.** Als sie aber gen Ptolemais gekommen waren, die man vonwegen der Eigenschafft des Orts rosenfrüchtig nennet, alwo eine Schiff-Flotte nach ihrem gemeinen Gutfinden sieben Tag auf sie gewartet hatte;
 
-**18.** Hielten sie daselbst eine herrliche Freuden⸗Mahlzeit wegen ihrer Erhaltung: wozu ihnen der König alle Nothdurfft, die ein ieder zur Reyse nöthig hatte, gantz willig darreichte, bis daß sie nach Haus kamen.
+**18.** Hielten sie daselbst eine herrliche Freuden-Mahlzeit wegen ihrer Erhaltung: wozu ihnen der König alle Nothdurfft, die ein ieder zur Reyse nöthig hatte, gantz willig darreichte, bis daß sie nach Haus kamen.
 
 **19.** Als sie aber mit Friede in gebührender Dancksagung (nach Ptolemais) gekommen waren, beschlossen sie auch daselbst auf gleiche Weise diese Tage mit Frölichkeit zu feyren, so lang sie unter den Fremden wohnen (oder in der Fremdlingschafft leben) würden.
 
-**20.** Und nachdem sie dieselbigen (Tage) zu einem heiligen Gebrauch in einer (Gedächtniß⸗) Seule gewidmet, und (dieselbige Seul) am Ort der gehaltenen Mahlzeit mit Gebeht aufgerichtet hatten; zogen sie von dannen unverletzt, frey, und sehr frölich, über Land und Meer und Flüsse, als Erhaltene durch den Befehl des Königs, ein ieder in sein Eigenthum:
+**20.** Und nachdem sie dieselbigen (Tage) zu einem heiligen Gebrauch in einer (Gedächtniß-) Seule gewidmet, und (dieselbige Seul) am Ort der gehaltenen Mahlzeit mit Gebeht aufgerichtet hatten; zogen sie von dannen unverletzt, frey, und sehr frölich, über Land und Meer und Flüsse, als Erhaltene durch den Befehl des Königs, ein ieder in sein Eigenthum:
 
 **21.** Und hatten nun mehr Macht gegen ihre Feinde als zuvor, mit Herrlichkeit und Furcht; also daß sie von niemand auf einigerley Weise aus ihren Gütern verstossen wurden:
 
@@ -8768,7 +8768,7 @@ Als die Menschen sich über die masen vermehrten, wurden ihnen schöne Töchter 
 
 ### Das II. Capitel
 
-Diese und die übrigen alle nahmen ihnen Weiber in dem Jahr der Welt 1170. und fiengen an sich mit ihnen zu beflecken bis zur Sündfluht; und sie gebahren ihnen 3 Geschlechte: zuerst die grosen Riesen; die Riesen aber zeugeten die Naphelim, und den Naphelim wurden die Eliuder gebohren, und sie wuchsen nach der Gröse derselben: und sie lehreten einander selbst und ihre Weiber die Gifft⸗Bereitungen (oder Zaubereyen[?]) und Beschwörungen. Am ersten hat Azaël, der zehende unter den Fürsten, (der droben Azalzel heißt,) Schwerdter und Harnische und allerhand Kriegs⸗Geräth zu machen gelehrt, auch wie sie die Metalle der Erden, Gold und Silber, arbeiten, und daraus allerhand Weiber⸗schmuck machen sollten. Ueberdas zeigte er ihnen auch das Poliren, wie man Steine schleiffen und gläntzend machen sollte, und das Schmincken der Gesichter, deßgleichen die auserlesene Steine (welche man Edelgesteine nennt) und die Mahlerey. Und die Söhne der Menschen machten dergleichen für sich selbst und ihre Töchter, und übertraten (durch Abweichung vom Gesetz GOttes), und verführten die Heiligen: und es wurde viel Gottlosigkeit auf Erden, und sie verderbten ihre Wege.
+Diese und die übrigen alle nahmen ihnen Weiber in dem Jahr der Welt 1170. und fiengen an sich mit ihnen zu beflecken bis zur Sündfluht; und sie gebahren ihnen 3 Geschlechte: zuerst die grosen Riesen; die Riesen aber zeugeten die Naphelim, und den Naphelim wurden die Eliuder gebohren, und sie wuchsen nach der Gröse derselben: und sie lehreten einander selbst und ihre Weiber die Gifft-Bereitungen (oder Zaubereyen[?]) und Beschwörungen. Am ersten hat Azaël, der zehende unter den Fürsten, (der droben Azalzel heißt,) Schwerdter und Harnische und allerhand Kriegs-Geräth zu machen gelehrt, auch wie sie die Metalle der Erden, Gold und Silber, arbeiten, und daraus allerhand Weiber-schmuck machen sollten. Ueberdas zeigte er ihnen auch das Poliren, wie man Steine schleiffen und gläntzend machen sollte, und das Schmincken der Gesichter, deßgleichen die auserlesene Steine (welche man Edelgesteine nennt) und die Mahlerey. Und die Söhne der Menschen machten dergleichen für sich selbst und ihre Töchter, und übertraten (durch Abweichung vom Gesetz GOttes), und verführten die Heiligen: und es wurde viel Gottlosigkeit auf Erden, und sie verderbten ihre Wege.
 
 Es lehrete sie aber auch noch ihr vornehmster Fürst Semiazas Wirckungen gegen die Kranckheiten und die Wurtzeln der Kräuter auf Erden. Aber der elffte Pharmarus lehrete sie Zauberkünste, Beschwörungen, Sophistereyen und Gauckeleyen, und auch die Aufflösungen der Beschwörungen. Der neunte lehrte die Betrachtung des Gestirns; der vierte die Wahrsagerey aus dem Gestirn. Der achte lehrte aus der Lufft was zu sehen und zu beurtheilen. Der dritte lehrte die Zeichen der Erde, und der siebende lehrete die Zeichen der Sonnen: der zwantzigste endlich lehrete die Zeichen des Monds. Alle diese fiengen an die Geheimnisse ihren Weibern und Kindern zu entdecken.
 
@@ -8778,7 +8778,7 @@ Nach diesem aber fiengen die Riesen an das Fleisch der Menschen zu fressen, und 
 
 ### Das IV. Capitel
 
-Als die 4 grosen Ertz⸗Engel, Michael, Uriel, Rafael und Gabriel, solches höreten, schaueten sie bückend herunter aus dem Heiligthum des Himmels auf die Erde: und als sie das viele vergossene Blut auf der Erde sahen, und alle Gottlosigkeit und Ungerechtigkeit die darauf geschah; giengen sie hinein, und sagten zu einander: Die Geister und Seelen der Menschen seuffzen ängstlich, halten an und sagen: Bringet doch unser Bitten (oder Urtheil) zu dem Allerhöchsten hinein, und unser Verderben vor die Herrlichkeit seiner Majestät, vor den HErrn aller Herren an Majestät! Und die 4 Ertz⸗Engel kamen zu dem HErrn der Ewigkeiten, und sprachen: Du bist der GOtt der Götter und ein HErr der Herren, und ein König derer die königlich herrschen, und ein GOtt der Menschen; und der Thron deiner Herrlichkeit (währet) in alle Geschlechte der Ewigkeiten, und dein Name ist heilig und gebenedeyet in alle Ewigkeiten. Denn du bist es, der das alles gemacht hat, und der über alles Gewalt hat, und alles ist vor deinem Angesicht offenbar und aufgedeckt, und du siehest alles, und ist niemand der etwas vor dir verbergen könne. Du siehest, was für grose Dinge Azaël gethan, was er vor Dinge eingeführet, und wie grose Dinge er gelehret hat, die Ungerechtigkeiten und Sünden auf der Erde, und allen Betrug auf dem Trockenen. Denn er hat die Geheimnisse entdecket und kund gemacht, und der Welt die Dinge die im Himmel sind geoffenbahret. Die Menschenkinder aber befleissigen sich die Kunststücke desselben zu fassen, und die Geheimnisse zu erkennen. Du hast dem Semiaza über die so bey ihm waren die Macht gegeben, und sie sind zu den Töchtern der Menschen auf Erden gegangen, und haben bey ihnen geschlafen, und sich in den Weiblein beflecket, und ihnen alle die Sünden geoffenbahret, und sie Anreitzungen zur Geilheit (wie Liebes⸗Träncke) zu machen gelehret. Und nun siehe, die Töchter der Menschen haben von ihnen Riesen als Söhne gebohren: ehebrecherische Arten haben sich über der Erde ergossen, und die gantze Erde ist mit Ungerechtigkeit erfüllet. Siehe die Geister der Seelen von den ertödteten Menschen halten an, und ihr ängstliches Seuffzen ist bis zu den Pforten des Himmels heraufgestiegen, und es kan wegen der Ungerechtigkeiten, die auf Erden geschehen, nicht herauskommen! Und du weißst solches, ehe dann es geschiehet, und siehest sie, und lässest sie gehen, und sagest nichts. Was ist in dieser Sache dann zu thun?
+Als die 4 grosen Ertz-Engel, Michael, Uriel, Rafael und Gabriel, solches höreten, schaueten sie bückend herunter aus dem Heiligthum des Himmels auf die Erde: und als sie das viele vergossene Blut auf der Erde sahen, und alle Gottlosigkeit und Ungerechtigkeit die darauf geschah; giengen sie hinein, und sagten zu einander: Die Geister und Seelen der Menschen seuffzen ängstlich, halten an und sagen: Bringet doch unser Bitten (oder Urtheil) zu dem Allerhöchsten hinein, und unser Verderben vor die Herrlichkeit seiner Majestät, vor den HErrn aller Herren an Majestät! Und die 4 Ertz-Engel kamen zu dem HErrn der Ewigkeiten, und sprachen: Du bist der GOtt der Götter und ein HErr der Herren, und ein König derer die königlich herrschen, und ein GOtt der Menschen; und der Thron deiner Herrlichkeit (währet) in alle Geschlechte der Ewigkeiten, und dein Name ist heilig und gebenedeyet in alle Ewigkeiten. Denn du bist es, der das alles gemacht hat, und der über alles Gewalt hat, und alles ist vor deinem Angesicht offenbar und aufgedeckt, und du siehest alles, und ist niemand der etwas vor dir verbergen könne. Du siehest, was für grose Dinge Azaël gethan, was er vor Dinge eingeführet, und wie grose Dinge er gelehret hat, die Ungerechtigkeiten und Sünden auf der Erde, und allen Betrug auf dem Trockenen. Denn er hat die Geheimnisse entdecket und kund gemacht, und der Welt die Dinge die im Himmel sind geoffenbahret. Die Menschenkinder aber befleissigen sich die Kunststücke desselben zu fassen, und die Geheimnisse zu erkennen. Du hast dem Semiaza über die so bey ihm waren die Macht gegeben, und sie sind zu den Töchtern der Menschen auf Erden gegangen, und haben bey ihnen geschlafen, und sich in den Weiblein beflecket, und ihnen alle die Sünden geoffenbahret, und sie Anreitzungen zur Geilheit (wie Liebes-Träncke) zu machen gelehret. Und nun siehe, die Töchter der Menschen haben von ihnen Riesen als Söhne gebohren: ehebrecherische Arten haben sich über der Erde ergossen, und die gantze Erde ist mit Ungerechtigkeit erfüllet. Siehe die Geister der Seelen von den ertödteten Menschen halten an, und ihr ängstliches Seuffzen ist bis zu den Pforten des Himmels heraufgestiegen, und es kan wegen der Ungerechtigkeiten, die auf Erden geschehen, nicht herauskommen! Und du weißst solches, ehe dann es geschiehet, und siehest sie, und lässest sie gehen, und sagest nichts. Was ist in dieser Sache dann zu thun?
 
 ### Das V. Capitel
 
@@ -8794,7 +8794,7 @@ Und zu dem Gabriel sprach er: Gehe hin, Gabriel, zu den Riesen, zu den Unreinen,
 
 ### Das VIII. Capitel
 
-Und zum Michael sprach er: Gehe hin Michael, binde den Semiazam und die andern seiner Gesellschafft, welche sich mit den Töchtern der Menschen vermischt haben, sich in ihnen in ihrer Unreinigkeit zu beflecken: und wenn ihre Söhne werden geschlachtet seyn, und sie das Verderben ihrer Geliebten werden gesehen haben, so binde sie auf 70 Geschlechte in die äusserste und tunckele Oerter der Erden, bis auf den Tag ihres Gerichts, bis auf den Tag der Vollendung des Endes, bis das Gericht der Ewigkeiten der Ewigkeiten wird vollendet seyn. Alsdann sollen sie in den Feur⸗Schlund und in die Qual und in das Gefängniß der Verschliessung der Ewigkeit weggebracht werden. Und wer nur wird gerichtet und verurtheilet seyn, der wird von nun an mit ihnen gebunden werden bis zur Vollendung ihres Geschlechts.
+Und zum Michael sprach er: Gehe hin Michael, binde den Semiazam und die andern seiner Gesellschafft, welche sich mit den Töchtern der Menschen vermischt haben, sich in ihnen in ihrer Unreinigkeit zu beflecken: und wenn ihre Söhne werden geschlachtet seyn, und sie das Verderben ihrer Geliebten werden gesehen haben, so binde sie auf 70 Geschlechte in die äusserste und tunckele Oerter der Erden, bis auf den Tag ihres Gerichts, bis auf den Tag der Vollendung des Endes, bis das Gericht der Ewigkeiten der Ewigkeiten wird vollendet seyn. Alsdann sollen sie in den Feur-Schlund und in die Qual und in das Gefängniß der Verschliessung der Ewigkeit weggebracht werden. Und wer nur wird gerichtet und verurtheilet seyn, der wird von nun an mit ihnen gebunden werden bis zur Vollendung ihres Geschlechts.
 
 *Und nach anderm:*
 
@@ -8814,7 +8814,7 @@ Was aber den Berg betrifft, auf welchem sie sich verschworen und gegen einander 
 
 *von denen Sachen, welche er im Gemüth gehabt, da er ietzt sterben wollte, und durch den profetischen Geist ausgesprochen. Von den 7 Geistern des Irrthums, die wider den Menschen gegeben sind. Auch wie ein unzüchtig Gesicht, Beywohnung der Weiber und die Unkeuschheit, die Jugend zu Fall bringen und von GOtt abwenden.*
 
-*Abschrifft des Testaments Rubens: Alles was er seinen Kindern geboten hat / ehe dann er starb / im hundert und fünff und zwantzigsten Jahr seines Lebens. Zwey Jahr nach dem Tod Josefs / da er kranck war / versammleten sich seine Kinder und Kinds⸗Kinder bey ihm / um ihn zu besuchen; und er sprach zu ihnen:*
+*Abschrifft des Testaments Rubens: Alles was er seinen Kindern geboten hat / ehe dann er starb / im hundert und fünff und zwantzigsten Jahr seines Lebens. Zwey Jahr nach dem Tod Josefs / da er kranck war / versammleten sich seine Kinder und Kinds-Kinder bey ihm / um ihn zu besuchen; und er sprach zu ihnen:*
 
 Meine liebe Kinder, ich sterbe, und gehe den Weg meiner Väter!
 
@@ -8828,7 +8828,7 @@ Ueber diese alle ist der achte Geist des Schlafs / mit welchem geschaffen ist (o
 
 Mit diesen (oberzehlten) Geistern vermänget sich der Geist (oder vielmehr die Geister) des Irrthums. Der erste, der Hurerey / liegt in der Natur und den Sinnlichkeiten: der andere Geist der Unersättlichkeit in dem Bauch: der dritte, der Geist des Streits / in der Leber und Galle. Der vierte ist der Geist der Gefälligkeit und des Dichtens / daß man durch Ueberfluß zierlich erscheine. Der fünffte ist der Geist des Hochmuths / (dessen Werck ist) daß man beweget werde (oder sich gern rühme), und grose Dinge im Sinn habe. Der sechste ist der Geist der Lügen / in dem Verderben und Eifer Reden zu erdichten und seine Reden zu verbergen vor dem Geschlecht und Hausgenossen. Der siebende ist der Geist der Ungerechtigkeit / womit Diebstal und Verdrehung (auch wol Aufruhr vorgehen), daß man die Begierde der Wollust seines Hertzens ausübe. Dann die Ungerechtigkeit wircket mit den übrigen Geistern durch Annehmung des Betrugs. In (oder mit) allen diesen (ist und) wird der Geist des Schlafs, der achte Geist, verknüpffet durch Irrthum und Fantasie. Und also verdirbt die Jugend: indem man das Gemüth von der Wahrheit (abhält und) verfinstert, und keinen Verstand in dem Gesetz GOttes hat, auch der Lehre (und Erinnerung) seiner Väter nicht gehorsam ist; gleichwie auch ich erfahren habe in meiner Jugend. Und nun, meine Kinder, habt die Wahrheit lieb, so wird sie euch behüten.
 
-Ich lehre euch. Höret Ruben euren Vater! Habt nicht Acht auf das Gesicht (und Anschauen) eines Weibes: seyt auch nicht irgend besonders bey einem Weib allein, die unter einem Mann stehet; und forschet nicht fürwitzig nach dem Thun der Weiber. Denn wenn ich die Bilha nicht gesehen hätte, da sie an einem bedeckten Ort sich badete; so wäre ich nicht in die grose Sünde gefallen. Dann mein Gemüth empfieng die weibliche Blöse, und ließ mich nicht schlafen, bis ich den Gräuel vollbracht habe. Denn da Jacob unser Vater abwesend war bey Isaac seinem Vater, da wir in Gader waren, nicht weit von Efrata, (sonst auch) Bethlehem; war Bilha truncken und schlief, und lag entblöst auf ihrem Bett. Da gieng ich hinein, und sahe ihre Blöse, und verübte die Gottlosigkeit, und verließ sie (gleichwol) schlafend, und gieng (wieder) heraus. Allein von stund an hat der Engel GOttes meinem Vater Jacob von meiner Gottlosigkeit Eröffnung gethan; und er kam und traurte über mich, und berührte sie (die Bilha) forthin nicht mehr. Achtet derohalben nicht auf die Schönheit der Weiber, und gedencket auch nicht an ihr Thun; sondern wandelt in Einfalt des Hertzens, in der Furcht des HErrn, und arbeitet in guten Geschäfften, ja übet euch auf dem Land und bey euren Heerden, bis euch GOtt einen Ehegatten gibt, welchen er will; damit ihr nicht, wie ich, leidet. Dann bis an den Tod unsers Vaters (oder solang er im Leben war) hatte ich die Freymüthigkeit (oder das Zutrauen) nicht, das Angesicht Jacobs anzusehen, oder mit einem meiner Brüder zu reden, der (begangenen) Schande halber. Und bis auf den heutigen Tag naget mich mein Gewissen um (dieser) meiner Sünde willen: und mein Vater hat mich getröstet, weil er für mich zum HErrn gebeten hat, daß des HErrn Zorn möge von mir fürübergehen, wie der HErr auch mir angezeiget hat. So bin ich nun von derselben Zeit an behütet worden, und habe nicht gesündiget. Derowegen, liebe Kinder, bewahret alles was ich euch gebiete; so werdet ihr nicht sündigen. Dann die Hurerey ist der Seelen Verderben: sie scheidet von GOtt ab, und neiget zu den Götzen. Dann sie führet den Verstand und das Hertz in Irrthum, und verführet die jungen Leute vor ihrer Zeit in die Hölle. So hat die Hurerey viele ins Verderben geführt. Denn wenn einer auch schon alt wäre, oder wol⸗gebohren; so bringt er sich (doch dadurch) selbst in Schand und Spott beym Teufel und den Menschenkindern. Darum aber, daß Josef sich von allen Weibern (enthalten und) bewahret hat, und seine Gedancken von aller Hurerey gereinigt, hat er bey GOtt und Menschen Gnade gefunden. Die Egypterin hat ihm ja wol viel zugesetzt, auch die Zauberer herzugerufen, und ihm Liebes⸗Träncke beygebracht: allein der Rath seiner Seelen hat die böse Begierde nicht angenommen. Umdeßwillen hat ihn der GOtt meiner Väter von allem sichtbarlichen und verborgenen Tod errettet. Denn wenn die Hurerey das Gemüth nicht überwältiget, so kan der Teufel auch nicht über euch Gewalt haben.
+Ich lehre euch. Höret Ruben euren Vater! Habt nicht Acht auf das Gesicht (und Anschauen) eines Weibes: seyt auch nicht irgend besonders bey einem Weib allein, die unter einem Mann stehet; und forschet nicht fürwitzig nach dem Thun der Weiber. Denn wenn ich die Bilha nicht gesehen hätte, da sie an einem bedeckten Ort sich badete; so wäre ich nicht in die grose Sünde gefallen. Dann mein Gemüth empfieng die weibliche Blöse, und ließ mich nicht schlafen, bis ich den Gräuel vollbracht habe. Denn da Jacob unser Vater abwesend war bey Isaac seinem Vater, da wir in Gader waren, nicht weit von Efrata, (sonst auch) Bethlehem; war Bilha truncken und schlief, und lag entblöst auf ihrem Bett. Da gieng ich hinein, und sahe ihre Blöse, und verübte die Gottlosigkeit, und verließ sie (gleichwol) schlafend, und gieng (wieder) heraus. Allein von stund an hat der Engel GOttes meinem Vater Jacob von meiner Gottlosigkeit Eröffnung gethan; und er kam und traurte über mich, und berührte sie (die Bilha) forthin nicht mehr. Achtet derohalben nicht auf die Schönheit der Weiber, und gedencket auch nicht an ihr Thun; sondern wandelt in Einfalt des Hertzens, in der Furcht des HErrn, und arbeitet in guten Geschäfften, ja übet euch auf dem Land und bey euren Heerden, bis euch GOtt einen Ehegatten gibt, welchen er will; damit ihr nicht, wie ich, leidet. Dann bis an den Tod unsers Vaters (oder solang er im Leben war) hatte ich die Freymüthigkeit (oder das Zutrauen) nicht, das Angesicht Jacobs anzusehen, oder mit einem meiner Brüder zu reden, der (begangenen) Schande halber. Und bis auf den heutigen Tag naget mich mein Gewissen um (dieser) meiner Sünde willen: und mein Vater hat mich getröstet, weil er für mich zum HErrn gebeten hat, daß des HErrn Zorn möge von mir fürübergehen, wie der HErr auch mir angezeiget hat. So bin ich nun von derselben Zeit an behütet worden, und habe nicht gesündiget. Derowegen, liebe Kinder, bewahret alles was ich euch gebiete; so werdet ihr nicht sündigen. Dann die Hurerey ist der Seelen Verderben: sie scheidet von GOtt ab, und neiget zu den Götzen. Dann sie führet den Verstand und das Hertz in Irrthum, und verführet die jungen Leute vor ihrer Zeit in die Hölle. So hat die Hurerey viele ins Verderben geführt. Denn wenn einer auch schon alt wäre, oder wol-gebohren; so bringt er sich (doch dadurch) selbst in Schand und Spott beym Teufel und den Menschenkindern. Darum aber, daß Josef sich von allen Weibern (enthalten und) bewahret hat, und seine Gedancken von aller Hurerey gereinigt, hat er bey GOtt und Menschen Gnade gefunden. Die Egypterin hat ihm ja wol viel zugesetzt, auch die Zauberer herzugerufen, und ihm Liebes-Träncke beygebracht: allein der Rath seiner Seelen hat die böse Begierde nicht angenommen. Umdeßwillen hat ihn der GOtt meiner Väter von allem sichtbarlichen und verborgenen Tod errettet. Denn wenn die Hurerey das Gemüth nicht überwältiget, so kan der Teufel auch nicht über euch Gewalt haben.
 
 Ach meine Kinder, wie schädlich sind die Weiber! Dann wann sie nicht Macht und Gewalt über einen Menschen haben (oder bekommen können), so brauchen sie Betrug in mancherley Gestalten, wie sie ihn mögen zu sich locken; und den sie durch Gewalt nicht können überwältigen, den übermeistern sie mit List und Betrug. Dahero hat mir auch der Engel GOttes, der mich gelehret hat, von ihnen gesagt; daß die Weiber mehr vom Geist der Unzucht überwältiget werden dann die Männer: und dann dencken sie in ihren Hertzen auf alle List wider die Männer, und machen vorerst mit ihrem Putz und Schmuck derselben Gemüther irre, und durch ihr Anschauen säen sie das Gifft hinein; darnach fangen sie dieselben mit der That. Sonsten kan das Weib den Mann nicht zwingen.
 
@@ -8870,9 +8870,9 @@ Und die Kinder Simeons begruben und beweynten ihren Vater nach dem Gesetz der Tr
 
 *Er war noch gesundes Leibs, da er sie (seine Kinder) zu sich kommen hieß. Dann es schiene ihm, (oder er wußte zuvor,) daß er sterben würde. Da sie sich nun für ihm versammlet hatten, sprach er zu ihnen:*
 
-Ich Levi euer Vater bin zu Charra empfangen, auch daselbst gebohren, und hernach bin ich mit meinem Vater gen Sichem kommen. Ich war aber noch jung, und ohngefähr zwantzig Jahr alt, als ich mit Simeon die Rache wegen unserer Schwester Dina an Hemor ausübete. Da wir aber das Vieh zu Abelmaul weydeten, kam der Geist des Verstands des HErrn über mich, und ich sahe alle Menschen ihre Wege verderben, (auch verbergen,) und wie die Ungerechtigkeit ihr Mauren gebauet hatte, und die Gottlosigkeit (und Schalckheit) auf den Thürnen saß. Und ich betrübte mich über das menschliche Geschlecht, und bat den HErrn, daß ich mögte erhalten werden. Da überfiel mich ein Schlaf, und ich sahe einen hohen Berg: das war der Schlangen⸗Berg in Abelmaul. Und siehe der Himmel that sich auf, und der Engel des HErrn sprach zu mir: Levi gehe herein! Und ich gieng aus dem ersten Himmel in den andern, und sahe daselbst ein Wasser mitten zwischen diesem und jenem Himmel hängen. Und ich sahe auch noch den dritten Himmel, viel heller als die zween: denn er hatte eine unglaubliche Höhe. Und ich sprach zu dem Engel: Warum ist diß also? Und der Engel sprach zu mir: Verwundere dich nicht darüber; dann so du daselbst wirst hinauf steigen, wirst du noch vier andere Himmel sehen, die noch klärer und mit diesen nicht zu vergleichen sind. Dann du wirst nahe bey dem HErrn stehen, und wirst sein Diener werden, und wirst den Menschen seine Geheimnisse verkündigen, und von dem künfftigen Erlöser Israels predigen: und durch dich und Judam wird der HErr unter den Menschen gesehen werden, und in ihm selbsten alle Geschlechte der Menschen selig machen: und du wirst leben von dem Theil des HErrn, und er selber wird dein Acker und Weinberg, Frucht, Gold und Silber, seyn.
+Ich Levi euer Vater bin zu Charra empfangen, auch daselbst gebohren, und hernach bin ich mit meinem Vater gen Sichem kommen. Ich war aber noch jung, und ohngefähr zwantzig Jahr alt, als ich mit Simeon die Rache wegen unserer Schwester Dina an Hemor ausübete. Da wir aber das Vieh zu Abelmaul weydeten, kam der Geist des Verstands des HErrn über mich, und ich sahe alle Menschen ihre Wege verderben, (auch verbergen,) und wie die Ungerechtigkeit ihr Mauren gebauet hatte, und die Gottlosigkeit (und Schalckheit) auf den Thürnen saß. Und ich betrübte mich über das menschliche Geschlecht, und bat den HErrn, daß ich mögte erhalten werden. Da überfiel mich ein Schlaf, und ich sahe einen hohen Berg: das war der Schlangen-Berg in Abelmaul. Und siehe der Himmel that sich auf, und der Engel des HErrn sprach zu mir: Levi gehe herein! Und ich gieng aus dem ersten Himmel in den andern, und sahe daselbst ein Wasser mitten zwischen diesem und jenem Himmel hängen. Und ich sahe auch noch den dritten Himmel, viel heller als die zween: denn er hatte eine unglaubliche Höhe. Und ich sprach zu dem Engel: Warum ist diß also? Und der Engel sprach zu mir: Verwundere dich nicht darüber; dann so du daselbst wirst hinauf steigen, wirst du noch vier andere Himmel sehen, die noch klärer und mit diesen nicht zu vergleichen sind. Dann du wirst nahe bey dem HErrn stehen, und wirst sein Diener werden, und wirst den Menschen seine Geheimnisse verkündigen, und von dem künfftigen Erlöser Israels predigen: und durch dich und Judam wird der HErr unter den Menschen gesehen werden, und in ihm selbsten alle Geschlechte der Menschen selig machen: und du wirst leben von dem Theil des HErrn, und er selber wird dein Acker und Weinberg, Frucht, Gold und Silber, seyn.
 
-So höre dann von den sieben Himmeln. Der unterste ist darum desto mehr trüb und traurig, dieweil er am nächsten ist bey (und über) aller Ungerechtigkeit der Menschen. Der andere hat Feur, Schnee, Eis, in sich, welche bereit sind auf den Tag des Befehls des HErrn zu den gerechten Gerichten GOttes. In demselben sind alle Geister der Vergeltung zur Rache über die Gottlosen. In dem dritten sind die Kräfften der Heerlager, die zum Gerichts⸗Tag verordnet sind, Rache zu üben an den Geistern des Irrthums und Belials. Im vierten aber, der noch höher ist dann diese, da sind die Heiligen. Dann in den oberen Orten wohnet die grose Herrlichkeit im allerheiligsten Heiligthum. Im Himmel aber der nach dem ist sind die Engel des Angesichts des HErrn, die (für demselbigen stehen und) dienen, und bey dem HErrn für alle Unwissenheiten der Gerechten die Versöhnung ausbitten. Sie opffern aber dem HErrn einen vernünfftigen guten (und süssen) Geruch, und ein Opffer ohne Blut. In dem Himmel aber der über dem (oder noch höher) ist, sind die Engel welche den Engeln des Angesichts des HErrn die Antworten bringen. In dem aber, der nach demselben ist, seynd die Thronen und Herrschafften; in welchem (oder durch welche) GOtt stäts Lobgesänge aufgeopffert werden. Darum, wann der HErr auf uns siehet, so bewegen wir uns alle; Himmel und Erde, ja der Abgrund, wird beweget für dem Angesicht seiner Gröse. Die Menschenkinder aber sind in denen Dingen gar unempfindlich (und unverständig), sündigen (drauf los), und reitzen den Allerhöchsten zum Zorn.
+So höre dann von den sieben Himmeln. Der unterste ist darum desto mehr trüb und traurig, dieweil er am nächsten ist bey (und über) aller Ungerechtigkeit der Menschen. Der andere hat Feur, Schnee, Eis, in sich, welche bereit sind auf den Tag des Befehls des HErrn zu den gerechten Gerichten GOttes. In demselben sind alle Geister der Vergeltung zur Rache über die Gottlosen. In dem dritten sind die Kräfften der Heerlager, die zum Gerichts-Tag verordnet sind, Rache zu üben an den Geistern des Irrthums und Belials. Im vierten aber, der noch höher ist dann diese, da sind die Heiligen. Dann in den oberen Orten wohnet die grose Herrlichkeit im allerheiligsten Heiligthum. Im Himmel aber der nach dem ist sind die Engel des Angesichts des HErrn, die (für demselbigen stehen und) dienen, und bey dem HErrn für alle Unwissenheiten der Gerechten die Versöhnung ausbitten. Sie opffern aber dem HErrn einen vernünfftigen guten (und süssen) Geruch, und ein Opffer ohne Blut. In dem Himmel aber der über dem (oder noch höher) ist, sind die Engel welche den Engeln des Angesichts des HErrn die Antworten bringen. In dem aber, der nach demselben ist, seynd die Thronen und Herrschafften; in welchem (oder durch welche) GOtt stäts Lobgesänge aufgeopffert werden. Darum, wann der HErr auf uns siehet, so bewegen wir uns alle; Himmel und Erde, ja der Abgrund, wird beweget für dem Angesicht seiner Gröse. Die Menschenkinder aber sind in denen Dingen gar unempfindlich (und unverständig), sündigen (drauf los), und reitzen den Allerhöchsten zum Zorn.
 
 So wisset nun, daß der HErr Gericht halten wird über die Menschenkinder, weil, da die Felsen sich spalten, die Sonne auslöschen, die Wasser vertrocknen, das Feur erzittern, und alle Creaturen in Verwirrung gerathen, auch die unsichtbaren Geister zerschmältzen, und die Hölle beraubet werden wird, in dem Leiden des Allerhöchsten, die Menschen gleichwol unglaubig in ihren Ungerechtigkeiten verharren (werden). Darum werden sie zur Strafe verurtheilet werden. Eben darum hat der Allerhöchste dein Gebeht erhöret, daß er dich absonderte von der Ungerechtigkeit, und damit du ein Sohn, Knecht und Diener seines Angesichtes würdest. (Durch) das Licht der Erkenntniß wirst du (höchlich erleuchtet werden, und andere) erleuchten in Jacob, und wirst seyn wie die Sonne dem gantzen Samen Israels. Ja dir und deinem gantzen Samen wird der Segen gegeben werden, bis daß GOtt alle Völcker in dem Ingeweyd der Barmhertzigkeit seines Sohns heimsuche auf ewig. Gleichwol werden deine Kinder (oder Nachkommen) die Hände an ihn legen / um ihn zu creutzigen. Und umdeßwillen ist dir Rath und Verstand gegeben, (oder: Darum rathe ich dir,) daß du deinen Kindern von dieser Sache (oder von ihm) Nachricht gebest. Dann wer ihn segnet, der wird gesegnet seyn: Die ihm aber fluchen, werden zugrundgehen.
 
@@ -8880,9 +8880,9 @@ Und der Engel öffnete mir die Thore des Himmels: und ich sahe den heiligen Temp
 
 Darnach als ich zu meinem Vater kam, fand ich eine eherne Schlange; davon auch der Berg seinen Namen Schlange (oder Otter) hat, nahe bey Gebal, zur Rechten Abila: ich aber behielt diese Reden in meinem Hertzen. Ich ward raths mit meinem Vater und Ruben meinem Bruder, (oder gab ihnen den Rath,) daß man den Kindern Hemor sagen sollte, daß sie sich beschneiden liessen. Dann ich war entzündet mit Eifer wegen des Gräuels, den sie an Israel verübet hatten: und ich habe den Sichem unter den ersten umgebracht, und Simeon den Hemor. Darnach kamen auch meine Brüder, und schlugen die Stadt mit der Schärffe des Schwerdts. Da das unser Vater hörete, ward er zornig und betrübt: weil sie die Beschneidung angenommen hatten, und nach diesem umgebracht worden. Aber in seinen Segen machte ers anderst. Dann wir hatten (einmal) gesündiget, daß wir das ohne seinen Rath gethan hatten: und er ward kranck an demselbigen Tage. Ich aber erkannte wol, daß GOttes Urtheil über Sichem recht bös war. Dann sie haben der Sara auch so thun wollen, wie sie unserer Schwester Dina gethan haben; aber GOtt hats ihnen verwehret. Auch verfolgten sie unsern Vater Abraham, da er ein Fremdling war, und machten seine Heerden zu schanden. So haben sie auch den Jeblai, der in seinem Hause gebohren war, hart geschlagen. Und also machten sie es allen Fremdlingen, daß sie ihre Weiber mit Gewalt wegnahmen, und sie aus dem Land verjagten. Endlich aber kam des HErrn Zorn über sie.
 
-Und ich sprach zu meinem Vater: Zörne nicht Herr! Dann durch dich wird GOtt die Cananiter zunichtmachen, und wird dir ihr Land geben, und deinem Samen nach dir. Ja von dem heutigen Tag an wird Sichem der Narren Stadt genennet werden. Dann wie einer einen Narren verlachet, also haben wir sie verlachet; darum daß sie Tohrheit in (oder an) Israel verübet haben, indem sie unsere Schwester Dina beflecket haben. Und wir bekamen unsere Schwester von dar und nahmen sie weg, und kamen gen Bethel. Und daselbst sahe ich wieder eine Sache (und Gesicht), wie vormals, nachdem ich 70 Tage geopffert (oder wir so lang alda zugebracht hatten). Und ich sahe 7 Menschen in weissen Kleidern, die sprachen zu mir: Stehe auf, und ziehe den Rock des Priesterthums an, und (setz auf) die Crone der Gerechtigkeit, und das Amtschildlein des Verstandes (laß nicht zurück), und das Hemd der Wahrheit, und den Zweig des Glaubens, und den Hut des Zeichens, auch den Leibrock der Weissagung. Und ein ieder unter ihnen trug dieser Stücke eines, legten mir sie an, und sprachen: Von nun an seye du und dein Samen Priester des HErrn bis in Ewigkeit! Und der erste salbete mich mit heiligem Oel, und gab mir den Stab des Gerichts. Der andere wusch mich mit reinem Wasser, und speisete mich mit Brod und Wein aus (oder als) dem Allerheiligsten, und legte mir einen heiligen herrlichen Rock an. Der dritte that mir ein weiß Kleid an, gleich einem Leibrock. Der vierte legte mir einen Gürtel um, dem Purpur gleich. Der fünffte gab mir einen Oelzweig der Fettigkeit. Der sechste setzte mir eine Crone auf das Haupt. Der siebende setzte mir eine Priester⸗Haube auf das Haupt, und füllete meine Hände mit Rauchwerck, daß ich dem HErrn das Priesterthum verwalten sollte. Und sie sprachen zu mir: Levi, in 3 Anfänge (oder Fürstenthümer) wird dein Same zertheilet werden, zum Zeichen der Herrlichkeit des HErrn der da kommen soll: und wer glauben wird, soll der erste seyn dem Loos nach: über ihn wird keiner seyn. Der ander wird im Priesterthum seyn. Der dritte wird mit einem neuen Namen genennet werden. Dann es wird ein König aus Juda aufstehen, und ein neues Priesterthum anrichten, nach der Weise der Heyden, unter allen Völckern. Aber seine Zukunfft ist unaussprechlich, wie eines Profeten des Allerhöchsten, aus dem Samen Abrahams unsers Vaters. Alles was zu verlangen (oder was zierlich ist) in Israel, wirst du und dein Samen haben: und ihr werdet alles was fein anzusehen ist essen, und dein Same wird den Tisch des HErrn austheilen: ja aus ihnen werden Priester, (und auch Fürsten der Priester,) Richter und Schrifftgelehrten, werden. Dann das Heilige wird in ihrem Mund bewahret werden. Und da ich erwachte, verstund ich, daß dieses jenem (oder dem vorigen) gleich wäre. Aber ich habs in meinem Hertzen verborgen, und keinem Menschen auf Erden davon gesagt.
+Und ich sprach zu meinem Vater: Zörne nicht Herr! Dann durch dich wird GOtt die Cananiter zunichtmachen, und wird dir ihr Land geben, und deinem Samen nach dir. Ja von dem heutigen Tag an wird Sichem der Narren Stadt genennet werden. Dann wie einer einen Narren verlachet, also haben wir sie verlachet; darum daß sie Tohrheit in (oder an) Israel verübet haben, indem sie unsere Schwester Dina beflecket haben. Und wir bekamen unsere Schwester von dar und nahmen sie weg, und kamen gen Bethel. Und daselbst sahe ich wieder eine Sache (und Gesicht), wie vormals, nachdem ich 70 Tage geopffert (oder wir so lang alda zugebracht hatten). Und ich sahe 7 Menschen in weissen Kleidern, die sprachen zu mir: Stehe auf, und ziehe den Rock des Priesterthums an, und (setz auf) die Crone der Gerechtigkeit, und das Amtschildlein des Verstandes (laß nicht zurück), und das Hemd der Wahrheit, und den Zweig des Glaubens, und den Hut des Zeichens, auch den Leibrock der Weissagung. Und ein ieder unter ihnen trug dieser Stücke eines, legten mir sie an, und sprachen: Von nun an seye du und dein Samen Priester des HErrn bis in Ewigkeit! Und der erste salbete mich mit heiligem Oel, und gab mir den Stab des Gerichts. Der andere wusch mich mit reinem Wasser, und speisete mich mit Brod und Wein aus (oder als) dem Allerheiligsten, und legte mir einen heiligen herrlichen Rock an. Der dritte that mir ein weiß Kleid an, gleich einem Leibrock. Der vierte legte mir einen Gürtel um, dem Purpur gleich. Der fünffte gab mir einen Oelzweig der Fettigkeit. Der sechste setzte mir eine Crone auf das Haupt. Der siebende setzte mir eine Priester-Haube auf das Haupt, und füllete meine Hände mit Rauchwerck, daß ich dem HErrn das Priesterthum verwalten sollte. Und sie sprachen zu mir: Levi, in 3 Anfänge (oder Fürstenthümer) wird dein Same zertheilet werden, zum Zeichen der Herrlichkeit des HErrn der da kommen soll: und wer glauben wird, soll der erste seyn dem Loos nach: über ihn wird keiner seyn. Der ander wird im Priesterthum seyn. Der dritte wird mit einem neuen Namen genennet werden. Dann es wird ein König aus Juda aufstehen, und ein neues Priesterthum anrichten, nach der Weise der Heyden, unter allen Völckern. Aber seine Zukunfft ist unaussprechlich, wie eines Profeten des Allerhöchsten, aus dem Samen Abrahams unsers Vaters. Alles was zu verlangen (oder was zierlich ist) in Israel, wirst du und dein Samen haben: und ihr werdet alles was fein anzusehen ist essen, und dein Same wird den Tisch des HErrn austheilen: ja aus ihnen werden Priester, (und auch Fürsten der Priester,) Richter und Schrifftgelehrten, werden. Dann das Heilige wird in ihrem Mund bewahret werden. Und da ich erwachte, verstund ich, daß dieses jenem (oder dem vorigen) gleich wäre. Aber ich habs in meinem Hertzen verborgen, und keinem Menschen auf Erden davon gesagt.
 
-Und nach 2 Tagen giengen ich und Juda zu unsers Vaters Vater, dem Isaac; und er segnete mich nach allem Inhalt meiner Gesichten, die ich gesehen hatte: aber er wollte nicht mit uns gen Bethel reysen. Da wir nun gen Bethel kamen, sahe mein Vater Jacob im Gesicht von mir, daß ich ihnen zum Priester vor GOtt werden würde: und er stund früh auf, und verzehendete alles durch mich dem HErrn. Darnach kamen wir gen Hebron, da zu wohnen: und Isaac rief mich beständig (oder von Stund an), daß ich das Gesetz des HErrn erklären sollte, wie mir der Engel GOttes angezeiget hatte. Und er lehrete mich das Gesetz des Priesterthums, der Opffer, der Brandopffer, der Erstlinge, der freywilligen Opffer und der Danck⸗Opffer: ja alle Tage lehrte er mich was verstehen, und war unermüdet (unverdrossen) gegen mich mit Anhalten vor dem HErrn. Und er sprach: Nimm dich in Acht, mein Kind, vor dem Geist der Hurerey! dann er bleibet hafften, und wird durch deinen Samen das Heiligthum beflecken. Darum nimm dir ein Weib in deiner Jugend, die keinen Tadel habe, und auch nicht befleckt sey, noch von dem Geschlecht der Fremdlinge oder Heyden. Und ehe du in das Heiligthum gehest, so wasche dich: und wann du opfferst, so wasche dich; und wann du mit dem Opffer fertig bist, so wasche dich wiederum. Die Frucht der 12 Bäume, die immerdar Blätter haben, opffere dem HErrn; wie mich auch Abraham gelehret hat. Und von einem ieden reinen Thier und reinen Geflügel opffere dem HErrn ein Opffer: und von allem deinem ersten Gewächs und Wein opffere dem HErrn die Erstlinge zum Opffer; und alles Opffer besprenge mit Saltz.
+Und nach 2 Tagen giengen ich und Juda zu unsers Vaters Vater, dem Isaac; und er segnete mich nach allem Inhalt meiner Gesichten, die ich gesehen hatte: aber er wollte nicht mit uns gen Bethel reysen. Da wir nun gen Bethel kamen, sahe mein Vater Jacob im Gesicht von mir, daß ich ihnen zum Priester vor GOtt werden würde: und er stund früh auf, und verzehendete alles durch mich dem HErrn. Darnach kamen wir gen Hebron, da zu wohnen: und Isaac rief mich beständig (oder von Stund an), daß ich das Gesetz des HErrn erklären sollte, wie mir der Engel GOttes angezeiget hatte. Und er lehrete mich das Gesetz des Priesterthums, der Opffer, der Brandopffer, der Erstlinge, der freywilligen Opffer und der Danck-Opffer: ja alle Tage lehrte er mich was verstehen, und war unermüdet (unverdrossen) gegen mich mit Anhalten vor dem HErrn. Und er sprach: Nimm dich in Acht, mein Kind, vor dem Geist der Hurerey! dann er bleibet hafften, und wird durch deinen Samen das Heiligthum beflecken. Darum nimm dir ein Weib in deiner Jugend, die keinen Tadel habe, und auch nicht befleckt sey, noch von dem Geschlecht der Fremdlinge oder Heyden. Und ehe du in das Heiligthum gehest, so wasche dich: und wann du opfferst, so wasche dich; und wann du mit dem Opffer fertig bist, so wasche dich wiederum. Die Frucht der 12 Bäume, die immerdar Blätter haben, opffere dem HErrn; wie mich auch Abraham gelehret hat. Und von einem ieden reinen Thier und reinen Geflügel opffere dem HErrn ein Opffer: und von allem deinem ersten Gewächs und Wein opffere dem HErrn die Erstlinge zum Opffer; und alles Opffer besprenge mit Saltz.
 
 Nun dann, meine Kinder, so bewahret was ich euch befehle! Denn alles was ich von meinen Vätern gehört habe, das hab ich euch verkündiget. Ich bin unschuldig an aller eurer Gottlosigkeit und Uebertretung, die ihr am Ende der Welt begehen werdet; da ihr werdet gottlos handeln an dem Heyland der Welt, und Israel verführen, und groses Uebel vom HErrn über dasselbe erwecken: und ihr werdet so unrecht (und schalckhafftig) mit Israel umgehen (oder vom Gesetz abweichen), daß auch Jerusalem nicht wird mögen bestehen vor dem Angesicht eurer Bosheit (und wegen derselben); sondern der Vorhang im Tempel wird entzweyreissen, damit er nur eure Schande nicht weiter verdecke: und ihr werdet als Gefangene unter die Heyden zerstreuet, und daselbst zum Gespött, Fluch und Zertretung, werden. Das Haus aber, welches der HErr erwählen wird, das wird doch Jerusalem genennet werden; wie das Buch des gerechten Enochs in sich hält (und ausweiset).
 
@@ -8894,25 +8894,25 @@ Und nun, meine Kinder, befehle ich euch, daß ihr den HErrn unsern GOtt von gant
 
 Haltet vest an der Gerechtigkeit, meine Kinder, hie auf Erden, damit ihr Ehre und Herrlichkeit im Himmel findet. Säet Gutes in eure Seelen, daß ihr es in eurem Leben findet. Wo ihr aber werdet Böses säen, so werdet ihr alle Betrübniß und Plage einerndten. Besitzet die Weißheit in der Furcht GOttes mit Fleiß. Denn wenn schon eine Gefangenschafft kommen sollte, und die Städte zerstört würden, und Länder, und Gold und Silber, und alles was man hat, verlohren gienge; so kan doch niemand des Weisen Weißheit wegnehmen, als nur die Verblendung der Gottlosigkeit und die Verhärtung der Sünde. Denn dieselbe wird ihm auch bey Feinden zu einem Glantz dienen, (oder bey Fremdlingen ihn offenbar und berühmt machen,) und ihm in der Fremde ein Vaterland seyn, ja mitten unter den Feinden wird er Freunde finden. Wann er dieses lehret und thut, so wird er bey den Königen sitzen, wie auch Josef unser Bruder.
 
-Und nun, meine Kinder, ich habe aus der Schrifft Enochs erkannt, daß ihr am Ende werdet gottlos handeln, und in aller Bosheit an den HErrn die Hände legen, daß auch eure Brüder durch euch werden beschämet, und allen Völckern ein Spott seyn werden. Dennoch wird unser Vater Israel rein seyn von aller Gottlosigkeit der Hohen⸗Priester, die ihre Hände an den Heyland der Welt legen werden. Der Himmel über der Erden ist rein; und ihr seyt Lichter des Himmels, wie Sonn und Mond. Was sollen denn alle andere Völcker thun, wann ihr durch die Gottlosigkeit verfinstert werdet, und den Fluch über euch und euer Geschlecht hereinführet, über welchen das Licht der Welt (aufgegangen ist), das unter (oder in) euch gegeben ist, zur Erleuchtung eines ieden Menschen. Dasselbe werdet ihr wollen aus dem Weg räumen, und den Rechten GOttes entgegen⸗laufende Gebote lehren (oder den Gottsfürchtigen aufdringen); ja ihr werdet die Opffer des HErrn rauben, und von seinen Theilen stelen: ja, ehe ihr dem HErrn opffert, werdet ihr das Auserlesene (und Beste) zuvor nehmen, und schändlich mit den Huren verzehren. Aus Geitz werdet ihr die Gebote des HErrn lehren. Weiber, die unter Männern stehen, werdet ihr besudeln, und die Jungfrauen Israels schänden: Zu Huren und Ehebrecherinnen werdet ihr euch gesellen, und die Töchter der Heyden zu Weibern nehmen, da ihr dieselbigen reinigen werdet mit einer unrechtmässigen Reinigung, und eure Unzucht wird seyn wie zu Sodom und Gomorra in Gottlosigkeit. Im Priesterthum werdet ihr aufgeblasen seyn, und euch wider die Menschen erheben. Nicht allein aber das, sondern ihr werdet auch wider die Gebote GOttes aufgeblasen seyn, und werdet die heiligen Sachen verachten und verspotten. Umdeßwillen wird auch der Tempel, welchen doch der HErr erwählen wird, verunreiniget und verwüstet, ihr aber werdet Gefangene seyn unter allen Völckern, und werdet ein Gräuel unter ihnen seyn, und Spott und ewige Schmach von dem gerechten Gericht GOttes empfangen; und alle, die euch anschauen, werden vor euch fliehen. Und wenn es nicht um unserer Väter, Abrahams, Isaacs und Jacobs willen geschähe; so würde nicht einer von meinem Samen überbleiben auf Erden.
+Und nun, meine Kinder, ich habe aus der Schrifft Enochs erkannt, daß ihr am Ende werdet gottlos handeln, und in aller Bosheit an den HErrn die Hände legen, daß auch eure Brüder durch euch werden beschämet, und allen Völckern ein Spott seyn werden. Dennoch wird unser Vater Israel rein seyn von aller Gottlosigkeit der Hohen-Priester, die ihre Hände an den Heyland der Welt legen werden. Der Himmel über der Erden ist rein; und ihr seyt Lichter des Himmels, wie Sonn und Mond. Was sollen denn alle andere Völcker thun, wann ihr durch die Gottlosigkeit verfinstert werdet, und den Fluch über euch und euer Geschlecht hereinführet, über welchen das Licht der Welt (aufgegangen ist), das unter (oder in) euch gegeben ist, zur Erleuchtung eines ieden Menschen. Dasselbe werdet ihr wollen aus dem Weg räumen, und den Rechten GOttes entgegen-laufende Gebote lehren (oder den Gottsfürchtigen aufdringen); ja ihr werdet die Opffer des HErrn rauben, und von seinen Theilen stelen: ja, ehe ihr dem HErrn opffert, werdet ihr das Auserlesene (und Beste) zuvor nehmen, und schändlich mit den Huren verzehren. Aus Geitz werdet ihr die Gebote des HErrn lehren. Weiber, die unter Männern stehen, werdet ihr besudeln, und die Jungfrauen Israels schänden: Zu Huren und Ehebrecherinnen werdet ihr euch gesellen, und die Töchter der Heyden zu Weibern nehmen, da ihr dieselbigen reinigen werdet mit einer unrechtmässigen Reinigung, und eure Unzucht wird seyn wie zu Sodom und Gomorra in Gottlosigkeit. Im Priesterthum werdet ihr aufgeblasen seyn, und euch wider die Menschen erheben. Nicht allein aber das, sondern ihr werdet auch wider die Gebote GOttes aufgeblasen seyn, und werdet die heiligen Sachen verachten und verspotten. Umdeßwillen wird auch der Tempel, welchen doch der HErr erwählen wird, verunreiniget und verwüstet, ihr aber werdet Gefangene seyn unter allen Völckern, und werdet ein Gräuel unter ihnen seyn, und Spott und ewige Schmach von dem gerechten Gericht GOttes empfangen; und alle, die euch anschauen, werden vor euch fliehen. Und wenn es nicht um unserer Väter, Abrahams, Isaacs und Jacobs willen geschähe; so würde nicht einer von meinem Samen überbleiben auf Erden.
 
 Nun ich habe in dem Buch Enochs verstanden, daß ihr 70 Wochen werdet irre geführet werden, und das Priesterthum entheiligen, und die Opffer beflecken, und das Gesetz ausrotten, und die Reden der Profeten verachten (und vernichten). Auf eine verkehrte Weise werdet ihr gerechte Männer verfolgen, und die Frommen hassen: die Reden der Wahrhafftigen werdet ihr verabscheuen, und den Mann, der in der Krafft des Höchsten das Gesetz erneuern wird, vor einen Verführer erklären; und endlich werdet ihr ihn tödten, wie ihr vermeynet, da ihr seine Auferstehung nicht wisset, und werdet das unschuldige Blut in Bosheit auf euer Haupt übernehmen. Und um des Manns willen werden eure Heiligthümer verwüstet und bis aufs äusserst entheiliget seyn; und euer Ort wird nicht rein seyn unter den Heyden, sondern ihr werdet ihnen zum Fluch werden und zur Zerstreuung, bis daß er selbst euch wiederum heimsuchen, sich euer erbarmen, und im Glauben und Wasser euch wiederum annehmen wird.
 
-Und dieweil ihr von den 70 Wochen gehört habt, so höret auch vom Priesterthum. Denn das Priesterthum wird nach einem ieden Jubel⸗Jahr seyn. In dem ersten Jubel⸗Jahr wird der erste Gesalbte zum Priesterthum gros werden, und zu GOtt als zu einem Vater reden, und sein Priesterthum wird mit der Furcht des HErrn erfüllet seyn, und am Tage seiner Freuden wird er zum Heyl der Welt aufstehen. Der im andern Jubel⸗Jahr Gesalbte wird in der Traur der Geliebten (oder in Traurigkeit durch die Sünde) empfangen werden, und sein Priesterthum wird ehrwürdig, ja bey allen Menschen herrlich werden. Der dritte Priester wird mit Traurigkeit angenommen werden. Und der vierte wird in Schmertzen seyn: dann die Ungerechtigkeit wird mit Haufen über ihn kommen, und in gantz Israel wird ein ieder seinen Nächsten hassen. Der fünffte wird in der Finsterniß begriffen (oder angenommen) werden: deßgleichen auch der sechste und der siebende. Bey dem siebenden aber wird ein Gräuel werden, den ich für dem HErrn und Menschen nicht sagen kan. Derohalben werden sie in Gefangenschafft und in Zerrüttung (oder Beraubung) seyn, und ihr Land und Gut wird verwüstet werden. Und in der fünfften Woche werden sie wieder in ihr wüstes Land kommen, und des HErrn Haus erneuern. In der siebenden Woche aber werden abgöttische Priester, geitzige Kriegsleute, aufgeblasene und ungerechte Schrifftgelehrten, geile unverschämte Knaben⸗schänder und Vieh⸗schänder, kommen. Und nachdem die Rache vom HErrn über sie (oder an ihnen) wird geschehen seyn im Priesterthum, so wird der HErr einen neuen Priester erwecken, welchem alle Worte des HErrn werden geoffenbahret werden; und er wird das Gericht der Wahrheit auf Erden in der Fülle der Zeit ausrichten; und sein Stern wird aufgehen im Himmel, als eines Königs, der mit dem Licht der Erkenntniß erleuchtet durch die Sonne GOttes; und er wird gros seyn auf dem Kreys der Erden, bis zu seiner Aufnehmung. Dieser wird auf Erden scheinen wie die Sonne, und alle Finsterniß, die unter dem Himmel ist, aufheben, und es wird Friede seyn auf der gantzen Erde. Die Himmel werden in seinen Tagen frohlocken (oder frölich hüpffen), und die Erde wird sich freuen, und die Wolcken werden frölich seyn, und die Erkenntniß des HErrn wird wie das Wasser des Meers auf Erden ausgegossen werden, und die Engel der Herrlichkeit und des Angesichts des HErrn werden sich in ihm erfreuen. Die Himmel werden aufgethan werden, und aus dem Tempel der Ehren wird die Heiligung mit väterlicher Stimme über ihn kommen, gleichwie von Abraham dem Vater Isaacs; und die Herrlichkeit des Allerhöchsten wird über ihn ausgerufen werden, und der Geist des Verstands und der Heiligung wird auf ihm ruhen: Er wird die Herrlichkeit des HErrn seinen Kindern in der Wahrheit geben ewiglich, und wird ihm keiner nachfolgen von Geschlecht zu Geschlecht bis in Ewigkeit. In seinem Priesterthum wird alle Sünde aufhören, und die Gottlosen werden ruhen vom Bösen, die Gerechten aber werden in ihm ruhen: und er wird selbst die Thore des Paradises aufthun, und das dräuende Schwerdt wider den Adam wegnehmen (oder stillen), und er wird den Heiligen zu essen geben von dem Holtz des Lebens, und der Geist der Heiligung wird auf ihnen seyn. Der Belial aber wird von ihm gebunden werden, und er wird seinen Kindern Gewalt geben, auf die bösen Geister zu treten. Und der HErr wird an seinen Kindern erfreuet werden, und GOtt wird ein Wolgefallen haben in seinen Geliebten bis in Ewigkeit. Alsdann wird Abraham und Isaac und Jacob frohlocken, und ich werde mich freuen, und alle Heiligen werden mit Frölichkeit angethan werden.
+Und dieweil ihr von den 70 Wochen gehört habt, so höret auch vom Priesterthum. Denn das Priesterthum wird nach einem ieden Jubel-Jahr seyn. In dem ersten Jubel-Jahr wird der erste Gesalbte zum Priesterthum gros werden, und zu GOtt als zu einem Vater reden, und sein Priesterthum wird mit der Furcht des HErrn erfüllet seyn, und am Tage seiner Freuden wird er zum Heyl der Welt aufstehen. Der im andern Jubel-Jahr Gesalbte wird in der Traur der Geliebten (oder in Traurigkeit durch die Sünde) empfangen werden, und sein Priesterthum wird ehrwürdig, ja bey allen Menschen herrlich werden. Der dritte Priester wird mit Traurigkeit angenommen werden. Und der vierte wird in Schmertzen seyn: dann die Ungerechtigkeit wird mit Haufen über ihn kommen, und in gantz Israel wird ein ieder seinen Nächsten hassen. Der fünffte wird in der Finsterniß begriffen (oder angenommen) werden: deßgleichen auch der sechste und der siebende. Bey dem siebenden aber wird ein Gräuel werden, den ich für dem HErrn und Menschen nicht sagen kan. Derohalben werden sie in Gefangenschafft und in Zerrüttung (oder Beraubung) seyn, und ihr Land und Gut wird verwüstet werden. Und in der fünfften Woche werden sie wieder in ihr wüstes Land kommen, und des HErrn Haus erneuern. In der siebenden Woche aber werden abgöttische Priester, geitzige Kriegsleute, aufgeblasene und ungerechte Schrifftgelehrten, geile unverschämte Knaben-schänder und Vieh-schänder, kommen. Und nachdem die Rache vom HErrn über sie (oder an ihnen) wird geschehen seyn im Priesterthum, so wird der HErr einen neuen Priester erwecken, welchem alle Worte des HErrn werden geoffenbahret werden; und er wird das Gericht der Wahrheit auf Erden in der Fülle der Zeit ausrichten; und sein Stern wird aufgehen im Himmel, als eines Königs, der mit dem Licht der Erkenntniß erleuchtet durch die Sonne GOttes; und er wird gros seyn auf dem Kreys der Erden, bis zu seiner Aufnehmung. Dieser wird auf Erden scheinen wie die Sonne, und alle Finsterniß, die unter dem Himmel ist, aufheben, und es wird Friede seyn auf der gantzen Erde. Die Himmel werden in seinen Tagen frohlocken (oder frölich hüpffen), und die Erde wird sich freuen, und die Wolcken werden frölich seyn, und die Erkenntniß des HErrn wird wie das Wasser des Meers auf Erden ausgegossen werden, und die Engel der Herrlichkeit und des Angesichts des HErrn werden sich in ihm erfreuen. Die Himmel werden aufgethan werden, und aus dem Tempel der Ehren wird die Heiligung mit väterlicher Stimme über ihn kommen, gleichwie von Abraham dem Vater Isaacs; und die Herrlichkeit des Allerhöchsten wird über ihn ausgerufen werden, und der Geist des Verstands und der Heiligung wird auf ihm ruhen: Er wird die Herrlichkeit des HErrn seinen Kindern in der Wahrheit geben ewiglich, und wird ihm keiner nachfolgen von Geschlecht zu Geschlecht bis in Ewigkeit. In seinem Priesterthum wird alle Sünde aufhören, und die Gottlosen werden ruhen vom Bösen, die Gerechten aber werden in ihm ruhen: und er wird selbst die Thore des Paradises aufthun, und das dräuende Schwerdt wider den Adam wegnehmen (oder stillen), und er wird den Heiligen zu essen geben von dem Holtz des Lebens, und der Geist der Heiligung wird auf ihnen seyn. Der Belial aber wird von ihm gebunden werden, und er wird seinen Kindern Gewalt geben, auf die bösen Geister zu treten. Und der HErr wird an seinen Kindern erfreuet werden, und GOtt wird ein Wolgefallen haben in seinen Geliebten bis in Ewigkeit. Alsdann wird Abraham und Isaac und Jacob frohlocken, und ich werde mich freuen, und alle Heiligen werden mit Frölichkeit angethan werden.
 
 Und nun, meine Kinder, habt ihr alles gehöret. Erwählet euch selbst nun entweder das Licht oder die Finsternuß, entweder das Gesetz des HErrn oder die Wercke Belials. Und wir antworteten unserm Vater, und sprachen: Wir wollen vor dem HErrn wandeln nach seinem Gesetz! Und unser Vater sprach: Der HErr ist (und sey) ein Zeuge, und seine Engel sind Zeugen, und ich bin auch ein Zeug, ja ihr selbst seyt Zeugen, von der Rede eures Mundes! Und da wir gesagt hatten: Wir sind Zeugen; ruhete Levi, als er dieses seinen Kindern anbefohlen hatte: und er streckte seine Füsse aus, und ward zu seinen Vätern beygesetzt, nachdem er 137 Jahre gelebt hatte; und sie legten ihn in einen Sarg, und begruben ihn zu Hebron, neben Abraham, Isaac und Jacob.
 
 ### Das Testament Judä
 
-*Von der Stärcke des Leibs, vom Geitz, von Vermeidung der Hurerey, von übermässigem Wein⸗trincken, und was für Schade und Unheyl daraus entstehe.*
+*Von der Stärcke des Leibs, vom Geitz, von Vermeidung der Hurerey, von übermässigem Wein-trincken, und was für Schade und Unheyl daraus entstehe.*
 
 *Abschrifft der Reden Judä / was er zu seinen Kindern geredet hat / ehe er starb. Da sie zusammenkommen waren, ihn in seiner Kranckheit zu besuchen, sprach er zu ihnen:*
 
 Ich bin der vierte Sohn, den mein Vater bekommen hat; und meine Mutter hat mich Juda genennt, da sie sprach: Ich will den HErrn bekennen und ihm dancken, daß er mir auch den vierten Sohn gegeben hat! Ich war geschwind und fleissig in meiner Jugend, und meinem Vater gehorsam nach allen seinen Worten; und ehrete meine Mutter und meiner Mutter Schwester. Und es geschahe daß ich ein Mann ward, und mein Vater Jacob betete über mich, und sprach: Du wirst ein König werden, und in allen Dingen glücklich seyn!
 
-Und siehe, der HErr hat mir Gnade gegeben in allen meinen Verrichtungen, im Feld und zu haus. Wann mir ein Hirsch begegnete, so ergrieff ich ihn, und machte meinem Vater ein Essen davon. Die Gemsen habe ich im Laufen übertroffen: und alles was in den Feldern war das fieng ich; habe auch ein wild Mutter⸗Pferd ergriffen und zahm gemacht, und einen Löwen getödtet, und ein Ziegenböcklein ihm aus dem Maul genommen. Einen Bären kriegte ich beym Fuß⸗ und stürtzte ihn: und ein iedes wildes Thier, das zu mir kam, zerrieß ich wie ein Hund. Einem wilden Schwein bin ich begegnet, welches ich im Lauff ergriffen und zerrissen. Ein Pardel (oder Panterthier) ist zu Hebron auf einen Hund gesprungen; das ergrieff ich bey dem Schwantz, und warff es hin, daß es in den Grentzen zu Gaza erschollen ist. Einen wilden Aurochsen, der in einer gewissen Gegend weydete, hab ich bey den Hörnern ergriffen, im Kreys herum gedrehet, verblendet, darniedergeworffen und umgebracht.
+Und siehe, der HErr hat mir Gnade gegeben in allen meinen Verrichtungen, im Feld und zu haus. Wann mir ein Hirsch begegnete, so ergrieff ich ihn, und machte meinem Vater ein Essen davon. Die Gemsen habe ich im Laufen übertroffen: und alles was in den Feldern war das fieng ich; habe auch ein wild Mutter-Pferd ergriffen und zahm gemacht, und einen Löwen getödtet, und ein Ziegenböcklein ihm aus dem Maul genommen. Einen Bären kriegte ich beym Fuß- und stürtzte ihn: und ein iedes wildes Thier, das zu mir kam, zerrieß ich wie ein Hund. Einem wilden Schwein bin ich begegnet, welches ich im Lauff ergriffen und zerrissen. Ein Pardel (oder Panterthier) ist zu Hebron auf einen Hund gesprungen; das ergrieff ich bey dem Schwantz, und warff es hin, daß es in den Grentzen zu Gaza erschollen ist. Einen wilden Aurochsen, der in einer gewissen Gegend weydete, hab ich bey den Hörnern ergriffen, im Kreys herum gedrehet, verblendet, darniedergeworffen und umgebracht.
 
-Als auf eine Zeit zween Könige der Cananiter geharnischt und mit vielem Volck die Heerde anfielen, bin ich allein auf den König Seir zugeloffen, hab ihn auf die Schinbein⸗ und gar darniedergeschlagen, und also getödtet. Und den andern König Thafue, der auf einem Pferd saß, den hab ich auch umgebracht, und also das gantze Volck zerstreuet.
+Als auf eine Zeit zween Könige der Cananiter geharnischt und mit vielem Volck die Heerde anfielen, bin ich allein auf den König Seir zugeloffen, hab ihn auf die Schinbein- und gar darniedergeschlagen, und also getödtet. Und den andern König Thafue, der auf einem Pferd saß, den hab ich auch umgebracht, und also das gantze Volck zerstreuet.
 
 Den König Achor, der ein Mann war wie ein Ris, und hinter sich und für sich mit Pfeilen schiessen konte, den hab ich auf einem Pferd ergriffen, indem ich einen Stein von 60 Pfunden schleuderte, ihn vom Pferd heruntergeworffen, und, nachdem ich ihn bey 2 Stunden lang bestritten, getödet: seinen Schild habe ich in 2 Stücke zerspalten, und seine Füsse zerhackt. Als ich ihm aber seinen Harnisch ausziehen wollte, siehe da funden sich 8 Männer seiner Freunde, die mit mir anfiengen zu streiten. Ich aber wickelte meinen Rock in meiner Hand mit Steinen zusammen, schlug sie mit der Schlinge (oder Schleuder), und brachte 4 von ihnen um, die andern aber flohen. Und Jacob unser Vater tödete den Belisa, einen König aller Könige und Riesen an Stärcke, der 12 Finger hatte. Und es fiel eine Furcht auf sie, daß sie wider uns zu streiten aufhörten. Deßwegen war mein Vater ohne Sorgen, wann schon ich und meine Brüder im Krieg waren. Dann er sahe im Gesicht von mir, daß ein Engel der Krafft mir überall nachfolgte (und mich begleitete), damit ich nicht überwältiget würde.
 
@@ -8924,39 +8924,39 @@ Da wir beym Wasser Choreb (oder Chuseb) waren, kamen die von Jobel wider uns zu 
 
 Am fünfften Tag kamen die von Machir über uns, um uns gefangen zu nehmen: wir aber zogen muthig gegen sie an; denn sie waren mächtig an Menge: und wir erschlugen sie, ehe sie sich recht in Ordnung gestellet hatten. Als wir aber zu ihrer Stadt kamen, wältzten ihre Weiber Steine von dem Gipffel des Bergs, worauf ihre Stadt lag, auf uns herab. Allein ich und Simeon lagen verborgen, und erreichten von hinten die Höhe (des Bergs), und verderbeten (oder zerstörten) die gantze Stadt.
 
-Des folgenden Tags ward uns gesagt, daß die Städte zweyer Könige uns mit einer grosen Macht überziehen wollten. Ich nun und Dan samt unsern Gesellen gaben uns mit einer Verstellung für Amoriter aus, und kamen so als Mitstreiter in die Stadt. Als aber in der späten Nacht unsere Brüder kamen, machten wir ihnen die Thore auf, verderbten alle die Leute in der Stadt, plünderten sie aus, und schleifften ihre drey Mauren. Kurtz darauf kamen wir auch gen Tharna, wo alle Zuflucht (oder auch alle Kriegs⸗Rüstung und Bagasche) der kriegenden Könige war. Da widerfuhr mir ein Schimpff, worüber ich erzörnet ward, und mit Gewalt gegen den Berg hinan auf sie zustürmte; sie aber warffen mit Schleudersteinen und schossen mit Bogen auf mich: und wo mein Bruder Dan mir nicht geholffen hätte, sie hätten mich umgebracht. Wir giengen demnach mit Grimm auf sie los, daß sie alle flüchtig wurden: und sie kamen durch einen andern Weg zu unserm Vater Jacob, und baten ihn flehendlich, so daß er sich in einen Bund mit ihnen einließ, und wir thaten ihnen (weiter) kein Leyd, sondern machten sie in Freundschafft uns unterthänig, und gaben ihnen alle Gefangene wieder. Und ich bauete Thamna, und mein Vater Rambahel. Zwantzig Jahr war ich alt, da dieser Streit vorgieng; und die Cananiter furchten sich vor mir und meinen Brüdern.
+Des folgenden Tags ward uns gesagt, daß die Städte zweyer Könige uns mit einer grosen Macht überziehen wollten. Ich nun und Dan samt unsern Gesellen gaben uns mit einer Verstellung für Amoriter aus, und kamen so als Mitstreiter in die Stadt. Als aber in der späten Nacht unsere Brüder kamen, machten wir ihnen die Thore auf, verderbten alle die Leute in der Stadt, plünderten sie aus, und schleifften ihre drey Mauren. Kurtz darauf kamen wir auch gen Tharna, wo alle Zuflucht (oder auch alle Kriegs-Rüstung und Bagasche) der kriegenden Könige war. Da widerfuhr mir ein Schimpff, worüber ich erzörnet ward, und mit Gewalt gegen den Berg hinan auf sie zustürmte; sie aber warffen mit Schleudersteinen und schossen mit Bogen auf mich: und wo mein Bruder Dan mir nicht geholffen hätte, sie hätten mich umgebracht. Wir giengen demnach mit Grimm auf sie los, daß sie alle flüchtig wurden: und sie kamen durch einen andern Weg zu unserm Vater Jacob, und baten ihn flehendlich, so daß er sich in einen Bund mit ihnen einließ, und wir thaten ihnen (weiter) kein Leyd, sondern machten sie in Freundschafft uns unterthänig, und gaben ihnen alle Gefangene wieder. Und ich bauete Thamna, und mein Vater Rambahel. Zwantzig Jahr war ich alt, da dieser Streit vorgieng; und die Cananiter furchten sich vor mir und meinen Brüdern.
 
-Ich hatte aber viel Vieh, und einen Ertz⸗Hirten (oder Aufseher über die Hirten), Hiram von Odollam: zu welchem als ich kam, sahe ich Barsan, den König zu Odollam. Und er machte uns eine Mahlzeit, bat mich und gab mir seine Tochter Bessue zum Weib: diese hat mir gebohren Ger, Onan und Selah, von welchen der HErr zwey ohne Kinder weggenommen hat. Selah aber ist lebendig geblieben, und ihr seyt seine Kinder.
+Ich hatte aber viel Vieh, und einen Ertz-Hirten (oder Aufseher über die Hirten), Hiram von Odollam: zu welchem als ich kam, sahe ich Barsan, den König zu Odollam. Und er machte uns eine Mahlzeit, bat mich und gab mir seine Tochter Bessue zum Weib: diese hat mir gebohren Ger, Onan und Selah, von welchen der HErr zwey ohne Kinder weggenommen hat. Selah aber ist lebendig geblieben, und ihr seyt seine Kinder.
 
-Achtzehen Jahr hat unser Vater und wir Frieden gehalten mit seinem Bruder Esau, und seine Söhne mit uns, nachdem wir von Laban aus Mesopotamien gekommen sind: und da die 18 Jahre um waren, in dem 40sten Jahr meines Lebens, kam Esau, meines Vaters Bruder, mit einer schweren und starcken Kriegs⸗Macht wider uns heran, und ward durch Jacobs Bogen gefället, daß er für todt auf dem Berg Seir aufgehoben (oder auf denselben gebracht) wurde; und als er über Jramna gieng, starb er: wir aber jagten den Kindern Esau nach. Diese aber hatten eine eiserne Stadt und Mauren und eherne Thore; und wir konten nicht in dieselbe hineinkommen: wir belagerten sie aber und schlossen sie ein. Und als sie nicht aufmachten, (sich auch nicht erzeigten,) trug ich nach 20 Tagen, daß sie zusahen, eine Leiter hinan, und setzte einen Helm auf mein Haupt, und stieg hinauf, und nahm einen Stein (oder Steine) zu mir bis 3 Pfund schwer, und erlegte 4 von den Mächtigen aus ihnen. Des andern Tags darauf kam Ruben und Gad hinein, und erschlugen noch andere sechs. Da baten sie uns um Frieden, und nach dem Rath unsers Vaters nahmen wir sie an für zinsbar. Sie gaben uns aber an Getreyd 200 (andere lesen 500) Cor, an Oel 500 Beth, an Wein 1500 Maß, bis wir in Egypten gezogen.
+Achtzehen Jahr hat unser Vater und wir Frieden gehalten mit seinem Bruder Esau, und seine Söhne mit uns, nachdem wir von Laban aus Mesopotamien gekommen sind: und da die 18 Jahre um waren, in dem 40sten Jahr meines Lebens, kam Esau, meines Vaters Bruder, mit einer schweren und starcken Kriegs-Macht wider uns heran, und ward durch Jacobs Bogen gefället, daß er für todt auf dem Berg Seir aufgehoben (oder auf denselben gebracht) wurde; und als er über Jramna gieng, starb er: wir aber jagten den Kindern Esau nach. Diese aber hatten eine eiserne Stadt und Mauren und eherne Thore; und wir konten nicht in dieselbe hineinkommen: wir belagerten sie aber und schlossen sie ein. Und als sie nicht aufmachten, (sich auch nicht erzeigten,) trug ich nach 20 Tagen, daß sie zusahen, eine Leiter hinan, und setzte einen Helm auf mein Haupt, und stieg hinauf, und nahm einen Stein (oder Steine) zu mir bis 3 Pfund schwer, und erlegte 4 von den Mächtigen aus ihnen. Des andern Tags darauf kam Ruben und Gad hinein, und erschlugen noch andere sechs. Da baten sie uns um Frieden, und nach dem Rath unsers Vaters nahmen wir sie an für zinsbar. Sie gaben uns aber an Getreyd 200 (andere lesen 500) Cor, an Oel 500 Beth, an Wein 1500 Maß, bis wir in Egypten gezogen.
 
-Nach diesem nahm mein Sohn Ger die Thamar, eine Tochter Arams aus Mesopotamien, zum Weib. Ger aber war boshafftig, und zweifelte an der Thamar, (oder hatte sie in Verdacht,) weil sie nicht aus dem Land Canaan war; und er erkannte sie nicht, nach der Arglist seiner Mutter: dann er wollte keine Kinder von ihr haben. Und der Engel des HErrn ertödtete ihn am dritten Tag in der Nacht, und er starb in seiner Bosheit. So gab ich ihr nun in den Hochzeit⸗Tagen den Onan zum Mann: allein auch dieser erkannte sie nicht aus Bosheit; doch lebte er ein Jahr bey ihr. Und da ich ihm drohete, hat er ihr zwar beygewohnet, aber den Samen verderbte er (und ließ ihn fallen) auf die Erde, wie ihm seine Mutter befohlen, und starb auch in seiner Bosheit. Ich wollte ihr dann auch den Sela geben; aber mein Weib Bessue ließ es nicht zu: dann sie war der Thamar feind, weil sie nicht von den Töchtern Canaan war, wie sie. Nun wußte ich zwar wol, daß der Cananiter Geschlecht arg (und schädlich) war; aber der Rath der Jugend hat mein Hertz verblendet: und als ich sie sahe Wein einschencken, ward ich verführt (oder betrogen) durch die Trunckenheit des Weins, daß ich zu ihr fiel (oder mich bey sie legte, und sie nahm). Diese, als ich abwesend war, gieng hin und nahm dem Sela ein Weib aus dem Land Canaan. Da ich aber erfuhr, was sie gethan hatte; fluchte ich ihr im (Unmuth und) Schmertzen meiner Seelen, und sie starb in der Bosheit ihrer Söhne.
+Nach diesem nahm mein Sohn Ger die Thamar, eine Tochter Arams aus Mesopotamien, zum Weib. Ger aber war boshafftig, und zweifelte an der Thamar, (oder hatte sie in Verdacht,) weil sie nicht aus dem Land Canaan war; und er erkannte sie nicht, nach der Arglist seiner Mutter: dann er wollte keine Kinder von ihr haben. Und der Engel des HErrn ertödtete ihn am dritten Tag in der Nacht, und er starb in seiner Bosheit. So gab ich ihr nun in den Hochzeit-Tagen den Onan zum Mann: allein auch dieser erkannte sie nicht aus Bosheit; doch lebte er ein Jahr bey ihr. Und da ich ihm drohete, hat er ihr zwar beygewohnet, aber den Samen verderbte er (und ließ ihn fallen) auf die Erde, wie ihm seine Mutter befohlen, und starb auch in seiner Bosheit. Ich wollte ihr dann auch den Sela geben; aber mein Weib Bessue ließ es nicht zu: dann sie war der Thamar feind, weil sie nicht von den Töchtern Canaan war, wie sie. Nun wußte ich zwar wol, daß der Cananiter Geschlecht arg (und schädlich) war; aber der Rath der Jugend hat mein Hertz verblendet: und als ich sie sahe Wein einschencken, ward ich verführt (oder betrogen) durch die Trunckenheit des Weins, daß ich zu ihr fiel (oder mich bey sie legte, und sie nahm). Diese, als ich abwesend war, gieng hin und nahm dem Sela ein Weib aus dem Land Canaan. Da ich aber erfuhr, was sie gethan hatte; fluchte ich ihr im (Unmuth und) Schmertzen meiner Seelen, und sie starb in der Bosheit ihrer Söhne.
 
-Nach diesen Geschichten, da Thamar eine Widwe war, und zwey Jahre verflossen waren, als sie hörete, daß ich hinaufgieng die Schafe zu schären, schmückte sie sich wie mit einem Braut⸗schmuck, und setzte sich ausserhalb der Stadt an das Thor. Dann das ist bey den Amoritern der Brauch (oder ein Gesetz), daß eine Braut 7 Tage in Hurerey lebe, und an dem Thor sitze. Als ich nun truncken war von Wein, (den ich) bey den Wassern Choreb (zu mir genommen), kannte ich sie nicht; und ihre Schöne verführte mich, durch das Ansehen ihres Schmucks. Also gieng ich zu ihr beyseits, und sprach: Laß mich zu dir eingehen. Und sie sprach: Was willt du mir geben? Und ich gab ihr meinen Stab, und den Gürtel, und die Haupt⸗Zierde des Königreichs. Als ich nun mit ihr zu thun hatte, ward sie schwanger. Da ich aber nicht wußte, was sie gethan hatte (oder wie ihr geschehen war und wie es zugegangen); wollte ich sie umbringen. Sie aber schickte mir im Verborgenen die Pfänder, und beschämte mich. Da ließ ich sie zu mir kommen, und hörte auch insgeheim von ihr die Reden, welche ich in meiner Trunckenheit geredet hatte, da ich bey ihr geschlafen. Und ich konte sie nicht tödten, weil es von dem HErrn war (und ich seine Hand darunter erkennen mußte). Ich sprach aber: Ich will die Pfänder von ihr nehmen, damit sie nicht mit Betrug umgehe. (Oder: Hat sie auch wol betrüglich darin gehandelt, und die Pfänder von einer andern bekommen?) Ich habe sie aber auch nicht weiter berühret bis an meinen Tod, weil ich diesen Gräuel in (und vor) gantz Israel begangen hatte. Und die in der Stadt waren, sagten; es wäre keine Braut in der Stadt: aber von einem andern Ort wäre sie dahin gekommen, und eine kleine Weile beym Thor gesessen. Und zwar sie selbst vermeynte auch, es hätts niemand wahrgenommen, daß ich zu ihr eingegangen.
+Nach diesen Geschichten, da Thamar eine Widwe war, und zwey Jahre verflossen waren, als sie hörete, daß ich hinaufgieng die Schafe zu schären, schmückte sie sich wie mit einem Braut-schmuck, und setzte sich ausserhalb der Stadt an das Thor. Dann das ist bey den Amoritern der Brauch (oder ein Gesetz), daß eine Braut 7 Tage in Hurerey lebe, und an dem Thor sitze. Als ich nun truncken war von Wein, (den ich) bey den Wassern Choreb (zu mir genommen), kannte ich sie nicht; und ihre Schöne verführte mich, durch das Ansehen ihres Schmucks. Also gieng ich zu ihr beyseits, und sprach: Laß mich zu dir eingehen. Und sie sprach: Was willt du mir geben? Und ich gab ihr meinen Stab, und den Gürtel, und die Haupt-Zierde des Königreichs. Als ich nun mit ihr zu thun hatte, ward sie schwanger. Da ich aber nicht wußte, was sie gethan hatte (oder wie ihr geschehen war und wie es zugegangen); wollte ich sie umbringen. Sie aber schickte mir im Verborgenen die Pfänder, und beschämte mich. Da ließ ich sie zu mir kommen, und hörte auch insgeheim von ihr die Reden, welche ich in meiner Trunckenheit geredet hatte, da ich bey ihr geschlafen. Und ich konte sie nicht tödten, weil es von dem HErrn war (und ich seine Hand darunter erkennen mußte). Ich sprach aber: Ich will die Pfänder von ihr nehmen, damit sie nicht mit Betrug umgehe. (Oder: Hat sie auch wol betrüglich darin gehandelt, und die Pfänder von einer andern bekommen?) Ich habe sie aber auch nicht weiter berühret bis an meinen Tod, weil ich diesen Gräuel in (und vor) gantz Israel begangen hatte. Und die in der Stadt waren, sagten; es wäre keine Braut in der Stadt: aber von einem andern Ort wäre sie dahin gekommen, und eine kleine Weile beym Thor gesessen. Und zwar sie selbst vermeynte auch, es hätts niemand wahrgenommen, daß ich zu ihr eingegangen.
 
-Nach diesem allem kamen wir zum Josef in Egypten, vonwegen der Hungers⸗Noth. Sechs und vierzig Jahr war ich da alt, und 73 Jahr hab ich alda gelebt.
+Nach diesem allem kamen wir zum Josef in Egypten, vonwegen der Hungers-Noth. Sechs und vierzig Jahr war ich da alt, und 73 Jahr hab ich alda gelebt.
 
-Und nun meine Kinder höret Juda euren Vater, und alles was ich euch befehle, und bewahret alle meine Reden, daß ihr alle Rechte des HErrn vollbringet, und gehorsam seyt den Geboten GOttes. Und wandelt nicht euren eigenen Begierden nach, auch nicht den Gedancken eurer Anschläge, in Hochmuth eures Hertzens; und rühmet euch nicht in den Wercken der Stärcke eurer Jugend: denn das ist auch bös (und verwerfflich) in den Augen des HErrn. Dann dieweil auch ich mich gerühmet habe, daß mich in den Kriegen das Angesicht eines schönen Weibsbilds nicht verführet hätte, und meinem Bruder Ruben das von Bilha, meines Vaters Weib, offt habe fürgeworffen; so hat mich der Geist des Eifers (oder Neids) und der Hurerey immer angefochten, bis ich drein gefallen mit Besue der Cananiterin, und mit Thamar, die meinen Söhnen verehlichet war. Und ich sprach zu meinem Schwäher: Ich will meinen Vater um Rath fragen, und dann will ich deine Tochter zur Ehe nehmen. Und er zeigte mir in seiner Tochter Namen eine unzählige Menge Golds: dann er war ein König. Und er zierete sie mit Gold und Perlen, und ließ uns bey dem Abend⸗Essen Wein einschencken, bey der Schönheit der Weiber: und der Wein verkehrte mir meine Augen, und die Wollust verfinsterte mein Hertz, daß ich mich in sie verliebte, und auf sie fiel; und also hab ich des HErrn Gebot und meiner Väter Gebot übertreten, und sie zum Weib genommen. Und der HErr hat mir vergolten nach dem Rath meines Hertzens: dann ich bin an ihren Kindern nicht erfreuet worden.
+Und nun meine Kinder höret Juda euren Vater, und alles was ich euch befehle, und bewahret alle meine Reden, daß ihr alle Rechte des HErrn vollbringet, und gehorsam seyt den Geboten GOttes. Und wandelt nicht euren eigenen Begierden nach, auch nicht den Gedancken eurer Anschläge, in Hochmuth eures Hertzens; und rühmet euch nicht in den Wercken der Stärcke eurer Jugend: denn das ist auch bös (und verwerfflich) in den Augen des HErrn. Dann dieweil auch ich mich gerühmet habe, daß mich in den Kriegen das Angesicht eines schönen Weibsbilds nicht verführet hätte, und meinem Bruder Ruben das von Bilha, meines Vaters Weib, offt habe fürgeworffen; so hat mich der Geist des Eifers (oder Neids) und der Hurerey immer angefochten, bis ich drein gefallen mit Besue der Cananiterin, und mit Thamar, die meinen Söhnen verehlichet war. Und ich sprach zu meinem Schwäher: Ich will meinen Vater um Rath fragen, und dann will ich deine Tochter zur Ehe nehmen. Und er zeigte mir in seiner Tochter Namen eine unzählige Menge Golds: dann er war ein König. Und er zierete sie mit Gold und Perlen, und ließ uns bey dem Abend-Essen Wein einschencken, bey der Schönheit der Weiber: und der Wein verkehrte mir meine Augen, und die Wollust verfinsterte mein Hertz, daß ich mich in sie verliebte, und auf sie fiel; und also hab ich des HErrn Gebot und meiner Väter Gebot übertreten, und sie zum Weib genommen. Und der HErr hat mir vergolten nach dem Rath meines Hertzens: dann ich bin an ihren Kindern nicht erfreuet worden.
 
 Darum, meine Kinder, überladet euch nicht mit Wein! Dann der Wein kehret das Gemüth von der Wahrheit ab, und bringt den Zorn (oder vielmehr den Trieb) der Begierde hinein, und verführt also die Augen in Jrrthum. Dann der Geist der Hurerey braucht den Wein als seinen Diener zu den Wollüsten des Gemüths, also daß auch diese zwey die Krafft des Menschen wegnehmen. Sobald einer des Weins so viel trincket, daß er truncken wird, so macht er das Gemüth trüb mit stinckenden Gedancken zur Unzucht, und entzündet den Leib zur Geilheit; und wenn nur eine Ursach (oder Vorwurff) der Begierde vorhanden ist, so vollbringet er die Sünde, und schämet sich nicht.
 
 Ein solch Ding ist es um den Wein, meine Kinder, daß sich ein Trunckener keines Dings schämet. Dann sehet nur, auch mich hat er verführet, daß ich die Menge in der Stadt nicht habe gescheuet, sondern für den Augen aller zur Thamar ausgewichen bin, und eine grose Sünde begangen, auch die Decke der Unreinigkeit meiner Söhne entblöset habe. Also hab ich Wein getruncken, daß ich mich nicht geschämet habe GOttes Gebot zu übertreten, und ein Cananäisch Weib zu nehmen.
 
-Darum, meine Kinder, hat der Verstand nöthig, der Wein will trincken. Und das ist der Verstand bey dem Wein⸗trincken, daß einer trincken mag, solang er die Scham behält. Wann er aber diese Grentze überschreitet, so verliehret er seinen Verstand, und hanget dem Geist des Jrrthums an; der dann macht, daß der Trunckene schändliche Dinge redet, unrechte Sachen thut, und sich nicht schämet, sondern über der Unehrbarkeit sich noch rühmet, und meynet, es seye gar schön, und stehe ihm wol an.
+Darum, meine Kinder, hat der Verstand nöthig, der Wein will trincken. Und das ist der Verstand bey dem Wein-trincken, daß einer trincken mag, solang er die Scham behält. Wann er aber diese Grentze überschreitet, so verliehret er seinen Verstand, und hanget dem Geist des Jrrthums an; der dann macht, daß der Trunckene schändliche Dinge redet, unrechte Sachen thut, und sich nicht schämet, sondern über der Unehrbarkeit sich noch rühmet, und meynet, es seye gar schön, und stehe ihm wol an.
 
-Wer Hurerey treibet, der verliehret die Herrschafft, und gehet heraus wie ein Knecht; als der ein Sclav der Huren worden ist. Wie dann ich solche auch verlohren habe. Dann ich habe meinen Stab, das ist, die Stärcke meines Geschlechts, und meinen Gürtel, das ist, die Gewalt, und die Crone (oder Haupt⸗Zierde), das ist, die Ehre meines Reichs (oder meiner Herrschafft) anderen gegeben: und nachdem ich dieses bereuet (und darüber Busse gethan), so hab ich keinen Wein noch Fleisch zu mir genommen (oder genossen) bis in mein Alter, und ist mir keine Frölichkeit mehr zu Gesichte kommen. Und der Engel GOttes hat mir angezeigt, daß die Weiber sowol über den König als über den Armen bis in Ewigkeit herrschen (oder Gewalt haben) werden. Dem König werden sie auch wol die Herrlichkeit benehmen, dem Männlichen aber die Gewalt (oder Krafft und Stärcke), und dem Armen die geringste Stärcke (oder Vestigkeit) der Armuth.
+Wer Hurerey treibet, der verliehret die Herrschafft, und gehet heraus wie ein Knecht; als der ein Sclav der Huren worden ist. Wie dann ich solche auch verlohren habe. Dann ich habe meinen Stab, das ist, die Stärcke meines Geschlechts, und meinen Gürtel, das ist, die Gewalt, und die Crone (oder Haupt-Zierde), das ist, die Ehre meines Reichs (oder meiner Herrschafft) anderen gegeben: und nachdem ich dieses bereuet (und darüber Busse gethan), so hab ich keinen Wein noch Fleisch zu mir genommen (oder genossen) bis in mein Alter, und ist mir keine Frölichkeit mehr zu Gesichte kommen. Und der Engel GOttes hat mir angezeigt, daß die Weiber sowol über den König als über den Armen bis in Ewigkeit herrschen (oder Gewalt haben) werden. Dem König werden sie auch wol die Herrlichkeit benehmen, dem Männlichen aber die Gewalt (oder Krafft und Stärcke), und dem Armen die geringste Stärcke (oder Vestigkeit) der Armuth.
 
 Darum, meine Kinder, haltet Maß im Weintrincken: dann es sind vier böse Geister in demselben; die Begierde, die Entzündung, der Ueberfluß (oder die Unmässigkeit und Schwelgerey), und schadet am Gewinn. Wann ihr Wein trincket in Frölichkeit, und euch in der Furcht GOttes schämet, so werdet ihr leben. Wo ihr aber ohne Scham trincket, und die Furcht GOttes von euch weichet; so wird eine Trunkenheit daraus, und die Unverschämtheit gehet hinein. Was soll ich aber sagen? Trincket auch wol gar keinen, aufdaß ihr weder mit Worten des Schmähens, noch des Zancks, noch der Verleumdung, oder Uebertretung der Gebote GOttes, sündiget, und nicht in eurer Zeit umkommet. Der Wein offenbahret auch die Geheimnisse GOttes und der Menschen den Fremden; gleichwie auch ich die Gebote GOttes und die Geheimnisse Jacobs meines Vaters der Cananiterin Bessue geoffenbahret habe, welchen doch GOtt solche zu offenbahren verboten hatte. So wird auch der Wein eine Ursach des Kriegs und der Empörung (oder Verwirrung).
 
-Ich befehle euch dann, meine Kinder, daß ihr das Gelt nicht lieb habt, noch auf die schönen Weiber sehet. Denn so bin auch ich an der Cananiterin Bessue durch Gelt und Schönheit verführt worden. Ich weiß auch, daß um dieser zwey Dinge willen es meinem Geschlecht übel gehen wird; so daß sie auch die weisen Männer unter meinen Kindern entfremden (und verkehren) werden, und das Königreich Juda, welches mir der HErr wegen des Gehorsams meines Vaters gegeben hat, werden in Abnehmen (und Verminderung) bringen. Dann ich habe niemals meinen Vater Jacob betrübt, sondern alles, was er mich hieß, das that ich. Und Isaac, meines Vaters Vater, segnete mich, daß ich in Israel regiren sollte. Darum weiß ich, daß das Königreich aus mir (oder den Meinigen) entstehen wird. Ich hab aber auch in den Büchern Enochs des Gerechten gelesen, was ihr für böse Dinge anstellen werdet zur letzten Zeit. So bewahret euch nun, meine Kinder, für der Hurerey und Gelt⸗Liebe. Höret Juda euren Vater! denn diese Dinge scheiden von GOttes Gesetz ab, und verblenden den Rath der Seelen, lehren (und führen) in Hoffart, und lassen einen nicht seinem Nächsten Barmhertzigkeit erzeigen, sondern berauben seine Seele aller Gütigkeit, und halten den Menschen in Arbeit und Schmertzen, brechen auch seinen Schlaf, und verzehren sein Fleisch. Endlich verhindern sie die Opffer GOttes, und dencken nicht an GOttes Segen, den Worten der Profeten sind sie nicht gehorsam, und ärgern sich an dem Wort der Gottseligkeit. Dann diese zwey anfechtende Laster sind den Geboten GOttes zuwider: Wer denen dienet, der kan GOtt nicht gehorchen; weil sie das Gemüth des Menschen verblenden, daß er im Tag gleichwie in der Nacht wandelt.
+Ich befehle euch dann, meine Kinder, daß ihr das Gelt nicht lieb habt, noch auf die schönen Weiber sehet. Denn so bin auch ich an der Cananiterin Bessue durch Gelt und Schönheit verführt worden. Ich weiß auch, daß um dieser zwey Dinge willen es meinem Geschlecht übel gehen wird; so daß sie auch die weisen Männer unter meinen Kindern entfremden (und verkehren) werden, und das Königreich Juda, welches mir der HErr wegen des Gehorsams meines Vaters gegeben hat, werden in Abnehmen (und Verminderung) bringen. Dann ich habe niemals meinen Vater Jacob betrübt, sondern alles, was er mich hieß, das that ich. Und Isaac, meines Vaters Vater, segnete mich, daß ich in Israel regiren sollte. Darum weiß ich, daß das Königreich aus mir (oder den Meinigen) entstehen wird. Ich hab aber auch in den Büchern Enochs des Gerechten gelesen, was ihr für böse Dinge anstellen werdet zur letzten Zeit. So bewahret euch nun, meine Kinder, für der Hurerey und Gelt-Liebe. Höret Juda euren Vater! denn diese Dinge scheiden von GOttes Gesetz ab, und verblenden den Rath der Seelen, lehren (und führen) in Hoffart, und lassen einen nicht seinem Nächsten Barmhertzigkeit erzeigen, sondern berauben seine Seele aller Gütigkeit, und halten den Menschen in Arbeit und Schmertzen, brechen auch seinen Schlaf, und verzehren sein Fleisch. Endlich verhindern sie die Opffer GOttes, und dencken nicht an GOttes Segen, den Worten der Profeten sind sie nicht gehorsam, und ärgern sich an dem Wort der Gottseligkeit. Dann diese zwey anfechtende Laster sind den Geboten GOttes zuwider: Wer denen dienet, der kan GOtt nicht gehorchen; weil sie das Gemüth des Menschen verblenden, daß er im Tag gleichwie in der Nacht wandelt.
 
-Meine Kinder, der Geitz (oder die Gelt⸗Liebe), führet zu den Götzen und in Jrrthum. Ums Gelts willen nennet man die Götter, die doch nicht Götter sind; und machet, daß der, so es hat, in eine Abkehr (oder Entfremdung) verfällt ums Gelts willen. Ich habe (um deß willen) meine Kinder verlohren: und wann die Busse meines Fleisches, und die Demüthigung meiner Seelen, auch das Gebeht meines Vaters Jacobs, nicht gewesen wäre; ich hätte ohne Kinder müssen sterben. Aber der GOtt meiner Väter, der mitleidig und barmhertzig ist, hat wol erkannt, daß ich aus Unwissenheit gesündiget habe. Dann der Fürst des Jrrthums hat mich verblendet, und ich bin als ein Mensch und Fleisch unwissend gewesen, in Sünden verdorben, und erkannte meine Schwachheit nicht, indem ich mich vor unüberwindlich hielte.
+Meine Kinder, der Geitz (oder die Gelt-Liebe), führet zu den Götzen und in Jrrthum. Ums Gelts willen nennet man die Götter, die doch nicht Götter sind; und machet, daß der, so es hat, in eine Abkehr (oder Entfremdung) verfällt ums Gelts willen. Ich habe (um deß willen) meine Kinder verlohren: und wann die Busse meines Fleisches, und die Demüthigung meiner Seelen, auch das Gebeht meines Vaters Jacobs, nicht gewesen wäre; ich hätte ohne Kinder müssen sterben. Aber der GOtt meiner Väter, der mitleidig und barmhertzig ist, hat wol erkannt, daß ich aus Unwissenheit gesündiget habe. Dann der Fürst des Jrrthums hat mich verblendet, und ich bin als ein Mensch und Fleisch unwissend gewesen, in Sünden verdorben, und erkannte meine Schwachheit nicht, indem ich mich vor unüberwindlich hielte.
 
 So wisset dann, meine liebe Kinder, daß zwey Geister sich dem Menschen anbieten; der Geist der Wahrheit und der Geist des Jrrthums: und ein mittlerer Geist ist der Verstand des Gemüths, der sich hinneigen kan wohin er will. So ist auch, beydes was Wahrheit zugehört und was dem Jrrthum zugehört, auf des Menschen Brust geschrieben, und ein iegliches derselben machet der HErr bekannt. Und es ist keine Zeit, in welcher die Wercke der Menschen werden können verborgen seyn. Denn alles was im Hertzen verborgen ist, das ist für dem HErrn geschrieben: und der Geist der Wahrheit gibt von allen Dingen Zeugniß, und verklaget alle Dinge: und wer da sündiget, der ist aus seinem eigenen Hertzen (gebrandmarcket und dazu) verführt worden, und kan sein Angesicht nicht aufheben (vor und) zu dem Richter.
 
 Und nun, meine Kinder, habt den Levi lieb, daß ihr bleibet; und erhebet euch nicht über ihn, daß ihr nicht zugrundgehet. Dann mir hat der HErr das Königreich gegeben, und ihm das Priesterthum, und hat das Königreich dem Priesterthum unterworffen. Mir hat er die Dinge die auf Erden sind gegeben, und ihm die Dinge die im Himmel sind. Wie aber der Himmel über der Erden ist, also ist das Priesterthum GOttes über das Königreich welches auf Erden ist. Wie ihn dann auch der HErr über dich erwählet hat, daß er zu ihm nahe, und von seinem Tisch esse, und die Erstlinge der Kinder Israel geniesse. Du aber wirst ihnen wie ein Meer seyn. Dann gleichwie in demselben die Gerechten und Ungerechten Gefährlichkeit leiden; die werden gefangen, jene aber werden reich: also ist auch alles Geschlecht der Menschen in dir; diese leiden Gefahr und werden gefangen, jene aber werden reich durch Rauben: Dann sie werden regiren wie die Wallfische, und (oder welche) die Menschen wie Fische verschlingen. Die freyen Söhne und Töchter werden sie in Dienstbarkeit bringen: Häuser, Aecker, Vieh und Gelt, zu sich reissen; und mit vieler unschuldigen Menschen Fleisch die Raben und wilden Thiere sättigen, und werden im Bösen zunehmen, und im Geitz erhöhet werden. Ja die falschen Profeten werden auch wie eine Windsbraut seyn, und alle Gerechten verfolgen. Der HErr aber wird Uneinigkeiten über sie unter einander führen (oder zwischen ihnen erwecken), und es werden beständige Kriege in Israel seyn, und mein Königreich wird durch Fremdlinge vollendet werden, bis daß das Heyl Israels kommt, bis zur Zukunfft des GOttes der Gerechtigkeit, daß Jacob und alle Völcker im Frieden ruhen: und er wird die Stärcke meines Königreichs in Ewigkeit erhalten. Dann der HErr hat mir mit einem Eyd geschworen, daß mein und meines Samens Reich immer und ewig nicht abnehmen soll.
 
-Gleichwol aber, meine Kinder, stehe ich in groser Traurigkeit, wegen der Geilheiten und Zaubereyen und Abgöttereyen, die ihr ins Reich bringen werdet: da ihr den Zauberern, ihrem Wahrsagen und den Geistern des Jrrthums, werdet nachfolgen, eure Töchter zu Sängerinnen und gemein machen, und euch in der Heyden Gräuel mängen. Dieser Dinge halber wird der HErr über euch führen Hunger und Pestilentz, Tod und Schwerdt, rachgierige Belagerung, niederreissende Hunde, Schmach der Feinde und Freunde, Verderbung und Schmertzen der Augen, Tödung der Kinder und Wegnehmung der Weiber, Beraubung der Güter, Verwüstung des Landes, Verbrennung des Tempels GOttes, auch euere selbst⸗eigene Dienstbarkeit unter den Heyden; und sie werden von euch ausschneiden zu Verschnittenen vor ihre Weiber: bis daß ihr euch zum HErrn bekehren werdet mit vollkommenem (oder aufrichtigem) Hertzen, und Reue tragen, und in allen Geboten GOttes wandeln; so wird euch der HErr in Barmhertzigkeit und Liebe heimsuchen, und euch aus der Gefangenschafft eurer Feinde wiederbringen.
+Gleichwol aber, meine Kinder, stehe ich in groser Traurigkeit, wegen der Geilheiten und Zaubereyen und Abgöttereyen, die ihr ins Reich bringen werdet: da ihr den Zauberern, ihrem Wahrsagen und den Geistern des Jrrthums, werdet nachfolgen, eure Töchter zu Sängerinnen und gemein machen, und euch in der Heyden Gräuel mängen. Dieser Dinge halber wird der HErr über euch führen Hunger und Pestilentz, Tod und Schwerdt, rachgierige Belagerung, niederreissende Hunde, Schmach der Feinde und Freunde, Verderbung und Schmertzen der Augen, Tödung der Kinder und Wegnehmung der Weiber, Beraubung der Güter, Verwüstung des Landes, Verbrennung des Tempels GOttes, auch euere selbst-eigene Dienstbarkeit unter den Heyden; und sie werden von euch ausschneiden zu Verschnittenen vor ihre Weiber: bis daß ihr euch zum HErrn bekehren werdet mit vollkommenem (oder aufrichtigem) Hertzen, und Reue tragen, und in allen Geboten GOttes wandeln; so wird euch der HErr in Barmhertzigkeit und Liebe heimsuchen, und euch aus der Gefangenschafft eurer Feinde wiederbringen.
 
 Und nach diesem wird euch ein Stern aus Jacob aufgehen im Frieden, und ein Mensch aus meinem Samen aufstehen, der wird mit den Kindern der Menschen in Sanfftmuth und Gerechtigkeit wandeln, als die Sonne der Gerechtigkeit, und es wird an ihm keine Sünde erfunden werden. Und die Himmel werden über ihm aufgethan, den Segen des Geistes vom Vater auszugiessen; und er wird den Geist der Gnaden über euch ausgiessen, und ihr werdet seine Kinder in der Wahrheit werden, und in seinen ersten und letzten Geboten wandeln. Dieser ist der Zweig (oder das Gewächs) des allerhöchsten GOttes, und der Brunn zum Leben alles Fleisches. Alsdenn wird das Scepter meines Königreichs gläntzen, und aus eurer Wurtzel wird das Reiß herfürsprossen, und in demselbigen wird allen Völckern eine Ruthe der Gerechtigkeit aufsteigen, zu richten und zu erretten alle die den HErrn anrufen.
 
@@ -8974,7 +8974,7 @@ Und da er dieses gesagt hatte, entschlief Juda; und seine Kinder thaten nach all
 
 *Abschrifft der Worte Isaschar / wie er vor seinem Ende seine Kinder ließ zusammenkommen / und / ehe er starb / nachfolgende Worte zu ihnen sprach:*
 
-Ihr meine Kinder, höret Isaschar euren Vater! fasset zu Ohren die Worte des Geliebten vom HErrn! Ich bin der fünffte Sohn Jacobs, aus dem Lohn der Mandragoren gebohren. Dann Ruben brachte Mandragoren vom Feld, und Rahel lief ihm entgegen, und nahm sie. Da weynete Ruben, und auf seine Stimme gieng Lea meine Mutter heraus. Mandragoren aber waren wolschmäckende Aepffel, welche das Land Aram in der Höhe trägt an den Wasser⸗Thälern. Rahel aber sagte: Ich will dir diese nicht geben; dann sie werden mir vor Kinder seyn (oder dazu helffen). (Es waren aber zween Aepffel.) Und Lea sprach: Laß dirs genug seyn, daß du mir den Mann meiner Jungfrauschafft genommen hast; willt du mir auch diese nehmen? Sie aber sprach: Siehe Jacob sey dein diese Nacht für die Mandragoren deines Sohns. Lea aber sprach zu ihr: Rühme dich nur nicht, und bilde dir nichts ein. Dann Jacob ist mein, und ich bin das Weib seiner Jugend. Rahel aber sprach: Was ists nun mehr? Mir ist er doch am ersten versprochen worden, und um mich hat er unserm Vater 14 Jahr gedienet. Was kan ich dir aber thun? Betrug und List der Menschen ist mancherley, und Betrug hat auf Erden die Ueberhand. Wenn es aber anderst wäre, (und Recht für Recht gienge,) so sähest du Jacobs Angesicht nicht einmal. Dann du bist nicht sein Eheweib; sondern mit Betrug bist du an meine Statt eingeschoben: und mich hat mein Vater beyseit gethan, und dieselbe Nacht anderstwohin geschickt, und mich nicht lassen zusehen. Denn wenn ich da gewesen wäre, so sollte es nicht geschehen seyn. Und Rahel sprach: Nimm eine Mandragor, und für die ander gebe ich dir ihn zu Lohn eine Nacht.
+Ihr meine Kinder, höret Isaschar euren Vater! fasset zu Ohren die Worte des Geliebten vom HErrn! Ich bin der fünffte Sohn Jacobs, aus dem Lohn der Mandragoren gebohren. Dann Ruben brachte Mandragoren vom Feld, und Rahel lief ihm entgegen, und nahm sie. Da weynete Ruben, und auf seine Stimme gieng Lea meine Mutter heraus. Mandragoren aber waren wolschmäckende Aepffel, welche das Land Aram in der Höhe trägt an den Wasser-Thälern. Rahel aber sagte: Ich will dir diese nicht geben; dann sie werden mir vor Kinder seyn (oder dazu helffen). (Es waren aber zween Aepffel.) Und Lea sprach: Laß dirs genug seyn, daß du mir den Mann meiner Jungfrauschafft genommen hast; willt du mir auch diese nehmen? Sie aber sprach: Siehe Jacob sey dein diese Nacht für die Mandragoren deines Sohns. Lea aber sprach zu ihr: Rühme dich nur nicht, und bilde dir nichts ein. Dann Jacob ist mein, und ich bin das Weib seiner Jugend. Rahel aber sprach: Was ists nun mehr? Mir ist er doch am ersten versprochen worden, und um mich hat er unserm Vater 14 Jahr gedienet. Was kan ich dir aber thun? Betrug und List der Menschen ist mancherley, und Betrug hat auf Erden die Ueberhand. Wenn es aber anderst wäre, (und Recht für Recht gienge,) so sähest du Jacobs Angesicht nicht einmal. Dann du bist nicht sein Eheweib; sondern mit Betrug bist du an meine Statt eingeschoben: und mich hat mein Vater beyseit gethan, und dieselbe Nacht anderstwohin geschickt, und mich nicht lassen zusehen. Denn wenn ich da gewesen wäre, so sollte es nicht geschehen seyn. Und Rahel sprach: Nimm eine Mandragor, und für die ander gebe ich dir ihn zu Lohn eine Nacht.
 
 Und Jacob erkannte die Lea, und sie empfieng und gebahr mich: und um des Lohns willen bin ich Isaschar genennt worden. Damals erschien dem Jacob der Engel des HErrn, und sprach: Rahel wird zween Söhne gebähren, darum daß sie den Beyschlaf des Mannes hintangesetzt, und die Enthaltung erwählet hat. Und wenn Lea meine Mutter die zween Aepffel nicht um den Beyschlaf gegeben hätte, so würde sie 8 Söhne gebohren haben: aber deßhalben hat sie nur 6 gebohren; die (andern) 2 aber Rahel, weil der HErr durch die Mandragoren sie heimgesuchet hat. Dann er wußte, daß sie um der Kinder willen, und nicht aus Wollust, die Beywohnung Jacobs begehret hatte. Und den morgenden Tag setzte sie noch zu, und gab (der Lea) den Jacob noch einmal, damit sie den andern Mandragor auch bekäme. Umdeßwillen hat der HErr bey den Mandragoren die Rahel erhöret. Dann wiewol sie ihr höchlich begehret hat, so hat sie sie doch nicht gegessen, sondern sie in das Haus des HErrn gebracht, und dem Priester des Allerhöchsten, der in derselbigen Zeit war, geopffert.
 
@@ -8982,11 +8982,11 @@ Darum, meine Kinder, da ich ein Mann wurde, so hab ich in Aufrichtigkeit meines 
 
 Und nun, meine Kinder, höret mich, und wandelt in Einfältigkeit des Hertzens: dann ich weiß, daß der HErr alles Wolgefallen an derselben habe. Der Einfältige begehret kein Gold, beraubet (oder übervortheilet) den Nächsten nicht, lüstert nicht nach mancherley Speisen, will nicht verschiedene Kleider haben, denckt nicht auf lange Zeit zu leben, sondern nimmt in allem vorlieb mit dem Willen GOttes, und die Geister des Jrrthums haben keine Macht wider ihn. Denn er weiß nichts darvon, daß er schöne (oder schöngezierte) Weiber sollte ansehen, damit er nicht in der Verkehrtheit sein Gemüth beflecken möge. In seinen Anschlägen wird kein Eifer an ihn kommen: kein Neid wird seine Seele erregen: er wird auch aus Geitz keinem Gewinn nachsinnen. Dann er wandelt in Richtigkeit seines Hertzens (oder Lebens), und siehet alles in Einfalt an, so daß er vom Jrrthum (und Verführung) der Welt nichts Arges in seine Augen fängt, damit er keines der Gebote des HErrn verkehrt ansehe.
 
-Darum meine Kinder, bewahret GOttes Gesetz, und habt Einfalt bey euch, und wandelt in Unschuld. Grübelt nicht fürwitzig nach in den Geboten des HErrn und dem Thun des Nächsten; sondern habt GOtt und den Nächsten lieb, und erbarmet euch des Armen und Krancken (oder Schwachen). Strecket euren Rücken dar zum Ackerbau und zur Arbeit in den Geschäfften der Erde, und opffert von einer ieden Feld⸗Arbeit Gaben dem HErrn mit Dancksagung. Dann in dem ersten Gewächs der Erd⸗Früchten hat dich der HErr gesegnet, gleichwie er alle Heiligen gesegnet hat, von Abel an bis ietzt. Dann es ist dir kein ander Theil gegeben, als die Fettigkeit der Erden, deren Früchte mit Mühe zu erwerben. Denn auch unser Vater Jacob hat mich gesegnet mit dem Segen der Erden und der Erstlinge der Früchten. Levi und Juda sind vom HErrn gros gemacht unter den Kindern Jacobs. Aber wie? GOtt hat unter ihnen das Loos ausgetheilet, und dem einen das Priesterthum, dem andern das Königreich, gegeben. Gehorchet ihnen dann, und wandelt in der Einfalt eures Vaters. Dann auch dem Gad ist gegeben, den Versuchungen, so über Israel kommen werden, zu widerstehen (und sie zu überwinden).
+Darum meine Kinder, bewahret GOttes Gesetz, und habt Einfalt bey euch, und wandelt in Unschuld. Grübelt nicht fürwitzig nach in den Geboten des HErrn und dem Thun des Nächsten; sondern habt GOtt und den Nächsten lieb, und erbarmet euch des Armen und Krancken (oder Schwachen). Strecket euren Rücken dar zum Ackerbau und zur Arbeit in den Geschäfften der Erde, und opffert von einer ieden Feld-Arbeit Gaben dem HErrn mit Dancksagung. Dann in dem ersten Gewächs der Erd-Früchten hat dich der HErr gesegnet, gleichwie er alle Heiligen gesegnet hat, von Abel an bis ietzt. Dann es ist dir kein ander Theil gegeben, als die Fettigkeit der Erden, deren Früchte mit Mühe zu erwerben. Denn auch unser Vater Jacob hat mich gesegnet mit dem Segen der Erden und der Erstlinge der Früchten. Levi und Juda sind vom HErrn gros gemacht unter den Kindern Jacobs. Aber wie? GOtt hat unter ihnen das Loos ausgetheilet, und dem einen das Priesterthum, dem andern das Königreich, gegeben. Gehorchet ihnen dann, und wandelt in der Einfalt eures Vaters. Dann auch dem Gad ist gegeben, den Versuchungen, so über Israel kommen werden, zu widerstehen (und sie zu überwinden).
 
 Ich weiß aber, meine Kinder, daß eure Kinder in den letzten Zeiten die Einfalt verlassen, und dem Geitz anhangen werden: die Unschuld werden sie von sich lassen, und sich nahe zu der Bosheit gesellen: sie werden die Gebote GOttes lassen fahren, und dem Belial anhangen: auch das Baurswesen werden sie fahren lassen, und ihren bösen Anschlägen folgen, und werden unter die Heyden zerstreut werden, und ihren Feinden dienen. So saget ihr nun dieses euren Kindern, damit, wenn sie sündigen, sie sich schnell wieder zum HErrn bekehren. Dann er ist barmhertzig, und wird sie herausreissen, daß sie wieder in ihr Land kommen.
 
-Ich bin 122 Jahr alt, und bin mir keiner Tod⸗Sünde bewußt. Ausser meinem Weib hab ich keine andere erkannt: ich habe mit meiner Augen Erhebung (und Ausschweiffung) keine Unkeuschheit begangen: Wein zur Verführung (oder Trunckenheit) hab ich nie getruncken: alles was mein Nächster schönes hatte, hab ich nicht begehret: kein Betrug ist in meinem Hertzen gewesen; auch keine Lügen von meinen Lippen ausgegangen. Mit einem ieden betrübten Menschen hab ich mitgeseuffzet (und getrauret), und dem Armen mein Brod mitgetheilet. Ich hab mein Brod nicht allein gegessen: keine Grentzen hab ich verrücket: der Gottseligkeit und Wahrheit hab ich mich alle die Tage meines Lebens beflissen. Den HErrn hab ich von Hertzen und aus allen Kräfften geliebet, und einen ieden Menschen (oder meinen Nächsten) hab ich wie meine Kinder geliebet.
+Ich bin 122 Jahr alt, und bin mir keiner Tod-Sünde bewußt. Ausser meinem Weib hab ich keine andere erkannt: ich habe mit meiner Augen Erhebung (und Ausschweiffung) keine Unkeuschheit begangen: Wein zur Verführung (oder Trunckenheit) hab ich nie getruncken: alles was mein Nächster schönes hatte, hab ich nicht begehret: kein Betrug ist in meinem Hertzen gewesen; auch keine Lügen von meinen Lippen ausgegangen. Mit einem ieden betrübten Menschen hab ich mitgeseuffzet (und getrauret), und dem Armen mein Brod mitgetheilet. Ich hab mein Brod nicht allein gegessen: keine Grentzen hab ich verrücket: der Gottseligkeit und Wahrheit hab ich mich alle die Tage meines Lebens beflissen. Den HErrn hab ich von Hertzen und aus allen Kräfften geliebet, und einen ieden Menschen (oder meinen Nächsten) hab ich wie meine Kinder geliebet.
 
 Dieses thut denn auch ihr, meine Kinder; so wird der Geist Belials von euch hinwegfliehen, und alles, was böse Menschen euch thun wollen, wird nicht gerathen, und alle wilde Thiere werdet ihr euch unterthänig und zu Knechten machen: indem ihr den GOtt des Himmels mit euch habt, wann ihr in Einfältigkeit des Hertzens mit den Menschen wandelt.
 
@@ -9014,7 +9014,7 @@ Ich habe aber, meine Kinder, an dem Preiß (oder der Bezahlung) vor Josef keinen
 
 Umdeßwillen stehet in der Schrifft des Gesetzes Enochs geschrieben; dem der seinem Bruder keinen Samen erwecken will, soll der Schuh Josefs aufgelöset, und ins Angesicht gespyen werden. Und die Brüder Josefs wollten nicht das Leben ihres Bruders, und der HErr hat sie wie einen Schuh aufgelöst. Denn da sie in Egypten kamen, wurden sie von den Knechten Josefs vor dem Vorhoff aufgelöst; und also haben sie den Josef angebetet. Nicht allein aber haben sie ihn angebetet, sondern sie wurden auch verspyen (und mit Schamröthe überschüttet), und, da sie alsobald vor ihm niederfielen, für den Egyptern zu schanden (und von ihnen wie verspeyet und verächtlich angesehen). Denn darnach hörten die Egypter alle das Uebel, das wir an Josef begangen hatten.
 
-Als nun das geschehen, brachten die Brüder Speise herfür, um zu essen. Ich aber hab in zwey Tagen und zwey Nächten keine Speise versucht, weil ich den Josef bedaurte: und Juda aß auch nicht mit ihnen; er gab aber Acht auf den See, dieweil er besorgte, daß Simeon und Gad nicht mögten ab⸗ (und hinzu⸗) springen, und den Josef umbringen. Und da sie sahen, daß ich auch nicht aß, setzten sie mich dazu, um ihn zu hüten, bis daß er verkaufft wäre. Er brachte aber 3 Tage und 3 Nächte in dem See zu, und ward also ungegessen verkaufft.
+Als nun das geschehen, brachten die Brüder Speise herfür, um zu essen. Ich aber hab in zwey Tagen und zwey Nächten keine Speise versucht, weil ich den Josef bedaurte: und Juda aß auch nicht mit ihnen; er gab aber Acht auf den See, dieweil er besorgte, daß Simeon und Gad nicht mögten ab- (und hinzu-) springen, und den Josef umbringen. Und da sie sahen, daß ich auch nicht aß, setzten sie mich dazu, um ihn zu hüten, bis daß er verkaufft wäre. Er brachte aber 3 Tage und 3 Nächte in dem See zu, und ward also ungegessen verkaufft.
 
 Als Ruben hörete, daß Josef in seiner Abwesenheit verkaufft wäre; zerrieß er seine Kleider, weynete und sprach: Wie darff ich das Angesicht meines Vaters Jacobs anschauen? Und er nahm das Gelt, und lief den Kauffleuten nach, fand aber niemand. Denn sie hatten sich von der Landstrasse abgewendet, und eilends Abwege gebrauchet. Und Ruben aß denselben Tag kein Bröd. Derowegen gieng Dan zu ihm, und sprach: Weyne und traure nicht wegen des Knaben. Dann ich weiß (oder habe gefunden und ausgedacht), was wir unserm Vater Jacob sagen wollen. Wir wollen einen Ziegenbock schlachten, und Josefs Rock darein tuncken, und sagen: Sehe doch, ob dieses deines Sohns Rock sey! Dann den Rock unsers Vaters zogen sie dem Josef aus, da sie ihn verkauffen wollten, und thaten ihm eines Knechts altes Kleid an. Simeon aber hatte den Rock Josefs, und wollte ihn nicht hergeben, sondern wollte ihn mit seinem Schwerdt zerhacken, dieweil er zornig war, daß er noch lebete, und er ihn nicht umgebracht hatte. Wir stunden aber alle einträchtig wider ihn auf, und sprachen: Wofern du uns den Rock nicht geben willst, so wollen wir sagen, du habest das Uebel in Israel (oder vor dem HErrn) allein gethan. Da gab er den Rock her, und sie machtens also damit, wie Dan gesagt hatte.
 
@@ -9048,17 +9048,17 @@ Ich bekenne heute für euch, meine Kinder, daß ich mich in meinem Hertzen gefre
 
 Und nun, meine Kinder, ich sterbe, und sage euch in Wahrheit, daß, wann ihr euch nicht selbst vor dem Geist der Lügen und des Zorns hüten werdet, und die Wahrheit und Langmuth lieb haben, so werdet ihr zugrundgehen. Es ist Blindheit im Zorn, meine Kinder, und ein Zorniger siehet nicht das Angesicht in Wahrheit (und achtet nicht einiges Menschen Ansehen): wenns auch gleich sein Vater und Mutter wären, so (achtet er ihrer nicht, ja vielmehr) siehet er sie an als seine Feinde. Wann es sein Bruder ist, so kennet er denselbigen nicht. Ist er ein Profet des HErrn, so ist er ihm nicht gehorsam. Einen Gerechten siehet er nicht an; und einen Freund kennet er nicht. Dann der Geist des Zorns verstrickt ihn im Netz des Irrthums, und verblendet seine innerliche (ja auch natürliche) Augen; durch die Lügen verfinstert er sein Hertz, und gibt ihm ein ander (oder sein eigen) Gesicht. Aber wie (und wodurch) verstellet er seine Augen? Nur mit Neid (oder Haß) des Hertzens, und er gibt ihm ein eigen Hertz wider den Bruder mit Neid erfüllet.
 
-Meine Kinder, der Zorn ist ein schädlich (böses) Ding: denn er wird der Seele selbst die Seele (oder Herr über sie), und machet des Zornigen Leib ihm selbst eigen: über die Seel aber herrschet er, und gibt dem Leib seine eigene Gewalt, daß er alle Bosheit übe. Und wenn nun die Seele so gewircket hat, so rechtfertiget er was geschehen ist, dieweil er nicht siehet. Derowegen hat ein Zorniger, wenn er sonst mächtig ist, im Zorn dreyfache Gewalt: eine zwar hat er von der Hülffe derer die ihm dienen; die andere durch den Reichthum, welcher zur Ungerechtigkeit überredet, und die Oberhand bekommt: die dritte hat er in der natürlichen Leibes⸗Krafft, da er das Böse durch sich selbst begehet. Wenn aber ein Zorniger schwach ist, so hat er zweyerley Gewalt von der Natur. Dann der Zorn hilfft ihnen allerwegen in der Ungerechtigkeit. Dieser Geist des Zorns gehet immer mit der Lügen dem Satan zur rechten Seite, damit seine Wercke (und Handlungen) in Grausamkeit und Lügen vollbracht werden.
+Meine Kinder, der Zorn ist ein schädlich (böses) Ding: denn er wird der Seele selbst die Seele (oder Herr über sie), und machet des Zornigen Leib ihm selbst eigen: über die Seel aber herrschet er, und gibt dem Leib seine eigene Gewalt, daß er alle Bosheit übe. Und wenn nun die Seele so gewircket hat, so rechtfertiget er was geschehen ist, dieweil er nicht siehet. Derowegen hat ein Zorniger, wenn er sonst mächtig ist, im Zorn dreyfache Gewalt: eine zwar hat er von der Hülffe derer die ihm dienen; die andere durch den Reichthum, welcher zur Ungerechtigkeit überredet, und die Oberhand bekommt: die dritte hat er in der natürlichen Leibes-Krafft, da er das Böse durch sich selbst begehet. Wenn aber ein Zorniger schwach ist, so hat er zweyerley Gewalt von der Natur. Dann der Zorn hilfft ihnen allerwegen in der Ungerechtigkeit. Dieser Geist des Zorns gehet immer mit der Lügen dem Satan zur rechten Seite, damit seine Wercke (und Handlungen) in Grausamkeit und Lügen vollbracht werden.
 
 Darum so mercket auf die Gewalt des Zorns; dann er ist eitel. Zuerst wird er verbittert in der Rede (und verbittert dieselbe): darnach stärckt er den Verbitterten in Wercken, und im bittern Wesen (oder geringen Verlust) verwirret er seinen Rath, und erwecket also seine Seele durch grosen Zorn.
 
-Wann derohalben iemand wider euch redet, so laßt euch nicht zum Zorn bewegen. Und wann euch iemand lobet und als fromm preiset, so erhebet euch nicht, und werdet auch nicht verändert (oder lasset euch nicht bewegen), weder zu Muthwillen (oder Stichelworten), noch zum Saur⸗sehen. Dann erstlich belustigt er das Gehör, und also schärffet er das Gemüth, daß man verstehe, wie man gescholten (oder vermeyntlich beleydiget) worden: und alsdann meynet der Erzörnte, er zörne rechtmässiger weise. Solltet ihr, meine Kinder, etwan in einen Verlust oder verderbliche Umstände gerathen, so schreyet und tobet überlaut. Dann eben der Geist macht, daß man dessen so verlohren ist begehre, damit er durch solche Begierde erzörne. Wann ihr aber mit Willen einen Schaden leidet, so betrübet euch nicht darüber. Dann durch die Traurigkeit erwecket er den Zorn samt der Lügen. Es ist aber ein Uebel, das ein doppelt Angesicht hat, Zorn mit Lügen, und sie reden mit (auch wider) einander, damit sie den Rath verwirren: Wenn aber die Seele beständig verwirret (oder erreget) wird, so weichet der HErr von ihr, und der Belial herrschet über sie.
+Wann derohalben iemand wider euch redet, so laßt euch nicht zum Zorn bewegen. Und wann euch iemand lobet und als fromm preiset, so erhebet euch nicht, und werdet auch nicht verändert (oder lasset euch nicht bewegen), weder zu Muthwillen (oder Stichelworten), noch zum Saur-sehen. Dann erstlich belustigt er das Gehör, und also schärffet er das Gemüth, daß man verstehe, wie man gescholten (oder vermeyntlich beleydiget) worden: und alsdann meynet der Erzörnte, er zörne rechtmässiger weise. Solltet ihr, meine Kinder, etwan in einen Verlust oder verderbliche Umstände gerathen, so schreyet und tobet überlaut. Dann eben der Geist macht, daß man dessen so verlohren ist begehre, damit er durch solche Begierde erzörne. Wann ihr aber mit Willen einen Schaden leidet, so betrübet euch nicht darüber. Dann durch die Traurigkeit erwecket er den Zorn samt der Lügen. Es ist aber ein Uebel, das ein doppelt Angesicht hat, Zorn mit Lügen, und sie reden mit (auch wider) einander, damit sie den Rath verwirren: Wenn aber die Seele beständig verwirret (oder erreget) wird, so weichet der HErr von ihr, und der Belial herrschet über sie.
 
 Darum, meine Kinder, bewahret die Gebote des HErrn, und haltet sein Gesetz: stehet aber ab vom Zorn, und hasset die Lügen; damit der HErr in (bey und unter) euch wohnen möge, und der Belial von euch fliehe. Redet die Wahrheit ein ieglicher mit seinem Nächsten, aufdaß ihr nicht in Feindschafft und Verwirrung verfallet, sondern im Frieden seyt (und bleibet), und den GOtt des Friedens habet, und der Krieg nichts über euch vermöge (so wird der Belial nicht über euch mögen herrschen). Habt den HErrn lieb in eurem gantzen Leben, und euch selbst unter einander mit aufrichtigem Hertzen. Dann ich weiß, daß ihr in den letzten Tagen vom HErrn abweichen werdet, und den Levi beleydigen, und wider Judam euch setzen: aber ihr werdet nichts wider sie vermögen. Dann der Engel des HErrn führet sie beyde; weil durch sie Israel bestehen wird. Und wann ihr vom HErrn werdet abweichen, so werdet ihr in aller Bosheit wandeln, alle Gräuel der Heyden thun, den Weibern der Gottlosen nachgehen (und anhangen), und zu aller Bosheit werden die Geister des Irrthums (euch treiben und) in euch wircken. Denn ich habe in dem Buch Enochs des Gerechten gelesen, daß der Satan euer Fürst seyn wird, und daß aller Geist der Hurerey und des Hochmuths dem Levi gehorchen (oder zu ihm nahen und sich gesellen) wird, um den Kindern Levi nachzustellen, und zu machen daß sie vor (und an) dem HErrn sich versündigen mögen: und meine (oder eure) Kinder werden sich zu Levi thun, und mit ihnen sündigen in allem. Und die Kinder Juda werden dem Geitz ergeben seyn, und fremde Güter zu sich reissen wie die Löwen. Umdeßwillen werdet ihr mit ihnen in die Gefangenschafft weggeführt werden, und daselbst empfangen alle Plagen Egypti und alle Bosheit der Heyden. Und also werdet ihr wiederkehren zum HErrn, und Barmhertzigkeit erlangen; und er wird euch in sein Heiligthum (oder zur Heiligung) führen, und euch Frieden verkündigen (oder schencken). Und das Heyl des HErrn wird euch aus dem Stamm Juda und Levi aufgehen: und derselbe wird einen Krieg wider den Belial führen, und die Rache des Sieges wird er unsern Grentzen geben. Der Heiligen gefangene Seelen wird er vom Belial erlösen, und die unglaubigen Hertzen zum HErrn bekehren, und denen die ihn anrufen den ewigen Frieden geben, und in demselben (als einem Eden) werden die Heiligen ruhen, und die Gerechten werden sich über das neue Jerusalem erfreuen, welches zur Verherrlichung GOttes bis in Ewigkeit seyn wird. Und Jerusalem wird hinfort keine Verwüstung mehr auszustehen haben, und Israel wird weiter nicht gefangen werden. Dann der HErr wird mitten unter ihm seyn, und mit den Menschen umgehen; und der Heilige Israels wird über sie in Demuth (oder Sanfftmuth) und Armuth regiren: und wer an ihn glauben wird, der wird in Wahrheit im Himmel regiren.
 
 Und nun, meine Kinder, förchtet den HErrn, und nehmet euch in Acht vor dem Satan und für seinen Geistern. Nahet euch aber zu GOtt und zu dem Engel der euch vertritt: dann der ist Mittler zwischen GOtt und den Menschen, zum Frieden Israels. Er wird wider das Reich des Feindes stehen. Dahero wendet der Feind Fleiß an, alle, die den HErrn anrufen, zu stürtzen. Dann er weiß, an welchem Tag Israel glauben wird, so wird das Reich des Feindes zum Ende kommen. Selbst der Engel des Friedens wird Israel stärcken, daß es nicht in das Ende der bösen Dinge (oder wohin es der Böse gern haben wollte) verfalle. Zu derselbigen Zeit wird Israel von dem Bösen abweichen, und der HErr wird die, so seinen Willen thun, heimsuchen, und sein Name Heyland wird an allen Orten in Israel und auch unter den Heyden bekannt werden.
 
-Bewahret (und enthaltet) euch demnach, meine Kinder, von allem bösen Werck, und werffet von euch weg den Zorn und alle Lügen, und liebet die Wahrheit und die Langmuth; und die Dinge die ihr von eurem Vater gehöret habt, übergebet (und sagt) auch ihr euren Kindern, daß euch der Vater der Heyden annehme. Dann er ist wahrhafftig und langmüthig, gar sanfft⸗ und demüthig, und er lehret das Gesetz GOttes durch die Wercke. Weichet derohalben ab von aller Ungerechtigkeit, und hanget der Gerechtigkeit des Gesetzes des HErrn an: und begrabet mich nahe bey meine Väter.
+Bewahret (und enthaltet) euch demnach, meine Kinder, von allem bösen Werck, und werffet von euch weg den Zorn und alle Lügen, und liebet die Wahrheit und die Langmuth; und die Dinge die ihr von eurem Vater gehöret habt, übergebet (und sagt) auch ihr euren Kindern, daß euch der Vater der Heyden annehme. Dann er ist wahrhafftig und langmüthig, gar sanfft- und demüthig, und er lehret das Gesetz GOttes durch die Wercke. Weichet derohalben ab von aller Ungerechtigkeit, und hanget der Gerechtigkeit des Gesetzes des HErrn an: und begrabet mich nahe bey meine Väter.
 
 Und als er dieses gesagt hatte, küßte er sie, und entschlief in einem ewigen Schlaf. Seine Kinder aber begruben ihn, und nachdem brachten sie seine Gebeine nahe bey Abraham, Isaac und Jacob. Wie ihnen aber Dan geprofezeyet hat, daß sie das Gesetz ihres GOttes vergessen (oder verlassen) würden, und von dem Land ihres Erbtheils und dem Geschlecht Israels und ihrem Vaterland würden entfremdet werden; also ist es auch geschehen (und ihnen nach dieser Weissagung widerfahren).
 
@@ -9068,7 +9068,7 @@ Und als er dieses gesagt hatte, küßte er sie, und entschlief in einem ewigen S
 
 *Abschrifft des Testaments Naftali / von denen Dingen welche er an seinem Ende / im 132 (oder 130)sten Jahr seines Alters / seinen Kindern verordnet und vorgehalten hat.*
 
-Als die Kinder Naftali im 7den Monat, am 4ten Tag des Monats, zusammen kamen, da er noch gesund war, ließ er eine Abend⸗Mahlzeit und herrlichen Trunck zurichten. Nachdem er aber des morgens früh vom Schlaf erwachte, sprach er zu ihnen: Ich sterbe! und sie glaubtens ihm nicht. Und er lobete den HErrn, und bestätigte es nochmals, daß er nach dem gestrigen Abendmahl sterben würde. Derohalben fieng er also an zu seinen Kindern zu reden:
+Als die Kinder Naftali im 7den Monat, am 4ten Tag des Monats, zusammen kamen, da er noch gesund war, ließ er eine Abend-Mahlzeit und herrlichen Trunck zurichten. Nachdem er aber des morgens früh vom Schlaf erwachte, sprach er zu ihnen: Ich sterbe! und sie glaubtens ihm nicht. Und er lobete den HErrn, und bestätigte es nochmals, daß er nach dem gestrigen Abendmahl sterben würde. Derohalben fieng er also an zu seinen Kindern zu reden:
 
 Höret, meine Kinder, ihr Kinder Naftali, höret die Reden eures Vaters! Ich bin von der Balla (oder Bilha) gebohren, weil die Rahel mit List handelte, und anstatt ihrer dem Jacob die Bilha gegeben, und sie hat mich auf den Schenckeln (oder Hüfften) Rahels gebohren: umdeßwillen bin ich Naftali genennet worden. Und Rahel hatte mich lieb, weil ich auf ihren Hüfften gebohren war; und da ich noch zart war, küßte sie mich, und sprach: Ich wünsche nach dir auch deinen Bruder (oder deine Brüder) aus meinem Leib zu sehen! Daher war mir Josef auch in allem gleich, nach dem Wunsch (oder Gebeht) Rahels. Meine Mutter Balla aber war eine Tochter Ruthäi, des Bruders Deborä, der Amme Rebeccä; welche Balla eben an dem Tag gebohren ist, an welchem auch Rahel (gebohren ward). Ruthäus aber war aus dem Geschlecht Abrahams und ein Chaldäer, der GOtt ehrete, frey und edel war: er wurde aber gefangen, und von Laban gekaufft; welcher ihm Enam (oder Evam) seine Magd zum Weib gegeben, die ihm eine Tochter gebohren, und sie Silpa genennet hat, nach dem Namen des Schlosses, da er gefangen gehalten worden. Und darnach gebahr sie die Bilha, und sprach: Neu eilend wirst du meine Tochter genennt. Denn von stund an, da sie gebohren war, eilte sie Milch zu saugen.
 
@@ -9080,7 +9080,7 @@ So eilet demnach nicht durch Geitz eure Handlungen (oder Wercke) zu verderben, o
 
 Diese Dinge halte ich euch vor, liebe Kinder, dieweil ich in der heiligen Schrifft Enochs gelesen habe, daß auch ihr von dem HErrn werdet abweichen, und nach aller Bosheit der Heyden wandeln, und nach aller Ungerechtigkeit der Sodomer thun werdet. Und der HErr wird die Gefangenschafft über euch führen, und da werdet ihr euren Feinden dienen, und mit aller Plage und Bedrängniß überhäufet werden, bis euch GOtt alle wird verzehret haben. Und nachdem euer wenig werden worden seyn und eine kleine Zahl, so werdet ihr wiederkehren und den HErrn euren GOtt erkennen; und er wird euch wieder in euer Land bringen nach seiner grosen Barmhertzigkeit: und es wird geschehen, wenn sie wieder in das Land ihrer Väter kommen werden, so werden sie des HErrn wiederum vergessen, und sich der Gottlosigkeit ergeben; und der HErr wird sie zerstreuen über die gantze Erde: bis daß die Barmhertzigkeit des HErrn komme, ein Mensch der Gerechtigkeit und Barmhertzigkeit erzeige, an allen die ferne und nahe sind.
 
-Dann im vierzigsten Jahr meines Lebens sahe ich (im Traum) auf dem Oelberg gegen Morgen Jerusalems, daß die Sonne und der Mond stillstunden. Und siehe Isaac, der Vater meines Vaters, sagte zu uns: Laufet hinzu, und haltet ein ieder nach seiner Krafft! und wer sie ergreiffen wird, dessen wird die Sonne und der Mond seyn. Und wir liefen alle mit einander hinzu, und Levi hielte die Sonne, Juda aber ergrieff und hielt den Mond, und sie beyde wurden samt ihnen erhöhet. Und da Levi wie die Sonne war, gab ihm ein gewisser Jüngling 12 Zweige von einem Palm⸗ (oder Oel⸗) Baum, und Judas war leuchtend wie der Mond, und unter ihren Füssen waren 12 Sterne (oder Stralen). Und Judas und Levi liefen zu einander, und hielten sich an einander. Und siehe da war ein Ochs auf der Erden, der hatte 2 grose Hörner, und Adlers⸗Flügel auf seinem Rücken: und wir wollten ihn greiffen, aber wir konten nicht. Josef aber kam uns vor (oder darzu), und fieng ihn, und kam (oder fuhr) mit ihm in die Höhe. Und ich sahe es; (dann ich war daselbst gegenwärtig:) und siehe eine heilige Schrifft erschien uns, die sprach: Die Assyrer, Meder, Perser, Chaldäer und Syrer, werden die 12 Scepter Israels durch Gefangenschafft erben.
+Dann im vierzigsten Jahr meines Lebens sahe ich (im Traum) auf dem Oelberg gegen Morgen Jerusalems, daß die Sonne und der Mond stillstunden. Und siehe Isaac, der Vater meines Vaters, sagte zu uns: Laufet hinzu, und haltet ein ieder nach seiner Krafft! und wer sie ergreiffen wird, dessen wird die Sonne und der Mond seyn. Und wir liefen alle mit einander hinzu, und Levi hielte die Sonne, Juda aber ergrieff und hielt den Mond, und sie beyde wurden samt ihnen erhöhet. Und da Levi wie die Sonne war, gab ihm ein gewisser Jüngling 12 Zweige von einem Palm- (oder Oel-) Baum, und Judas war leuchtend wie der Mond, und unter ihren Füssen waren 12 Sterne (oder Stralen). Und Judas und Levi liefen zu einander, und hielten sich an einander. Und siehe da war ein Ochs auf der Erden, der hatte 2 grose Hörner, und Adlers-Flügel auf seinem Rücken: und wir wollten ihn greiffen, aber wir konten nicht. Josef aber kam uns vor (oder darzu), und fieng ihn, und kam (oder fuhr) mit ihm in die Höhe. Und ich sahe es; (dann ich war daselbst gegenwärtig:) und siehe eine heilige Schrifft erschien uns, die sprach: Die Assyrer, Meder, Perser, Chaldäer und Syrer, werden die 12 Scepter Israels durch Gefangenschafft erben.
 
 Wiederum nach 7 Monaten sahe ich unsern Vater Jacob am Meer bey Jamnien stehen, und wir seine Söhne waren bey ihm: und siehe ein Schiff kam daher gesegelt, voll dürres Fleisches, ohne Ruder und Schiffleut. Es war aber an das Schiff geschrieben: Das ist Jacobs Schiff. Und unser Vater sprach zu uns: Laßt uns in unser Schiff steigen. Da wir aber waren hineingestiegen, entstund ein ungestümmes Wetter und ein hefftiger Sturmwind: und unser Vater, der das Ruder hatte, flohe von uns; und wir wurden durch die Wellen ins Meer getrieben: und das Schiff wurde voll Wassers, und bekam überall Risse, daß es auch zerbrach. Josef aber flohe auf einem Nachen darvon: und wir ergrieffen 10 Bretter und kamen auch von einander. Levi aber und Juda waren bey einander. So wurden wir nun alle zerstreut, bis an das Aeusserste (der Erden). Levi aber legte einen Sack an, und bat den HErrn für uns alle. Wie aber das Ungestümm sich legte, kam das Schiff wol ans Land. Und siehe unser Vater Jacob kam, und wir erfreuten uns einmüthig mit einander.
 
@@ -9100,7 +9100,7 @@ Und da er viel dergleichen Sachen ihnen anbefohlen hatte, bat er, daß sie seine
 
 *Abschrifft des Testaments Gad / was er zu seinen Kindern geredet hat im 127sten Jahr seines Lebens.*
 
-Ich bin der siebende (oder neunte) Sohn Jacobs, und war starck das Vieh zu weyden. Ich hütete des nachts die Heerde: und wenn ein Löw oder Wolff, Pardel oder Bär, auf die Heerd ankam, so verfolgte ich denselben, und ergrieff ihn mit meiner Hand bey seinem Fuß, drehete ihn rings⸗herum und verblendete solchen, und warff ihn über 2 Stadien weit, und bracht ihn also um. Josef aber weydete die Heerde mit uns bey die 30 Tag lang: und dieweil er gar zart war, fiel er in eine Kranckheit von der übergrosen Hitze (oder eines hitzigen Fiebers), und kehrte wieder gen Hebron zu seinem Vater, und er legte ihn neben sich; dann er hatte ihn sehr lieb. Und Josef erzehlete unserm Vater, daß die Söhne Silpa und Bilha die guten (Lämmer) schlachteten, und dieselben (heimlich) verzehrten, daß es Juda und Ruben nicht wüßten. Dann er wußte, daß ich ein Lamm aus eines Bären Maul gerissen, und denselben umgebracht hatte: und das Lamm (um welches mir leyd war, daß es das Leben nicht behalten konte,) bracht ich vollends um, und wir assen dasselbe: welches er unserm Vater geschwätzt hatte. Aber die Brüder nahmen dem Josef diß Wort übel, bis an den Tag da sie den Josef in Egypten verkaufften. Und der Geist des Hasses war in mir, so daß ich den Josef weder sehen noch hören mogte. Er strafte uns auch ins Angesicht, daß wir die Schafe ohne Juda Wissen gegessen hatten. Und alles, was er dem Vater sagte, das glaubte er ihm.
+Ich bin der siebende (oder neunte) Sohn Jacobs, und war starck das Vieh zu weyden. Ich hütete des nachts die Heerde: und wenn ein Löw oder Wolff, Pardel oder Bär, auf die Heerd ankam, so verfolgte ich denselben, und ergrieff ihn mit meiner Hand bey seinem Fuß, drehete ihn rings-herum und verblendete solchen, und warff ihn über 2 Stadien weit, und bracht ihn also um. Josef aber weydete die Heerde mit uns bey die 30 Tag lang: und dieweil er gar zart war, fiel er in eine Kranckheit von der übergrosen Hitze (oder eines hitzigen Fiebers), und kehrte wieder gen Hebron zu seinem Vater, und er legte ihn neben sich; dann er hatte ihn sehr lieb. Und Josef erzehlete unserm Vater, daß die Söhne Silpa und Bilha die guten (Lämmer) schlachteten, und dieselben (heimlich) verzehrten, daß es Juda und Ruben nicht wüßten. Dann er wußte, daß ich ein Lamm aus eines Bären Maul gerissen, und denselben umgebracht hatte: und das Lamm (um welches mir leyd war, daß es das Leben nicht behalten konte,) bracht ich vollends um, und wir assen dasselbe: welches er unserm Vater geschwätzt hatte. Aber die Brüder nahmen dem Josef diß Wort übel, bis an den Tag da sie den Josef in Egypten verkaufften. Und der Geist des Hasses war in mir, so daß ich den Josef weder sehen noch hören mogte. Er strafte uns auch ins Angesicht, daß wir die Schafe ohne Juda Wissen gegessen hatten. Und alles, was er dem Vater sagte, das glaubte er ihm.
 
 Meine Kinder, ich bekenne ietzt meine Sünde, daß ich ihn offt habe wollen umbringen. Dann ich war ihm von Hertzen feind, und es war gantz keine innerliche Bewegung der Barmhertzigkeit in mir gegen ihm: auch seiner Träume halben vermehrte sich der Haß; und ich hätte ihn lebendig von der Erden mögen verschlingen, wie ein Kalb das Gras von der Erden auffrißt. Darum haben ich und Juda ihn den Ismaeliten um 30 Gulden verkaufft, von welchen wir 10 heimlich weggethan, und die andern 20 unsern Brüdern gezeiget haben. Und also hab ich durch den Geitz an seiner Verkauffung mich theilhafftig gemacht, daß ich ihn auch gar todt wünschte. Aber der GOtt unserer Väter hat ihn aus meinen Händen herausgerissen, daß ich die Ungerechtigkeit nicht in Israel begienge.
 
@@ -9108,17 +9108,17 @@ Und nun, meine Kinder, höret die Worte der Wahrheit, aufdaß ihr euch der Gerec
 
 Darum, meine Kinder, hütet euch vor dem Haß; der auch wider den HErrn selbst Ungerechtigkeit begehet. Dann er will nicht hören die Worte seiner Gebote von der Liebe des Nächsten; und also sündiget er wider GOtt. Denn wenn ein Bruder übertritt, so will er es alsobald allen kund machen, und eilet daß er deßwegen gerichtet, ja gestrafet werde und sterbe. Ist er aber ein Diener, so verklaget er ihn bey seinem Herrn, und erdencket wider ihn allerley Wege ihn zu verfolgen, ob er ihn auf einige Weise zum Tod befördern möge. Dann der Haß wircket samt dem Neid, und ist immer traurig über die so Gutes thun, wann er ihr Aufnehmen höret oder siehet. Gleicherweise wie die Liebe auch die Todten gerne will lebendig machen, und die so im Urtheil des Todes sind, wol vom Tod erledigen mögte, wann es seyn könte: also will der Haß die Lebendigen tödten, und die nur im Geringsten gesündiget haben, hält er des Lebens unwürdig. Dann der Geist des Hasses wircket durch des Gemüths Verbitterung mit dem Satan in allen Dingen, bis zum Tod der Menschen. Aber der Geist der Liebe wircket in Langmuth mit dem Gesetz GOttes zum Heyl der Menschen.
 
-Ach wie ist der Neid so bös, der sich immerdar zur Lügen hält, und stäts wider die Wahrheit redet, und kleine Dinge gros machet, das Licht in Finsterniß vertunckelt, das Süsse bitter (oder saur) nennet, auch Verleumdung lehret, Krieg und Schmach, und allen Uberfluß des Bösen, und endlich das Hertz mit teufflishem Gifft⸗erfüllet. Diese Dinge sage ich euch aus Erfahrung, daß ihr den Haß fliehet, und der Liebe des HErrn anhanget. Die Gerechtigkeit treibet den Haß aus, und die Demuth hebet den Haß auf. Denn wer gerecht und demüthig ist, der schämet sich unrecht zu thun; nicht weil er von einem andern, sondern von seinem eigenen Hertzen, gestrafet wird. Denn GOtt führet die Aufsicht über seinen Rath. Er redet einem andern (und zumal einem heiligen Menschen) nichts übels nach, dieweil des Allerhöchsten Furcht den Haß überwindet. Wer den HErrn förchtet, der beleydiget andern nicht: Er will durchaus nicht, auch nicht mit Gedancken, einigem Menschen unrecht thun.
+Ach wie ist der Neid so bös, der sich immerdar zur Lügen hält, und stäts wider die Wahrheit redet, und kleine Dinge gros machet, das Licht in Finsterniß vertunckelt, das Süsse bitter (oder saur) nennet, auch Verleumdung lehret, Krieg und Schmach, und allen Uberfluß des Bösen, und endlich das Hertz mit teufflishem Gifft-erfüllet. Diese Dinge sage ich euch aus Erfahrung, daß ihr den Haß fliehet, und der Liebe des HErrn anhanget. Die Gerechtigkeit treibet den Haß aus, und die Demuth hebet den Haß auf. Denn wer gerecht und demüthig ist, der schämet sich unrecht zu thun; nicht weil er von einem andern, sondern von seinem eigenen Hertzen, gestrafet wird. Denn GOtt führet die Aufsicht über seinen Rath. Er redet einem andern (und zumal einem heiligen Menschen) nichts übels nach, dieweil des Allerhöchsten Furcht den Haß überwindet. Wer den HErrn förchtet, der beleydiget andern nicht: Er will durchaus nicht, auch nicht mit Gedancken, einigem Menschen unrecht thun.
 
 Diese Dinge habe ich zuletzt erkannt (und erst gelernet), nachdem ich des Josefs halben zur Reue gekommen. Dann die wahrhafftige Reue (oder Busse), welche nach GOtt ist, die nimmt den Ungehorsam weg; sie verjagt die Finsterniß, und erleuchtet die Augen, und gibt der Seelen Erkenntniß, und leitet den Rath zum Heyl: Ja was einer von Menschen nicht gelernet hat, das erkennet er durch die Bußfertigkeit.
 
-GOtt hat mir eine Leber⸗Kranckheit zugeschickt; und wo meines Vaters Jacobs Gebeht nicht gewesen wäre, so hätte ich den Geist gar bald müssen aufgeben. Dann wodurch der Mensch sündiget, dadurch wird er auch gestraft. Weil nun meine Leber unversöhnlich wider den Josef gestellet war, so hab ich auch an der Leber unversöhnlich gelidten, und das Gericht 11 Monat lang getragen, damit die Zeit des Schmertzens gleich wäre der Zeit, darinnen ich den Josef zu tödten gedachte, und darauf drang, daß er mögte verkaufft werden.
+GOtt hat mir eine Leber-Kranckheit zugeschickt; und wo meines Vaters Jacobs Gebeht nicht gewesen wäre, so hätte ich den Geist gar bald müssen aufgeben. Dann wodurch der Mensch sündiget, dadurch wird er auch gestraft. Weil nun meine Leber unversöhnlich wider den Josef gestellet war, so hab ich auch an der Leber unversöhnlich gelidten, und das Gericht 11 Monat lang getragen, damit die Zeit des Schmertzens gleich wäre der Zeit, darinnen ich den Josef zu tödten gedachte, und darauf drang, daß er mögte verkaufft werden.
 
 Und nun, meine Kinder, liebe ein ieglicher seinen Bruder, und rottet den Haß aus von euren Hertzen, also daß ihr einander in der That, mit Worten und Gedancken des Hertzens, liebet. Dann ich redete zwar friedsam mit Josef in Beyseyn unsers Vaters: Sobald ich aber hinaus kam, verfinsterte der Geist des Hasses mein Gemüth, und verwirrete meine Seele, daß ich ihn umbringen sollte. Darum liebet einander von Hertzen: und wenn iemand wider dich sündigen würde, so sags ihm friedlich, und räute aus das Gifft des Hasses, und behalte keinen Betrug in deiner Seelen. Und wenn er es bekennet, und Reue darüber hat; so vergib ihm: Läugnet ers aber, so zancke nicht mit ihm, daß er nicht fluche, und du doppelt sündigest. Kein Fremder soll im Zanck eure Heimlichkeit hören, daß er nicht aus Haß dein Feind werde, und eine grose Sünde wider dich begehe. Dann er soll wol offt durch Betrug dich tödten, oder in böser Meynung dich ausforschen, um Gifft von dir zu bekommen. Wann er demnach läugnet, und doch schamroth wird über dem Bestrafen, auch ruhig ist (oder Reue hat), so schreye ihn nicht aus. Dann was er läugnet, das reuet ihn; (welches dazu dienen wird,) daß er nicht mehr wider dich mißhandle, sondern er wird dich auch ehren, förchten, und friedsam seyn (mit dir). Ist er aber unverschämt, und bestehet auf der Bosheit (oder hänget derselben nach); so vergib ihm auch also von Hertzen, (laß ihn aber fahren,) und gib GOtt die Rache.
 
 Wann einer mehr Glück hat als ihr, so betrübet euch nicht, sondern bittet auch für ihn, daß er vollkommen glückselig werde. Dann euch ist es vielleicht so nützlich: und wann er noch mehr erhöhet wird, so seyt nicht neidisch auf ihn, und gedencket, daß alles Fleisch sterben muß. Bringet aber dem HErrn ein Loblied, der allen Menschen giebet, was ihnen gut und nützlich ist. Erforschet die Gerichte des HErrn, so wird euer Rath still seyn und sich zu frieden geben. Wenn aber auch aus den Bösen (oder durch böse Mittel) einer reich wird, wie Esau, meines Vaters Bruder, so eifert nicht darüber: dann ihr sollt das Ziel des HErrn erwarten (und werdet auch ein gutes Land vom HErrn empfangen). Dann entweder nimmt er sie in ihren bösen Dingen hinweg, oder, wo sie Busse thun, verzihet ers ihnen, oder behält dem Unbußfertigen die Strafe vor in Ewigkeit. Dann der Arme und der nicht neidisch ist dancket dem HErrn in allem, und wird von allen reich geachtet, ohne daß er sich in böse Zerstreuung der Menschen einlassen darff.
 
-So thut nun den Haß von euren Seelen weg, und habt einander aus rechtem Hertzen lieb. Saget aber dieses auch euren Kindern, daß sie Judam und Levi ehren: dann aus ihnen wird der HErr lassen herfürkommen den Heyland Israels. Ich aber weiß, daß eure Kinder zuletzt von ihm werden abfallen, und in aller Arg⸗ und Bosheit und Zerrüttung vor dem HErrn seyn werden.
+So thut nun den Haß von euren Seelen weg, und habt einander aus rechtem Hertzen lieb. Saget aber dieses auch euren Kindern, daß sie Judam und Levi ehren: dann aus ihnen wird der HErr lassen herfürkommen den Heyland Israels. Ich aber weiß, daß eure Kinder zuletzt von ihm werden abfallen, und in aller Arg- und Bosheit und Zerrüttung vor dem HErrn seyn werden.
 
 Und da er ein wenig geruhet hatte, sprach er wieder zu ihnen: Meine Kinder, gehorchet eurem Vater, und begrabet mich nahe bey meine Väter. Und er hub seine Füsse auf (oder streckte sie aus), und entschlief im Frieden. Und nach 5 Jahren führeten sie ihn gen Hebron, und legten ihn daselbst bey seine Väter zur Ruhe.
 
@@ -9142,7 +9142,7 @@ Da sehet ihr, meine Kinder, wie zwey in allen Dingen sind, eines wider eines, un
 
 So mercket nun auch ihr, meine Kinder, auf die Gebote des HErrn, und folget der Wahrheit mit einfachem Angesicht nach. Dann die ein doppelt Angesicht haben, die werden doppelt gestraft. Hasset die Geister des Irrthums, die wider die Menschen streiten. Bewahret das Gesetz des HErrn, und sehet das Böse nicht an als was Gutes, sondern sehet auf das was wahrhafftig gut ist, und bewahret dasselbe in allen Geboten des HErrn, also daß ihr zu ihm bekehrt (und gekehrt) seyet, und in ihm ruhet. Denn die Endzwecke (auch das Ende) der Menschen offenbahren ihre Gerechtigkeit. Erkennet die Engel des HErrn und des Satans. Denn wenn eine Seele verwirrt dahin gehet, so wird sie von dem bösen Geist gepeiniget, welchem sie auch gedienet hat in Lüsten und bösen Wercken. Wenn sie aber ruhiglich in Freude den Engel des Friedens erkannt hat, so wird er sie im Leben trösten.
 
-Werdet nicht wie (die zu) Sodom, welche die Engel des HErrn nicht erkannten, und bis in Ewigkeit verdorben sind. Dann ich weiß, daß ihr werdet sündigen, und in eurer Feinde Hände übergeben werden: euer Land wird verwüstet, und ihr in die vier Enden der Erden zerstreuet werden, und werdet in der Zerstreuung verachtet seyn wie unnütz Wasser; bis der Allerhöchste die Erde heimsuchen, und selber wie ein Mensch kommen, mit den Menschen essen und trincken, und in der Stille den Kopff des Drachen zertreten wird. Dieser GOtt in einem Menschen verborgen wird durchs Wasser Israel und alle Heyden selig machen. Saget dann dieses euren Kindern, daß sie nicht unglaubig gegen ihm seyen. Dann ich habe in den Tafeln des Himmels gelesen, daß ihr unglaubig seyn und ihm nicht glauben werdet, und daß ihr gottlos wider ihn handeln, und auf GOttes Gesetz nicht achten werdet, sondern auf Menschen⸗Gebote. Umdeßwillen werdet ihr zerstreuet werden, wie Gad und Dan, meine Brüder, auch geweissaget haben, in fremde Länder und unter Völcker, deren Sprache ihr nicht verstehet. GOtt aber wird euch wieder durch den Glauben versammlen, um der Hoffnung seiner Barmhertzigkeit willen, und vonwegen Abrahams, Isaacs und Jacobs.
+Werdet nicht wie (die zu) Sodom, welche die Engel des HErrn nicht erkannten, und bis in Ewigkeit verdorben sind. Dann ich weiß, daß ihr werdet sündigen, und in eurer Feinde Hände übergeben werden: euer Land wird verwüstet, und ihr in die vier Enden der Erden zerstreuet werden, und werdet in der Zerstreuung verachtet seyn wie unnütz Wasser; bis der Allerhöchste die Erde heimsuchen, und selber wie ein Mensch kommen, mit den Menschen essen und trincken, und in der Stille den Kopff des Drachen zertreten wird. Dieser GOtt in einem Menschen verborgen wird durchs Wasser Israel und alle Heyden selig machen. Saget dann dieses euren Kindern, daß sie nicht unglaubig gegen ihm seyen. Dann ich habe in den Tafeln des Himmels gelesen, daß ihr unglaubig seyn und ihm nicht glauben werdet, und daß ihr gottlos wider ihn handeln, und auf GOttes Gesetz nicht achten werdet, sondern auf Menschen-Gebote. Umdeßwillen werdet ihr zerstreuet werden, wie Gad und Dan, meine Brüder, auch geweissaget haben, in fremde Länder und unter Völcker, deren Sprache ihr nicht verstehet. GOtt aber wird euch wieder durch den Glauben versammlen, um der Hoffnung seiner Barmhertzigkeit willen, und vonwegen Abrahams, Isaacs und Jacobs.
 
 Als er dieses gesagt hatte, befahl er ihnen und sprach: Begrabet mich zu Hebron. Und er entschlief und starb dahin als in einem sanfften Schlaf. Und seine Kinder haben ihm nach diesem gethan, wie er ihnen befohlen hatte, und führten ihn herauf, und begruben ihn zu Hebron bey seine Väter, nach seinem letzten Willen und Befehl.
 
@@ -9156,7 +9156,7 @@ Meine Kinder und Brüder, höret Josef, welchen Israel hat lieb gehabt! nehmet z
 
 Ich habe in meinem Leben den Neid und den Tod erfahren, und nicht geirret in der Wahrheit des HErrn. Meine Brüder haben mich gehasset; aber der HErr hat mich geliebet: sie wollten mich umbringen, aber der GOtt meiner Väter hat mich behütet: sie haben mich in einen See geworffen, aber der Allerhöchste hat mich herausgeführt. Ich bin zu einem Knecht verkaufft worden, und der HErr hat mich frey gemacht. Ich bin in Gefangenschafft genommen worden, und seine starcke Hand hat mir geholffen. Ich wurde im Hunger gelassen; aber der HErr selbst ernährete mich. Ich war verlassen; aber GOtt hat mich getröstet. Ich war kranck, und der Allerhöchste besuchte mich. Ich war im Gefängniß, und der Heyland hat mich mit seiner Gnade umfaßt. Ich wurde in Banden gehalten, und der HErr hat mich losgemacht. In den bittern Anklagen der Egypter hat er meinen Handel geführet, mich erlediget von dem Neid und Betrug, und mich erhöhet.
 
-Und also hat mir auch Photimar (oder Potifar), des Pharao Trabanten⸗Oberster, sein Haus anvertrauet. Und da hatte ich zu streiten mit dem unverschämten Weib, das mich reitzte sündliche Dinge mit ihr zu treiben. Aber der GOtt meines Vaters Israels hat mich bewahret vor der brennenden Flamme der bösen Begierden, die ihr Hertz entzündet hatten. Ich bin aber ins Gefängniß gekommen, mit harten Schlägen gepeitschet und verspottet worden, und war verlassen. Der HErr aber schickte es, daß der Kärckermeister zur Barmhertzigkeit gegen mir beweget ward. Dann der HErr verläßt nicht die ihn förchten, weder in der Finsterniß, noch in den Banden, noch in einigen Trübsalen oder Nöthen. Dann GOtt wird nicht beschämet wie ein Mensch, förchtet sich auch nicht wie eines Menschen Sohn, wird auch nicht schwach (mit Grauen oder Schrecken umfangen), oder zurückgetrieben, wie ein irdischer Mensch. Er ist aber an allen Orten zugegen, und in den allerschwersten Uebeln tröstet er die Seinigen, da er eine kurtze Zeit zurückweicht, daß er des Hertzens Rath probire. In zehen Versuchungen hat er mich bewährt befunden, und in allen denselben bin ich langmüthig gewesen. Dann Langmüthigkeit ist eine grose Artzney, und eine ausharrende Gedult schaffet viel Gutes.
+Und also hat mir auch Photimar (oder Potifar), des Pharao Trabanten-Oberster, sein Haus anvertrauet. Und da hatte ich zu streiten mit dem unverschämten Weib, das mich reitzte sündliche Dinge mit ihr zu treiben. Aber der GOtt meines Vaters Israels hat mich bewahret vor der brennenden Flamme der bösen Begierden, die ihr Hertz entzündet hatten. Ich bin aber ins Gefängniß gekommen, mit harten Schlägen gepeitschet und verspottet worden, und war verlassen. Der HErr aber schickte es, daß der Kärckermeister zur Barmhertzigkeit gegen mir beweget ward. Dann der HErr verläßt nicht die ihn förchten, weder in der Finsterniß, noch in den Banden, noch in einigen Trübsalen oder Nöthen. Dann GOtt wird nicht beschämet wie ein Mensch, förchtet sich auch nicht wie eines Menschen Sohn, wird auch nicht schwach (mit Grauen oder Schrecken umfangen), oder zurückgetrieben, wie ein irdischer Mensch. Er ist aber an allen Orten zugegen, und in den allerschwersten Uebeln tröstet er die Seinigen, da er eine kurtze Zeit zurückweicht, daß er des Hertzens Rath probire. In zehen Versuchungen hat er mich bewährt befunden, und in allen denselben bin ich langmüthig gewesen. Dann Langmüthigkeit ist eine grose Artzney, und eine ausharrende Gedult schaffet viel Gutes.
 
 Ach wie offt hat mir die Egypterin den Tod gedrohet! wie offt hat sie mich der Strafe übergeben, und mich wieder zurück gerufen! wie offt hat sie mir dann wieder gedräuet, wann ich nicht mit ihr wollte zu thun haben! Sie sprach aber zu mir: Du sollt über mich und über alles was mein ist herrschen, wann du dich selber in mich einergibst (und mir einwilligest), und du wirst wie unser Herr seyn. Ich aber gedachte an die Worte meines Vaters Jacobs, gieng in meine Kammer, und betete zum HErrn: und ich fastete in denselbigen 7 Jahren, und schiene doch dem Egypter als wann ich in Ueberfluß zubrächte (meines Leibes Gestalt schiene vor den Egyptern immer gleich, und nicht zu verfallen, daß man sollte gemeynet haben, als ob ich in Wollust lebte). Dann die um GOttes willen fasten, die empfangen Gnade des Angesichts (und eine gute Gestalt). Wann mir aber Wein gegeben wurde, so tranck ich ihn nicht; und im dreytägigen Fasten nahm ich mein Theil, und gabs den Armen und Krancken. Des morgens früh wachte ich zum HErrn, und weynete für ihm wegen der Memfitischen Egypterin; weil sie mir unaufhörlich sehr zusetzte. Auch bey der Nacht kam sie zu mir, unter dem Vorwand eines Besuchs (oder als wollte sie nach mir sehen). Und vors erste zwar, dieweil sie keinen Sohn hatte, und sich stellte, als ob sie mich an Sohnsstatt wollte annehmen. Ich aber bat zum HErrn, und sie gebahr einen Sohn. Unterdessen hertzte sie mich eine zeitlang (oder bis zu der Zeit) als ihren Sohn: ich aber wußte (und merckte) nicht (wo sie hinaus wollte). Endlich zog (und reitzte) sie mich zur Hurerey. Da verstund ichs, und ward betrübt darüber bis zum Tod. Und da sie hinausgieng, kam ich wieder zu mir selbst, und traurete viel Tage ihretwegen. Und ich sagte ihr die Worte des Allerhöchsten, ob sie sich etwa mögte abkehren (und abwenden lassen) von ihrer bösen Lust (und dergleichen Begehren).
 
@@ -9194,11 +9194,11 @@ Sehet, meine Kinder, was ich ausgestanden, daß ich nur meine Brüder nicht mög
 
 Da aber meine Brüder in Egypten kamen, und mich erkannten; gab ich ihnen ihr Gelt wieder, und warff ihnen nichts vor, sondern tröstete sie auch, und nach dem Tod Jacobs hab ich sie noch mehr geliebet, und alles was er haben wollte (und auch sie begehrten), das that (und willfahrte) ich überflüssig, daß sie sich selbst darüber verwunderten. Ich habe sie im geringsten nicht lassen beleydigen; und was in meinem Vermögen war, das gab ich ihnen. Ihre Kinder waren meine Kinder, und meine Kinder wie ihre Knechte. Ihre Seele war meine Seele, und all ihr Schmertzen mein Schmertzen, und alle ihre Kranckheit meine Kranckheit. Mein Land war ihr Land, mein Rath ihr Rath, und ich habe mich selbst unter ihnen aus Hoffart nicht überhoben, meiner weltlichen Ehre halben, sondern ich war unter ihnen als der Geringsten einer.
 
-Wann nun auch ihr in den Geboten des HErrn wandeln werdet, meine Kinder, so wird euch der HErr hie erhöhen, und in allem Guten ewiglich segnen. Und wenn euch iemand übels wird zufügen wollen, so betet ihr vor ihn in Sanfftmuth (mit Gutes⸗thun), so werdet ihr durch den HErrn von allem Bösen erlöset werden. Ihr sehet ja, daß ich um der Langmuth willen auch eine Tochter meines Herrn zum Weibe genommen, und 100 Pfund Golds mit ihr bekommen habe, weil der HErr mir sie zu Knechten gemacht hat, und mir eine solche Schönheit gegeben, daß ich wie eine Blume über alle Schönen in Israel war; und er hat mich auch bis ins Alter bey Krafft und Schönheit erhalten, weil ich dem Jacob in allem gleich war.
+Wann nun auch ihr in den Geboten des HErrn wandeln werdet, meine Kinder, so wird euch der HErr hie erhöhen, und in allem Guten ewiglich segnen. Und wenn euch iemand übels wird zufügen wollen, so betet ihr vor ihn in Sanfftmuth (mit Gutes-thun), so werdet ihr durch den HErrn von allem Bösen erlöset werden. Ihr sehet ja, daß ich um der Langmuth willen auch eine Tochter meines Herrn zum Weibe genommen, und 100 Pfund Golds mit ihr bekommen habe, weil der HErr mir sie zu Knechten gemacht hat, und mir eine solche Schönheit gegeben, daß ich wie eine Blume über alle Schönen in Israel war; und er hat mich auch bis ins Alter bey Krafft und Schönheit erhalten, weil ich dem Jacob in allem gleich war.
 
 Höret auch, meine Kinder, was ich für einen Traum gesehen habe. Zwölff Hirsche waren an der Weyde, und neun kamen davon ab, und waren auf dem Lande zerstreuet: deßgleichen auch die drey. Und ich sahe, daß von Juda eine Jungfrau gebohren wurde, die einen reinen weissen Rock anhatte: und aus derselben kam hervor ein unbeflecktes Lamm, und von seiner lincken Seite wie ein Löw; und alle Thiere fielen wider dasselbige an, und das Lamm überwand sie, und verderbte sie bis zur Zertretung: und über ihm erfreueten sich die Engel und Menschen und die gantze Erde. Diese Sachen werden zu seiner Zeit in den letzten Tagen geschehen.
 
-So bewahret nun, ihr meine Kinder, die Gebote des HErrn, und ehret den Judam und Levi. Dann aus ihnen wird euch das Lamm GOttes aufgehen, welches alle Heyden und Israel durch seine Gnade selig machet. Dann sein Reich ist ein ewiges Reich, das nicht vergehet. Mein Reich aber wird bey euch vollendet werden, wie eine Aepffel⸗Wacht (oder Hütte): dann nach der Erndte wird es nicht erscheinen (und bey den Aehren wird es nicht bleiben).
+So bewahret nun, ihr meine Kinder, die Gebote des HErrn, und ehret den Judam und Levi. Dann aus ihnen wird euch das Lamm GOttes aufgehen, welches alle Heyden und Israel durch seine Gnade selig machet. Dann sein Reich ist ein ewiges Reich, das nicht vergehet. Mein Reich aber wird bey euch vollendet werden, wie eine Aepffel-Wacht (oder Hütte): dann nach der Erndte wird es nicht erscheinen (und bey den Aehren wird es nicht bleiben).
 
 Ich weiß, daß euch die Egypter nach meinem Tod plagen werden. Aber GOtt wird euch rächen, und euch einführen in die Verheissung eurer Väter (oder das Land das er ihnen verheissen hat). Ihr sollt aber meine Gebeine mit euch führen. Dann so ihr meine Gebeine werdet hinaufführen, so wird der HErr im Licht mit euch seyn, und Belial in der Finsterniß mit den Egyptern. Und die Silpam, eure Mutter, führet auch (mit euch) hinauf, und leget sie neben (oder nahe bey) die Bilha, an der Strasse (des Pferdlaufts), allernächst bey der Rahel. Und da er dieses gesagt hatte, streckte er seine Füsse aus, und entschlief in einen ewigen Schlaf (oder wie alle Welt). Und gantz Israel und gantz Egypten traurte um ihn mit einer grosen Traur. Denn er war auch mitleidig gegen die Egypter, als gegen seine eigene Glieder, und that Gutes in allem Werck und zu aller Zeit, welchergestalt er beydes mit Rath und That beystund.
 
@@ -9212,7 +9212,7 @@ Gleichwie Isaac dem Abraham im hundertsten Jahr gebohren worden, eben also auch 
 
 Als ich nun in Egyptenland gekommen, und mein Bruder Josef mich erkannte, sprach er zu mir: Was haben sie meinem Vater gesagt, da sie mich verkaufft hatten? Und ich sprach zu ihm: Sie hatten deinen Rock mit Blut besprengt, schickten ihn hin, und sprachen: Besehe, ob diß deines Sohns Rock sey. Und er sprach zu mir: Ja mein Bruder (das kan wol seyn). Denn als mich die Ismaeliter erhielten, zog einer von ihnen mir den Rock aus, und gab mir ein ander Kleid, und geisselte mich, und sprach: ich sollte laufen. Als er aber hingieng, mein Kleid zu verbergen, begegnete ihm ein Löw, und brachte ihn um. Und also förchteten sich seine Mithelffer, und verkaufften mich ihren Mitgesellen.
 
-So liebet nun auch ihr, meine Kinder, den GOtt des Himmels, und bewahret seine Gebote, und folget dem frommen und heiligen Mann Josef nach: und euer Gemüth richte sich auf das Gute, wie ihr auch mich kennet. Wer ein gut Gemüth hat, der siehet alle Dinge recht an. Förchtet den HErrn, und liebet den Nächsten. Und wann euch schon die Geister Belials zu aller Bosheit der Betrübniß (und Bedrängniß) reitzen sollten, so wird doch alle Bosheit der Drangsal nicht über euch herrschen, gleichwie auch an meinem Bruder Josef nicht (hat geschehen können). Wie viel (und grose) Menschen haben ihn wollen umbringen! GOtt aber hat ihn beschirmet. Denn wer GOtt förchtet, und seinen Nächsten liebet, der kan von dem Lufft⸗Geist Belials nicht verwundet werden; indem er von der Furcht GOttes beschirmet wird: und kan von keiner Hinterlist, weder der Menschen noch der Thiere, überwältiget (oder unterdrücket) werden; indem er Hülffe erhält von des HErrn Liebe, die er gegen den Nächsten hat. Dann auch (Josef) bat unsern Vater Jacob, daß er für unsere Brüder beten mögte, daß es ihnen der HErr nicht möge zurechnen, daß sie Böses wider ihn ausgedacht hatten. Und da schrye Jacob überlaut: O mein Sohn Josef, du hast die Barmhertzigkeit deines Vaters Jacobs übertroffen! Und er umfieng ihn, und küßte ihn zwey Stunden lang, und sprach: Es wird die Profezeyung des Himmels vom Lamm GOttes und Heyland der Welt an dir erfüllet werden; daß der Unbefleckte vor die Sünder wird übergeben werden, und der ohne Sünde ist für die Gottlosen sterben wird, durch das Blut des Testaments, zum Heyl Israels und der Heyden, und den Belial, und die ihm dienen, vertilgen wird.
+So liebet nun auch ihr, meine Kinder, den GOtt des Himmels, und bewahret seine Gebote, und folget dem frommen und heiligen Mann Josef nach: und euer Gemüth richte sich auf das Gute, wie ihr auch mich kennet. Wer ein gut Gemüth hat, der siehet alle Dinge recht an. Förchtet den HErrn, und liebet den Nächsten. Und wann euch schon die Geister Belials zu aller Bosheit der Betrübniß (und Bedrängniß) reitzen sollten, so wird doch alle Bosheit der Drangsal nicht über euch herrschen, gleichwie auch an meinem Bruder Josef nicht (hat geschehen können). Wie viel (und grose) Menschen haben ihn wollen umbringen! GOtt aber hat ihn beschirmet. Denn wer GOtt förchtet, und seinen Nächsten liebet, der kan von dem Lufft-Geist Belials nicht verwundet werden; indem er von der Furcht GOttes beschirmet wird: und kan von keiner Hinterlist, weder der Menschen noch der Thiere, überwältiget (oder unterdrücket) werden; indem er Hülffe erhält von des HErrn Liebe, die er gegen den Nächsten hat. Dann auch (Josef) bat unsern Vater Jacob, daß er für unsere Brüder beten mögte, daß es ihnen der HErr nicht möge zurechnen, daß sie Böses wider ihn ausgedacht hatten. Und da schrye Jacob überlaut: O mein Sohn Josef, du hast die Barmhertzigkeit deines Vaters Jacobs übertroffen! Und er umfieng ihn, und küßte ihn zwey Stunden lang, und sprach: Es wird die Profezeyung des Himmels vom Lamm GOttes und Heyland der Welt an dir erfüllet werden; daß der Unbefleckte vor die Sünder wird übergeben werden, und der ohne Sünde ist für die Gottlosen sterben wird, durch das Blut des Testaments, zum Heyl Israels und der Heyden, und den Belial, und die ihm dienen, vertilgen wird.
 
 Sehet an, Kinder, das Ende des frommen Manns, folget mit gutem Gemüth seiner Barmhertzigkeit nach, damit auch ihr die Cronen der Herrlichkeit darvon traget.
 
@@ -9222,11 +9222,11 @@ Wann ihr, meine Kinder, ein gutes Gemüth habt, so werden auch die bösen Mensch
 
 Der Rath eines frommen Manns ist nicht in der Macht des Geistes des Irrthums Belials. Dann der Engel des Friedens führet seine Seele. In den Reitzungen der Neigungen siehet er die vergänglichen Dinge nicht an, sammlet auch nicht Reichthum aus Begierde der Wollust: er hat nicht Wolgefallen an den Wollüsten, betrübet den Nächsten nicht, überfüllet sich nicht mit Speise, und irret nicht mit Hoffart der Augen. Dann der HErr ist sein Theil. Ein guter Rath nimmet Ehre der Menschen nicht an, bekümmert sich auch um ihre Schmach nicht: und von allem Betrug oder Lügen, Zanck und Schmähung, weiß er nichts. Dann der HErr hat seine Wohnung in ihm, und erleuchtet seine Seele, und er erfreuet sich vor allen zu aller Zeit. Ein gutes Gemüth hat nicht zwo Zungen, des Segens und des Fluchs, der Schmach und der Ehre (oder des Scheltens und Lobens), der Traurigkeit und der Freude, der Ruhe und der Verwirrung, der Heucheley und der Wahrheit, der Armuth und des Reichthums; sondern er hat eine einige (einfältige) lautere und reine Bezeigung gegen alle. Er hat weder Gesicht noch Gehör zweyfach. Dann in allem was er thut, redet oder siehet, erkennet er wol, daß der HErr auf seine Seele eine Aufsicht hat, und sein Gemüth reiniget, damit er nicht von GOtt und Menschen gestraft (oder verurtheilt) werde. Alles Werck des Belials aber ist zweyfach, und hat keine Einfältigkeit.
 
-Umdeßwillen, meine Kinder, fliehet die Bosheit Belials; dann er gibt denen das Schwerdt, die ihm gehorchen. Das Schwerdt aber ist eine Mutter von 7 Uebeln. Zum ersten empfängt das Gemüth durch den Belial das erste Uebel, welches ist der Neid. Das ander ist das Verderben: das dritte Bedrängniß: das vierte Gefangenschafft: das fünffte Mangel: das sechste Verwirrung: das siebende Verwüstung. Darum wird auch der Cain 7 Rachen von GOtt übergeben. Denn nach 100 Jahren hat ihm der HErr eine Plage zugeschickt: 200 Jahr war er im Leiden; und im neunhundertsten Jahr verdarb er (in der Sündfluth um seines Bruders, des gerechten Abels), willen. In den 700 Jahren wurde Cain gerichtet, Lamech aber in 77. Dann bis in Ewigkeit werden die durch gleiche Bestrafung gerichtet werden, die im Neid zum Bruder⸗Haß dem Cain gleich werden.
+Umdeßwillen, meine Kinder, fliehet die Bosheit Belials; dann er gibt denen das Schwerdt, die ihm gehorchen. Das Schwerdt aber ist eine Mutter von 7 Uebeln. Zum ersten empfängt das Gemüth durch den Belial das erste Uebel, welches ist der Neid. Das ander ist das Verderben: das dritte Bedrängniß: das vierte Gefangenschafft: das fünffte Mangel: das sechste Verwirrung: das siebende Verwüstung. Darum wird auch der Cain 7 Rachen von GOtt übergeben. Denn nach 100 Jahren hat ihm der HErr eine Plage zugeschickt: 200 Jahr war er im Leiden; und im neunhundertsten Jahr verdarb er (in der Sündfluth um seines Bruders, des gerechten Abels), willen. In den 700 Jahren wurde Cain gerichtet, Lamech aber in 77. Dann bis in Ewigkeit werden die durch gleiche Bestrafung gerichtet werden, die im Neid zum Bruder-Haß dem Cain gleich werden.
 
-Und darum, ihr meine Kinder, fliehet die Bosheit, den Neid und den Bruder⸗Haß, und hänget der Gütigkeit und Liebe an. Wer ein reines Gemüth hat in der Liebe, der siehet nicht auf ein Weib zur Hurerey: dann er hat keine Befleckung im Hertzen, weil der Geist des HErrn auf ihm ruhet. Dann gleichwie die Sonne nicht verunreiniget wird, wann sie schon eine Pfütze oder Koth berühren, sondern vielmehr beydes trocknet, und den Gestanck wegtreibet: also erbauet auch ein rein Gemüth, das in den Befleckungen der Erden gehalten wird, mehr, wird aber selber nicht beflecket.
+Und darum, ihr meine Kinder, fliehet die Bosheit, den Neid und den Bruder-Haß, und hänget der Gütigkeit und Liebe an. Wer ein reines Gemüth hat in der Liebe, der siehet nicht auf ein Weib zur Hurerey: dann er hat keine Befleckung im Hertzen, weil der Geist des HErrn auf ihm ruhet. Dann gleichwie die Sonne nicht verunreiniget wird, wann sie schon eine Pfütze oder Koth berühren, sondern vielmehr beydes trocknet, und den Gestanck wegtreibet: also erbauet auch ein rein Gemüth, das in den Befleckungen der Erden gehalten wird, mehr, wird aber selber nicht beflecket.
 
-Ich verstehe aber auch aus den Reden des gerechten Enochs, daß (ins künfftig) Dinge unter euch werden vorgehen, die nicht fein seyn werden. Dann ihr werdet Hurerey treiben auf Sodomitische Weise, und bis auf ein weniges zugrundgehen, und werdet unordentliche Bewegungen mit den Weibern vornehmen, und das Reich des HErrn wird bey euch nicht seyn: dann er wird es eilends ein⸗ (oder von euch) nehmen. Jedoch wird der Tempel GOttes in unserm (oder euerm) Erbtheil seyn, und wird unter euch herrlich seyn. Dann der HErr selbst wird das Reich annehmen, und die zwölff Stämme werden daselbst versammlet werden, und alle Heyden, bis daß der Allerhöchste sein Heyl durch die Heimsuchung des Eingebohrnen sende. Und er wird eingehen in den ersten Tempel, und daselbst wird der HErr verschmähet, und an einem Holtz erhöhet werden. Und der Vorhang des Tempels wird entzwey⸗reissen; und der Geist des HErrn wird herabkommen (oder übergehen) zu den Heyden wie ein ausgegossen Feur. Und er wird aus der Hölle heraufkommen, und von der Erde gen Himmel steigen. Ja ich weiß, wie demüthig er auf Erden, und wie herrlich er im Himmel seyn wird.
+Ich verstehe aber auch aus den Reden des gerechten Enochs, daß (ins künfftig) Dinge unter euch werden vorgehen, die nicht fein seyn werden. Dann ihr werdet Hurerey treiben auf Sodomitische Weise, und bis auf ein weniges zugrundgehen, und werdet unordentliche Bewegungen mit den Weibern vornehmen, und das Reich des HErrn wird bey euch nicht seyn: dann er wird es eilends ein- (oder von euch) nehmen. Jedoch wird der Tempel GOttes in unserm (oder euerm) Erbtheil seyn, und wird unter euch herrlich seyn. Dann der HErr selbst wird das Reich annehmen, und die zwölff Stämme werden daselbst versammlet werden, und alle Heyden, bis daß der Allerhöchste sein Heyl durch die Heimsuchung des Eingebohrnen sende. Und er wird eingehen in den ersten Tempel, und daselbst wird der HErr verschmähet, und an einem Holtz erhöhet werden. Und der Vorhang des Tempels wird entzwey-reissen; und der Geist des HErrn wird herabkommen (oder übergehen) zu den Heyden wie ein ausgegossen Feur. Und er wird aus der Hölle heraufkommen, und von der Erde gen Himmel steigen. Ja ich weiß, wie demüthig er auf Erden, und wie herrlich er im Himmel seyn wird.
 
 Als aber Josef in Egypten war, wollte ich gern seine Gestalt und die Gestalt seines Angesichts sehen: und durch das Gebeht meines Vaters Jacobs hab ich ihn wachend am Tag gesehen, nach allem wie er gestaltet war. Wisset nun, meine Kinder, daß ich ietzt sterbe. Uebet dann Wahrheit und Gerechtigkeit, ein ieder gegen seinem Nächsten, Gericht und Wercke des Glaubens, und bewahret das Gesetz des HErrn und seine Gebote. Dieses lehre ich euch anstatt aller Erbschafft. So gebet nun auch ihr dieses euren Kindern zu einem ewigen Besitz. Denn so hat auch Abraham, Isaac und Jacob, gethan, und uns diß zur Erbschafft hinterlassen, da sie sprachen: Bewahret die Gebote GOttes, bis daß der HErr sein Heyl wird offenbahren allen Völckern. Alsdann werdet ihr mit frohlockender Freude zur Rechten (oder in Gerechtigkeit) den Noa, Sem, Abraham, Isaac und Jacob, sehen auferstehen. Alsdann werden auch wir auferstehen ein ieder mit seinem Scepter, und den König der Himmeln, der in Gestalt eines Menschen der Demuth auf Erden erschienen ist, anbeten: und soviel an ihn werden geglaubet haben auf Erden, die werden sich mit ihm freuen, und dieselben alle werden zur Herrlichkeit auferstehen, die andern aber zur Schmach. Und der HErr wird Israel am ersten richten, um der Ungerechtigkeit willen, die sie wider ihn begangen, weil sie an GOtt, der als ein Erlöser ist im Fleisch gekommen, nicht geglaubet haben. Und alsdann wird er alle Völcker richten, so viel ihm nicht geglaubet haben, da er auf Erden erschienen ist: und er wird durch die Auserwählten der Heyden den Israel strafen, wie er den Esau durch die Midianiter gestrafet hat, die ihn verführt haben, daß er ihr Bruder wurde, durch Hurerey und Abgötterey, und sie also von GOtt gewichen sind. So seyt (und bleibet) nun, meine Kinder, in dem Theil derer die den HErrn förchten. Wann ihr aber in der Heiligung für dem Angesicht des HErrn wandelt, so werdet ihr wieder in Hoffnung bey mir Wohnung haben, und gantz Israel zum HErrn versammlet werden.
 
@@ -9280,7 +9280,7 @@ Und als er mit seinen Reden fertig war, sprach er: Ich befehle euch, meine Kinde
 
 *Dem Salomo. Von Jerusalem.*
 
-**1.** Da der Sünder übermüthig ward, warff er die vesten Mauren mit einer Krieges⸗Maschin darnieder, und du hast es nicht verhindert.
+**1.** Da der Sünder übermüthig ward, warff er die vesten Mauren mit einer Krieges-Maschin darnieder, und du hast es nicht verhindert.
 
 **2.** Fremde Heyden stiegen hinauf zu deinem Altar: sie zertraten in ihren Schuhen mit Hochmuth.
 
@@ -9302,7 +9302,7 @@ Und als er mit seinen Reden fertig war, sprach er: Ich befehle euch, meine Kinde
 
 **11.** Weil kein Mensch auf derselben solche Dinge gethan hat, wie sie gethan haben.
 
-**12.** Und die Erde wird erkennen, daß alle deine Gerichte recht sind, o GOtt! Er hat die Söhne Jerusalems zum Spott⸗Gelächter gestellt, wegen der Hurereyen in derselben.
+**12.** Und die Erde wird erkennen, daß alle deine Gerichte recht sind, o GOtt! Er hat die Söhne Jerusalems zum Spott-Gelächter gestellt, wegen der Hurereyen in derselben.
 
 **13.** Ein ieder der verkehrt wandelt, der gehet einher gegen die Sonne: sie machten einen Spott aus ihren Sünden.
 
@@ -9380,7 +9380,7 @@ Und als er mit seinen Reden fertig war, sprach er: Ich befehle euch, meine Kinde
 
 **7.** Die Wahrheit der Gerechten ist bey GOtt ihrem Heyland: In dem Hause des Gerechten wird nicht Sünde auf Sünde wohnen.
 
-**8.** Der Gerechte durch⸗ und untersuchet allezeit sein Haus, daß er die Ungerechtigkeit in seiner Uebertretung wegnehme (und ausrotte).
+**8.** Der Gerechte durch- und untersuchet allezeit sein Haus, daß er die Ungerechtigkeit in seiner Uebertretung wegnehme (und ausrotte).
 
 **9.** Er hat seine Seele versöhnet (und gereiniget) von der Unwissenheit (die den Irrthum liebet und aller Verkehrtheit des Verstandes) mit Fasten und Demüthigung.
 
@@ -9416,11 +9416,11 @@ Und als er mit seinen Reden fertig war, sprach er: Ich befehle euch, meine Kinde
 
 **7.** Reiß heraus, o GOtt, die in Heucheley leben mit den Heiligen, in der Verderbniß des Fleisches, und durch Armuth (und Mangel) ihr Leben.
 
-**8.** Offenbahre o GOtt die Wercke der Menschen⸗gefälligen Menschen, mit Auslachen und Verspottung ihrer Wercke.
+**8.** Offenbahre o GOtt die Wercke der Menschen-gefälligen Menschen, mit Auslachen und Verspottung ihrer Wercke.
 
 **9.** So werden die Heiligen das Gericht ihres GOttes rechtfertigen, indem er die Sünder ausrottet und wegnimmt von dem Angesicht des Gerechten.
 
-**10.** Einen Menschen⸗gefälligen, der vom Gesetz redet mit Betrug.
+**10.** Einen Menschen-gefälligen, der vom Gesetz redet mit Betrug.
 
 **11.** Und ihre Augen sind in dem Hause eines Mannes mit dem es wol stehet. Wie eine Schlange löse ihre Weißheit unter einander auf in den Worten der Uebertreter.
 
@@ -9442,7 +9442,7 @@ Und als er mit seinen Reden fertig war, sprach er: Ich befehle euch, meine Kinde
 
 **20.** In der Einsamkeit ohne Kinder seye sein Alter zur Wiederersetzung!
 
-**21.** Das Fleisch der Menschen⸗gefälligen ist von den wilden Thieren zerrissen worden, und die Gebeine der Uebertreter gegen der Sonne mit Unehre.
+**21.** Das Fleisch der Menschen-gefälligen ist von den wilden Thieren zerrissen worden, und die Gebeine der Uebertreter gegen der Sonne mit Unehre.
 
 **22.** Die Raben müssen die Augen der Menschen aushacken, die sich verstellen.
 
@@ -9518,7 +9518,7 @@ Und als er mit seinen Reden fertig war, sprach er: Ich befehle euch, meine Kinde
 
 **4.** Von bösen Gesichtern seiner Träume wird es nicht unruhig gemacht werden.
 
-**5.** Seine Seele ist im Durchgang der Flüsse, und vor Sturmwinden und Ungewitter, Meeres⸗Wellen und Schiffbrüchen, wird er nicht erschrecken.
+**5.** Seine Seele ist im Durchgang der Flüsse, und vor Sturmwinden und Ungewitter, Meeres-Wellen und Schiffbrüchen, wird er nicht erschrecken.
 
 **6.** Er ist aus seinem Schlaf aufgestanden, und hat gepriesen den Namen des HErrn.
 
@@ -9542,11 +9542,11 @@ Und als er mit seinen Reden fertig war, sprach er: Ich befehle euch, meine Kinde
 
 **5.** Indem dein Name in unserer Mitte wohnet, so werden wir Barmhertzigkeit erlangen.
 
-**6.** Und das Heyden⸗Volck wird nichts wider uns vermögen; denn du bist unser Beschirmer.
+**6.** Und das Heyden-Volck wird nichts wider uns vermögen; denn du bist unser Beschirmer.
 
 **7.** Und wir wollen dich anrufen, und du wirst uns erhören.
 
-**8.** Dann du wirst dich über das Geschlecht Israel erbarmen in Ewigkeit, und es nicht von dir ab⸗ (oder zurück⸗) treiben: und wir seynd unter deinem Joch in Ewigkeit, und unter der Geissel deiner Zucht.
+**8.** Dann du wirst dich über das Geschlecht Israel erbarmen in Ewigkeit, und es nicht von dir ab- (oder zurück-) treiben: und wir seynd unter deinem Joch in Ewigkeit, und unter der Geissel deiner Zucht.
 
 **9.** Du bringest uns zur Richtigkeit in der Zeit deiner Hülffe, daß du dich erbarmest über das Haus Jacob, auf den Tag an welchem du es ihnen verkündiget hast.
 
@@ -9554,7 +9554,7 @@ Und als er mit seinen Reden fertig war, sprach er: Ich befehle euch, meine Kinde
 
 *Auf Siege.*
 
-**1.** Trübsal und eine Stimme des Kriegs hat mein Ohr gehöret: einen Trompeten⸗Schall, der von Schlachten und Verderben thönte.
+**1.** Trübsal und eine Stimme des Kriegs hat mein Ohr gehöret: einen Trompeten-Schall, der von Schlachten und Verderben thönte.
 
 **2.** Eine Stimme vieles Volcks, wie eines sehr starken Windes, wie ein Sturmwetter vieles Feurs, das durch die Wüste getrieben wird.
 
@@ -9734,7 +9734,7 @@ Und als er mit seinen Reden fertig war, sprach er: Ich befehle euch, meine Kinde
 
 **3.** Seine Nachbarschafft (weiß und erfähret, wie sein Thun darin bestehe,) die Häuser zu erfüllen mit lügenhaffter Zunge. Rotte aus (o GOtt) die Bäume der brennenden Frölichkeit des Uebertreters!
 
-**4.** Verwirre die ungerechten Häuser im Krieg mit ohrenbläserischen Lippen! Entferne o GOtt von den Unschuldigen den Feur⸗Zeug!
+**4.** Verwirre die ungerechten Häuser im Krieg mit ohrenbläserischen Lippen! Entferne o GOtt von den Unschuldigen den Feur-Zeug!
 
 **5.** In der Feurflamme müsse die ohrenbläserische Zunge zugrundgehen vor den Heiligen!
 
@@ -9910,7 +9910,7 @@ Und als er mit seinen Reden fertig war, sprach er: Ich befehle euch, meine Kinde
 
 **25.** Reinige Jerusalem von den Heyden, die im Verderben es zertreten, in Weißheit, in Gerechtigkeit.
 
-**26.** Treibe die Sünder aus von dem Erbtheil: zerreibe den Hochmuth der Sünder; wie Töpffers⸗Gefässe zerbreche (oder zerschmeisse) mit einem eisernen Stecken alles was sie sind (oder worauf sie bestehen).
+**26.** Treibe die Sünder aus von dem Erbtheil: zerreibe den Hochmuth der Sünder; wie Töpffers-Gefässe zerbreche (oder zerschmeisse) mit einem eisernen Stecken alles was sie sind (oder worauf sie bestehen).
 
 **27.** Verderbe die ungerechten Heyden durch das Wort seines Mundes in seiner Predigt, daß die Heyden fliehen vor seinem Angesicht, und überzeuge die Sünder in dem Wort ihres Hertzens.
 
@@ -9972,7 +9972,7 @@ Und als er mit seinen Reden fertig war, sprach er: Ich befehle euch, meine Kinde
 
 **3.** Deine Ohren werden hören auf das Bitten des Armen in der Hoffnung: Deine Gerichte sind über die gantze Erde mit Barmhertzigkeit.
 
-**4.** Und deine Liebe ist über den Samen Abrahams, die Söhne Israels: Deine Zucht ist über uns wie über einen erst⸗ und eingebohrnen Sohn.
+**4.** Und deine Liebe ist über den Samen Abrahams, die Söhne Israels: Deine Zucht ist über uns wie über einen erst- und eingebohrnen Sohn.
 
 **5.** Daß du eine gehorsame Seele abwendest von der Sünde in Unwissenheit.
 
@@ -9996,9 +9996,9 @@ Und als er mit seinen Reden fertig war, sprach er: Ich befehle euch, meine Kinde
 
 ## Die Epistel Christi an Abgarum
 
-### Abschrifft des Briefs geschrieben von dem König oder Lands⸗Herrn Abgaro an JEsum, und nach Jerusalem gesandt durch den Boten Ananiam.
+### Abschrifft des Briefs geschrieben von dem König oder Lands-Herrn Abgaro an JEsum, und nach Jerusalem gesandt durch den Boten Ananiam.
 
-Abgarus, ein Sohn Uchami, der Edessenische Lands⸗Herr, JEsu dem guten Heyland, der in den Oertern Jerusalems erschienen ist, alles Wolergehen. Mir ist von dir und deinen Curen berichtet worden, daß solches ohne Artzneymittel oder Kräuter durch dich geschehe, und daß du nur mit dem Wort die Blinden sehend, die Lahmen gehend, und die Aussätzigen rein machest, die unreinen Geister austreibest, und die mit langwierigen Kranckheiten zu thun haben gesund machest, auch die Todten auferweckest. Indem ich nun dieses alles von dir gehöret, hab ich in meinem Gemüth den Schluß gemacht, eines von den beyden müßte seyn: entweder daß du GOtt seyest, und um diese Sachen auszurichten vom Himmel herab gekommen; oder daß du GOttes Sohn seyest, weil du diese Sachen thust. Dahero wollte ich durch Schreiben dich ersuchen, daß du dich die Mühe nicht verdriessen lassen wollest zu mir zu kommen, und meine Kranckheit, womit ich schon lang behafftet bin, zu heylen. Wie ich dann auch das vernommen, daß die Juden wider dich murren, und dir nachzustellen vorhaben. Nun hab ich zwar eine kleine Stadt: sie ist aber doch so wol geordnet, daß sie beyden kan genugsam seyn.
+Abgarus, ein Sohn Uchami, der Edessenische Lands-Herr, JEsu dem guten Heyland, der in den Oertern Jerusalems erschienen ist, alles Wolergehen. Mir ist von dir und deinen Curen berichtet worden, daß solches ohne Artzneymittel oder Kräuter durch dich geschehe, und daß du nur mit dem Wort die Blinden sehend, die Lahmen gehend, und die Aussätzigen rein machest, die unreinen Geister austreibest, und die mit langwierigen Kranckheiten zu thun haben gesund machest, auch die Todten auferweckest. Indem ich nun dieses alles von dir gehöret, hab ich in meinem Gemüth den Schluß gemacht, eines von den beyden müßte seyn: entweder daß du GOtt seyest, und um diese Sachen auszurichten vom Himmel herab gekommen; oder daß du GOttes Sohn seyest, weil du diese Sachen thust. Dahero wollte ich durch Schreiben dich ersuchen, daß du dich die Mühe nicht verdriessen lassen wollest zu mir zu kommen, und meine Kranckheit, womit ich schon lang behafftet bin, zu heylen. Wie ich dann auch das vernommen, daß die Juden wider dich murren, und dir nachzustellen vorhaben. Nun hab ich zwar eine kleine Stadt: sie ist aber doch so wol geordnet, daß sie beyden kan genugsam seyn.
 
 ### Abschrifft der Antwort, die JEsus zurückgeschrieben an Abgarum durch den Läuffer Ananiam.
 
@@ -10024,7 +10024,7 @@ Selig bist du, Abgare, daß du an mich geglaubet hast, da du mich doch nicht ges
 
 **8.** Es ergrieff mich unlängst meine Mutter / der H. Geist / am Wirbel meines Haupts / und führte mich auf den hohen Berg Thabor. Das führet Origenes und Hieronymus an als Worte des HErrn, die dann auf den Berg seiner Verklärung Matth. 17, 1. 2. mögen geschehen haben.
 
-**9.** So ihr nicht werdet die Rechte wie die Lincke und die Lincke wie die Rechte machen; deßgleichen das Obere wie das Untere / und das Vordere wie das Hintere: so werdet ihr das Reich GOttes nicht schauen. Der einfältige Kinder⸗Sinn weiß weder Lincks noch Rechts: den hat Christus sehr recommendirt im Evangelio, Matth. 18, 3. Luc. 18, 17. und eben das wird hier gemeynt und Geheimniß⸗weise ausgesprochen; findet sich aber als ein Ausspruch Christi in der Schrifft von dem Leiden des Apostels Petri / die dem Lino zugeschrieben wird.
+**9.** So ihr nicht werdet die Rechte wie die Lincke und die Lincke wie die Rechte machen; deßgleichen das Obere wie das Untere / und das Vordere wie das Hintere: so werdet ihr das Reich GOttes nicht schauen. Der einfältige Kinder-Sinn weiß weder Lincks noch Rechts: den hat Christus sehr recommendirt im Evangelio, Matth. 18, 3. Luc. 18, 17. und eben das wird hier gemeynt und Geheimniß-weise ausgesprochen; findet sich aber als ein Ausspruch Christi in der Schrifft von dem Leiden des Apostels Petri / die dem Lino zugeschrieben wird.
 
 **10.** Eine der grösesten Sünden ist / wer seines Bruders Geist betrübet. Das findet sich bey Hieronymo, und kommt überein mit Matth. 18, 6. Röm. 14, 13. Ephes. 4, 30-32.
 
@@ -10038,7 +10038,7 @@ Selig bist du, Abgare, daß du an mich geglaubet hast, da du mich doch nicht ges
 
 **15.** Zu Luc. 24, 41. 42. gehöret die anmerckliche Begebenheit mit Jacobo, welche die Alten aus dem Evangelio an die Hebräer anführen: Der HErr aber / nachdem des Priesters Knecht die Leinwad (des Grabes) empfangen hatte / gieng hin zu Jacobo (dem Kleinern, Alfäi Sohn,) und erschien ihm. Denn Jacobus hatte geschworen / er wolle nicht eher Brod essen / von dem an da er den Kelch des HErrn getruncken / bis er ihn habe gesehen von den Todten auferstanden. -- -- Darauf sprach der HErr: Bringet einen Tisch und Brod her! -- -- Und er nahm das Brod / danckte und brachs / und gabs Jacobo / der da heisset Just / und sprach zu ihm: Mein Bruder / iß dein Brod; denn des Menschen Sohn ist von den Todten auferstanden.
 
-**16.** Beym Irenæo findet sich von dem Kirchen⸗Garten und rechten Weinberg Joh. 15. wie derselbe in dem Reich Christi grünen und blühen werde, folgender geheime Ausspruch des HErrn: Es gedencken die Eltesten (Polycarpus und Papias, dessen Jünger Hieronymus epist. 29. ad Theodor. Irenæum nennt,) welche Johannem, den Jünger des HErrn, gesehen, daß sie von ihm gehöret, wie der HErr von jenen Zeiten seines Reichs gelehret und bezeuget habe: Es kommen die Tage / in welchen Weinstöcke wachsen werden / die zehen⸗tausend Reben haben / und iegliche Rebe zehen⸗tausend Zweige / und ieder Zweig zehen⸗tausend Reblein / und iedes Reblein zehen⸗tausend Trauben / und iede Traube zehen⸗tausend Beerlein / und iedes Beerlein / wenn mans wird auspressen / wird 25 Maß Wein geben; und so iemand von den Heiligen eine von diesen Trauben wird lesen wollen / wird die andere schreyen: Ich bin eine bessere Traube; nimm mich / und lobe durch mich den HErrn. Deßgleichen wird ein Weitzenkorn zehen⸗tausend Aehren zeugen / und iede Aehre zehen⸗tausend Körner / und iedes Korn wird 10 Pfund reines Semmelmähls geben. Also wirds mit allen Obstfrüchten und Saat und Kraut bewandt seyn. Und alle Thiere / welche solche Früchte der (neuen) Erde geniessen werden / die werden unter einander friedsam und vertraulich leben / und denen Menschen mit aller Unterthänigkeit gehorsam seyn. Dieses hat Papias, (fähret Irenæus fort) Johannis Jünger und Polycarpi Camerad (oder Hausgenoß, wie es andere geden,) als ein glaubhaffter alter Zeuge, schrifftlich nachgelassen, in seinem 4ten Buch; der hinzufüget und spricht: Dieses ist denen Glaubigen glaublich. Judas aber der Verräther war unglaubig, und fragte: Wie wird der HErr aber solche Fruchtbarkeit zuwegenbringen können? welchem der HErr zur Antwort gab: Die dazu gelangen / die werdens sehen. (Offend. 22, 1. 2.)
+**16.** Beym Irenæo findet sich von dem Kirchen-Garten und rechten Weinberg Joh. 15. wie derselbe in dem Reich Christi grünen und blühen werde, folgender geheime Ausspruch des HErrn: Es gedencken die Eltesten (Polycarpus und Papias, dessen Jünger Hieronymus epist. 29. ad Theodor. Irenæum nennt,) welche Johannem, den Jünger des HErrn, gesehen, daß sie von ihm gehöret, wie der HErr von jenen Zeiten seines Reichs gelehret und bezeuget habe: Es kommen die Tage / in welchen Weinstöcke wachsen werden / die zehen-tausend Reben haben / und iegliche Rebe zehen-tausend Zweige / und ieder Zweig zehen-tausend Reblein / und iedes Reblein zehen-tausend Trauben / und iede Traube zehen-tausend Beerlein / und iedes Beerlein / wenn mans wird auspressen / wird 25 Maß Wein geben; und so iemand von den Heiligen eine von diesen Trauben wird lesen wollen / wird die andere schreyen: Ich bin eine bessere Traube; nimm mich / und lobe durch mich den HErrn. Deßgleichen wird ein Weitzenkorn zehen-tausend Aehren zeugen / und iede Aehre zehen-tausend Körner / und iedes Korn wird 10 Pfund reines Semmelmähls geben. Also wirds mit allen Obstfrüchten und Saat und Kraut bewandt seyn. Und alle Thiere / welche solche Früchte der (neuen) Erde geniessen werden / die werden unter einander friedsam und vertraulich leben / und denen Menschen mit aller Unterthänigkeit gehorsam seyn. Dieses hat Papias, (fähret Irenæus fort) Johannis Jünger und Polycarpi Camerad (oder Hausgenoß, wie es andere geden,) als ein glaubhaffter alter Zeuge, schrifftlich nachgelassen, in seinem 4ten Buch; der hinzufüget und spricht: Dieses ist denen Glaubigen glaublich. Judas aber der Verräther war unglaubig, und fragte: Wie wird der HErr aber solche Fruchtbarkeit zuwegenbringen können? welchem der HErr zur Antwort gab: Die dazu gelangen / die werdens sehen. (Offend. 22, 1. 2.)
 
 **17.** Ueber die Frage, die einige an den HErrn nach seiner Auferstehung gethan, welche Apost. Gesch. 1, 6. 7. nebst der Antwort befindlich, geben Clemens Romanus und Clemens Alexandrinus auch noch andere nähere und weitere Nachrichten. Da der HErr selbst auch so von iemand gefragt wurde, wann sein Reich kommen würde; habe er zur Antwort gegeben: Wenn zwey Dinge eins seyn werden / (Joh. 10, 16.) und das Aeussere seyn wird wie das Innere / und das Männliche mit dem Weiblichen / so daß weder Mann noch Weib sey. (Luc. 20, 35. 36.) Als nun Salome fragte: Wenn wird denn das geschehen, davon geredet worden? so antwortete der HErr: Wenn ihr das Kleid der Schande (oder die angezogene Schanddecke, 1. Mos. 2, 25. c. 3, 21.) werdet untertreten haben / und wenn zwey eins seyn werden / und der Mann bey dem Weib / doch weder Mann noch Weib. Eben die Salome (welcher in dem Evangelio Marc. 15, 40. c. 16, 1. gedacht wird) soll auch die Frage gethan haben; wie lang die Menschen noch sterben würden? da ihr dann der HErr zur Antwort gegeben: Solange ihr Weibsleute gebähren werdet. Als sie nun sagte: So hab ich dann wol gethan / daß ich nicht gebohren habe! gab der HErr zur Antwort: Iß von allerley Kraut; was aber Bitterkeit in sich hat / das sollt du nicht essen.
 
@@ -10058,13 +10058,13 @@ Es war aber der grose Tag des HErrn herzugekommen, und die Söhne Israels opffer
 
 *Anna / der Jungfrau Maria Mutter / trauret / und bitter GOtt um Fruchtbarkeit.*
 
-Anna aber, sein Eheweib, hatte doppelte Betrübniß und zwiefache Angst, und sprach: Ich muß (ietzt) meine Widwenschafft betrauren, und auch meine Unfruchtbarkeit beweynen! Es kam aber der grose (Sabbath⸗)Tag des HErrn; da sprach Judith ihre Magd zu ihr: Wie lang willt du deine Seele ängstigen! Der (Fest⸗)Tag des HErrn hat sich eingefunden, da dir nicht erlaubt ist zu trauren. Nimm davor diesen Hauptschmuck, welchen mir die Frau des Wercks gegeben hat, und ziere dein Haupt damit: denn mir ist nicht erlaubt solchen aufzubinden (oder zu tragen), dieweil ich deine Magd bin; du aber hast eine königliche Eigenschafft. Und Anna sprach: Gehe weg von mir; dann ich will solches nicht thun: GOtt aber hat mich sehr gedemüthiget. (Siehe zu,) daß dir nicht etwa iemand Arglistiges dieses gegeben habe, und du kommest mich deiner Sünde theilhafftig zu machen! Da antwortete ihr die Magd Judith: Was soll ich dir wünschen? Mag ich dir auch wol ein groseres (Uebel) wünschen (als Unfruchtbarkeit), weil du meiner Stimme kein Gehör gibst? Denn GOtt hat deine Gebährmutter (mit Recht) verschlossen, daß er dir keine Frucht (oder Sohn) in Israel gibt! Und Anna wurde sehr betrübt: doch legte sie ihre Traur⸗Kleider ab, und schmückte ihr Haupt, und zog ihre beste Hochzeit⸗Kleider an, und gieng um 9 (oder nachmittag um 3) Uhr hinab in den Garten spatziren; und indem sie einen Lorbeerbaum sahe, setzte sie sich unter denselben, und behtete zum HErrn ihrem GOtt, und sprach: O GOtt meiner Väter segne mich und erhöre mich, gleichwie du die Gebährmutter der Sara gesegnet, und ihr einen Sohn, den Isaac, gegeben hast!
+Anna aber, sein Eheweib, hatte doppelte Betrübniß und zwiefache Angst, und sprach: Ich muß (ietzt) meine Widwenschafft betrauren, und auch meine Unfruchtbarkeit beweynen! Es kam aber der grose (Sabbath-)Tag des HErrn; da sprach Judith ihre Magd zu ihr: Wie lang willt du deine Seele ängstigen! Der (Fest-)Tag des HErrn hat sich eingefunden, da dir nicht erlaubt ist zu trauren. Nimm davor diesen Hauptschmuck, welchen mir die Frau des Wercks gegeben hat, und ziere dein Haupt damit: denn mir ist nicht erlaubt solchen aufzubinden (oder zu tragen), dieweil ich deine Magd bin; du aber hast eine königliche Eigenschafft. Und Anna sprach: Gehe weg von mir; dann ich will solches nicht thun: GOtt aber hat mich sehr gedemüthiget. (Siehe zu,) daß dir nicht etwa iemand Arglistiges dieses gegeben habe, und du kommest mich deiner Sünde theilhafftig zu machen! Da antwortete ihr die Magd Judith: Was soll ich dir wünschen? Mag ich dir auch wol ein groseres (Uebel) wünschen (als Unfruchtbarkeit), weil du meiner Stimme kein Gehör gibst? Denn GOtt hat deine Gebährmutter (mit Recht) verschlossen, daß er dir keine Frucht (oder Sohn) in Israel gibt! Und Anna wurde sehr betrübt: doch legte sie ihre Traur-Kleider ab, und schmückte ihr Haupt, und zog ihre beste Hochzeit-Kleider an, und gieng um 9 (oder nachmittag um 3) Uhr hinab in den Garten spatziren; und indem sie einen Lorbeerbaum sahe, setzte sie sich unter denselben, und behtete zum HErrn ihrem GOtt, und sprach: O GOtt meiner Väter segne mich und erhöre mich, gleichwie du die Gebährmutter der Sara gesegnet, und ihr einen Sohn, den Isaac, gegeben hast!
 
 ### Das III. Capitel
 
 *Sie beklaget ihre Unfruchtbarkeit.*
 
-Wie sie nun also (betend) gen Himmel sahe, ward sie in dem Lorbeerbaum eines Spatzen⸗Nests gewahr, da heulete sie in sich selbst und sprach: Weh mir! (wem mag ich vergleichen?) wer hat mich gezeuget? was für eine Mutter hat mich hervorgebracht? daß ich so ein Fluch worden bin vor den Kindern Israel, und sie mich schmähen und verhöhnen in (und verstossen aus) dem Tempel meines GOttes. Weh mir! wem bin ich gleich worden? Ich kan mich nicht vergleichen mit den Thieren der Erde; denn solche sind fruchtbar vor deinem Angesicht, o HErr. Wehe mir! wem bin ich zu vergleichen? Ich bin doch auch diesen Wassern nicht zu vergleichen: denn auch selbst die Wasser sind fruchtbar vor dir o HErr! Weh mir! wem soll ich mich vergleichen? Ich darff mich doch auch dieser Erde nicht vergleichen: denn die Erde bringet ihre Früchte hervor, und preiset dich o HErr!
+Wie sie nun also (betend) gen Himmel sahe, ward sie in dem Lorbeerbaum eines Spatzen-Nests gewahr, da heulete sie in sich selbst und sprach: Weh mir! (wem mag ich vergleichen?) wer hat mich gezeuget? was für eine Mutter hat mich hervorgebracht? daß ich so ein Fluch worden bin vor den Kindern Israel, und sie mich schmähen und verhöhnen in (und verstossen aus) dem Tempel meines GOttes. Weh mir! wem bin ich gleich worden? Ich kan mich nicht vergleichen mit den Thieren der Erde; denn solche sind fruchtbar vor deinem Angesicht, o HErr. Wehe mir! wem bin ich zu vergleichen? Ich bin doch auch diesen Wassern nicht zu vergleichen: denn auch selbst die Wasser sind fruchtbar vor dir o HErr! Weh mir! wem soll ich mich vergleichen? Ich darff mich doch auch dieser Erde nicht vergleichen: denn die Erde bringet ihre Früchte hervor, und preiset dich o HErr!
 
 ### Das IV. Capitel
 
@@ -10076,7 +10076,7 @@ Und siehe der Engel des HErrn stund darbey, und sprach zu ihr: Anna, Anna, GOtt 
 
 *Joachim bringet seine Opffer. Anna gebiehret die Maria.*
 
-Den folgenden Morgen aber brachte er seine Opffer⸗Gaben, und sprach bey sich selbst: Wann der HErr mir gnädig ist (oder mich segnen will), so wird mirs das güldene Stirn⸗Blech des Priesters (oder Er wolle mirs durch dasselbe) offenbar machen. Und er sahe nach dem göldenen Stirn⸗Blech des Hohenpriesters, als er zum Altar des HErrn trat: und siehe es ward keine Sünde an demselben gefunden. Und Joachim sprach: Nun weiß ich, daß mir der HErr gnädig ist, und alle meine Sünden weggenommen hat! Und er gieng gerechtfertiget hinab aus dem Tempel des HErrn, und kam in sein Haus. Und bey Anna wurden die 9 Monat (ihrer Schwangerschafft) erfüllt, da sie gebahr, und zur Heb⸗Amm sagte: Was hab ich gebohren? Die antwortete ihr dann: Ein Mägdlein. Und Anna sprach; Der HErr hat meine Seele gros gemacht an diesem Tage! und sie begab sich wieder zur Ruhe (ihr Kind⸗Bett auszuhalten). Als aber die Tage (ihrer Reinigung) erfüllet waren, wurde Anna für rein erkläret nach dem Gesetz, und gab dem Mägdlein ihre Brüste, und nennte dessen Namen Maria.
+Den folgenden Morgen aber brachte er seine Opffer-Gaben, und sprach bey sich selbst: Wann der HErr mir gnädig ist (oder mich segnen will), so wird mirs das güldene Stirn-Blech des Priesters (oder Er wolle mirs durch dasselbe) offenbar machen. Und er sahe nach dem göldenen Stirn-Blech des Hohenpriesters, als er zum Altar des HErrn trat: und siehe es ward keine Sünde an demselben gefunden. Und Joachim sprach: Nun weiß ich, daß mir der HErr gnädig ist, und alle meine Sünden weggenommen hat! Und er gieng gerechtfertiget hinab aus dem Tempel des HErrn, und kam in sein Haus. Und bey Anna wurden die 9 Monat (ihrer Schwangerschafft) erfüllt, da sie gebahr, und zur Heb-Amm sagte: Was hab ich gebohren? Die antwortete ihr dann: Ein Mägdlein. Und Anna sprach; Der HErr hat meine Seele gros gemacht an diesem Tage! und sie begab sich wieder zur Ruhe (ihr Kind-Bett auszuhalten). Als aber die Tage (ihrer Reinigung) erfüllet waren, wurde Anna für rein erkläret nach dem Gesetz, und gab dem Mägdlein ihre Brüste, und nennte dessen Namen Maria.
 
 ### Das VI. Capitel
 
@@ -10114,31 +10114,31 @@ Ihre Eltern giengen dann herab (vom Tempel) mit groser Verwunderung, und lobeten
 
 *Maria wird dem Josef vertrauet.*
 
-Josef aber warff seine Zimmer⸗Axt weg, und gieng aus ihnen entgegen: und da sie sich versammlet hatten, giengen sie hin zu dem Hohenpriester mit ihren Stecken. Als nun der Hohepriester die Stecken von ihnen empfangen hatte, gieng er damit in den Tempel zu beten. Nach geendigtem Gebeht aber nahm er die Stecken, gieng heraus, und gab sie ihnen; und es war kein Zeichen an denselben. Den letzten Stecken aber bekam Josef: und siehe eine Daube kam aus dem Stecken, und flog auf das Haupt Josefs. Da sprach der Hohepriester zu Josef: Du bist durchs göttliche Loos erwählet, die Jungfrau des HErrn in deine Bewahrung zu nehmen. Josef aber widersprach und sagte: Ich habe Söhne und bin bey Jahren; diese aber ist noch gantz jung. (Daher ist zu besorgen,) daß ich vor gantz Israel ein Gelächter werden möge. Da antwortete der Hohepriester dem Josef: Förchte den HErrn deinen GOtt, und gedencke dran, was GOtt gethan hat an Korah, Dathan und Abiram, wie sich die Erde gespalten, und verschlungen wegen ihres Widerspruchs. So förchte nun GOtt o Josef, daß nicht dergleichen auch in deinem Haus geschehe. Da förchtete sich Josef, und nahm dieselbe zu sich in sein Haus. Und Josef sprach zu Maria: Siehe ich habe dich aus dem Tempel des HErrn zu mir genommen, und nun will ich dir mein Haus (allein) überlassen, und hingehen mein Zimmer⸗Handwerck zu treiben (und dann wieder zu dir kommen). Der HErr aber behüte dich!
+Josef aber warff seine Zimmer-Axt weg, und gieng aus ihnen entgegen: und da sie sich versammlet hatten, giengen sie hin zu dem Hohenpriester mit ihren Stecken. Als nun der Hohepriester die Stecken von ihnen empfangen hatte, gieng er damit in den Tempel zu beten. Nach geendigtem Gebeht aber nahm er die Stecken, gieng heraus, und gab sie ihnen; und es war kein Zeichen an denselben. Den letzten Stecken aber bekam Josef: und siehe eine Daube kam aus dem Stecken, und flog auf das Haupt Josefs. Da sprach der Hohepriester zu Josef: Du bist durchs göttliche Loos erwählet, die Jungfrau des HErrn in deine Bewahrung zu nehmen. Josef aber widersprach und sagte: Ich habe Söhne und bin bey Jahren; diese aber ist noch gantz jung. (Daher ist zu besorgen,) daß ich vor gantz Israel ein Gelächter werden möge. Da antwortete der Hohepriester dem Josef: Förchte den HErrn deinen GOtt, und gedencke dran, was GOtt gethan hat an Korah, Dathan und Abiram, wie sich die Erde gespalten, und verschlungen wegen ihres Widerspruchs. So förchte nun GOtt o Josef, daß nicht dergleichen auch in deinem Haus geschehe. Da förchtete sich Josef, und nahm dieselbe zu sich in sein Haus. Und Josef sprach zu Maria: Siehe ich habe dich aus dem Tempel des HErrn zu mir genommen, und nun will ich dir mein Haus (allein) überlassen, und hingehen mein Zimmer-Handwerck zu treiben (und dann wieder zu dir kommen). Der HErr aber behüte dich!
 
 ### Das X. Capitel
 
 *Maria hilfft mit an den heiligen Kleidern des Tempels arbeiten.*
 
-Die Priester aber hielten einen Rath, und sprachen: Laßt uns einen (neuen) Vorhang machen zum Tempel des HErrn. Und der Hohepriester sprach: Berufet mir 7 unbefleckte Jungfrauen von dem Stamm Davids. Und die Diener giengen hin, und brachten die Jungfrauen, und führten dieselben in den Tempel des HErrn ein. Der Hohepriester aber sprach zu ihnen: Suchet (unter euch) aus und bringet mir hieher, welche Gold (oder göldenen Faden) und seidene Kleider und fein Leinwad und wahrhafften Purpur zu nähen weiß. Und Zacharias erinnerte sich von der Maria, daß sie aus dem Stamm Davids war: und er ließ sie rufen, und die Purpur⸗Arbeit fiel ihr durchs Loos zu, und sie gieng (damit) in ihr Haus. Zacharias aber schwieg zur selbigen Zeit, und Samuel ward an seine Statt verordnet, bis Zacharias wieder zu reden anfieng. Maria aber nahm den wahren Purpur und nähete ihn.
+Die Priester aber hielten einen Rath, und sprachen: Laßt uns einen (neuen) Vorhang machen zum Tempel des HErrn. Und der Hohepriester sprach: Berufet mir 7 unbefleckte Jungfrauen von dem Stamm Davids. Und die Diener giengen hin, und brachten die Jungfrauen, und führten dieselben in den Tempel des HErrn ein. Der Hohepriester aber sprach zu ihnen: Suchet (unter euch) aus und bringet mir hieher, welche Gold (oder göldenen Faden) und seidene Kleider und fein Leinwad und wahrhafften Purpur zu nähen weiß. Und Zacharias erinnerte sich von der Maria, daß sie aus dem Stamm Davids war: und er ließ sie rufen, und die Purpur-Arbeit fiel ihr durchs Loos zu, und sie gieng (damit) in ihr Haus. Zacharias aber schwieg zur selbigen Zeit, und Samuel ward an seine Statt verordnet, bis Zacharias wieder zu reden anfieng. Maria aber nahm den wahren Purpur und nähete ihn.
 
 ### Das XI. Capitel
 
 *Maria erhält die englische Botschafft.*
 
-Und sie nahm einen Krug und gieng aus Wasser zu schöpffen. Und siehe da hörete sie eine Stimme zu ihr sagen: Sey gegrüsset du Begnadigte! Der HErr ist mit dir, du Gebenedeyte unter den Weibern! Und sie sahe sich zur Rechten und Lincken um, woher solche Stimme käme: dabey war sie voll Schrecken und Zittern, und gieng so heim in ihr Haus, setzte den Krug nieder, nahm ihre Purpur⸗Arbeit, setzte sich auf ihren Stul nieder, und wirckete. Siehe da stund der Engel des HErrn bey ihr, und sprach: Förchte dich nicht Maria, denn du hast Gnade vor dem HErrn gefunden. Als sie es aber hörte, erwog sie es bey sich selbst, und sprach: Was für ein Gruß ist mir das! Der Engel aber sprach zu ihr: Der HErr ist mit dir, und du wirst schwanger werden! Wie, soll ich, antwortete sie, schwanger werden von dem lebendigen GOtt, und gebähren wie alle Weiber gebähren? Der Engel aber sprach: Nicht also, Maria; sondern der heilige Geist wird über dich kommen, und die Krafft des Höchsten wird dich überschatten: Darum auch das Heilige, das aus dir gebohren wird, ein Sohn des lebendigen GOttes soll genennet werden. Und du sollt seinen Namen JEsus heissen: denn derselbe wird sein Volck erlösen (oder erretten) von ihren Sünden. Und siehe deine Anverwandtin Elisabet hat (gleichfalls) einen Sohn empfangen in ihrem Alter: und diß ist der sechste Monat, darin sie schwanger ist, die unfruchtbar geheissen. Dann bey GOtt wird kein Wort unmöglich fallen (zu erfüllen). Maria aber sprach: Siehe (ich bin) des HErrn Magd, mir geschehe nach deinem Wort!
+Und sie nahm einen Krug und gieng aus Wasser zu schöpffen. Und siehe da hörete sie eine Stimme zu ihr sagen: Sey gegrüsset du Begnadigte! Der HErr ist mit dir, du Gebenedeyte unter den Weibern! Und sie sahe sich zur Rechten und Lincken um, woher solche Stimme käme: dabey war sie voll Schrecken und Zittern, und gieng so heim in ihr Haus, setzte den Krug nieder, nahm ihre Purpur-Arbeit, setzte sich auf ihren Stul nieder, und wirckete. Siehe da stund der Engel des HErrn bey ihr, und sprach: Förchte dich nicht Maria, denn du hast Gnade vor dem HErrn gefunden. Als sie es aber hörte, erwog sie es bey sich selbst, und sprach: Was für ein Gruß ist mir das! Der Engel aber sprach zu ihr: Der HErr ist mit dir, und du wirst schwanger werden! Wie, soll ich, antwortete sie, schwanger werden von dem lebendigen GOtt, und gebähren wie alle Weiber gebähren? Der Engel aber sprach: Nicht also, Maria; sondern der heilige Geist wird über dich kommen, und die Krafft des Höchsten wird dich überschatten: Darum auch das Heilige, das aus dir gebohren wird, ein Sohn des lebendigen GOttes soll genennet werden. Und du sollt seinen Namen JEsus heissen: denn derselbe wird sein Volck erlösen (oder erretten) von ihren Sünden. Und siehe deine Anverwandtin Elisabet hat (gleichfalls) einen Sohn empfangen in ihrem Alter: und diß ist der sechste Monat, darin sie schwanger ist, die unfruchtbar geheissen. Dann bey GOtt wird kein Wort unmöglich fallen (zu erfüllen). Maria aber sprach: Siehe (ich bin) des HErrn Magd, mir geschehe nach deinem Wort!
 
 ### Das XII. Capitel
 
 *Maria wird allenthalben gesegnet / und besuchet Elisabet.*
 
-Nachdem sie nun den Purpur verfertiget hatte, brachte sie ihn hin zum Hohenpriester. Und der Hohepriester segnete sie, und sprach: O Maria, GOtt der HErr wird deinen Namen gros machen, und du wirst gesegnet seyn unter allen Geschlechtern der Erde! Maria aber freuete sich, und gieng hin zu Elisabet ihrer Anverwandtin, und klopffte an die Thür. Und als es Elisabet hörete, lief sie herzu, that ihr auf, (empfieng und) segnete sie, und sprach: Woher kommt mir das, daß die Mutter meines HErrn zu mir kommt? Denn siehe wie dein Gruß mir zu Ohren kam, da hüpffete was in mir ist, und segnete dich. Der Maria aber waren die Geheimnisse verborgen, die der Ertz⸗Engel Gabriel zu ihr geredet hatte. Und sie sahe auf gen Himmel, und sprach: O HERR, wer bin ich, daß mich alle Geschlechter auf Erden selig preisen (oder preisen sollen, wie der Engel gesagt hat)? Sie ward aber von Tag zu Tag schwerers Leibes, und kam so (wieder) in ihr Haus voll Furcht (und Scham), und verbarg sich vor den Kindern Israels. Sie war aber 14 Jahr alt, als sich diese Geheimnisse zutrugen.
+Nachdem sie nun den Purpur verfertiget hatte, brachte sie ihn hin zum Hohenpriester. Und der Hohepriester segnete sie, und sprach: O Maria, GOtt der HErr wird deinen Namen gros machen, und du wirst gesegnet seyn unter allen Geschlechtern der Erde! Maria aber freuete sich, und gieng hin zu Elisabet ihrer Anverwandtin, und klopffte an die Thür. Und als es Elisabet hörete, lief sie herzu, that ihr auf, (empfieng und) segnete sie, und sprach: Woher kommt mir das, daß die Mutter meines HErrn zu mir kommt? Denn siehe wie dein Gruß mir zu Ohren kam, da hüpffete was in mir ist, und segnete dich. Der Maria aber waren die Geheimnisse verborgen, die der Ertz-Engel Gabriel zu ihr geredet hatte. Und sie sahe auf gen Himmel, und sprach: O HERR, wer bin ich, daß mich alle Geschlechter auf Erden selig preisen (oder preisen sollen, wie der Engel gesagt hat)? Sie ward aber von Tag zu Tag schwerers Leibes, und kam so (wieder) in ihr Haus voll Furcht (und Scham), und verbarg sich vor den Kindern Israels. Sie war aber 14 Jahr alt, als sich diese Geheimnisse zutrugen.
 
 ### Das XIII. Capitel
 
 *Josef kommt heim / und findet die Jungfrau Maria schwanger.*
 
-Im sechsten Monat ihrer Schwangerschafft aber siehe da kam Josef (heim) von seinem Bau⸗Werck; und wie er in sein Haus kam, fand er die Jungfrau hohes Leibes. Und er schlug sein Angesicht nieder, (warff sich auf die Erde nieder, und that täglich,) und sprach: Mit was für einem Angesicht darff ich den HErrn meinen GOtt anschauen! Was soll ich aber sagen von diesem Mägdlein, da ich sie als eine Jungfrau aus dem Tempel des HErrn meines GOttes angenommen, und sie nicht bewahret habe? Wer hat mich hintergangen? Wer hat solch Uebel in meinem Hause verübet, und die Jungfrau gefangen von mir abgeführt und geschändet? Ist nicht an mir wiederholet die Geschicht Adams? Denn in der Stunde seiner Herrlichkeit kam die Schlange daher, und fand die Eva allein, und verführte (oder betrog) dieselbe. (Wahrlich) eben dergleichen ist auch mir begegnet! Und Josef stund auf von dem Boden, (auf den er sich vor Betrübniß niedergeworffen hatte,) rief sie, und sprach: Warum hast du, vor die GOtt so besonders sorgte, das gethan (und des HErrn deines GOttes vergessen)? Warum hast du deine Seele so erniedriget, die du in dem Allerheiligsten bist auferzogen worden, und aus der Hand des Engels Brod bekommen hast? Sie aber weynete bitterlich, und sprach: Ich bin rein, und habe keinen Mann erkannt. Josef aber sprach zu ihr: Woher ist denn das, was du im Leibe hast? Und Maria antwortete: So wahr der HErr mein GOtt lebet, ich weiß es nicht, woher das ist das in mir ist!
+Im sechsten Monat ihrer Schwangerschafft aber siehe da kam Josef (heim) von seinem Bau-Werck; und wie er in sein Haus kam, fand er die Jungfrau hohes Leibes. Und er schlug sein Angesicht nieder, (warff sich auf die Erde nieder, und that täglich,) und sprach: Mit was für einem Angesicht darff ich den HErrn meinen GOtt anschauen! Was soll ich aber sagen von diesem Mägdlein, da ich sie als eine Jungfrau aus dem Tempel des HErrn meines GOttes angenommen, und sie nicht bewahret habe? Wer hat mich hintergangen? Wer hat solch Uebel in meinem Hause verübet, und die Jungfrau gefangen von mir abgeführt und geschändet? Ist nicht an mir wiederholet die Geschicht Adams? Denn in der Stunde seiner Herrlichkeit kam die Schlange daher, und fand die Eva allein, und verführte (oder betrog) dieselbe. (Wahrlich) eben dergleichen ist auch mir begegnet! Und Josef stund auf von dem Boden, (auf den er sich vor Betrübniß niedergeworffen hatte,) rief sie, und sprach: Warum hast du, vor die GOtt so besonders sorgte, das gethan (und des HErrn deines GOttes vergessen)? Warum hast du deine Seele so erniedriget, die du in dem Allerheiligsten bist auferzogen worden, und aus der Hand des Engels Brod bekommen hast? Sie aber weynete bitterlich, und sprach: Ich bin rein, und habe keinen Mann erkannt. Josef aber sprach zu ihr: Woher ist denn das, was du im Leibe hast? Und Maria antwortete: So wahr der HErr mein GOtt lebet, ich weiß es nicht, woher das ist das in mir ist!
 
 ### Das XIV. Capitel
 
@@ -10154,9 +10154,9 @@ Und Annas der Schrifftgelehrte kam, und sprach zu Josef: Warum bist du nicht bey
 
 ### Das XVI. Capitel
 
-*Sie trincken beyde das bittere Eifer⸗Wasser / und werden absolvirt.*
+*Sie trincken beyde das bittere Eifer-Wasser / und werden absolvirt.*
 
-Und der Hohepriester sprach: Gib die Jungfrau wieder, die du aus dem Tempel des HErrn bekommen hast. Und als Josef sehr ins Weynen gerieth, da sprach der Hohepriester zu ihm: Ich will euch das (bittere) Straf⸗Wasser des HErrn zu trincken geben, so wird er eure Sünden offenbahren vor euren Augen. Und der Hohepriester nahm (das Wasser), und gabs dem Josef (zuerst) zu trincken, und sandte ihn auf das Gebirge, und er kam wieder unversehrt zurück. (Deßgleichen gab er auch der Maria zu trincken, und hieß sie auch auf den Berg steigen, und auch dieselbe kam unversehrt wieder.) Da verwunderte sich alles Volck, daß keine Sünde an ihnen gefunden wurde; und der Hohepriester sprach: Weil der HErr eure Sünde nicht geoffenbahret hat, so richte ich euch auch nicht. Und er sprach sie los. Josef aber nahm die Maria zu sich, gieng frölich mit ihr nach Haus, und lobete den GOtt Israels.
+Und der Hohepriester sprach: Gib die Jungfrau wieder, die du aus dem Tempel des HErrn bekommen hast. Und als Josef sehr ins Weynen gerieth, da sprach der Hohepriester zu ihm: Ich will euch das (bittere) Straf-Wasser des HErrn zu trincken geben, so wird er eure Sünden offenbahren vor euren Augen. Und der Hohepriester nahm (das Wasser), und gabs dem Josef (zuerst) zu trincken, und sandte ihn auf das Gebirge, und er kam wieder unversehrt zurück. (Deßgleichen gab er auch der Maria zu trincken, und hieß sie auch auf den Berg steigen, und auch dieselbe kam unversehrt wieder.) Da verwunderte sich alles Volck, daß keine Sünde an ihnen gefunden wurde; und der Hohepriester sprach: Weil der HErr eure Sünde nicht geoffenbahret hat, so richte ich euch auch nicht. Und er sprach sie los. Josef aber nahm die Maria zu sich, gieng frölich mit ihr nach Haus, und lobete den GOtt Israels.
 
 ### Das XVII. Capitel
 
@@ -10166,7 +10166,7 @@ Es ließ aber der Kayser Augustus (durch sein gantzes Reich) einen Befehl ausgeh
 
 ### Das XVIII. Capitel
 
-*Maria gebiehret in einer Höle am Weg gen Bethlehem. Wunder⸗Zeichen dabey.*
+*Maria gebiehret in einer Höle am Weg gen Bethlehem. Wunder-Zeichen dabey.*
 
 Er fand aber daselbst eine Höle, dahinein führte er sie; und er hinterließ sie und seine Söhne in der Höle, und gieng hin eine Hebräische Hebamme in dem Land Bethlehem aufzusuchen. Wie ich aber (spricht Josef) so gieng, sahe ich in die Höhe, und die Lufft war wie erstarret, daß die Vögel des Himmels am Flügen verhindert wurden. Und als ich auf die Erde sahe, so sahe ich einen Tisch gedeckt, und die Arbeiter dran sitzen, und sie hatten ihre Hände auf dem Tisch: die aber essen sollten und wollten, assen doch nicht -- -- und die dem Mund was anboten, die brachten ihm doch nichts zu; sondern aller ihre Angesichter waren in die Höhe gerichtet. Und ich sahe Schafe treiben, und die Schafe stunden still. Und der Hirt hub seine Hand auf, sie zu schlagen, und seine Hand stund über sich in die Höhe. Und ich sahe in den Bach des Flusses, und sahe die Böcke mit ihren Mäulern (zwar) auf dem Wasser liegen, aber nicht trincken. (So erstarret war alles.)
 
@@ -10174,23 +10174,23 @@ Er fand aber daselbst eine Höle, dahinein führte er sie; und er hinterließ si
 
 *Josef findet eine Hebamme / die führet er zur Höle / wo Maria im Wunder gebohren.*
 
-Und siehe ein Weib kam vom Gebirge herab, die sprach zu Josef: Mensch, wo willt du hin? Und er sprach zu ihr: Ich suche eine Hebräische Hebamm. Sie aber sprach zu ihm: Bist du aus Israel? und er antwortete: Ja. Sie aber sprach: Wo ist die Kindbetterin? Er antwortete: Dort in jener Höle, und sie ist mir verlobet. Die Hebamm aber sprach: Ist sie nicht dein Weib? Josef antwortete: Sie ist nicht mein Weib, sondern es ist Maria, die in dem Allerheiligsten erzogen worden, in dem Haus des HErrn. Ich aber habe sie durchs Loos erhalten, und sie hat ihre Empfängniß von dem H. Geist. Und die Hebamm sprach: Ist das wahr? Und er sprach zu ihr: Komm und siehe es! Und die Hebamm gieng mit ihm, und stund still an der Höle: und siehe eine helle Wolcke überschattete die Höle! Und die Hebamm sprach: Meine Seele wird heute gros gemacht, weil meine Augen Wunder⸗Dinge sehen, und daß dem Israel das Heyl gebohren ist! Auf einmal aber wurde aus derselbigen Wolcke ein groses Licht in der Höle, also daß es ihre Augen nicht ertragen mogten. Allmählig aber verlohr sich das Licht, bis man das Kindlein sehen konte, welches die Brust von seiner Mutter Maria empfieng. Und die Hebamm rief und sprach: Wie gros ist (mir) dieser Tag, da meine Augen diß neue Wunder gesehen haben! Und als die Hebamm aus der Höle herausgieng, begegnete ihr die Salome, und die Hebamm sprach zu ihr: O Salome, Salome! ich muß dir ein neues Wunder erzehlen! Eine Jungfrau hat gebohren, welches ihre Natur (oder Beschaffenheit ja) nicht zugibt! Salome aber sprach: So wahr der HErr mein GOtt lebet, wann ich nicht ihre Natur werde beobachtet (oder untersuchet) haben, so glaube ichs nicht, daß eine Jungfrau gebohren habe!
+Und siehe ein Weib kam vom Gebirge herab, die sprach zu Josef: Mensch, wo willt du hin? Und er sprach zu ihr: Ich suche eine Hebräische Hebamm. Sie aber sprach zu ihm: Bist du aus Israel? und er antwortete: Ja. Sie aber sprach: Wo ist die Kindbetterin? Er antwortete: Dort in jener Höle, und sie ist mir verlobet. Die Hebamm aber sprach: Ist sie nicht dein Weib? Josef antwortete: Sie ist nicht mein Weib, sondern es ist Maria, die in dem Allerheiligsten erzogen worden, in dem Haus des HErrn. Ich aber habe sie durchs Loos erhalten, und sie hat ihre Empfängniß von dem H. Geist. Und die Hebamm sprach: Ist das wahr? Und er sprach zu ihr: Komm und siehe es! Und die Hebamm gieng mit ihm, und stund still an der Höle: und siehe eine helle Wolcke überschattete die Höle! Und die Hebamm sprach: Meine Seele wird heute gros gemacht, weil meine Augen Wunder-Dinge sehen, und daß dem Israel das Heyl gebohren ist! Auf einmal aber wurde aus derselbigen Wolcke ein groses Licht in der Höle, also daß es ihre Augen nicht ertragen mogten. Allmählig aber verlohr sich das Licht, bis man das Kindlein sehen konte, welches die Brust von seiner Mutter Maria empfieng. Und die Hebamm rief und sprach: Wie gros ist (mir) dieser Tag, da meine Augen diß neue Wunder gesehen haben! Und als die Hebamm aus der Höle herausgieng, begegnete ihr die Salome, und die Hebamm sprach zu ihr: O Salome, Salome! ich muß dir ein neues Wunder erzehlen! Eine Jungfrau hat gebohren, welches ihre Natur (oder Beschaffenheit ja) nicht zugibt! Salome aber sprach: So wahr der HErr mein GOtt lebet, wann ich nicht ihre Natur werde beobachtet (oder untersuchet) haben, so glaube ichs nicht, daß eine Jungfrau gebohren habe!
 
 ### Das XX. Capitel
 
 *Der Salome Vorwitz wird gestraft / und sie wieder geheyler.*
 
-Salome aber trat hinzu, und die Hebamme sprach: Maria schicke dich (im Liegen oder in der Stellung), denn es ist kein geringer Streit deinethalben vorhanden (oder unter uns entstanden). Da forschete Salome nach (durch Betasten), und ihre Hand verdorrete. Sie fieng dann hefftig an zu winseln, und sprach: Wehe mir meiner Gottlosigkeit wegen, weil ich den lebendigen GOtt versuchet habe! Denn siehe meine Hand entfällt mir (und erstarret). Und Salome beugte ihre Knie zu dem HErrn, und sprach: O du GOtt meiner Väter, gedencke meiner! denn ich bin Abrahams und Isaacs und Jacobs Samen. Mache mich nicht zu einem (betrübten) Exempel (deines Zorns und Rache) vor den Kindern Israel; sondern schencke mich meinen Eltern wieder. Du weißst ja wol, o HErr, daß ich in deinem Namen (alle) meine Wartung und Liebes⸗Dienste (bey Kranken und Schwachen) verrichtete, und meinen Lohn von dir (erwartete und) empfieng. Und siehe der Engel des HErrn stund bey der Salome, und sprach: GOtt der HERR hat dein Gebeht erhöret; bringe deine (verdorrete) Hand dem Kindlein dar, und nimm es auf den Arm; so wird es dir zum Heyl gedeyen. Salome aber trat mit grosen Freuden zu dem Kind, und sprach: Ich will es umarmen! Und Salome ward Sinnes, das Kind anzubeten, und sprach: Dieser grose König ist dem Israel gebohren! Von Stund an ward die Salome heil, und die Hebamm gieng gerechtfertiget aus der Höle. Und siehe es geschah eine Stimme zu Salome (die sprach): Verkündige nicht, was du für Wunder gesehen hast, bis daß das Kind nach Jerusalem komme. Also gieng auch Salome gerecht gemacht von dannen.
+Salome aber trat hinzu, und die Hebamme sprach: Maria schicke dich (im Liegen oder in der Stellung), denn es ist kein geringer Streit deinethalben vorhanden (oder unter uns entstanden). Da forschete Salome nach (durch Betasten), und ihre Hand verdorrete. Sie fieng dann hefftig an zu winseln, und sprach: Wehe mir meiner Gottlosigkeit wegen, weil ich den lebendigen GOtt versuchet habe! Denn siehe meine Hand entfällt mir (und erstarret). Und Salome beugte ihre Knie zu dem HErrn, und sprach: O du GOtt meiner Väter, gedencke meiner! denn ich bin Abrahams und Isaacs und Jacobs Samen. Mache mich nicht zu einem (betrübten) Exempel (deines Zorns und Rache) vor den Kindern Israel; sondern schencke mich meinen Eltern wieder. Du weißst ja wol, o HErr, daß ich in deinem Namen (alle) meine Wartung und Liebes-Dienste (bey Kranken und Schwachen) verrichtete, und meinen Lohn von dir (erwartete und) empfieng. Und siehe der Engel des HErrn stund bey der Salome, und sprach: GOtt der HERR hat dein Gebeht erhöret; bringe deine (verdorrete) Hand dem Kindlein dar, und nimm es auf den Arm; so wird es dir zum Heyl gedeyen. Salome aber trat mit grosen Freuden zu dem Kind, und sprach: Ich will es umarmen! Und Salome ward Sinnes, das Kind anzubeten, und sprach: Dieser grose König ist dem Israel gebohren! Von Stund an ward die Salome heil, und die Hebamm gieng gerechtfertiget aus der Höle. Und siehe es geschah eine Stimme zu Salome (die sprach): Verkündige nicht, was du für Wunder gesehen hast, bis daß das Kind nach Jerusalem komme. Also gieng auch Salome gerecht gemacht von dannen.
 
 ### Das XXI. Capitel
 
 *Von den Weisen aus Morgenland.*
 
-Josef aber machte sich bereit wegzureysen. Denn es entstund ein Lärmen (oder auch Gerücht) in Bethlehem, weil (oder daß) Magi (oder Natur⸗kündige) aus Morgenland (oder Persien zu Jerusalem) angekommen wären, (welche nachfragten) und sprachen: Wo ist der König, der den Juden gebohren worden? Dann wir haben seinen Stern im Morgenland gesehen, und sind gekommen ihn fußfällig zu verehren. Als aber Herodes solches hörete, erschrack er sehr, und sandte Bedienten hin zu den Magis und Priestern, forschte durch Fragen von ihnen in dem Palast, (wohin er sie zu sich kommen ließ,) und sprach zu ihnen: Wo findet ihr von dem König Christo (oder Messia) geschrieben? und wo soll er gebohren werden? Da sprachen sie zu ihm: Zu Bethlehem im Jüdischen Land (soll er gebohren werden). Denn also stehet geschrieben: Und du Bethlehem im Land Juda bist mitnichten die kleinste (oder geringste Stadt) unter den Fürsten Juda: denn aus dir soll mir ein Fürst hervorkommen / der mein Volck Israel weyden wird. Und nachdem er die Hohenpriester gehen lassen, fragte er die Magos selbst in seinem Palast, und sprach zu ihnen: Was für ein Zeichen habt ihr gesehen von dem gebohrnen König? (das saget mir.) Sie aber sprachen zu ihm: Wir haben (über Judäa) einen sehr grosen Stern gesehen, der unter allen Sternen des Himmels hervorleuchtete, und die andern Sternen verduncklete, daß man sie nicht sehen konte. Daran haben wir erkannt, daß ein groser König in Israel gebohren seyn müßte; und deßwegen sind wir gekommen, ihn fußfällig zu verehren. Herodes aber sprach zu ihnen: Nun so gehet hin und erforschet die Sache gewiß; und wann ihrs gefunden habt, so macht mirs kund, daß ich auch komme und es fußfällig verehre. Da giengen die Magi hin, es aufzusuchen: und siehe der Stern, welchen sie im Morgenland gesehen hatten, gieng vor ihnen her, bis er oben über die Höle zu stehen kam, da das Knäblein mit seiner Mutter Maria war. Und sie nahmen (Geschencke) aus ihren Schätzen (oder Reys⸗Säcken), und brachten ihm dar (als ein Opffer) Gold und Weihrauch und Myrrhen. Sie wurden hierauf im Traum von einem Engel gewarnet, daß sie nicht wieder sollten zurückkehren zu Herode in das Jüdische Land (gen Jerusalem); daher zogen sie durch einen andern Weg wieder in ihr Land.
+Josef aber machte sich bereit wegzureysen. Denn es entstund ein Lärmen (oder auch Gerücht) in Bethlehem, weil (oder daß) Magi (oder Natur-kündige) aus Morgenland (oder Persien zu Jerusalem) angekommen wären, (welche nachfragten) und sprachen: Wo ist der König, der den Juden gebohren worden? Dann wir haben seinen Stern im Morgenland gesehen, und sind gekommen ihn fußfällig zu verehren. Als aber Herodes solches hörete, erschrack er sehr, und sandte Bedienten hin zu den Magis und Priestern, forschte durch Fragen von ihnen in dem Palast, (wohin er sie zu sich kommen ließ,) und sprach zu ihnen: Wo findet ihr von dem König Christo (oder Messia) geschrieben? und wo soll er gebohren werden? Da sprachen sie zu ihm: Zu Bethlehem im Jüdischen Land (soll er gebohren werden). Denn also stehet geschrieben: Und du Bethlehem im Land Juda bist mitnichten die kleinste (oder geringste Stadt) unter den Fürsten Juda: denn aus dir soll mir ein Fürst hervorkommen / der mein Volck Israel weyden wird. Und nachdem er die Hohenpriester gehen lassen, fragte er die Magos selbst in seinem Palast, und sprach zu ihnen: Was für ein Zeichen habt ihr gesehen von dem gebohrnen König? (das saget mir.) Sie aber sprachen zu ihm: Wir haben (über Judäa) einen sehr grosen Stern gesehen, der unter allen Sternen des Himmels hervorleuchtete, und die andern Sternen verduncklete, daß man sie nicht sehen konte. Daran haben wir erkannt, daß ein groser König in Israel gebohren seyn müßte; und deßwegen sind wir gekommen, ihn fußfällig zu verehren. Herodes aber sprach zu ihnen: Nun so gehet hin und erforschet die Sache gewiß; und wann ihrs gefunden habt, so macht mirs kund, daß ich auch komme und es fußfällig verehre. Da giengen die Magi hin, es aufzusuchen: und siehe der Stern, welchen sie im Morgenland gesehen hatten, gieng vor ihnen her, bis er oben über die Höle zu stehen kam, da das Knäblein mit seiner Mutter Maria war. Und sie nahmen (Geschencke) aus ihren Schätzen (oder Reys-Säcken), und brachten ihm dar (als ein Opffer) Gold und Weihrauch und Myrrhen. Sie wurden hierauf im Traum von einem Engel gewarnet, daß sie nicht wieder sollten zurückkehren zu Herode in das Jüdische Land (gen Jerusalem); daher zogen sie durch einen andern Weg wieder in ihr Land.
 
 ### Das XXII. Capitel
 
-*Herodis Kinder⸗Mord.*
+*Herodis Kinder-Mord.*
 
 Als aber Herodes merckte, daß er von den Magis hintergangen wäre; gerieth er in Zorn, und sandte Henckersknechte hin, mit dem Befehl, alle Knäblein (die zu Bethlehem waren) von 2 Jahren und drunter umzubringen. Als aber Maria hörete, daß die Knäblein getödtet würden, förchtete sie sich, nahm das Kindlein, wickelte es ein, und legte es in die Krippe der Ochsen; denn es war kein Raum für sie in der Herberg.
 
@@ -10200,25 +10200,25 @@ Als aber die Elisabeth hörete, daß ihr Söhnlein (Johannes) gesuchet würde; n
 
 *Zacharias / Johannis Vater / wird getödtet.*
 
-Herodes aber ließ Johannem suchen, und sandte Bediente zu Zacharia (desselben Vater), der eben am Opffer⸗Altar (vor dem Tempel) stund, und ließ ihm sagen: Wo hast du deinen Sohn hin verborgen? Er aber gab zur Antwort: Ich bin ein Priester am Dienst GOttes, und muß mich nahe zum Altar halten; wie sollte ich wissen können, wo mein Sohn ist? Also giengen die Bedienten wieder hin, dem Herodi alles zu vermelden. Herodes aber wurde zornig, und sprach: Sollte sein Sohn König über Israel werden? Und er sandte seine Bedienten wieder hin zu Zacharia, und ließ sagen: Sag uns die Wahrheit; wo ist dein Sohn? Denn du weißst, daß dein Blut unter meiner Hand ist. Da giengen die Bedienten hin, und verkündigten ihm dieses alles. Zacharias aber sprach zu ihnen: GOtt ist mein Zeuge, daß ich es nicht weiß; (oder, wie andere lesen: Ich bin ein Zeuge GOttes;) und wann ihr mein Blut vergiesset, so wird GOtt meinen Geist aufnehmen; nur daß ihr unschuldig Blut vergiesset. Also brachten sie Zachariam um, zwischen der Thür des Tempels und dem Opffer⸗Altar (oder in den Vorhöffen derselben) und bey dem Gegitter: und die Kinder Israel wußten nicht, wann er getödtet worden (und wo er geblieben war).
+Herodes aber ließ Johannem suchen, und sandte Bediente zu Zacharia (desselben Vater), der eben am Opffer-Altar (vor dem Tempel) stund, und ließ ihm sagen: Wo hast du deinen Sohn hin verborgen? Er aber gab zur Antwort: Ich bin ein Priester am Dienst GOttes, und muß mich nahe zum Altar halten; wie sollte ich wissen können, wo mein Sohn ist? Also giengen die Bedienten wieder hin, dem Herodi alles zu vermelden. Herodes aber wurde zornig, und sprach: Sollte sein Sohn König über Israel werden? Und er sandte seine Bedienten wieder hin zu Zacharia, und ließ sagen: Sag uns die Wahrheit; wo ist dein Sohn? Denn du weißst, daß dein Blut unter meiner Hand ist. Da giengen die Bedienten hin, und verkündigten ihm dieses alles. Zacharias aber sprach zu ihnen: GOtt ist mein Zeuge, daß ich es nicht weiß; (oder, wie andere lesen: Ich bin ein Zeuge GOttes;) und wann ihr mein Blut vergiesset, so wird GOtt meinen Geist aufnehmen; nur daß ihr unschuldig Blut vergiesset. Also brachten sie Zachariam um, zwischen der Thür des Tempels und dem Opffer-Altar (oder in den Vorhöffen derselben) und bey dem Gegitter: und die Kinder Israel wußten nicht, wann er getödtet worden (und wo er geblieben war).
 
 ### Das XXIV. Capitel
 
 *Zacharia Blut wird gefunden / und sein Tod beklaget: Simeon erwählet.*
 
-Zur Stunde des Besuchs aber kamen die Priester hin (Zachariam zu sprechen): Zacharias aber kam ihnen, seiner Gewohnheit nach, nicht entgegen, sie zu segnen. Und die Priester stunden und warteten auf Zachariam, daß sie ihn grüsseten. Als er aber verzog, erkühnte sich einer, und gieng hinein ins Heilige des Altars (im innern Vorhoff), und sahe das Blut da liegen, wie es zusammen geronnen war. Und siehe eine Stimme sprach: Zacharias ist getödtet, und sein Blut wird nicht ausgelöscht werden, bis der Blut⸗Rächer komme! Wie er solches hörete, furchte er sich, und gieng heraus, es den Priestern anzusagen, was er gesehen und gehöret hatte. Darauf giengen sie auch hinein, und sahen was sich zugetragen. Und die Gewölbe des Tempels heuleten, (oder die Thüren stunden offen,) und waren auch selbst gerissen von oben bis unten aus. Seinen Leib aber fanden sie nicht, sondern allein sein Blut, welches wie ein Stein worden war. Und sie giengen hin, es dem Volck zu verkündigen, daß Zacharias getödtet wäre: und es höreten solches alle Stämme Israels, die ihn betraurten und 3 Tage lang beweynten. Darauf rathschlagten die Priester, wen sie an seinen Platz (zum Hohenpriester) stellen wollten. Und das Loos fiel auf Simeon, und die Priester erwählten ihn. Dieser ist derselbe, welcher vom H. Geist Versicherung empfangen, er sollte den Tod nicht sehen, bis er den Gesalbten des HErrn im Fleisch gesehen habe.
+Zur Stunde des Besuchs aber kamen die Priester hin (Zachariam zu sprechen): Zacharias aber kam ihnen, seiner Gewohnheit nach, nicht entgegen, sie zu segnen. Und die Priester stunden und warteten auf Zachariam, daß sie ihn grüsseten. Als er aber verzog, erkühnte sich einer, und gieng hinein ins Heilige des Altars (im innern Vorhoff), und sahe das Blut da liegen, wie es zusammen geronnen war. Und siehe eine Stimme sprach: Zacharias ist getödtet, und sein Blut wird nicht ausgelöscht werden, bis der Blut-Rächer komme! Wie er solches hörete, furchte er sich, und gieng heraus, es den Priestern anzusagen, was er gesehen und gehöret hatte. Darauf giengen sie auch hinein, und sahen was sich zugetragen. Und die Gewölbe des Tempels heuleten, (oder die Thüren stunden offen,) und waren auch selbst gerissen von oben bis unten aus. Seinen Leib aber fanden sie nicht, sondern allein sein Blut, welches wie ein Stein worden war. Und sie giengen hin, es dem Volck zu verkündigen, daß Zacharias getödtet wäre: und es höreten solches alle Stämme Israels, die ihn betraurten und 3 Tage lang beweynten. Darauf rathschlagten die Priester, wen sie an seinen Platz (zum Hohenpriester) stellen wollten. Und das Loos fiel auf Simeon, und die Priester erwählten ihn. Dieser ist derselbe, welcher vom H. Geist Versicherung empfangen, er sollte den Tod nicht sehen, bis er den Gesalbten des HErrn im Fleisch gesehen habe.
 
 ### Das XXV. Capitel
 
 *Beschluß des Schreibers Jacobi.*
 
-Ich Jacobus aber habe diese Geschicht zu Jerusalem beschrieben. Und wie der Lärmen vorgieng, (den Herodes erreget hat,) so verbarg ich mich an einen einsamen Ort, bis daß Herodes gestorben war, und der Lärmen zu Jerusalem sich gestillet hatte. Darum preise ich GOtt, der mir so viel Weißheit gegeben, dieses denen Geistlich⸗gesinnten zum Dienst aufzuschreiben, und denen die GOTT lieben und förchten. Welchem sey die Herrlichkeit und Stärcke in die Ewigkeiten der Ewigkeiten! Amen.
+Ich Jacobus aber habe diese Geschicht zu Jerusalem beschrieben. Und wie der Lärmen vorgieng, (den Herodes erreget hat,) so verbarg ich mich an einen einsamen Ort, bis daß Herodes gestorben war, und der Lärmen zu Jerusalem sich gestillet hatte. Darum preise ich GOtt, der mir so viel Weißheit gegeben, dieses denen Geistlich-gesinnten zum Dienst aufzuschreiben, und denen die GOTT lieben und förchten. Welchem sey die Herrlichkeit und Stärcke in die Ewigkeiten der Ewigkeiten! Amen.
 
 ## Das Evangelium Nicodemi
 
 ### Das I. Capitel
 
-Annas und Caifas und Summas, und Datam, Gamaliel, Judas, Levi, Neftalim, Alexander und Cyrus, und die übrigen Juden, kamen zu Pilato des JEsu halber, verklagten ihn auf viele Weise wegen schlimmer Dinge, und sprachen: Wir wissen, daß JEsus ein Sohn Josefs des Zimmermanns, und von Maria gebohren sey; er aber spricht, er sey GOttes Sohn und ein König: und nicht allein sagt er das, sondern er will auch den Sabbath und unser väterlich Gesetz auflösen (oder aufheben). Ferner sprachen die Juden zu ihm: Wir haben ein Gesetz, daß man am Sabbath nicht heylen soll; er aber hat Lahme und Taube, Gichtbrüchige, Blinde und Aussätzige, und die vom Teufel besessen waren, durch Uebel⸗thun curirt. Pilatus sprach zu ihnen: Wie durch Uebel⸗thun? Sie sprachen zu ihm: Er ist ein Uebelthäter, und treibet die unreinen Geister durch den Fürsten derselben aus, und alles ist ihm unterthan. Pilatus sprach: Das heißt nicht, durch den unreinen Geist die Teufel austreiben, sondern durch die Krafft GOttes. Darauf sprachen die Juden zu Pilato: Wir bitten Eure Hoheit, daß Dieselbe ihn vor Dero Richterstul lassen erscheinen, und ihn hören. Pilatus rief dann den Läuffer herzu, und sprach zu ihm: er sollte sehen, auf was Art er Christum mögte herzubringen. Da nun der Läuffer hinausgieng, und ihn erkannte, betete er ihn an, breitete seine Kopffbinde, die er in seiner Hand trug, auf der Erden aus, und sprach: Darüber gehe mein Herr, und komm hinein; denn der Präsident läßt dich rufen. Als aber die Juden sahen, was der Läuffer gethan: riefen sie aus und sprachen zu Pilato: Warum hast du ihn nicht lieber durch einen Herold berufen hereinzukommen, als durch den Läuffer? Denn als ihn der Läuffer gesehen, so hat er ihn angebetet, und seine Binde, die er in der Hand hatte, auf der Erde vor ihm ausgebreitet, und zu ihm gesagt: HErr, der Präsident läßt dich rufen. Da ließ Pilatus den Läuffer rufen, und sprach: Warum hast du das gethan? Da sprach der Läuffer zu ihm: Als du mich von Jerusalem zu dem Alexander sandtest, da sahe ich JEsum auf einer niedrigen Eselin sitzen, und die Hebräischen Knaben schryen Osanna, und hatten Zweige in ihren Händen: andere aber streuten ihre Kleider auf den Weg, und sprachen: Erhalte uns (oder laß uns Heyl widerfahren) der du in den Himmeln bist, als der Gesegnete der da kommt im Namen des HErrn! Hierauf schryen die Juden wider den Läuffer und sprachen: Die Hebräischen Knaben haben wol Hebräisch gerufen; da du aber ein Griech bist, wie hast du die Ebräische Sprache verstanden? Der Läuffer sprach zu ihnen: Ich hab einen gewissen Juden gefragt, und zu ihm gesagt: Was schreyen die Knaben auf Hebräisch? und er erklärte mirs, und sprach: Sie rufen Osanna, welches so viel heißt als: O HErr, mache uns selig! oder: o HErr schaffe Heyl! Pilatus sprach zu ihnen: Ihr aber, warum bezeuget ihr das was die Knaben gerufen? Was hat dann der Läuffer gesündiget? Und sie schwiegen still. Der Präsident sprach zum Läuffer: Gehe hinaus, und bringe ihn herein, auf was Art es geschehen mag. Der Läuffer aber gieng hinaus, und that wie auch das vorige mal, und sprach zu ihm: Mein HErr komme herein, dann der Präsident läßt dich rufen. JEsus aber gieng hinein zu denen die die Fähnlein trugen, und ihre Häupter bückten sich, und sie beteten JEsum an. Daher schryen die Juden noch mehr wider die so die Fähnlein trugen. Pilatus aber sprach zu den Juden: Ihr heisset das nicht gut, daß sich die Häupter der Fähnlein vonselbst gebücket und JEsum angebetet haben: allein warum schreyet ihr die Fähnlein⸗träger an, daß (oder als ob) sie sich gebücket und angebetet haben? Sie sprachen zu Pilato: Wir haben gesehen, daß sich die Fähnlein⸗träger geneiget und JEsum angebetet haben. Da ließ der Präsident die Fähnlein⸗träger herzurufen, und sprach zu ihnen: Warum habt ihr das gethan? Die Fähnlein⸗träger sprachen zu Pilato: Wir sind heydnische Männer und Knechte der Tempel, wie sollten wir ihn angebetet haben? Da wir aber die Fähnlein hielten, so bückten sie sich und beteten an. Pilatus sprach zu den Obersten der Schulen: Erwählet ihr euch starcke Leute, daß sie selber die Fähnlein halten; so wollen wir sehen, ob sie von sich selbst sich bücken. Da sahen die Eltesten der Juden einander an, und liessen 12 der stärckesten Männer, so bey Jahren waren, die Fähnlein halten, und sie stunden vor dem Präsidenten. Pilatus sprach zum Läuffer: Bringe JEsum hinaus, und laß ihn dann wieder herein, auf was Art du es gut findest. Und JEsus gieng zum Richthaus hinaus mit dem Läuffer. Und Pilatus rief die Fähnlein⸗träger herzu, welche vorher die Fähnlein trugen, und schwur ihnen bey dem Leben des Kaisers, daß er sie wollte enthaupten lassen, wann sie bey dem Eingang JEsu nicht so die Fähnlein halten würden. Und der Präsident ließ JEsum zum andern mal hineinkommen, und der Läuffer machte es eben auf die Art wie vorher auch, und bat JEsum gar sehr, daß er auf seine Binde treten und darüber gehen mögte: und er gieng darauf hinein. Wie aber JEsus hineingieng, bückten sich die Fähnlein, und beteten ihn an.
+Annas und Caifas und Summas, und Datam, Gamaliel, Judas, Levi, Neftalim, Alexander und Cyrus, und die übrigen Juden, kamen zu Pilato des JEsu halber, verklagten ihn auf viele Weise wegen schlimmer Dinge, und sprachen: Wir wissen, daß JEsus ein Sohn Josefs des Zimmermanns, und von Maria gebohren sey; er aber spricht, er sey GOttes Sohn und ein König: und nicht allein sagt er das, sondern er will auch den Sabbath und unser väterlich Gesetz auflösen (oder aufheben). Ferner sprachen die Juden zu ihm: Wir haben ein Gesetz, daß man am Sabbath nicht heylen soll; er aber hat Lahme und Taube, Gichtbrüchige, Blinde und Aussätzige, und die vom Teufel besessen waren, durch Uebel-thun curirt. Pilatus sprach zu ihnen: Wie durch Uebel-thun? Sie sprachen zu ihm: Er ist ein Uebelthäter, und treibet die unreinen Geister durch den Fürsten derselben aus, und alles ist ihm unterthan. Pilatus sprach: Das heißt nicht, durch den unreinen Geist die Teufel austreiben, sondern durch die Krafft GOttes. Darauf sprachen die Juden zu Pilato: Wir bitten Eure Hoheit, daß Dieselbe ihn vor Dero Richterstul lassen erscheinen, und ihn hören. Pilatus rief dann den Läuffer herzu, und sprach zu ihm: er sollte sehen, auf was Art er Christum mögte herzubringen. Da nun der Läuffer hinausgieng, und ihn erkannte, betete er ihn an, breitete seine Kopffbinde, die er in seiner Hand trug, auf der Erden aus, und sprach: Darüber gehe mein Herr, und komm hinein; denn der Präsident läßt dich rufen. Als aber die Juden sahen, was der Läuffer gethan: riefen sie aus und sprachen zu Pilato: Warum hast du ihn nicht lieber durch einen Herold berufen hereinzukommen, als durch den Läuffer? Denn als ihn der Läuffer gesehen, so hat er ihn angebetet, und seine Binde, die er in der Hand hatte, auf der Erde vor ihm ausgebreitet, und zu ihm gesagt: HErr, der Präsident läßt dich rufen. Da ließ Pilatus den Läuffer rufen, und sprach: Warum hast du das gethan? Da sprach der Läuffer zu ihm: Als du mich von Jerusalem zu dem Alexander sandtest, da sahe ich JEsum auf einer niedrigen Eselin sitzen, und die Hebräischen Knaben schryen Osanna, und hatten Zweige in ihren Händen: andere aber streuten ihre Kleider auf den Weg, und sprachen: Erhalte uns (oder laß uns Heyl widerfahren) der du in den Himmeln bist, als der Gesegnete der da kommt im Namen des HErrn! Hierauf schryen die Juden wider den Läuffer und sprachen: Die Hebräischen Knaben haben wol Hebräisch gerufen; da du aber ein Griech bist, wie hast du die Ebräische Sprache verstanden? Der Läuffer sprach zu ihnen: Ich hab einen gewissen Juden gefragt, und zu ihm gesagt: Was schreyen die Knaben auf Hebräisch? und er erklärte mirs, und sprach: Sie rufen Osanna, welches so viel heißt als: O HErr, mache uns selig! oder: o HErr schaffe Heyl! Pilatus sprach zu ihnen: Ihr aber, warum bezeuget ihr das was die Knaben gerufen? Was hat dann der Läuffer gesündiget? Und sie schwiegen still. Der Präsident sprach zum Läuffer: Gehe hinaus, und bringe ihn herein, auf was Art es geschehen mag. Der Läuffer aber gieng hinaus, und that wie auch das vorige mal, und sprach zu ihm: Mein HErr komme herein, dann der Präsident läßt dich rufen. JEsus aber gieng hinein zu denen die die Fähnlein trugen, und ihre Häupter bückten sich, und sie beteten JEsum an. Daher schryen die Juden noch mehr wider die so die Fähnlein trugen. Pilatus aber sprach zu den Juden: Ihr heisset das nicht gut, daß sich die Häupter der Fähnlein vonselbst gebücket und JEsum angebetet haben: allein warum schreyet ihr die Fähnlein-träger an, daß (oder als ob) sie sich gebücket und angebetet haben? Sie sprachen zu Pilato: Wir haben gesehen, daß sich die Fähnlein-träger geneiget und JEsum angebetet haben. Da ließ der Präsident die Fähnlein-träger herzurufen, und sprach zu ihnen: Warum habt ihr das gethan? Die Fähnlein-träger sprachen zu Pilato: Wir sind heydnische Männer und Knechte der Tempel, wie sollten wir ihn angebetet haben? Da wir aber die Fähnlein hielten, so bückten sie sich und beteten an. Pilatus sprach zu den Obersten der Schulen: Erwählet ihr euch starcke Leute, daß sie selber die Fähnlein halten; so wollen wir sehen, ob sie von sich selbst sich bücken. Da sahen die Eltesten der Juden einander an, und liessen 12 der stärckesten Männer, so bey Jahren waren, die Fähnlein halten, und sie stunden vor dem Präsidenten. Pilatus sprach zum Läuffer: Bringe JEsum hinaus, und laß ihn dann wieder herein, auf was Art du es gut findest. Und JEsus gieng zum Richthaus hinaus mit dem Läuffer. Und Pilatus rief die Fähnlein-träger herzu, welche vorher die Fähnlein trugen, und schwur ihnen bey dem Leben des Kaisers, daß er sie wollte enthaupten lassen, wann sie bey dem Eingang JEsu nicht so die Fähnlein halten würden. Und der Präsident ließ JEsum zum andern mal hineinkommen, und der Läuffer machte es eben auf die Art wie vorher auch, und bat JEsum gar sehr, daß er auf seine Binde treten und darüber gehen mögte: und er gieng darauf hinein. Wie aber JEsus hineingieng, bückten sich die Fähnlein, und beteten ihn an.
 
 ### Das II. Capitel
 
@@ -10238,7 +10238,7 @@ Ein gewisser Jüdischer Mann aber, mit Namen Nicodemus, trat vor den Präsidente
 
 ### Das VI. Capitel
 
-Da sprung wieder ein anderer von den Juden hervor, und bat den Präsidenten, daß er ein Wort mögte anhören. Da sprach der Präsident: Was du sagen willt, das sag. Ich bin (sprach er) 38 Jahr lang bey dem Fischteich zu Jerusalem gelegen, habe grose Schwachheit erlidten, und wartete auf Genesung, welche bey der Ankunfft des Engels geschah, der zu gewisser Zeit das Wasser trüb machte: und welcher zuerst in das Wasser stieg nach der Bewegung desselben, der wurde gesund von aller Schwachheit. Als mich nun JEsus daselbst so elend fand, sprach er zu mir: Willt du gesund werden? Und ich antwortete: HErr ich habe keinen Menschen, der mich in den Fisch⸗Teich hinablasse, wenn das Wasser trüb gemacht ist. Und er sprach zu mir: Stehe auf, hebe dein Bett auf, und gehe fort. Und ich ward alsobald gesund, hebte mein Bett auf, und gieng fort. Die Juden sprachen zu Pilato: Mein Herr Präsident, frage ihn, was es für ein Tag gewesen, an welchem der Krancke geheylet worden. Der geheylte Krancke sprach: Sabbath war es. Die Juden sprachen zu Pilato: Haben wir nicht eben so Bericht gethan, daß er am Sabbath heyle, und die Geister durch den Obersten der Geister austreibe?
+Da sprung wieder ein anderer von den Juden hervor, und bat den Präsidenten, daß er ein Wort mögte anhören. Da sprach der Präsident: Was du sagen willt, das sag. Ich bin (sprach er) 38 Jahr lang bey dem Fischteich zu Jerusalem gelegen, habe grose Schwachheit erlidten, und wartete auf Genesung, welche bey der Ankunfft des Engels geschah, der zu gewisser Zeit das Wasser trüb machte: und welcher zuerst in das Wasser stieg nach der Bewegung desselben, der wurde gesund von aller Schwachheit. Als mich nun JEsus daselbst so elend fand, sprach er zu mir: Willt du gesund werden? Und ich antwortete: HErr ich habe keinen Menschen, der mich in den Fisch-Teich hinablasse, wenn das Wasser trüb gemacht ist. Und er sprach zu mir: Stehe auf, hebe dein Bett auf, und gehe fort. Und ich ward alsobald gesund, hebte mein Bett auf, und gieng fort. Die Juden sprachen zu Pilato: Mein Herr Präsident, frage ihn, was es für ein Tag gewesen, an welchem der Krancke geheylet worden. Der geheylte Krancke sprach: Sabbath war es. Die Juden sprachen zu Pilato: Haben wir nicht eben so Bericht gethan, daß er am Sabbath heyle, und die Geister durch den Obersten der Geister austreibe?
 
 Und ein anderer gewisser Jud trat hervor und sprach: Ich war blind, hörte Stimmen, und konte niemand sehen; und als JEsus vorübergieng, hörte ich das Volck vorbeygehen, und fragte, was das wäre. Und sie sagten mir, daß JEsus vorübergieng. Und ich schrye und sprach: JEsu, du Sohn Davids, erbarme dich mein! Und er stund still, hieß mich zu sich führen, und sprach zu mir: Was willt du? Und ich sprach: HErr, daß ich sehen möge. Und er sprach zu mir: Sey sehend. Und alsbald sahe ich, und folgte ihm mit Freuden und Dancksagung.
 
@@ -10266,7 +10266,7 @@ Auch viel andere der Juden, Männer und Weiber, schryen und sprachen: Dieser ist
 
 ### Das IX. Capitel
 
-Und Pilatus berief Nicodemum und die 12 Männer zusammen, die da sagten, daß er nicht aus Hurerey gebohren wäre, und sprach zu ihnen: Was will ich machen? Es kommt zu einer Aufruhr unter dem Volck. Dieselben sprachen zu ihm: Wir wissens nicht; die mögen selber zusehen, die eine Aufruhr erregen. Da berief Pilatus das Volck wiederum zusammen, und sprach zu ihnen: Ihr wisset, daß es bey euch die Gewohnheit ist, daß ich euch am Tage des Ungesäurten (oder auf Ostern) einen Gefangenen losgebe. Nun habe ich einen sonderlichen Mörder in gefänglicher Hafft, welcher Barrabas heisset; und dann JEsum, welcher Christus genennt wird, an welchem ich keine Ursach des Todes finde. Welchen wollt ihr nun daß ich euch von diesen beyden losgebe? Da schryen alle und sprachen: Barrabam gib uns los! Pilatus sprach zu ihnen: Was soll ich denn machen mit JEsu, welcher Christus genennt wird? Da sprachen alle: Man lasse ihn creutzigen! Wiederum schryen sie und sprachen zu Pilato: Du bist des Kaisers Freund nicht, wenn du diesen loslassest! weil er gesagt hat, er sey GOttes Sohn und ein König. Wille du vielleicht, daß es dieser sey, und nicht der Kaiser? Da ward Pilatus voll Grimms, und sprach zu ihnen: Euer Volck ist iederzeit aufrührisch gewesen, und die vor euch waren, denen waret ihr zuwider. Die Juden antworteten: Wer sind die, die vor uns gewesen? Pilatus sprach zu ihnen: Euer GOtt, der euch aus der harten Dienstbarkeit der Egypter herausgerissen, und durchs rothe Meer durchgeführt, wie auf trockener Erde, und euch in der Wüsten mit Manna und Fleisch von Wachteln gespeist, und Wasser aus dem Felsen hervorgebracht, und euch ein Gesetz vom Himmel gegeben: ihr aber habt in allem euren GOtt gereitzet, und euch ein gegossen Kalb zu machen gesucht, und es angebetet, und ihm geopffert, und gesagt: Das sind deine Götter Israel, die dich aus Egyptenland geführet haben! und euer GOtt wollte euch verderben: Moses aber bat für euch, daß ihr nicht mögtet sterben; und euer GOtt erhörte ihn, und nahm eure Sünde weg. Darnach wurdet ihr erbittert, und wolltet Mosen und Aaron eure Profeten tödten, da sie in die Hütte flohen, und habt allezeit wider GOtt und seine Profeten gemurret! Und er stund von dem Richterstul auf, und wollte hinausgehen. Da schryen alle Juden: Wir wissen, daß der Kaiser König ist, und nicht JEsus! (den gleichwol schon von Kindes⸗beinen an manche zum König haben machen wollen.) Denn da derselbe gebohren war, kamen die Magi (oder Weisen), und boten ihm Geschencke an. Und als Herodes dieses hörete, ward er sehr bestürzt, und wollte ihn tödten. Als aber sein Vater dieses erfuhr, flohe er in Egypten mit seiner Mutter Maria. Als nun Herodes hörete, daß er gebohren wäre, wollte er ihn tödten, sandte hin und ließ alle Knäblein von 2 Jahren und drunter ums Leben bringen, die zu Bethlehem waren, und in allen dessen Grentzen. Als Pilatus dieses hörete, förchtete er sich, und nachdem das Volck, welches ein Geschrey machte, zum Stillschweigen war gebracht worden, so sagte er zu JEsu: Also bist du ein König? Da sprachen alle Juden zu Pilato: Der ists eben, welchen Herodes zu tödten suchte. Pilatus aber nahm Wasser, wusch seine Hände für dem Volck, und sprach: Ich bin unschuldig an dem Blut dieses Gerechten; sehet ihr zu! Und die Juden antworteten und sprachen: Sein Blut sey über uns und über unsere Kinder! Darauf hieß Pilatus JEsum vor sich bringen, und begegnete ihm mit diesen Worten: Dein Geschlecht hat dich als einen König in Schuld gebracht. Und deßwillen befehle ich Herodes, daß du sollt gegeisselt werden nach den Verordnungen der vorigen Fürsten, und zuvorderst angebunden, und dann ans Creutz gehängt werden an demjenigen Ort wo du angehalten worden, und zwey Uebelthäter mit dir, deren Namen sind Dimas und Gestas.
+Und Pilatus berief Nicodemum und die 12 Männer zusammen, die da sagten, daß er nicht aus Hurerey gebohren wäre, und sprach zu ihnen: Was will ich machen? Es kommt zu einer Aufruhr unter dem Volck. Dieselben sprachen zu ihm: Wir wissens nicht; die mögen selber zusehen, die eine Aufruhr erregen. Da berief Pilatus das Volck wiederum zusammen, und sprach zu ihnen: Ihr wisset, daß es bey euch die Gewohnheit ist, daß ich euch am Tage des Ungesäurten (oder auf Ostern) einen Gefangenen losgebe. Nun habe ich einen sonderlichen Mörder in gefänglicher Hafft, welcher Barrabas heisset; und dann JEsum, welcher Christus genennt wird, an welchem ich keine Ursach des Todes finde. Welchen wollt ihr nun daß ich euch von diesen beyden losgebe? Da schryen alle und sprachen: Barrabam gib uns los! Pilatus sprach zu ihnen: Was soll ich denn machen mit JEsu, welcher Christus genennt wird? Da sprachen alle: Man lasse ihn creutzigen! Wiederum schryen sie und sprachen zu Pilato: Du bist des Kaisers Freund nicht, wenn du diesen loslassest! weil er gesagt hat, er sey GOttes Sohn und ein König. Wille du vielleicht, daß es dieser sey, und nicht der Kaiser? Da ward Pilatus voll Grimms, und sprach zu ihnen: Euer Volck ist iederzeit aufrührisch gewesen, und die vor euch waren, denen waret ihr zuwider. Die Juden antworteten: Wer sind die, die vor uns gewesen? Pilatus sprach zu ihnen: Euer GOtt, der euch aus der harten Dienstbarkeit der Egypter herausgerissen, und durchs rothe Meer durchgeführt, wie auf trockener Erde, und euch in der Wüsten mit Manna und Fleisch von Wachteln gespeist, und Wasser aus dem Felsen hervorgebracht, und euch ein Gesetz vom Himmel gegeben: ihr aber habt in allem euren GOtt gereitzet, und euch ein gegossen Kalb zu machen gesucht, und es angebetet, und ihm geopffert, und gesagt: Das sind deine Götter Israel, die dich aus Egyptenland geführet haben! und euer GOtt wollte euch verderben: Moses aber bat für euch, daß ihr nicht mögtet sterben; und euer GOtt erhörte ihn, und nahm eure Sünde weg. Darnach wurdet ihr erbittert, und wolltet Mosen und Aaron eure Profeten tödten, da sie in die Hütte flohen, und habt allezeit wider GOtt und seine Profeten gemurret! Und er stund von dem Richterstul auf, und wollte hinausgehen. Da schryen alle Juden: Wir wissen, daß der Kaiser König ist, und nicht JEsus! (den gleichwol schon von Kindes-beinen an manche zum König haben machen wollen.) Denn da derselbe gebohren war, kamen die Magi (oder Weisen), und boten ihm Geschencke an. Und als Herodes dieses hörete, ward er sehr bestürzt, und wollte ihn tödten. Als aber sein Vater dieses erfuhr, flohe er in Egypten mit seiner Mutter Maria. Als nun Herodes hörete, daß er gebohren wäre, wollte er ihn tödten, sandte hin und ließ alle Knäblein von 2 Jahren und drunter ums Leben bringen, die zu Bethlehem waren, und in allen dessen Grentzen. Als Pilatus dieses hörete, förchtete er sich, und nachdem das Volck, welches ein Geschrey machte, zum Stillschweigen war gebracht worden, so sagte er zu JEsu: Also bist du ein König? Da sprachen alle Juden zu Pilato: Der ists eben, welchen Herodes zu tödten suchte. Pilatus aber nahm Wasser, wusch seine Hände für dem Volck, und sprach: Ich bin unschuldig an dem Blut dieses Gerechten; sehet ihr zu! Und die Juden antworteten und sprachen: Sein Blut sey über uns und über unsere Kinder! Darauf hieß Pilatus JEsum vor sich bringen, und begegnete ihm mit diesen Worten: Dein Geschlecht hat dich als einen König in Schuld gebracht. Und deßwillen befehle ich Herodes, daß du sollt gegeisselt werden nach den Verordnungen der vorigen Fürsten, und zuvorderst angebunden, und dann ans Creutz gehängt werden an demjenigen Ort wo du angehalten worden, und zwey Uebelthäter mit dir, deren Namen sind Dimas und Gestas.
 
 ### Das X. Capitel
 
@@ -10274,7 +10274,7 @@ Und JEsus gieng zum Richthaus hinaus, und die zwey Mörder mit ihm. Und als sie 
 
 ### Das XI. Capitel
 
-Es war aber ohngefähr um die sechste Stunde, da breitete sich eine Finsterniß aus über den gantzen Erdboden bis zur neunten Stunde. Da nun die Sonne verfinstert war, siehe da zerrieß der Vorhang des Tempels von oben an bis unten aus, und die Felsen zerriessen, und die Gräber thaten sich auf, und stunden auf viel Leiber der Heiligen, die da schliefen. Und um die neunte Stunde schrye JEsus mit lauter Stimm und sprach: Eli, Eli, lama sabakthani: das ist so viel als: Mein GOtt, mein GOtt, warum hast du mich verlassen! Und nach diesem sprach JEsus: Vater, in deine Hände befehle ich meinen Geist! Und als er das gesagt hatte; gab er den Geist auf. Da aber der Hauptmann wahrnahm, daß JEsus mit solchem Geschrey verschieden war, verherrlichte er GOtt, und sprach: Wahrhafftig diß ist ein gerechter Mensch gewesen! Und alles Volck das umherstunde ward hefftig bestürtzt über solchen Anblick, und als sie betrachteten was da geschehen war, schlugen sie an ihre Brust, und kehreten alsdann wieder um in die Stadt Jerusalem. Der Hauptmann aber kam zum Präsidenten, und erzehlte ihm alles was geschehen war. Als aber der Präsident hörete alles was geschehen war, stieg eine grose Betrübniß in ihm auf, und er berief die Juden zusammen, und sprach zu ihnen: Habt ihr die Zeichen gesehen, die an der Sonne geschehen sind, und die übrigen alle, die sich zugetragen, da JEsus im Sterben begriffen war? Als die Juden solches höreten, antworteten sie dem Präsidenten: Eine Sonnen⸗Finsterniß hat sich begeben nach der alten Gewohnheit.
+Es war aber ohngefähr um die sechste Stunde, da breitete sich eine Finsterniß aus über den gantzen Erdboden bis zur neunten Stunde. Da nun die Sonne verfinstert war, siehe da zerrieß der Vorhang des Tempels von oben an bis unten aus, und die Felsen zerriessen, und die Gräber thaten sich auf, und stunden auf viel Leiber der Heiligen, die da schliefen. Und um die neunte Stunde schrye JEsus mit lauter Stimm und sprach: Eli, Eli, lama sabakthani: das ist so viel als: Mein GOtt, mein GOtt, warum hast du mich verlassen! Und nach diesem sprach JEsus: Vater, in deine Hände befehle ich meinen Geist! Und als er das gesagt hatte; gab er den Geist auf. Da aber der Hauptmann wahrnahm, daß JEsus mit solchem Geschrey verschieden war, verherrlichte er GOtt, und sprach: Wahrhafftig diß ist ein gerechter Mensch gewesen! Und alles Volck das umherstunde ward hefftig bestürtzt über solchen Anblick, und als sie betrachteten was da geschehen war, schlugen sie an ihre Brust, und kehreten alsdann wieder um in die Stadt Jerusalem. Der Hauptmann aber kam zum Präsidenten, und erzehlte ihm alles was geschehen war. Als aber der Präsident hörete alles was geschehen war, stieg eine grose Betrübniß in ihm auf, und er berief die Juden zusammen, und sprach zu ihnen: Habt ihr die Zeichen gesehen, die an der Sonne geschehen sind, und die übrigen alle, die sich zugetragen, da JEsus im Sterben begriffen war? Als die Juden solches höreten, antworteten sie dem Präsidenten: Eine Sonnen-Finsterniß hat sich begeben nach der alten Gewohnheit.
 
 Es stunden aber alle seine Bekannten von ferne, deßgleichen auch die Weiber, die JEsu aus Galiläa nachgefolgt waren, und sahen dieses an. Und siehe ein gewisser Mann von Arimathia, mit Namen Josef, der auch ein Jünger JEsu war, iedoch heimlich, aus Furcht vor den Juden, kam zum Präsidenten, und bat denselben, er mögte ihm erlauben, daß er den Leib JEsu vom Creutz herabnähme. Und der Präsident erlaubte es. Nicodemus aber kam, und brachte mit sich eine Vermischung von Myrrhen und Aloe, bey hundert Pfund, und sie thaten JEsum von dem Creutz herab mit Thränen, und bunden denselben mit den Specereyen in leinene Tücher, wie es der Gebrauch ist bey den Juden zu begraben, und legten ihn in ein neu Grab, welches Josef hatte bauen und aus einem Felsen aushauen lassen, in welchem kein Mensch gelegen war; und wältzten einen grosen Stein vor die Thür der Höle.
 
@@ -10292,7 +10292,7 @@ Ein gewisser Priester aber, mit Namen Phinees, und Ada ein Präceptor, und ein L
 
 ### Das XV. Capitel
 
-Nicodemus aber stund auf und sprach: Ihr redet recht ihr Söhne Israels. Ihr habt alles gehöret, was jene drey Männer, die auf das Gesetz des HErrn geschworen, geredet haben; welche gesagt: Wir haben JEsum gesehen mit seinen Jüngern reden auf dem Oelberg, und haben ihn gesehen in den Himmel hinauffahren. Und die Schrifft lehret uns, daß der selige Profet Elias aufgenommen worden; und als Elisa von den Profetenkindern gefraget wurde: Wo ist unser Vater Elias? sagte er zu ihnen: Er ist aufgenommen. Und die Profeten⸗Kinder sprachen zu ihm: Vielleicht hat ihn der Geist weggeführt auf die Berge Israel. So lasset uns nun Männer erwählen, die mit uns auf den Bergen Israel umhergehen: vielleicht finden wir ihn. Und sie baten den Elisa, und er gieng mit ihnen drey Tage, aber sie fanden ihn nicht. Und nun höret mich ihr Söhne Israels, und lasset uns Männer senden auf die Berge Israel, ob etwan der Geist JEsum weggerückt habe: vielleicht finden wir ihn, und thun dann Busse. Und es gefiel allem Volck der Anschlag Nicodemi, und sandten Männer hin, die JEsum suchten, aber ihn nicht funden; und sie kamen wieder, und sagten: Wiewol wir umhergegangen, so haben wir doch JEsum nicht gefunden. Aber den Josef haben wir gefunden in seiner Stadt Arimathia. Als die Obersten und alles Volck dieses höreten, freueten sie sich, und verherrlichten den GOtt Israels, daß Josef gefunden war, welchen sie in eine Kammer eingeschlossen hatten, und hernach nicht funden. Und sie hielten eine grose Versammlung, worin die Obersten der Priester sprachen: Auf was Art und Weise mögen wir den Josef zu uns herbringen, und mit ihm reden? Und sie nahmen einen Bogen Papyr, und schrieben an Josef folgenden Inhalts: Friede sey mit dir und mit allen die bey dir sind! Wir erkennen, daß wir an dir und wider GOtt gesündiget haben. So würdige nun deine Väter zu ihnen zu kommen: denn wir haben uns verwundert über deine Aufnehmung. Wir erkennen, daß wir einen bösen Anschlag wider dich vorgehabt, und der HErr hat dich aufgenommen und von unserm Anschlag befreyt. Friede sey mit dir, du von allem Volck zu ehrender Josef! Und sie erwähleten sieben Männer, des Josefs Freunde, und sprachen zu ihnen: Wann ihr zu Josef kommet, so grüsset ihn im Frieden, und gebt ihm den Brief. Und als die Männer zu Josef kamen, grüßten sie ihn friedlich, und gaben ihm den Brief. Und als es Josef gelesen hatte, sprach er: Gebenedeyet sey GOtt der HErr, der du mich von Israel befreyet hast, daß es nicht mein Blut vergösse! Gebenedeyet sey GOtt, der du mich unter deinen Flügeln bedecket hast! Und Josef küßte sie, und nahm sie auf in sein Haus. Den andern Tag aber stieg Josef auf seinen Esel, gieng mit ihnen, und sie reyseten nach Jerusalem. Als nun alle Juden dieses höreten, kamen sie ihm entgegen, schryen und sprachen: Friede sey mit deinem Eingang o Vater Josef! Welchen er antwortete und sprach: Der Friede des HErrn seye mit allem Volck! Und sie küßten ihn alle. Nicodemus aber nahm ihn auf in sein Haus, und machte ein groses Gastmahl. Den andern Tag aber, da es Rüsttag der Vorbereitung war, sprachen Annas und Caifas und Nicodemus zu Josef: Thue Bekenntniß dem GOtt Israels, und offenbahre uns alles, worüber du wirst gefragt werden. Dann wir waren übel zu frieden damit, daß du den Leib des HErrn JEsu begraben hattest. Da wir dich nun in eine Kammer eingeschlossen hatten, so fanden wir dich (hernach) nicht, und verwunderten uns sehr, ja es kam uns auch ein Grauen an, bis daß wir dich gegenwärtig wieder zu sehen bekommen. So offenbahre uns nun vor GOtt was passiret ist. Josef aber antwortete und sprach: Ihr habt mich ja wol eingeschlossen am Rüsttag der Vorbereitung gegen Abend. Als ich nun am Sabbathtag mitten in der Nacht in meinem Gebeht stund, wurde das Haus von 4 Engeln (wie) hangend, und ich sahe JEsum wie einen Glantz des Lichts, und fiel vor Schrecken zur Erden. JEsus aber hielt mich bey der Hand, und richtete mich von der Erde auf, und mich übergoß ein Thau. Und er wischte mein Angesicht ab, küßte mich, und sprach: Förchte dich nicht Josef, sehe mich an, und schaue, ich bins! Ich aber sahe ihn an, und sprach: Rabboni Elias! Und er sprach zu mir: Ich bin nicht Elias, sondern ich bin JEsus von Nazareth, dessen Leib du begraben hast. Ich aber sprach zu ihm: Zeige mir das Grab, wo ich dich hingelegt habe. JEsus aber hielt mich bey der Hand, und brachte mich an den Ort, wo ich ihn hingelegt hatte, und zeigte mir den Leinwad und die Binde, worein ich sein Haupt eingewickelt hatte. Da erkannte ich, daß es JEsus war, betete ihn an, und sprach: Gebenedeyet sey der da kommt im Namen des HErrn! JEsus aber hielt mich bey der Hand, und führte mich gen Arimathia in mein Haus, und sprach zu mir: Friede sey mit dir! Du sollt nun aus deinem Haus nicht ausgehen bis an den vierzigsten Tag. Ich aber gehe zu meinen Jüngern.
+Nicodemus aber stund auf und sprach: Ihr redet recht ihr Söhne Israels. Ihr habt alles gehöret, was jene drey Männer, die auf das Gesetz des HErrn geschworen, geredet haben; welche gesagt: Wir haben JEsum gesehen mit seinen Jüngern reden auf dem Oelberg, und haben ihn gesehen in den Himmel hinauffahren. Und die Schrifft lehret uns, daß der selige Profet Elias aufgenommen worden; und als Elisa von den Profetenkindern gefraget wurde: Wo ist unser Vater Elias? sagte er zu ihnen: Er ist aufgenommen. Und die Profeten-Kinder sprachen zu ihm: Vielleicht hat ihn der Geist weggeführt auf die Berge Israel. So lasset uns nun Männer erwählen, die mit uns auf den Bergen Israel umhergehen: vielleicht finden wir ihn. Und sie baten den Elisa, und er gieng mit ihnen drey Tage, aber sie fanden ihn nicht. Und nun höret mich ihr Söhne Israels, und lasset uns Männer senden auf die Berge Israel, ob etwan der Geist JEsum weggerückt habe: vielleicht finden wir ihn, und thun dann Busse. Und es gefiel allem Volck der Anschlag Nicodemi, und sandten Männer hin, die JEsum suchten, aber ihn nicht funden; und sie kamen wieder, und sagten: Wiewol wir umhergegangen, so haben wir doch JEsum nicht gefunden. Aber den Josef haben wir gefunden in seiner Stadt Arimathia. Als die Obersten und alles Volck dieses höreten, freueten sie sich, und verherrlichten den GOtt Israels, daß Josef gefunden war, welchen sie in eine Kammer eingeschlossen hatten, und hernach nicht funden. Und sie hielten eine grose Versammlung, worin die Obersten der Priester sprachen: Auf was Art und Weise mögen wir den Josef zu uns herbringen, und mit ihm reden? Und sie nahmen einen Bogen Papyr, und schrieben an Josef folgenden Inhalts: Friede sey mit dir und mit allen die bey dir sind! Wir erkennen, daß wir an dir und wider GOtt gesündiget haben. So würdige nun deine Väter zu ihnen zu kommen: denn wir haben uns verwundert über deine Aufnehmung. Wir erkennen, daß wir einen bösen Anschlag wider dich vorgehabt, und der HErr hat dich aufgenommen und von unserm Anschlag befreyt. Friede sey mit dir, du von allem Volck zu ehrender Josef! Und sie erwähleten sieben Männer, des Josefs Freunde, und sprachen zu ihnen: Wann ihr zu Josef kommet, so grüsset ihn im Frieden, und gebt ihm den Brief. Und als die Männer zu Josef kamen, grüßten sie ihn friedlich, und gaben ihm den Brief. Und als es Josef gelesen hatte, sprach er: Gebenedeyet sey GOtt der HErr, der du mich von Israel befreyet hast, daß es nicht mein Blut vergösse! Gebenedeyet sey GOtt, der du mich unter deinen Flügeln bedecket hast! Und Josef küßte sie, und nahm sie auf in sein Haus. Den andern Tag aber stieg Josef auf seinen Esel, gieng mit ihnen, und sie reyseten nach Jerusalem. Als nun alle Juden dieses höreten, kamen sie ihm entgegen, schryen und sprachen: Friede sey mit deinem Eingang o Vater Josef! Welchen er antwortete und sprach: Der Friede des HErrn seye mit allem Volck! Und sie küßten ihn alle. Nicodemus aber nahm ihn auf in sein Haus, und machte ein groses Gastmahl. Den andern Tag aber, da es Rüsttag der Vorbereitung war, sprachen Annas und Caifas und Nicodemus zu Josef: Thue Bekenntniß dem GOtt Israels, und offenbahre uns alles, worüber du wirst gefragt werden. Dann wir waren übel zu frieden damit, daß du den Leib des HErrn JEsu begraben hattest. Da wir dich nun in eine Kammer eingeschlossen hatten, so fanden wir dich (hernach) nicht, und verwunderten uns sehr, ja es kam uns auch ein Grauen an, bis daß wir dich gegenwärtig wieder zu sehen bekommen. So offenbahre uns nun vor GOtt was passiret ist. Josef aber antwortete und sprach: Ihr habt mich ja wol eingeschlossen am Rüsttag der Vorbereitung gegen Abend. Als ich nun am Sabbathtag mitten in der Nacht in meinem Gebeht stund, wurde das Haus von 4 Engeln (wie) hangend, und ich sahe JEsum wie einen Glantz des Lichts, und fiel vor Schrecken zur Erden. JEsus aber hielt mich bey der Hand, und richtete mich von der Erde auf, und mich übergoß ein Thau. Und er wischte mein Angesicht ab, küßte mich, und sprach: Förchte dich nicht Josef, sehe mich an, und schaue, ich bins! Ich aber sahe ihn an, und sprach: Rabboni Elias! Und er sprach zu mir: Ich bin nicht Elias, sondern ich bin JEsus von Nazareth, dessen Leib du begraben hast. Ich aber sprach zu ihm: Zeige mir das Grab, wo ich dich hingelegt habe. JEsus aber hielt mich bey der Hand, und brachte mich an den Ort, wo ich ihn hingelegt hatte, und zeigte mir den Leinwad und die Binde, worein ich sein Haupt eingewickelt hatte. Da erkannte ich, daß es JEsus war, betete ihn an, und sprach: Gebenedeyet sey der da kommt im Namen des HErrn! JEsus aber hielt mich bey der Hand, und führte mich gen Arimathia in mein Haus, und sprach zu mir: Friede sey mit dir! Du sollt nun aus deinem Haus nicht ausgehen bis an den vierzigsten Tag. Ich aber gehe zu meinen Jüngern.
 
 ### Das XVI. Capitel
 
@@ -10300,31 +10300,31 @@ Als die Obersten der Priester und die übrigen Priester und Leviten dieses alles
 
 ### Das XVII. Capitel
 
-Josef aber stund auf, und sprach zu Anna und Caifa: Ihr thut recht und wol, daß ihr euch verwundert, nachdem ihr gehöret habt, daß man JEsum gesehen von den Todten lebendig hinauf gen Himmel fahren. Es ist in Wahrheit verwunderns⸗würdig, daß er nicht allein von den Todten auferstanden, sondern auch Todte aus den Gräbern erweckt hat, die von vielen sind gesehen worden in Jerusalem. Und nun höret mich, da wir alle den seligen Hohenpriester Simeon wol gekannt haben, welcher JEsum als ein Kind im Tempel auf seine Arme genommen. Derselbe Simeon hatte zwey Söhne, die rechte Brüder waren, und wir sind alle bey ihrem Sterben und Begräbniß gewesen. Gehet nun hin und sehet ihre Gräber an: denn sie sind geöffnet, dieweil sie auferstanden sind; und siehe sie sind in der Stadt Arimathia, und leben beysammen im Gebeht. Einige hören sie schreyen, die aber doch mit niemand reden, sondern schweigen wie die Todten. Kommet doch, und laßt uns zu denselbigen gehen, mit aller Ehrerbietung und Bescheidenheit, und sie zu uns bringen. Wann wir sie dann werden beschworen haben, so werden sie uns vielleicht einige Geheimnisse von ihrer Auferstehung entdecken. Als die Juden dieses höreten, freuten sie sich alle sehr, und Annas und Caifas, Nicodemus und Josef und Gamaliel, giengen hin und funden sie nicht in ihrem Grab: also giengen sie in die Stadt Arimathia, daselbst funden sie dieselben mit gebogenen Knien dem Gebeht obliegend. Und sie küßten dieselben mit aller Ehrerbietung und Furcht GOttes, und brachten sie gen Jerusalem in die Versammlung. Und nachdem sie die Thüren verschlossen, huben sie das Gesetz des HErrn auf, legten es in ihre Hände, und beschwuren sie bey dem GOtt Adonai und dem GOtt Israels, der durch das Gesetz und die Profeten zu unsern Vätern geredet hat, und sprachen: Wann ihr glaubet, daß JEsus derselbige sey, der euch von den Todten auferwecket hat; so saget uns, was ihr gesehen, und wie ihr von den Todten wieder auferwecket worden seyt. Als Charinus und Lenthius diese Beschwörung hörten, erzitterten sie am Leib, waren von Hertzen bestürtzt, und seuffzeten. Zugleich sahen sie gen Himmel, machten ein Zeichen des Creutzes mit ihren Fingern auf ihren Zungen. Und sie fiengen alsobald an so zu reden und sprachen: Gebt uns einige Bogen Papyr, so wollen wir euch alles schreiben was wir gesehen haben. Und sie gaben ihnen. Da setzte sich ein ieder nieder, und sie schrieben und sprachen:
+Josef aber stund auf, und sprach zu Anna und Caifa: Ihr thut recht und wol, daß ihr euch verwundert, nachdem ihr gehöret habt, daß man JEsum gesehen von den Todten lebendig hinauf gen Himmel fahren. Es ist in Wahrheit verwunderns-würdig, daß er nicht allein von den Todten auferstanden, sondern auch Todte aus den Gräbern erweckt hat, die von vielen sind gesehen worden in Jerusalem. Und nun höret mich, da wir alle den seligen Hohenpriester Simeon wol gekannt haben, welcher JEsum als ein Kind im Tempel auf seine Arme genommen. Derselbe Simeon hatte zwey Söhne, die rechte Brüder waren, und wir sind alle bey ihrem Sterben und Begräbniß gewesen. Gehet nun hin und sehet ihre Gräber an: denn sie sind geöffnet, dieweil sie auferstanden sind; und siehe sie sind in der Stadt Arimathia, und leben beysammen im Gebeht. Einige hören sie schreyen, die aber doch mit niemand reden, sondern schweigen wie die Todten. Kommet doch, und laßt uns zu denselbigen gehen, mit aller Ehrerbietung und Bescheidenheit, und sie zu uns bringen. Wann wir sie dann werden beschworen haben, so werden sie uns vielleicht einige Geheimnisse von ihrer Auferstehung entdecken. Als die Juden dieses höreten, freuten sie sich alle sehr, und Annas und Caifas, Nicodemus und Josef und Gamaliel, giengen hin und funden sie nicht in ihrem Grab: also giengen sie in die Stadt Arimathia, daselbst funden sie dieselben mit gebogenen Knien dem Gebeht obliegend. Und sie küßten dieselben mit aller Ehrerbietung und Furcht GOttes, und brachten sie gen Jerusalem in die Versammlung. Und nachdem sie die Thüren verschlossen, huben sie das Gesetz des HErrn auf, legten es in ihre Hände, und beschwuren sie bey dem GOtt Adonai und dem GOtt Israels, der durch das Gesetz und die Profeten zu unsern Vätern geredet hat, und sprachen: Wann ihr glaubet, daß JEsus derselbige sey, der euch von den Todten auferwecket hat; so saget uns, was ihr gesehen, und wie ihr von den Todten wieder auferwecket worden seyt. Als Charinus und Lenthius diese Beschwörung hörten, erzitterten sie am Leib, waren von Hertzen bestürtzt, und seuffzeten. Zugleich sahen sie gen Himmel, machten ein Zeichen des Creutzes mit ihren Fingern auf ihren Zungen. Und sie fiengen alsobald an so zu reden und sprachen: Gebt uns einige Bogen Papyr, so wollen wir euch alles schreiben was wir gesehen haben. Und sie gaben ihnen. Da setzte sich ein ieder nieder, und sie schrieben und sprachen:
 
 ### Das XVIII. Capitel
 
-HErr JEsu und GOtt Vater, der Todten Auferstehung und Leben, erlaube uns deine Geheimnisse auszureden, welche wir nach dem Tod deines Creutzes gesehen haben, weil wir bey dir beschworen sind. Denn du hast deinen Knechten verboten, daß sie nicht sollten aussagen die Heimlichkeiten deiner göttlichen Majestät, was du bey denen unter der Erde gethan hast. Als wir uns nun mit unsern Vätern in der Tiefe der Höllen und in der dicksten Finsterniß befanden, da gieng plötzlich eine göldene Sonnen⸗Farbe auf und ein purpurfärbiges thätig⸗erleuchtendes Licht, worüber Adam, der Vater des gantzen menschlichen Geschlechts, mit allen Patriarchen und Profeten sich alsobald höchlich erfreuten, und sprachen: Dieses Licht ist der Urheber des unaufhörlichen Lichts, welches uns verheissen hat sein gleichewiges Licht zu übersenden. Und der Profet Jesajas rief aus und sprach: Diß ist das Licht des Vaters und des Sohns GOttes, wie ich vorhergesagt, als ich auf Erden lebte: Das Land Zabulon und das Land Nefthalim über dem Jordan / das Volck so in Finsterniß wandelte / hat ein groses Licht gesehen; und die im Lande des Schattens des Todes wohneten / denen ist das Licht aufgegangen. Und nun ist es angekommen und uns erschienen die wir im Tode saßen. Und als wir uns alle im Licht freueten, das über uns war aufgegangen, kam unser Vater Simeon auch noch darzu, freuete sich, und sprach zu allen: Verherrlichet den HErrn JEsum Christum den Sohn GOttes, den ich im Tempel als ein Kind auf meine Arme genommen, und vom heiligen Geist getrieben in die Bekenntniß gegen ihn herausgebrochen: Meine Augen haben nun dein Heyl gesehen / das du bereitet hast vor dem Angesicht aller Völcker; ein Licht zur Erleuchtung der Heyden / und zur Herrlichkeit deines Volcks Israel! Als alle Heiligen, die in der Tiefe der Höllen waren, dieses höreten, freueten sie sich noch mehr. Und nach diesem kam einer dazu wie ein Einsidler, und wurde von allen gefragt: Wer bist du? Welchen er zur Antwort sagte: Ich bin eine Stimme eines Rufenden in der Wüste, Johannes der Täufer, und ein Profet des Allerhöchsten, der vor dem Angesicht seiner Zukunfft vorhergehet, seine Wege zu bereiten, Wissenschafft des Heyls zu geben seinem Volck, zu Vergebung ihrer Sünden. Und ich Johannes, als ich JEsum sahe zu mir kommen, ward vom heiligen Geist getrieben, und sprach: Siehe das Lamm GOttes, siehe das der Welt Sünden wegnimmt! Und ich habe ihn getaufft in dem Jordan, und sahe den H. Geist über ihn herabkommen in Gestalt einer Dauben. Und ich hörete eine Stimme vom Himmel sagen: Diß ist mein lieber Sohn, an welchem ich ein Wolgefallen habe; denselben höret. Und da ich nun vor seinem Angesicht her gehe, so bin ich herabgekommen euch zu verkündigen, daß uns nächstens der Sohn desselben GOttes, der aus der Höhe aufgehet, besuchen wird und zu uns kommen, die wir in Finsterniß und im Schatten des Todes sitzen.
+HErr JEsu und GOtt Vater, der Todten Auferstehung und Leben, erlaube uns deine Geheimnisse auszureden, welche wir nach dem Tod deines Creutzes gesehen haben, weil wir bey dir beschworen sind. Denn du hast deinen Knechten verboten, daß sie nicht sollten aussagen die Heimlichkeiten deiner göttlichen Majestät, was du bey denen unter der Erde gethan hast. Als wir uns nun mit unsern Vätern in der Tiefe der Höllen und in der dicksten Finsterniß befanden, da gieng plötzlich eine göldene Sonnen-Farbe auf und ein purpurfärbiges thätig-erleuchtendes Licht, worüber Adam, der Vater des gantzen menschlichen Geschlechts, mit allen Patriarchen und Profeten sich alsobald höchlich erfreuten, und sprachen: Dieses Licht ist der Urheber des unaufhörlichen Lichts, welches uns verheissen hat sein gleichewiges Licht zu übersenden. Und der Profet Jesajas rief aus und sprach: Diß ist das Licht des Vaters und des Sohns GOttes, wie ich vorhergesagt, als ich auf Erden lebte: Das Land Zabulon und das Land Nefthalim über dem Jordan / das Volck so in Finsterniß wandelte / hat ein groses Licht gesehen; und die im Lande des Schattens des Todes wohneten / denen ist das Licht aufgegangen. Und nun ist es angekommen und uns erschienen die wir im Tode saßen. Und als wir uns alle im Licht freueten, das über uns war aufgegangen, kam unser Vater Simeon auch noch darzu, freuete sich, und sprach zu allen: Verherrlichet den HErrn JEsum Christum den Sohn GOttes, den ich im Tempel als ein Kind auf meine Arme genommen, und vom heiligen Geist getrieben in die Bekenntniß gegen ihn herausgebrochen: Meine Augen haben nun dein Heyl gesehen / das du bereitet hast vor dem Angesicht aller Völcker; ein Licht zur Erleuchtung der Heyden / und zur Herrlichkeit deines Volcks Israel! Als alle Heiligen, die in der Tiefe der Höllen waren, dieses höreten, freueten sie sich noch mehr. Und nach diesem kam einer dazu wie ein Einsidler, und wurde von allen gefragt: Wer bist du? Welchen er zur Antwort sagte: Ich bin eine Stimme eines Rufenden in der Wüste, Johannes der Täufer, und ein Profet des Allerhöchsten, der vor dem Angesicht seiner Zukunfft vorhergehet, seine Wege zu bereiten, Wissenschafft des Heyls zu geben seinem Volck, zu Vergebung ihrer Sünden. Und ich Johannes, als ich JEsum sahe zu mir kommen, ward vom heiligen Geist getrieben, und sprach: Siehe das Lamm GOttes, siehe das der Welt Sünden wegnimmt! Und ich habe ihn getaufft in dem Jordan, und sahe den H. Geist über ihn herabkommen in Gestalt einer Dauben. Und ich hörete eine Stimme vom Himmel sagen: Diß ist mein lieber Sohn, an welchem ich ein Wolgefallen habe; denselben höret. Und da ich nun vor seinem Angesicht her gehe, so bin ich herabgekommen euch zu verkündigen, daß uns nächstens der Sohn desselben GOttes, der aus der Höhe aufgehet, besuchen wird und zu uns kommen, die wir in Finsterniß und im Schatten des Todes sitzen.
 
 ### Das XIX. Capitel
 
-Als aber der erst⸗erschaffene Vater Adam solches gehöret hatte, daß JEsus im Jordan getaufft worden, rief er aus zu seinem Sohn Seth: Erzehle deinen Kindern, den Patriarchen und Profeten, alles was du gehöret hast von dem Ertzengel Michael, da ich dich hinübergesandt zu den Thoren des Paradises, daß du GOtt bitten solltest, und er mein Haupt salben mögte, als ich kranck war. Da nahete Seth herbey zu den heiligen Patriarchen und Profeten, und sprach: Als ich Seth zu dem HErrn betete bey den Thoren des Paradises, siehe da erschien mir der Engel des HErrn Michael, und sprach: Ich bin von dem HErrn zu dir gesandt; ich bin bestellt über den menschlichen Leib. Seth ich sage dir, höre auf GOtt mit Thränen zu bitten und zu flehen um das Oel der Barmhertzigkeit des Holtzes, daß du deinen Vater Adam salbest bey seinen Kopffschmertzen: denn du kanst es keineswegs erhalten, bis in den letzten Tagen und Zeiten, bis fünff⸗tausend und fünffhundert Jahr werden erfüllet seyn: alsdann wird der holdseligste Sohn GOttes auf Erden kommen, daß er den menschlichen Leib Adams wieder auferwecke, und (andere) Leiber der Todten mit auferwecke, und er selbst wird, wann er kommt, im Wasser des Jordans getaufft werden. Und wenn er aus dem Wasser des Jordans wird herausgehen, alsdann wird er alle die an ihn glauben von und mit dem Oel seiner Barmhertzigkeit salben, und das Oel seiner Barmhertzigkeit wird vor das Geschlecht derjenigen seyn, die aus Wasser und dem heiligen Geist gebohren werden sollen zum ewigen Leben. Wenn alsdann der holdseligste Sohn GOttes Christus JEsus wird auf Erden kommen, so wird er unsern Vater Adam ins Paradis einführen zu dem Baum der Barmhertzigkeit. Als aber alle Patriarchen und Profeten dieses alles von dem Seth höreten, freueten sie sich noch mehr.
+Als aber der erst-erschaffene Vater Adam solches gehöret hatte, daß JEsus im Jordan getaufft worden, rief er aus zu seinem Sohn Seth: Erzehle deinen Kindern, den Patriarchen und Profeten, alles was du gehöret hast von dem Ertzengel Michael, da ich dich hinübergesandt zu den Thoren des Paradises, daß du GOtt bitten solltest, und er mein Haupt salben mögte, als ich kranck war. Da nahete Seth herbey zu den heiligen Patriarchen und Profeten, und sprach: Als ich Seth zu dem HErrn betete bey den Thoren des Paradises, siehe da erschien mir der Engel des HErrn Michael, und sprach: Ich bin von dem HErrn zu dir gesandt; ich bin bestellt über den menschlichen Leib. Seth ich sage dir, höre auf GOtt mit Thränen zu bitten und zu flehen um das Oel der Barmhertzigkeit des Holtzes, daß du deinen Vater Adam salbest bey seinen Kopffschmertzen: denn du kanst es keineswegs erhalten, bis in den letzten Tagen und Zeiten, bis fünff-tausend und fünffhundert Jahr werden erfüllet seyn: alsdann wird der holdseligste Sohn GOttes auf Erden kommen, daß er den menschlichen Leib Adams wieder auferwecke, und (andere) Leiber der Todten mit auferwecke, und er selbst wird, wann er kommt, im Wasser des Jordans getaufft werden. Und wenn er aus dem Wasser des Jordans wird herausgehen, alsdann wird er alle die an ihn glauben von und mit dem Oel seiner Barmhertzigkeit salben, und das Oel seiner Barmhertzigkeit wird vor das Geschlecht derjenigen seyn, die aus Wasser und dem heiligen Geist gebohren werden sollen zum ewigen Leben. Wenn alsdann der holdseligste Sohn GOttes Christus JEsus wird auf Erden kommen, so wird er unsern Vater Adam ins Paradis einführen zu dem Baum der Barmhertzigkeit. Als aber alle Patriarchen und Profeten dieses alles von dem Seth höreten, freueten sie sich noch mehr.
 
 ### Das XX. Capitel
 
-Und als sich alle Heiligen freueten, siehe da sprach Satan, der Fürst und Hertzog des Todes zu dem Fürsten der Höllen: Ich schicke mich, JEsum von Nazareth selber aufzunehmen, der sich gerühmet hat daß er GOttes Sohn sey, und ist ein Mensch der den Tod fürchtet, und spricht: Meine Seele ist betrübt bis in den Tod. Mir hat er viel übels zugefügt, und andern mehr. Die ich blind gemacht und lahm, auch überdas die ich mit mancherley Geistern geplaget habe; die hat er mit einem Wort geheylet: und die ich todt zu dir gebracht, die hat er von dir abgezogen. Der Fürst der Höllen aber antwortete und sprach zum Satan: Was ist das für ein mächtiger Fürst, der doch soll ein Mensch seyn der den Tod fürchtet? Denn alle Mächtigen der Erden werden unter meiner Gewalt unterworffen gehalten, welche du durch deine Macht als Unterworffene gebracht hast. Wann er also mächtig ist in der Menschheit, so ist er, sage ich dir in der Wahrheit, auch allmächtig in der Gottheit, und seiner Macht kan niemand widerstehen. Und wann er sagt, er förchte den Tod, so will er dich fangen, und dir wirds übel bekommen in die unaufhörliche Ewigkeiten. Satan aber antwortete und sprach zum Fürsten der Höllen: Warum hast du Bedencken getragen und dich geförchtet, solchen JEsum von Nazareth, deinen und meinen Widersacher, aufzunehmen? Ich hab ihn gleichwol versucht, und mein altes Jüdisches Volck in Zorn und Eifer wider ihn erreget: Den Spieß hab ich geschärffet zu seinem Leiden: Galle und Essig hab ich gemischt, und ihm heissen zu trincken geben; und habe das Holtz zubereitet zu seiner Creutzigung, und die Nägel, womit ihm sollten Hände und Füsse durchbohret werden; und sein Tod ist allernächst vorhanden: so will ich ihn zu dir bringen, daß er mir und dir unterworffen sey. Der Fürst der Höllen aber antwortete und sprach: Du hast mir gesagt, daß er es sey der die Todten von mir abgezogen. (Allein) die hier gehalten worden, da sie (wieder) auf Erden zu leben kamen, sind nicht durch ihre Macht, sondern durch göttliches Gebeht, weggenommen worden, und ihr allmächtiger GOtt hat sie von mir abgezogen. Wer ist also dieser JEsus von Nazareth, der durch sein Wort die Todten von mir gezogen ohne Gebeht? Vielleicht ist es derjenige, welcher Lazarum, der vier Tage todt war, stunck und in die Aufflösung gieng, den ich im Tode hielt, wieder lebendig durch seinen Befehl von mir gezogen? Satan antwortete und sprach zum Fürsten der Höllen: Ja eben der ists, der JEsus von Nazareth. Als der Fürst der Höllen dieses hörete, sprach er zu ihm: Ich beschwöre dich bey deinen und meinen Kräfften, daß du ihn nicht zu mir bringest! Denn ich habe (schon) damals, als ich den Befehl seines Worts hörete, viel Schrecken ausgestanden und gezittert, und alle meine gottlose Bediente sind zugleich mit mir in Bestürzung gerathen, und wir haben solchen Lazarum nicht behalten können, sondern er machte sich los, drung durch alle Bosheit und Behendigkeit durch, und gieng unversehrt von uns aus, und die Erde selbst, welche den todten Leib des Lazari in sich hielte, gab ihn alsobald lebendig wieder. Ich aber weiß nun, daß der allmächtige GOtt dieses also hat thun können, der mächtig ist in seinem Befehl, auch mächtig in der Menschheit, der auch des menschlichen Geschlechts Heyland ist. Den bringe also nur nicht zu mir! denn alle diejenigen, welche ich hier unter dem Unglauben im Gefängniß verschlossen⸗ und mit Banden der Sünden verstricket halte, die wird er auflösen, und zum ewigen Leben seiner Gottheit bringen.
+Und als sich alle Heiligen freueten, siehe da sprach Satan, der Fürst und Hertzog des Todes zu dem Fürsten der Höllen: Ich schicke mich, JEsum von Nazareth selber aufzunehmen, der sich gerühmet hat daß er GOttes Sohn sey, und ist ein Mensch der den Tod fürchtet, und spricht: Meine Seele ist betrübt bis in den Tod. Mir hat er viel übels zugefügt, und andern mehr. Die ich blind gemacht und lahm, auch überdas die ich mit mancherley Geistern geplaget habe; die hat er mit einem Wort geheylet: und die ich todt zu dir gebracht, die hat er von dir abgezogen. Der Fürst der Höllen aber antwortete und sprach zum Satan: Was ist das für ein mächtiger Fürst, der doch soll ein Mensch seyn der den Tod fürchtet? Denn alle Mächtigen der Erden werden unter meiner Gewalt unterworffen gehalten, welche du durch deine Macht als Unterworffene gebracht hast. Wann er also mächtig ist in der Menschheit, so ist er, sage ich dir in der Wahrheit, auch allmächtig in der Gottheit, und seiner Macht kan niemand widerstehen. Und wann er sagt, er förchte den Tod, so will er dich fangen, und dir wirds übel bekommen in die unaufhörliche Ewigkeiten. Satan aber antwortete und sprach zum Fürsten der Höllen: Warum hast du Bedencken getragen und dich geförchtet, solchen JEsum von Nazareth, deinen und meinen Widersacher, aufzunehmen? Ich hab ihn gleichwol versucht, und mein altes Jüdisches Volck in Zorn und Eifer wider ihn erreget: Den Spieß hab ich geschärffet zu seinem Leiden: Galle und Essig hab ich gemischt, und ihm heissen zu trincken geben; und habe das Holtz zubereitet zu seiner Creutzigung, und die Nägel, womit ihm sollten Hände und Füsse durchbohret werden; und sein Tod ist allernächst vorhanden: so will ich ihn zu dir bringen, daß er mir und dir unterworffen sey. Der Fürst der Höllen aber antwortete und sprach: Du hast mir gesagt, daß er es sey der die Todten von mir abgezogen. (Allein) die hier gehalten worden, da sie (wieder) auf Erden zu leben kamen, sind nicht durch ihre Macht, sondern durch göttliches Gebeht, weggenommen worden, und ihr allmächtiger GOtt hat sie von mir abgezogen. Wer ist also dieser JEsus von Nazareth, der durch sein Wort die Todten von mir gezogen ohne Gebeht? Vielleicht ist es derjenige, welcher Lazarum, der vier Tage todt war, stunck und in die Aufflösung gieng, den ich im Tode hielt, wieder lebendig durch seinen Befehl von mir gezogen? Satan antwortete und sprach zum Fürsten der Höllen: Ja eben der ists, der JEsus von Nazareth. Als der Fürst der Höllen dieses hörete, sprach er zu ihm: Ich beschwöre dich bey deinen und meinen Kräfften, daß du ihn nicht zu mir bringest! Denn ich habe (schon) damals, als ich den Befehl seines Worts hörete, viel Schrecken ausgestanden und gezittert, und alle meine gottlose Bediente sind zugleich mit mir in Bestürzung gerathen, und wir haben solchen Lazarum nicht behalten können, sondern er machte sich los, drung durch alle Bosheit und Behendigkeit durch, und gieng unversehrt von uns aus, und die Erde selbst, welche den todten Leib des Lazari in sich hielte, gab ihn alsobald lebendig wieder. Ich aber weiß nun, daß der allmächtige GOtt dieses also hat thun können, der mächtig ist in seinem Befehl, auch mächtig in der Menschheit, der auch des menschlichen Geschlechts Heyland ist. Den bringe also nur nicht zu mir! denn alle diejenigen, welche ich hier unter dem Unglauben im Gefängniß verschlossen- und mit Banden der Sünden verstricket halte, die wird er auflösen, und zum ewigen Leben seiner Gottheit bringen.
 
 ### Das XXI. Capitel
 
-Und als der Satan und der Fürst der Höllen dieses so unter einander sprachen, da entstund plötzlich eine Stimme wie der Donner und ein geistlich Geschrey: Hebet ihr Fürsten eure Thore aus / und erhebet euch ihr ewigen Pforten / so wird der König der Herrlichkeit eingehen. Als aber der Fürst der Höllen dieses gehöret hatte, sprach er zu dem Satan: Gehe weg von mir, und gehe aus meinen Wohnungen hinaus! Wenn du ein tapfferer Streiter bist, so streite wider den König der Herrlichkeit. Aber was hast du mit ihm zu thun? (was willt du mit ihm anfangen?) Und er trieb den Satan aus seinen Wohnungen hinaus. Und zu seinen gottlosen Bedienten sprach der Fürst: Schliesset zu die grausamen (ungeheuren) ehernen Thore, und schiebet eiserne Riegel vor, und widerstehet tapffer, damit wir nicht gefänglich in die Gefangenschafft geführt werden. Als aber die gantze Menge der Heiligen solches hörte, sprachen sie mit groser Stimme des Verweises zum Fürsten der Höllen: Oeffne deine Thore, daß der König der Herrlichkeit eingehe! Und der göttliche Profet David rief aus und sprach: Hab ich euch nicht recht vorhergesagt, da ich auf Erden lebte? Die sollen dem HErrn dancken und seiner Barmhertzigkeit / und seine Wunder den Menschenkindern bekennen: daß er die eisernen Thore zertrümmert / und die eisernen Riegel zerbrochen. Er hat sie von dem Weg ihrer Ungerechtigkeit aufgenommen: dann um ihrer Ungerechtigkeiten willen sind sie gedemüthiget worden. Und nach diesem sprach ein anderer Profet, nämlich der heilige Esajas, gleichfalls zu allen Heiligen: Hab ich euch nicht recht vorher⸗gesagt da ich auf Erden lebte: Die Todten werden lebendig werden / und wieder auferstehen die in den Gräbern sind / und die auf Erden sind werden sich freuen! Dann der Thau der vom HErrn ist dienet ihnen zur Gesundheit? Und wiederum hab ich gesagt: Tod wo ist dein Sieg? Tod wo ist dein Stachel? Als aber alle Heiligen dieses von Esaja höreten, sprachen sie zu dem Fürsten der Höllen: Oeffne nun deine Thore, und thue weg die eisernen Riegel! dann du wirst gebunden werden, und keine Macht behalten. Und es geschah eine grose Stimme, wie eines Tons vom Donner, die sprach: Erhebet / ihr Fürsten / eure Thore / und erhebet euch ihr höllischen Pforten; so wird der König der Herrlichkeit eingehen! Als aber der Fürst der Höllen sahe, daß es zu zwey malen gerufen hatte, sprach er, als wann ers nicht wüßte: Wer ist der König der Herrlichkeit? David aber antwortete und sprach zu dem Fürsten der Höllen: Diese Worte, die so ausgerufen werden, verstehe ich wol, weil ich eben dieselben durch seinen Geist geweissaget habe. Und nun sage ich dir, was ich oben gesagt habe. Der HErr starck und mächtig / der HErr mächtig im Streit / derselbe ist der König der Herrlichkeit. Und derselbe HErr im Himmel und auf Erden hat herabgeschauet / daß er das Seuffzen der Gefässelten hörete / und losmachte die Kinder der Getödteten. Und nun du allergarstigster und häßlichster Fürst der Höllen, öffne deine Thore, daß der König der Herrlichkeit eingehe, weil er der HErr ist des Himmels und der Erden! Als David dieses zu dem Fürsten der Höllen sagte, kam der majestätische HErr in Gestalt eines Menschen darzu, erleuchtete die ewige Finsternissen, zerrieß die unauflöslichen Bande, und besuchte mit einer unüberwindlichen Krafft die in den tiefen Finsternissen der Uebertreter und im Schatten des Todes der Sünder sassen.
+Und als der Satan und der Fürst der Höllen dieses so unter einander sprachen, da entstund plötzlich eine Stimme wie der Donner und ein geistlich Geschrey: Hebet ihr Fürsten eure Thore aus / und erhebet euch ihr ewigen Pforten / so wird der König der Herrlichkeit eingehen. Als aber der Fürst der Höllen dieses gehöret hatte, sprach er zu dem Satan: Gehe weg von mir, und gehe aus meinen Wohnungen hinaus! Wenn du ein tapfferer Streiter bist, so streite wider den König der Herrlichkeit. Aber was hast du mit ihm zu thun? (was willt du mit ihm anfangen?) Und er trieb den Satan aus seinen Wohnungen hinaus. Und zu seinen gottlosen Bedienten sprach der Fürst: Schliesset zu die grausamen (ungeheuren) ehernen Thore, und schiebet eiserne Riegel vor, und widerstehet tapffer, damit wir nicht gefänglich in die Gefangenschafft geführt werden. Als aber die gantze Menge der Heiligen solches hörte, sprachen sie mit groser Stimme des Verweises zum Fürsten der Höllen: Oeffne deine Thore, daß der König der Herrlichkeit eingehe! Und der göttliche Profet David rief aus und sprach: Hab ich euch nicht recht vorhergesagt, da ich auf Erden lebte? Die sollen dem HErrn dancken und seiner Barmhertzigkeit / und seine Wunder den Menschenkindern bekennen: daß er die eisernen Thore zertrümmert / und die eisernen Riegel zerbrochen. Er hat sie von dem Weg ihrer Ungerechtigkeit aufgenommen: dann um ihrer Ungerechtigkeiten willen sind sie gedemüthiget worden. Und nach diesem sprach ein anderer Profet, nämlich der heilige Esajas, gleichfalls zu allen Heiligen: Hab ich euch nicht recht vorher-gesagt da ich auf Erden lebte: Die Todten werden lebendig werden / und wieder auferstehen die in den Gräbern sind / und die auf Erden sind werden sich freuen! Dann der Thau der vom HErrn ist dienet ihnen zur Gesundheit? Und wiederum hab ich gesagt: Tod wo ist dein Sieg? Tod wo ist dein Stachel? Als aber alle Heiligen dieses von Esaja höreten, sprachen sie zu dem Fürsten der Höllen: Oeffne nun deine Thore, und thue weg die eisernen Riegel! dann du wirst gebunden werden, und keine Macht behalten. Und es geschah eine grose Stimme, wie eines Tons vom Donner, die sprach: Erhebet / ihr Fürsten / eure Thore / und erhebet euch ihr höllischen Pforten; so wird der König der Herrlichkeit eingehen! Als aber der Fürst der Höllen sahe, daß es zu zwey malen gerufen hatte, sprach er, als wann ers nicht wüßte: Wer ist der König der Herrlichkeit? David aber antwortete und sprach zu dem Fürsten der Höllen: Diese Worte, die so ausgerufen werden, verstehe ich wol, weil ich eben dieselben durch seinen Geist geweissaget habe. Und nun sage ich dir, was ich oben gesagt habe. Der HErr starck und mächtig / der HErr mächtig im Streit / derselbe ist der König der Herrlichkeit. Und derselbe HErr im Himmel und auf Erden hat herabgeschauet / daß er das Seuffzen der Gefässelten hörete / und losmachte die Kinder der Getödteten. Und nun du allergarstigster und häßlichster Fürst der Höllen, öffne deine Thore, daß der König der Herrlichkeit eingehe, weil er der HErr ist des Himmels und der Erden! Als David dieses zu dem Fürsten der Höllen sagte, kam der majestätische HErr in Gestalt eines Menschen darzu, erleuchtete die ewige Finsternissen, zerrieß die unauflöslichen Bande, und besuchte mit einer unüberwindlichen Krafft die in den tiefen Finsternissen der Uebertreter und im Schatten des Todes der Sünder sassen.
 
 ### Das XXII. Capitel
 
-Als der gottlose Tod mit seinen grausamen Dienern dieses hörete, erschracken sie in ihren eigenen Reichen, wie sie die Klarheit des Lichts erkannten, da sie Christum so plötzlich in ihren Wohnungen stehen sahen, riefen aus und sprachen: Nun sind wir gebunden von dir, und du bringest uns im Schrecken der Verwirrung zum HErrn! Wer bist du, der du ohn einige Verderbniß einen unverderblichen Grund (und Beweis) der Majestät hast, da du allen Glantz verachtest! Was bist du für ein tapfferer oder schwacher, groser und kleiner, niedriger und hoher Soldat, der befehlen kan in Knechts⸗Gestalt, als ein niedriger Streiter und ein König der Herrlichkeit, todt und lebendig, den das Creutz getragen, woran du getödtet worden: der du todt gelegen im Grab, und lebendig zu uns herabgekommen! Und bey deinem Tod erzitterte die gantze Creatur, und alle Sterne bewegeten sich! Und nun bist du unter den Todten frey gemacht, und bringest unsere Schaaren in Unordnung und Schrecken! Wer bist du, der du diejenigen, welche wegen der Erbsünde gebunden gehalten wurden, von der Gefangenschafft frey sprichst, und sie in die vorige Freyheit setzest? Wer bist du, der du diejenigen mit dem göttlichen und herrlichen Licht bestralest, die von der Finsterniß der Sünden verblendet waren? Deßgleichen schryen auch alle Legionen der unreinen Geister, die in gleichen Schrecken gerathen waren, in furchtsamer Unterwerfung mit einer Stimm: und sprachen: Wie und woher kommst du o JEsu Christe, ein so tapfferer und in Majestät herrlicher, so vortrefflicher Mensch ohne Flecken und rein von Sünde, hieher? Dann diese irdische Welt, die uns iederzeit unterworffen gewesen bis ietzt, und die uns Schoß (oder Zoll) bezahlte wegen abscheulicher Gebrauchs⸗Verwaltungen, hat uns nie keinen solchen todten Menschen zugeschickt, und den Fürsten der Höllen niemalen dergleichen Geschencke bestimmt. Wer bist also du, der du so unverzagt in unsere Grentzen eingetreten bist, und uns nicht nur grose Strafen anzuthun dich nicht scheuest, sondern überdas auch damit umgehest, aus unsern Banden alle wegzunehmen? Bist du vielleicht derjenige JEsus, von welchem ohnlängst der Satan zu unserm Fürsten sagte, daß du durch deinen Tod des Creutzes des gantzen Todes Gewalt empfangen würdest. Darauf zertrat der HErr der Herrlichkeit den Tod, grieff den Fürsten der Höllen, und beraubte ihn aller seiner Gewalt, und zog unsern irdischen Vater zu sich in seine Klarheit.
+Als der gottlose Tod mit seinen grausamen Dienern dieses hörete, erschracken sie in ihren eigenen Reichen, wie sie die Klarheit des Lichts erkannten, da sie Christum so plötzlich in ihren Wohnungen stehen sahen, riefen aus und sprachen: Nun sind wir gebunden von dir, und du bringest uns im Schrecken der Verwirrung zum HErrn! Wer bist du, der du ohn einige Verderbniß einen unverderblichen Grund (und Beweis) der Majestät hast, da du allen Glantz verachtest! Was bist du für ein tapfferer oder schwacher, groser und kleiner, niedriger und hoher Soldat, der befehlen kan in Knechts-Gestalt, als ein niedriger Streiter und ein König der Herrlichkeit, todt und lebendig, den das Creutz getragen, woran du getödtet worden: der du todt gelegen im Grab, und lebendig zu uns herabgekommen! Und bey deinem Tod erzitterte die gantze Creatur, und alle Sterne bewegeten sich! Und nun bist du unter den Todten frey gemacht, und bringest unsere Schaaren in Unordnung und Schrecken! Wer bist du, der du diejenigen, welche wegen der Erbsünde gebunden gehalten wurden, von der Gefangenschafft frey sprichst, und sie in die vorige Freyheit setzest? Wer bist du, der du diejenigen mit dem göttlichen und herrlichen Licht bestralest, die von der Finsterniß der Sünden verblendet waren? Deßgleichen schryen auch alle Legionen der unreinen Geister, die in gleichen Schrecken gerathen waren, in furchtsamer Unterwerfung mit einer Stimm: und sprachen: Wie und woher kommst du o JEsu Christe, ein so tapfferer und in Majestät herrlicher, so vortrefflicher Mensch ohne Flecken und rein von Sünde, hieher? Dann diese irdische Welt, die uns iederzeit unterworffen gewesen bis ietzt, und die uns Schoß (oder Zoll) bezahlte wegen abscheulicher Gebrauchs-Verwaltungen, hat uns nie keinen solchen todten Menschen zugeschickt, und den Fürsten der Höllen niemalen dergleichen Geschencke bestimmt. Wer bist also du, der du so unverzagt in unsere Grentzen eingetreten bist, und uns nicht nur grose Strafen anzuthun dich nicht scheuest, sondern überdas auch damit umgehest, aus unsern Banden alle wegzunehmen? Bist du vielleicht derjenige JEsus, von welchem ohnlängst der Satan zu unserm Fürsten sagte, daß du durch deinen Tod des Creutzes des gantzen Todes Gewalt empfangen würdest. Darauf zertrat der HErr der Herrlichkeit den Tod, grieff den Fürsten der Höllen, und beraubte ihn aller seiner Gewalt, und zog unsern irdischen Vater zu sich in seine Klarheit.
 
 ### Das XXIII. Capitel
 
-Darauf empfiengen die Fürsten der Höllen den Satan, und sprachen mit einem hefftigen Verweis zu ihm: O du Fürst des Verderbens und Hertzog der Austreibung Beelzebubs, du Spottgelächter der Engel GOttes, du Unflat der Gerechten, was hast du hier thun wollen? Hast du den König der Herrlichkeit creutzigen wollen, von dessen Untergang du uns so grosen Raub verheissen hast, und wie ein Narr nicht verstundest was du thatest! Dann siehe nun verjaget derselbige JEsus von Nazareth mit dem Glantz seiner herrlichen Gottheit alle erschröckliche Finsterniß des Todes, die hat die untersten und obersten Gefängnisse zerbrochen, alle Gefangene ausgetrieben, und alle Gebundene losgemacht; und alle die sonst vor schwerer Qual zu ächzen und zu seuffzen pflegten, die begegnen uns ietzt übel, und wir werden durch ihr Bitten und Flehen bestürmt: unsere gottlose Reiche werden überwunden, und wird uns ietzt kein Geschlecht der Menschen übrig gelassen, ja vielmehr bedrohen uns auch diese Stoltzen sehr, daß sie ins künfftige nicht mehr würden sterben (oder unserer Gewalt unterworffen werden), noch iemalen unsere Gefangene wieder werden würden, die ietzt frölich in der Freyheit sich befinden. O du Satansfürst, du Vater aller Bösen, Gottlosen und Abtrünnigen, was hast du hier wollen thun, da doch von Anfang bis hieher solche waren, die ihr Heyl und Leben hatten aufgegeben: nun aber hört man keinen Ton des Seuffzens von ihnen, und es wird in derselben keines Angesicht ein Fußstapffen der Thränen gefunden. O Satans⸗Fürst, du Höllen⸗Gut, deine Reichthümer, die du durch das Holtz der Uebertretung und den Verlust des Paradises erworben hattest, die hast du auch nun durch das Holtz des Creutzes verlohren, und bist um alle deine Freude gekommen, nachdem du solchen Christum JEsum den König der Herrlichkeit aufgehänget, hast wider dich und wider mich gehandelt! Von nun an wirst du erfahren, was für ewige und unendliche Strafen und Plagen du leiden wirst! O Satan, du Fürst alles Unglücks (oder aller Bösen), du Urheber des Todes und Ursprung alles Hochmuths, du hättest zuvor desselben JEsu von Nazareth Sache untersuchen sollen, ob sie bös wäre, an welchem du doch keine Schuld des Todes gefunden. Darum hast du ohne Ursach ungerechter weis ihn zu creutzigen dich unterstanden, und ihn unschuldig und gerecht in unser Land gebracht, dadurch aber alle Schädliche, Gottlose und Ungerechte der gantzen Welt verlohren. Und als der Fürst der Höllen so zum Satan redete, da sprach der König der Herrlichkeit selbst zu Beelzebub dem Höllen⸗Fürsten: Der Satans⸗Fürst wird auf ewige Zeiten unter deiner Gewalt seyn, an Statt des Adams und seiner wie auch meiner gerechten Söhne.
+Darauf empfiengen die Fürsten der Höllen den Satan, und sprachen mit einem hefftigen Verweis zu ihm: O du Fürst des Verderbens und Hertzog der Austreibung Beelzebubs, du Spottgelächter der Engel GOttes, du Unflat der Gerechten, was hast du hier thun wollen? Hast du den König der Herrlichkeit creutzigen wollen, von dessen Untergang du uns so grosen Raub verheissen hast, und wie ein Narr nicht verstundest was du thatest! Dann siehe nun verjaget derselbige JEsus von Nazareth mit dem Glantz seiner herrlichen Gottheit alle erschröckliche Finsterniß des Todes, die hat die untersten und obersten Gefängnisse zerbrochen, alle Gefangene ausgetrieben, und alle Gebundene losgemacht; und alle die sonst vor schwerer Qual zu ächzen und zu seuffzen pflegten, die begegnen uns ietzt übel, und wir werden durch ihr Bitten und Flehen bestürmt: unsere gottlose Reiche werden überwunden, und wird uns ietzt kein Geschlecht der Menschen übrig gelassen, ja vielmehr bedrohen uns auch diese Stoltzen sehr, daß sie ins künfftige nicht mehr würden sterben (oder unserer Gewalt unterworffen werden), noch iemalen unsere Gefangene wieder werden würden, die ietzt frölich in der Freyheit sich befinden. O du Satansfürst, du Vater aller Bösen, Gottlosen und Abtrünnigen, was hast du hier wollen thun, da doch von Anfang bis hieher solche waren, die ihr Heyl und Leben hatten aufgegeben: nun aber hört man keinen Ton des Seuffzens von ihnen, und es wird in derselben keines Angesicht ein Fußstapffen der Thränen gefunden. O Satans-Fürst, du Höllen-Gut, deine Reichthümer, die du durch das Holtz der Uebertretung und den Verlust des Paradises erworben hattest, die hast du auch nun durch das Holtz des Creutzes verlohren, und bist um alle deine Freude gekommen, nachdem du solchen Christum JEsum den König der Herrlichkeit aufgehänget, hast wider dich und wider mich gehandelt! Von nun an wirst du erfahren, was für ewige und unendliche Strafen und Plagen du leiden wirst! O Satan, du Fürst alles Unglücks (oder aller Bösen), du Urheber des Todes und Ursprung alles Hochmuths, du hättest zuvor desselben JEsu von Nazareth Sache untersuchen sollen, ob sie bös wäre, an welchem du doch keine Schuld des Todes gefunden. Darum hast du ohne Ursach ungerechter weis ihn zu creutzigen dich unterstanden, und ihn unschuldig und gerecht in unser Land gebracht, dadurch aber alle Schädliche, Gottlose und Ungerechte der gantzen Welt verlohren. Und als der Fürst der Höllen so zum Satan redete, da sprach der König der Herrlichkeit selbst zu Beelzebub dem Höllen-Fürsten: Der Satans-Fürst wird auf ewige Zeiten unter deiner Gewalt seyn, an Statt des Adams und seiner wie auch meiner gerechten Söhne.
 
 ### Das XXIV. Capitel
 
@@ -10336,11 +10336,11 @@ Der HErr aber hielte den Adam bey der Hand, und übergab ihn dem Ertzengel Micha
 
 ### Das XXVI. Capitel
 
-Und als der heilige Enoch und Elias dieses redeten, siehe da kam ein anderer höchst⸗elender Mann dazu, der das Zeichen des Creutzes auf seinen Schultern trug. Und als ihn alle Heiligen sahen, sprachen sie zu ihm: Wer bist du? Dann dein Gesicht (oder Gestalt) ist wie eines Mörders: und warum trägest du das Creutz auf den Schultern? Welchen er antwortete und sprach: Ihr habt recht gesagt; denn ich bin ein Mörder gewesen, der alles Böse gethan auf der Erden. Und die Juden haben mich mit JEsu gekreutziget, und ich hab Wunder gesehen an den Creaturen, welche geschehen sind durch das Creutz des gecreutzigten HErrn JEsu, und glaubte, daß er aller Creaturen Schöpffer und ein allmächtiger König sey, und bat ihn und sprach: HErr sey meiner eingedenck / wenn du in dein Reich kommst! Und er nahm meine Bitte alsobald auf, und sprach zu mir: Wahrlich ich sage dir / heute wirst du mit mir im Paradis seyn! Und er gab mir dieses Zeichen des Creutzes, und sprach: Diß trage und gehe damit nach dem Paradis: und wenn dich der Engel, der als Hüter vor dem Paradis bestellt ist, nicht will einlassen; so zeige ihm das Zeichen des Creutzes, und sage ihm: JEsus Christus, der Sohn GOttes, der ietzt gecreutziget worden, hat mich zu dir hieher gesandt. Als ich solches gethan hatte, sprach ich dieses alles zu dem Engel, dem Hüter des Paradises. Als derselbe dieses von mir hörete, machte er mir alsobald auf, und führte mich hinein, stellte mich zur Rechten des Paradises, und sprach: Siehe halte dich hier ein wenig auf, daß des gantzen menschlichen Geschlechts Vater Adam mit allen seinen heiligen und des gecreutzigten HErrn Christi Gerechten hereingehe. Als sie alle Worte des Mörders gehört hatten, sprachen alle Patriarchen mit einer Stimm: Gebenedeyet seyest du GOtt allmächtiger Vater der ewigen Güter und Vater der Barmhertzigkeiten, der du eine solche Gnade denen Sündern gegeben, und sie wieder in die Gnade des Paradises geführet, und sie auf deine geistliche und fette Weyde mit geistlichem heiligem Leben gesetzet hast! Amen.
+Und als der heilige Enoch und Elias dieses redeten, siehe da kam ein anderer höchst-elender Mann dazu, der das Zeichen des Creutzes auf seinen Schultern trug. Und als ihn alle Heiligen sahen, sprachen sie zu ihm: Wer bist du? Dann dein Gesicht (oder Gestalt) ist wie eines Mörders: und warum trägest du das Creutz auf den Schultern? Welchen er antwortete und sprach: Ihr habt recht gesagt; denn ich bin ein Mörder gewesen, der alles Böse gethan auf der Erden. Und die Juden haben mich mit JEsu gekreutziget, und ich hab Wunder gesehen an den Creaturen, welche geschehen sind durch das Creutz des gecreutzigten HErrn JEsu, und glaubte, daß er aller Creaturen Schöpffer und ein allmächtiger König sey, und bat ihn und sprach: HErr sey meiner eingedenck / wenn du in dein Reich kommst! Und er nahm meine Bitte alsobald auf, und sprach zu mir: Wahrlich ich sage dir / heute wirst du mit mir im Paradis seyn! Und er gab mir dieses Zeichen des Creutzes, und sprach: Diß trage und gehe damit nach dem Paradis: und wenn dich der Engel, der als Hüter vor dem Paradis bestellt ist, nicht will einlassen; so zeige ihm das Zeichen des Creutzes, und sage ihm: JEsus Christus, der Sohn GOttes, der ietzt gecreutziget worden, hat mich zu dir hieher gesandt. Als ich solches gethan hatte, sprach ich dieses alles zu dem Engel, dem Hüter des Paradises. Als derselbe dieses von mir hörete, machte er mir alsobald auf, und führte mich hinein, stellte mich zur Rechten des Paradises, und sprach: Siehe halte dich hier ein wenig auf, daß des gantzen menschlichen Geschlechts Vater Adam mit allen seinen heiligen und des gecreutzigten HErrn Christi Gerechten hereingehe. Als sie alle Worte des Mörders gehört hatten, sprachen alle Patriarchen mit einer Stimm: Gebenedeyet seyest du GOtt allmächtiger Vater der ewigen Güter und Vater der Barmhertzigkeiten, der du eine solche Gnade denen Sündern gegeben, und sie wieder in die Gnade des Paradises geführet, und sie auf deine geistliche und fette Weyde mit geistlichem heiligem Leben gesetzet hast! Amen.
 
 ### Das XXVII. Capitel
 
-Diß sind die göttlichen und heiligen Geheimnisse, die wir gesehen und gehöret haben. Ein mehreres därfen wir, ich Charinus und Lenthius, von den übrigen Geheimnissen GOttes nicht aussagen; wie uns Michael der Ertzengel bezeugt und gesaget hat: Gehet mit meinen Brüdern nach Jerusalem, da sollt ihr rufen und schreyen im Gebeht, und die Auferstehung JEsu Christi verherrlichen, ihr die er mit sich von den Todten auferwecket hat. Mit keinem Menschen sollt ihr sprechen, und sitzen wie die Stummen, bis die Stunde komme, daß euch der HERR selber erlaube die Geheimnisse seiner Gottheit zu erzehlen. Uns aber hat der Ertzengel Michael über den Jordan heissen gehen an einen guten und fetten Ort, alwo viele sind die mit uns auferstanden zum Zeugniß der Auferstehung Christi. Dann es sind uns, die wir von den Todten auferstanden, nur drey Tag verstattet worden, das Osterfest des HErrn mit unsern Eltern in Jerusalem zu feyren, zum Zeugniß des HErrn Christi, und wir sind in dem heiligen Jordans⸗Fluß getaufft, und von niemand ietzt gesehen worden. Diß ist so viel uns GOtt hat heissen euch eröffnen. Gebet ihm Lob und Bekenntniß, und thut Busse, so wird er sich euer erbarmen. Friede sey mit euch von GOtt dem HErrn JEsu Christo und dem Heyland unser aller! Amen, Amen, Amen.
+Diß sind die göttlichen und heiligen Geheimnisse, die wir gesehen und gehöret haben. Ein mehreres därfen wir, ich Charinus und Lenthius, von den übrigen Geheimnissen GOttes nicht aussagen; wie uns Michael der Ertzengel bezeugt und gesaget hat: Gehet mit meinen Brüdern nach Jerusalem, da sollt ihr rufen und schreyen im Gebeht, und die Auferstehung JEsu Christi verherrlichen, ihr die er mit sich von den Todten auferwecket hat. Mit keinem Menschen sollt ihr sprechen, und sitzen wie die Stummen, bis die Stunde komme, daß euch der HERR selber erlaube die Geheimnisse seiner Gottheit zu erzehlen. Uns aber hat der Ertzengel Michael über den Jordan heissen gehen an einen guten und fetten Ort, alwo viele sind die mit uns auferstanden zum Zeugniß der Auferstehung Christi. Dann es sind uns, die wir von den Todten auferstanden, nur drey Tag verstattet worden, das Osterfest des HErrn mit unsern Eltern in Jerusalem zu feyren, zum Zeugniß des HErrn Christi, und wir sind in dem heiligen Jordans-Fluß getaufft, und von niemand ietzt gesehen worden. Diß ist so viel uns GOtt hat heissen euch eröffnen. Gebet ihm Lob und Bekenntniß, und thut Busse, so wird er sich euer erbarmen. Friede sey mit euch von GOtt dem HErrn JEsu Christo und dem Heyland unser aller! Amen, Amen, Amen.
 
 Als sie nun alles fertig geschrieben hatten, da hatten sie besondere Bogen Papyrs verschrieben. Was dann Charinus geschrieben, das gab er in die Hände Annä und Caifä und Gamaliels. Deßgleichen auch was Lenthius geschrieben, das gab er in die Hände Nicodemi und Josefs. Und sie wurden plötzlich vergestaltet und sehr weiß, und weiter nicht mehr gesehen. Ihre Schrifften aber wurden gleich befunden, und hatte keines keinen Buchstaben weniger oder mehr.
 
@@ -10348,7 +10348,7 @@ Da nun die gantze Versammlung der Juden alle solche wunderbare Reden Charini und
 
 ### Das XXVIII. Capitel
 
-Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten der Priester und Schrifftgelehrte und Lehrer des Gesetzes, und gieng mit ihnen in das Heiligthum des Tempels, hieß alle Thüren zuschliessen, und sprach zu ihnen: Wir haben gehört, daß ihr eine starcke Bibliothek in diesem Tempel habt. Deßwegen bitte ich euch, daß sie vor uns gebracht werde. Und als solche grose Bibliothek von vier Dienern herbeygebracht wurde, die mit Gold und kostbaren Edelgesteinen geziert war, sprach Pilatus zu allen: Ich beschwöre euch bey GOtt eurem Vater, der gemacht hat und geheissen, daß dieser Tempel gebauet würde, daß ihr mir die Wahrheit nicht verschweiget! Ihr wisset alles was in dieser Bibliothek geschrieben stehet: so saget mir nun, ob ihr in der Schrifft gefunden habt, daß dieser JEsus, welchen ihr gecreutziget habt, der Sohn GOttes sey, der da kommen sollte vor das Heyl des menschlichen Geschlechts, und in wie viel Jahren der Zeit er habe kommen sollen; das offenbahret mir. Da Annas und Caifas also beschworen waren, so hiessen sie die übrigen alle, die mit ihnen waren, aus dem Heiligthum gehen, und sie verschlossen alle Thüren des Tempels und des Heiligthums, und sprachen zu Pilato: Wir sind von dir beschworen, o Richter, bey dem Bau dieses Tempels, dir die Wahrheit und den Grund zu offenbahren. Nachdem wir JEsum gecreutzigt hatten, weil wir nicht wußten, daß er GOttes Sohn war, und meynten, daß er etwa durch ein (Zauber⸗) Lied (oder Beschwörungs⸗Wort) dergleichen Kräffte ausübte; so hielten wir eine grose Versammlung bey diesem Tempel. Und da wir die Zeichen der Kräffte, welche JEsus gethan, gegen einander hielten, so fanden wir viel Zeugen aus unserm Geschlecht, welche sagten, daß sie ihn nach dem Leiden des Todes lebendig gesehen, und wir haben auch zween Zeugen gesehen, deren Leiber JEsus von den Todten auferwecket hat; welche uns viel wunderbare Dinge verkündigten, die JEsus unter den Todten gethan, welche wir geschrieben in unsern Händen haben: und es ist unsere Gewohnheit, daß wir alle Jahr diese heilige Bibliothek vor unserer Versammlung eröffnen, und das Zeugniß GOttes untersuchen; und da haben wir in dem ersten Buch von siebenzig gefunden, daß der Ertzengel Michael zu dem dritten Sohn Adams des ersten Menschen von 5500 Jahren geredet hat, in welchen der geliebteste Sohn GOttes Christus vom Himmel kommen würde; und wir betrachteten dabey noch weiter, daß vielleicht diß derselbige GOtt Israels sey, welcher zu Mose gesagt: Mache dir eine Lade des Bundes von zwey und einer halben Ehlen lang / anderhalb Ehlen hoch / und anderhalb Ehlen breit. An diesen fünff und einer halben Ehlen bey der Verfertigung (und Einrichtung) der Lade des alten Bundes merckten und erkannten wir, daß in fünff⸗ und einem halb⸗tausend Jahren JEsus Christus in der Lade des Leibes kommen sollte: und also bezeugen unsere Schrifften, daß er GOttes Sohn, ein HErr und König Israels sey. Weil wir Obersten der Priester nach seinem Leiden uns über die Zeichen verwunderten, die um seinet willen geschahen, so eröffneten wir diese Bibliothek, und forschten alle Geschlechte bis auf das Geschlecht Josefs und Mariä, der Mutter JEsu, die wir aus dem Samen Davids zu seyn rechneten: und da fanden wir was der HErr gethan hat. (Nämlich von dem an) da er Himmel und Erden und den ersten Menschen Adam gemacht hat bis auf die Sündfluht (sind) zwey⸗tausend zweyhundert und zwölff Jahr: und von der Sündfluht bis auf Abraham neunhundert und zwölff Jahr: und von Abraham bis auf Mosen vierhundert und dreyssig Jahr: und von Mose bis auf den König David fünffhundert und zehen Jahr: und von David bis auf die Babylonische Gefangenschafft fünffhundert Jahr: und von der Babylonischen Gefangenschafft bis auf Christi Fleischwerdung vierhundert Jahr. Das gibt zusammen fünff⸗tausend und ein halbes. Und solchergestalt erhellet, daß der JEsus, den wir gecreutziget haben, JEsus Christus GOttes Sohn, wahrer und allmächtiger GOtt sey. Amen.
+Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten der Priester und Schrifftgelehrte und Lehrer des Gesetzes, und gieng mit ihnen in das Heiligthum des Tempels, hieß alle Thüren zuschliessen, und sprach zu ihnen: Wir haben gehört, daß ihr eine starcke Bibliothek in diesem Tempel habt. Deßwegen bitte ich euch, daß sie vor uns gebracht werde. Und als solche grose Bibliothek von vier Dienern herbeygebracht wurde, die mit Gold und kostbaren Edelgesteinen geziert war, sprach Pilatus zu allen: Ich beschwöre euch bey GOtt eurem Vater, der gemacht hat und geheissen, daß dieser Tempel gebauet würde, daß ihr mir die Wahrheit nicht verschweiget! Ihr wisset alles was in dieser Bibliothek geschrieben stehet: so saget mir nun, ob ihr in der Schrifft gefunden habt, daß dieser JEsus, welchen ihr gecreutziget habt, der Sohn GOttes sey, der da kommen sollte vor das Heyl des menschlichen Geschlechts, und in wie viel Jahren der Zeit er habe kommen sollen; das offenbahret mir. Da Annas und Caifas also beschworen waren, so hiessen sie die übrigen alle, die mit ihnen waren, aus dem Heiligthum gehen, und sie verschlossen alle Thüren des Tempels und des Heiligthums, und sprachen zu Pilato: Wir sind von dir beschworen, o Richter, bey dem Bau dieses Tempels, dir die Wahrheit und den Grund zu offenbahren. Nachdem wir JEsum gecreutzigt hatten, weil wir nicht wußten, daß er GOttes Sohn war, und meynten, daß er etwa durch ein (Zauber-) Lied (oder Beschwörungs-Wort) dergleichen Kräffte ausübte; so hielten wir eine grose Versammlung bey diesem Tempel. Und da wir die Zeichen der Kräffte, welche JEsus gethan, gegen einander hielten, so fanden wir viel Zeugen aus unserm Geschlecht, welche sagten, daß sie ihn nach dem Leiden des Todes lebendig gesehen, und wir haben auch zween Zeugen gesehen, deren Leiber JEsus von den Todten auferwecket hat; welche uns viel wunderbare Dinge verkündigten, die JEsus unter den Todten gethan, welche wir geschrieben in unsern Händen haben: und es ist unsere Gewohnheit, daß wir alle Jahr diese heilige Bibliothek vor unserer Versammlung eröffnen, und das Zeugniß GOttes untersuchen; und da haben wir in dem ersten Buch von siebenzig gefunden, daß der Ertzengel Michael zu dem dritten Sohn Adams des ersten Menschen von 5500 Jahren geredet hat, in welchen der geliebteste Sohn GOttes Christus vom Himmel kommen würde; und wir betrachteten dabey noch weiter, daß vielleicht diß derselbige GOtt Israels sey, welcher zu Mose gesagt: Mache dir eine Lade des Bundes von zwey und einer halben Ehlen lang / anderhalb Ehlen hoch / und anderhalb Ehlen breit. An diesen fünff und einer halben Ehlen bey der Verfertigung (und Einrichtung) der Lade des alten Bundes merckten und erkannten wir, daß in fünff- und einem halb-tausend Jahren JEsus Christus in der Lade des Leibes kommen sollte: und also bezeugen unsere Schrifften, daß er GOttes Sohn, ein HErr und König Israels sey. Weil wir Obersten der Priester nach seinem Leiden uns über die Zeichen verwunderten, die um seinet willen geschahen, so eröffneten wir diese Bibliothek, und forschten alle Geschlechte bis auf das Geschlecht Josefs und Mariä, der Mutter JEsu, die wir aus dem Samen Davids zu seyn rechneten: und da fanden wir was der HErr gethan hat. (Nämlich von dem an) da er Himmel und Erden und den ersten Menschen Adam gemacht hat bis auf die Sündfluht (sind) zwey-tausend zweyhundert und zwölff Jahr: und von der Sündfluht bis auf Abraham neunhundert und zwölff Jahr: und von Abraham bis auf Mosen vierhundert und dreyssig Jahr: und von Mose bis auf den König David fünffhundert und zehen Jahr: und von David bis auf die Babylonische Gefangenschafft fünffhundert Jahr: und von der Babylonischen Gefangenschafft bis auf Christi Fleischwerdung vierhundert Jahr. Das gibt zusammen fünff-tausend und ein halbes. Und solchergestalt erhellet, daß der JEsus, den wir gecreutziget haben, JEsus Christus GOttes Sohn, wahrer und allmächtiger GOtt sey. Amen.
 
 ## Die Epistel an die Laodicäer
 
@@ -10420,7 +10420,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **9.** So habe ich geeilet, euch etwas weniges zu senden, damit ihr euren Glauben und Erkenntniß vollkommen haben möget.
 
-**10.** So sind nun drey Lehr⸗Sätze des HErrn: die Hoffnung / der Anfang und die Vollendung des heiligen Lebens.
+**10.** So sind nun drey Lehr-Sätze des HErrn: die Hoffnung / der Anfang und die Vollendung des heiligen Lebens.
 
 **11.** Denn der HErr hat durch die Profeten, die gewesen sind, geoffenbahret die Dinge so kommen sollen, deren Anfang wir erleben; (oder auch, wie es andere geben: Durch[?] dieselben hat er geoffenbahret was vergangen ist; und uns hat er den Anfang künfftiger Dinge zu wissen gegeben.)
 
@@ -10446,11 +10446,11 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **7.** Auch nicht, wenn ihr kommt, daß ihr für mir erscheinet. Denn wer hat dieses von euren Händen gefordert? Ihr sollt nicht fortfahren meinen Vorhoff zu betreten!
 
-**8.** Wenn ihr mir Semmel⸗Opffer bringet, so ists umsonst! Euer Rauchwerck ist mir ein Gräuel! Eure Neumonden und Sabbather und den grosen (Fest⸗) Tag will ich nicht leiden!
+**8.** Wenn ihr mir Semmel-Opffer bringet, so ists umsonst! Euer Rauchwerck ist mir ein Gräuel! Eure Neumonden und Sabbather und den grosen (Fest-) Tag will ich nicht leiden!
 
 **9.** Meine Seele ist gram euren Feyrtagen und Neumonden und Festen!
 
-**10.** Also hat er dieses untüchtig gemacht (und vernichtet), aufdaß das neue Gesetz unsers HErrn JEsu Christi, das ohne Zwang ist, ein Hertzens⸗Opffer bringe.
+**10.** Also hat er dieses untüchtig gemacht (und vernichtet), aufdaß das neue Gesetz unsers HErrn JEsu Christi, das ohne Zwang ist, ein Hertzens-Opffer bringe.
 
 **11.** Es spricht der HErr abermal zu ihnen: Hab ich euren Vätern befohlen, als sie aus Egyptenland giengen, daß sie mir Opffer und Schlachtopffer brächten? Sondern das habe ich ihnen gesagt: Ein ieder habe wider seinen Nächsten kein Arges, und schwöre nicht falsch.
 
@@ -10476,11 +10476,11 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **22.** Darin nun, liebe Brüder, ist GOtt gnädig und barmhertzig, wenn das Volck einfältig glaubet, welches er seinem Geliebten bereitet hat:
 
-**23.** Und lehret uns alle, daß wir als Neu⸗bekehrte nicht zu jener Gesetz wieder hinlaufen sollen.
+**23.** Und lehret uns alle, daß wir als Neu-bekehrte nicht zu jener Gesetz wieder hinlaufen sollen.
 
 ### Das III. Capitel
 
-*Warnung von den Sectirern aus der Beschneidung. Von den Reichen Dan. 7. Von Mose und den Bundes⸗Tafeln. Vermahnung zur Eintracht und Gottesfurcht.*
+*Warnung von den Sectirern aus der Beschneidung. Von den Reichen Dan. 7. Von Mose und den Bundes-Tafeln. Vermahnung zur Eintracht und Gottesfurcht.*
 
 **1.** Lasset uns aber von solchen Dingen forschen und schreiben, die uns heylsam sind.
 
@@ -10494,7 +10494,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **6.** Der Profet spricht also: Zehen Könige werden auf Erden regiren, und zuletzt wird ein Kleiner wieder aufstehen, der da Drey in Eins niederlegen wird.
 
-**7.** Von den Reichen deßgleichen, von eben diesen, sagt Daniel wiederum: Und ich sahe das vierte Thier, bös, starck, und grausamer als die übrigen Meer⸗Thiere.
+**7.** Von den Reichen deßgleichen, von eben diesen, sagt Daniel wiederum: Und ich sahe das vierte Thier, bös, starck, und grausamer als die übrigen Meer-Thiere.
 
 **8.** Und es erschienen an ihm zehen Hörner; und ein ander kürtzeres Horn, mitten unter ihnen, stieg herauf (oder wuchs hervor), und warff drey Hörner von den grosen herunter.
 
@@ -10668,7 +10668,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 ### Das VI. Capitel
 
-*Der Versöhn⸗Tag und das Versöhn⸗Opffer zweyer Böcke 3. Mos. 16. und 23. wird auf Christum und sein Leiden gedeutet.*
+*Der Versöhn-Tag und das Versöhn-Opffer zweyer Böcke 3. Mos. 16. und 23. wird auf Christum und sein Leiden gedeutet.*
 
 **1.** So verstehet nun, ihr Kinder der ewigen Freuden, daß der gütige HErr uns alles zuvor offenbahret hat: damit wir wissen, wen wir in allen Stücken danckbarlich loben sollen.
 
@@ -10676,7 +10676,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **3.** So lasset uns glauben, daß der Sohn GOttes nicht habe leiden können, ohne allein um unsert willen. Er ist aber auch am Creutz mit Essig und Gallen getrancket worden.
 
-**4.** Höret, wie die Priester des Volcks hievon verkündiget haben, die sein Gebot aufgeschrieben: Wer nicht recht fastet am Versöhnungs⸗Tag, der soll des Todes sterben, wie der HERR befohlen hat.
+**4.** Höret, wie die Priester des Volcks hievon verkündiget haben, die sein Gebot aufgeschrieben: Wer nicht recht fastet am Versöhnungs-Tag, der soll des Todes sterben, wie der HERR befohlen hat.
 
 **5.** Sintemal er auch das Gefäß des Geistes, nämlich seinen Leib, zum Opffer darbringen wollen, aufdaß das Vorbild, das an Isaac geschah, der auf dem Altar geopffert ward, erfüllet würde.
 
@@ -10692,25 +10692,25 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **11.** Wozu werden sie aber den andern nehmen? Er spricht: Der andere ist verflucht. Gebet Acht, wie das Vorbild JEsu offenbahret wird!
 
-**12.** Und speyet ihn alle an, und schlaget (oder durchstechet) ihn, und leget Purpur⸗Wolle um sein Haupt: und also soll man diesen in die Wüsten treiben.
+**12.** Und speyet ihn alle an, und schlaget (oder durchstechet) ihn, und leget Purpur-Wolle um sein Haupt: und also soll man diesen in die Wüsten treiben.
 
-**13.** Wann diß nun so geschehen, so nimmt der, der den Bock in die Wüsten gebracht, die Wolle hinweg und legt sie auf einen Brombeer⸗strauch, dessen Früchte wir auch im Lande zu essen finden.
+**13.** Wann diß nun so geschehen, so nimmt der, der den Bock in die Wüsten gebracht, die Wolle hinweg und legt sie auf einen Brombeer-strauch, dessen Früchte wir auch im Lande zu essen finden.
 
 **14.** Darum sind allein die Früchte dieses Dorns süsse.
 
 **15.** Was ist dann auch dieses? Gebet Acht! Den einen auf dem Altar, den andern als verflucht.
 
-**16.** Und warum wird der verfluchte gekrönt? Weil sie ihn an demselben Tag, einen Purpur⸗Mantel um sein Fleisch habend, sehen werden, und sagen: Ist das nicht der, den wir einst gecreutziget, verachtet, geschlagen und verspottet haben?
+**16.** Und warum wird der verfluchte gekrönt? Weil sie ihn an demselben Tag, einen Purpur-Mantel um sein Fleisch habend, sehen werden, und sagen: Ist das nicht der, den wir einst gecreutziget, verachtet, geschlagen und verspottet haben?
 
 **17.** Wahrlich dieser war es, der damals sagte, er wäre GOttes Sohn!
 
 **18.** Gleichwie er nun sich gleich ist, also auch die gleichen Böcke: daß, wann sie ihn werden kommen sehen, sie sich über der Aehnlichkeit des Bocks verwundern werden.
 
-**19.** Sehet ihr nun das Vorbild des JEsu, der leiden wollte? Warum legen sie auch die Purpur⸗Wolle mitten unter die Dornen?
+**19.** Sehet ihr nun das Vorbild des JEsu, der leiden wollte? Warum legen sie auch die Purpur-Wolle mitten unter die Dornen?
 
 **20.** Es ist ein Vorbild JEsu, der Gemeinde vorgeleget.
 
-**21.** Nämlich, wer die Purpur⸗Wolle hinwegnehmen will, muß viel leiden, weil der Dorn stachelicht ist: und wenn er also gelidten, so soll er herrschen.
+**21.** Nämlich, wer die Purpur-Wolle hinwegnehmen will, muß viel leiden, weil der Dorn stachelicht ist: und wenn er also gelidten, so soll er herrschen.
 
 **22.** Also, spricht er, müssen mein Reich in vieler Trübsal und Leiden empfangen, die mich sehen, und dasselbe erlangen wollen.
 
@@ -10720,7 +10720,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **1.** Was meynet ihr aber, was das für ein Vorbild sey, da dem Israel befohlen ward, daß die Männer eine Kuh / auf welche die Sünden völlig geleget sind, darbringen, und sie schlachten und verbrennen sollten:
 
-**2.** Und daß alsdann die Jünglinge die Asche aufheben, und in Gefässe thun; und die Purpur⸗Wolle und Rosmarin an ein Holtz binden, und damit alles Volck besprengen sollten, daß sie von Sünden rein würden.
+**2.** Und daß alsdann die Jünglinge die Asche aufheben, und in Gefässe thun; und die Purpur-Wolle und Rosmarin an ein Holtz binden, und damit alles Volck besprengen sollten, daß sie von Sünden rein würden.
 
 **3.** Mercket nun, wie einfältig ers uns saget. Diese Kuh ist JEsus. Die opffernden Männer sind die Sünder, die ihn zur Schlachtung dargebracht haben.
 
@@ -10730,19 +10730,19 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **6.** Warum waren aber drey Knaben zum Sprengen? Zum Zeugniß Abrahams, Isaacs und Jacobs; denn diese waren für GOtt gros.
 
-**7.** Was bedeutet aber die Purpur⸗Wolle auf dem Holtz? Daß das Reich JEsu am Holtz (des Creutzes) ist.
+**7.** Was bedeutet aber die Purpur-Wolle auf dem Holtz? Daß das Reich JEsu am Holtz (des Creutzes) ist.
 
 **8.** Deßwegen die so an ihn glauben in Ewigkeit leben werden.
 
 **9.** Warum aber die Wolle und Rosmarin zugleich? Weil in seinem Reich (in der Zeit des Neuen Testaments) sehr böse und unreine Tage seyn werden, in welchen Tagen wir sollen selig werden.
 
-**10.** Weil auch der, so am Fleisch leidet, durch ein Rosmarin⸗Bad geheylet wird.
+**10.** Weil auch der, so am Fleisch leidet, durch ein Rosmarin-Bad geheylet wird.
 
 **11.** Also sind nun diese Dinge uns zwar offenbar, jenen aber verborgen, weil sie der Stimme des HErrn nicht gehorchet haben.
 
 ### Das VIII. Capitel
 
-*Von der geistlichen Ohren⸗ und Hertzens⸗Beschneidung: und wie die Beschneidung Abrahams JEsum am Creutz bedeute.*
+*Von der geistlichen Ohren- und Hertzens-Beschneidung: und wie die Beschneidung Abrahams JEsum am Creutz bedeute.*
 
 **1.** Er saget aber deßgleichen von den Ohren / wie er unsere Ohren und Hertz beschneide. Denn der HErr spricht in dem Profeten: Es hat mir (das fremde Volck) in dem Gehör des Ohrs gehorchet.
 
@@ -10768,7 +10768,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **12.** Und abermal: Siehe, spricht der HErr, alle Heyden sind am Fleisch unbeschnidten, und haben Vorhaut; aber dieses Volck ist am Hertzen unbeschnidten.
 
-**13.** Du sprichst aber: das Volck sey ja auch zum Zeichen beschnidten worden; aber auch alle Syrer und Araber und alle Götzen⸗Priester sind beschnidten.
+**13.** Du sprichst aber: das Volck sey ja auch zum Zeichen beschnidten worden; aber auch alle Syrer und Araber und alle Götzen-Priester sind beschnidten.
 
 **14.** Sind dann auch diese mit in seinem Bund? Es sind auch die Egypter in der Beschneidung.
 
@@ -10778,7 +10778,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **17.** Welche ist nun die Erkenntniß dieser befohlenen Dinge? Lernet erstlich die achtzehen (IH), darnach die dreyhundert (T).
 
-**18.** In den zehen und acht aber (I zehen, H acht,) da hast du IH JEsum (ΙΗΣΟΤΣ): Das Creutz aber im T bedeutet, daß er daran hat wollen die Gnade erlangen; dann er sagt von dreyhundert (T).
+**18.** In den zehen und acht aber (I zehen, H acht,) da hast du IH JEsum (ΙΗΣΟΥΣ): Das Creutz aber im T bedeutet, daß er daran hat wollen die Gnade erlangen; dann er sagt von dreyhundert (T).
 
 **19.** So zeiget er dann mit zwey Buchstaben IH JEsum an, und mit einem T das Creutz. Das weiß der, der die eingepflantzte Gabe seiner Lehre in uns geleget hat.
 
@@ -10796,7 +10796,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **4.** Darum ist das nicht der Wille GOttes, daß sie nicht essen sollen: sondern Moses hats vom Geist zu ihnen geredt.
 
-**5.** Also hat er vom Schwein⸗Fleisch dieses gesagt: Du sollst dich nicht zu solchen Leuten halten, die den Schweinen gleich sind.
+**5.** Also hat er vom Schwein-Fleisch dieses gesagt: Du sollst dich nicht zu solchen Leuten halten, die den Schweinen gleich sind.
 
 **6.** Denn wenn sie schwelgen, so vergessen sie ihres eigenen Herrn. Wenn sie aber Mangel leiden, so erkennen sie den Herrn.
 
@@ -10808,7 +10808,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **10.** Und lauren unterm Schein, als ob sie in der Einfalt wandelten, auf den Raub. Also auch jene Vögel sinds allein, die keine Speise suchen, sondern sitzen in der Faulheit, und suchen fremd Fleisch zu fressen, sind durch ihre Bosheit eine rechte Pestilentz.
 
-**11.** Auch, spricht er, sollst du nicht essen die Neun⸗Auge / Blackfisch / Meer⸗Spinne.
+**11.** Auch, spricht er, sollst du nicht essen die Neun-Auge / Blackfisch / Meer-Spinne.
 
 **12.** Du sollst, will er sagen, dich nicht solchen Leuten gleichstellen, die bis an ihr Ende gottlos sind, und zum Tod verurtheilet.
 
@@ -10816,7 +10816,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **14.** Du sollst auch, spricht er, nicht den Hasen essen. Warum? Du sollst kein unkeuscher Hurer seyn, noch solchen gleich werden. Denn der Hase setzet jährlich zweymal Junge, solang er lebet.
 
-**15.** Du sollst auch nicht, spricht er, die Hyena (oder den bunten Waldesel) essen; das ist: Du sollst kein Hurer, Ehebrecher oder Samen⸗Verderber, seyn, noch solchen gleich werden.
+**15.** Du sollst auch nicht, spricht er, die Hyena (oder den bunten Waldesel) essen; das ist: Du sollst kein Hurer, Ehebrecher oder Samen-Verderber, seyn, noch solchen gleich werden.
 
 **16.** Warum? Weil dieses Thier ein Jahr ums ander die Natur verändern, und bald ein Männlein bald ein Weiblein werden soll.
 
@@ -10848,7 +10848,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 ### Das X. Capitel
 
-*Von der Taufe des H. Geistes durchs Wort vom Creutz / wie solche durch die Wasser⸗Taufe angedeutet / und von den Glaubigen erlanget werde: Von dem Creutz oder Leiden Christi / wie solches durch den betenden Mosen 2. Mos. 17, 11. 12. und die eherne Schlange 4. Mos. 21, 8. vorgebildet worden.*
+*Von der Taufe des H. Geistes durchs Wort vom Creutz / wie solche durch die Wasser-Taufe angedeutet / und von den Glaubigen erlanget werde: Von dem Creutz oder Leiden Christi / wie solches durch den betenden Mosen 2. Mos. 17, 11. 12. und die eherne Schlange 4. Mos. 21, 8. vorgebildet worden.*
 
 **1.** Lasset uns aber forschen, was dem HErrn gefallen vom Wasser und Creutz zu offenbahren.
 
@@ -10878,7 +10878,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **14.** Denn das will er sagen: Selig sind, die auf das Wort vom Creutz vertrauet haben, und ins Wasser (der Tauffe) hineingestiegen sind.
 
-**15.** Dann, spricht er, alsdann will ich den Gnaden⸗Lohn ihnen zu rechter Zeit geben.
+**15.** Dann, spricht er, alsdann will ich den Gnaden-Lohn ihnen zu rechter Zeit geben.
 
 **16.** Nun aber was sagt er? Die Blätter werden nicht verwelcken.
 
@@ -10910,7 +10910,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **30.** Denn er machte, daß sie alle von den Schlangen gestochen wurden, und sterben mußten.
 
-**31.** Weil die Sünde durch die Schlange in Eva gewircket war, so bestrafte er sie damit, daß sie um ihrer Uebertretung willen der Todes⸗Angst übergeben wurden.
+**31.** Weil die Sünde durch die Schlange in Eva gewircket war, so bestrafte er sie damit, daß sie um ihrer Uebertretung willen der Todes-Angst übergeben wurden.
 
 **32.** Endlich machte Moses eine Schlange von gläntzendem Ertz, der doch befohlen hatte: Ihr sollt weder gegossene noch geschnitzte Bilder haben.
 
@@ -10996,31 +10996,31 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **28.** Denn es stehet geschrieben, wie es ihm der Vater anbefohlen, daß er uns aus der Finsterniß erlösen, und ihm selbst ein heilig Volck zubereiten sollte.
 
-**29.** Darum spricht der Profet: Ich, der HErr dein GOtt, habe dich in Gerechtigkeit berufen, und will dich bey deiner Hand fassen, und will dich stärcken; und ich habe dich zum Bundes⸗Zeichen allen Geschlechten gesetzt, und zum Licht den Heyden, aufzuthun die Augen der Blinden, und die Gefangenen (oder Angefässelten) von ihren Banden zu erledigen, die im Finstern sitzen, aus dem Haus der Gefängniß.
+**29.** Darum spricht der Profet: Ich, der HErr dein GOtt, habe dich in Gerechtigkeit berufen, und will dich bey deiner Hand fassen, und will dich stärcken; und ich habe dich zum Bundes-Zeichen allen Geschlechten gesetzt, und zum Licht den Heyden, aufzuthun die Augen der Blinden, und die Gefangenen (oder Angefässelten) von ihren Banden zu erledigen, die im Finstern sitzen, aus dem Haus der Gefängniß.
 
 **30.** So erkennet nun, wovon wir erlöset sind.
 
 **31.** Und abermal spricht der Profet: Der Geist des HErrn ist über mir, darum hat er mich gesalbet, und gesandt den Demüthigen Gnade zu verkündigen, zu heylen die zerschlagenes Hertzens sind;
 
-**32.** Als ein Herold auszurufen, daß die Gefangenen los⸗ und die Blinden sehend sollen werden, und zu predigen ein angenehmes Jahr des HErrn, und einen Tag der Vergeltung, zu trösten alle Traurigen.
+**32.** Als ein Herold auszurufen, daß die Gefangenen los- und die Blinden sehend sollen werden, und zu predigen ein angenehmes Jahr des HErrn, und einen Tag der Vergeltung, zu trösten alle Traurigen.
 
 ### Das XII. Capitel
 
 *Vom Sabbath und dessen Vorbildung; item vom Sonntag.*
 
-**1.** Es stehet auch noch vom Ruhe⸗Tag (oder Sabbath) geschrieben in den zehen Worten, die er auf dem Berg Sinai zu Mose geredet hat.
+**1.** Es stehet auch noch vom Ruhe-Tag (oder Sabbath) geschrieben in den zehen Worten, die er auf dem Berg Sinai zu Mose geredet hat.
 
 **2.** Auch heiliget den Sabbath des HErrn mit reinem Hertzen und mit reinen Händen.
 
-**3.** Und in einem andern spricht er: Wenn meine Söhne die Ruhe⸗Tage halten werden, so will ich ihnen meine Barmhertzigkeit erzeigen.
+**3.** Und in einem andern spricht er: Wenn meine Söhne die Ruhe-Tage halten werden, so will ich ihnen meine Barmhertzigkeit erzeigen.
 
 **4.** Den Sabbath nennet er im Anfang der Schöpffung: Und GOtt machte in sechs Tagen die Wercke seiner Hände, und vollendete sie am siebenden Tag, und ruhete an demselben, und heiligte ihn.
 
-**5.** Habt Acht, Kinder, was er saget: In sechs Tagen habe ers vollendet. Das sagt er, daß GOtt der HErr in sechs⸗tausend Jahren alles vollenden werde.
+**5.** Habt Acht, Kinder, was er saget: In sechs Tagen habe ers vollendet. Das sagt er, daß GOtt der HErr in sechs-tausend Jahren alles vollenden werde.
 
 **6.** Denn Ein Tag ist bey ihm tausend Jahre. Er selbst bezeuget und spricht: Siehe, der heutige Tag wird seyn als tausend Jahre.
 
-**7.** Deßwegen, Kinder, wisset, daß in sechs Tagen, nämlich in sechs⸗tausend Jahren, alles soll vollendet werden.
+**7.** Deßwegen, Kinder, wisset, daß in sechs Tagen, nämlich in sechs-tausend Jahren, alles soll vollendet werden.
 
 **8.** Und er ruhete am siebenden Tag.
 
@@ -11066,13 +11066,13 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **12.** Wie soll er denn erbauet werden in dem Namen des HErrn? Lernets.
 
-**13.** Ehe denn wir an GOtt glaubten, war die Wohnung unsers Hertzens eitel und elend, gleichwie ein mit Händen erbaueter rechter (Götzen⸗)Tempel ist.
+**13.** Ehe denn wir an GOtt glaubten, war die Wohnung unsers Hertzens eitel und elend, gleichwie ein mit Händen erbaueter rechter (Götzen-)Tempel ist.
 
 **14.** Es war ein Haus voller Abgötterey, und eine Behausung der Teufel, weil wir thaten was GOtt zuwider war.
 
 **15.** Er wird aber gebauet werden im Namen des HErrn. Habt Acht darauf, daß der Tempel des HErrn wol erbauet werde.
 
-**16.** Wie aber? Lernets. Indem wir Vergebung der Sünden empfangen, und an den Namen des HErrn glauben, werden wir neu⸗gebohren, und gleich als von neuem wiederum erschaffen.
+**16.** Wie aber? Lernets. Indem wir Vergebung der Sünden empfangen, und an den Namen des HErrn glauben, werden wir neu-gebohren, und gleich als von neuem wiederum erschaffen.
 
 **17.** Darum wohnet GOtt wahrhafftig in unserer Hütten in uns.
 
@@ -11156,7 +11156,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **23.** Sage von nichts, daß es dein eigen sey. Denn wenn ihr in unvergänglichen Dingen Gemeinschafft habt, wievielmehr in vergänglichen.
 
-**24.** Sey kein Schwätzer (noch zu geschwind mit deiner Zungen): Denn der Mund ist ein Jäger⸗Garn des Todes.
+**24.** Sey kein Schwätzer (noch zu geschwind mit deiner Zungen): Denn der Mund ist ein Jäger-Garn des Todes.
 
 **25.** Soviel du kanst, heilige deine Seele.
 
@@ -11190,7 +11190,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **1.** Aber der Weg der Finsterniß ist krumm und voll Fluchs. Denn es ist der Weg des ewigen Todes zum Verderben.
 
-**2.** Darauf sind die Seelen⸗Mörder, nämlich Abgötterey, Frechheit, Ueberhebung der Gewalt, Heucheley, Falschheit, Ehebruch, Mord, Rauberey,
+**2.** Darauf sind die Seelen-Mörder, nämlich Abgötterey, Frechheit, Ueberhebung der Gewalt, Heucheley, Falschheit, Ehebruch, Mord, Rauberey,
 
 **3.** Hochmuth, Uebertretung, List, Bosheit, Ehrgeitz, Vergifftung, Zauberey, Geitz, keine Furcht vor GOtt.
 
@@ -11206,7 +11206,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **9.** Hurtig sind zum Verleumden; die nicht erkennen den der sie gemacht hat:
 
-**10.** Kinder⸗Mörder, Verderber des Geschöpffs GOttes:
+**10.** Kinder-Mörder, Verderber des Geschöpffs GOttes:
 
 **11.** Die sich von dem Dürfftigen abwenden; den Bedrängten folgends gar unterdrucken:
 
@@ -11232,7 +11232,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **8.** GOtt aber, der über die gantze Welt herrschet, gebe euch Weißheit, Wissenschafft, Verstand, Erkenntniß seiner Rechte und Gedult.
 
-**9.** Werdet aber GOttes⸗gelehrte (oder Lehr⸗Jünger GOttes), und forschet, was der HErr von euch erfordert, und thuts; aufdaß ihr am Tage des Gerichts erhalten werdet.
+**9.** Werdet aber GOttes-gelehrte (oder Lehr-Jünger GOttes), und forschet, was der HErr von euch erfordert, und thuts; aufdaß ihr am Tage des Gerichts erhalten werdet.
 
 **10.** So aber ein gutes Andencken bey euch ist, so gedencket meiner, wenn ihr diese Dinge behertziget:
 
@@ -11264,13 +11264,13 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **6.** Denn wer ist, der sich bey euch aufgehalten, und nicht euren thätigen und vesten Glauben bewährt erfunden hätte?
 
-**7.** Der nicht euren keuschen und tugendsamen Wandel in Christo bewundert; eure ungemeine Gast⸗Freyheit nicht gepriesen; und eure vollkommene und gesetzte Erkenntniß nicht selig geschätzet?
+**7.** Der nicht euren keuschen und tugendsamen Wandel in Christo bewundert; eure ungemeine Gast-Freyheit nicht gepriesen; und eure vollkommene und gesetzte Erkenntniß nicht selig geschätzet?
 
 **8.** Dann ihr thatet alles ohne Ansehen der Person, und gienget in den Geboten GOttes einher.
 
 **9.** Ihr waret euren Anführern (und Vorgesetzten) unterthan, und gabet euren Aeltesten die gebührende Ehre.
 
-**10.** Den Neu⸗bekehrten befahlet ihr, bescheiden und ehrbar zu seyn.
+**10.** Den Neu-bekehrten befahlet ihr, bescheiden und ehrbar zu seyn.
 
 **11.** Die Weiber ermahnetet ihr, daß sie mit untadelichem reinem und keuschem Gewissen alles thäten, in treuer Liebe ihren Männern beywohneten;
 
@@ -11280,11 +11280,11 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 *Fernere Beschreibung des seligen Zustandes der Corinthier vor ihrer Zerrüttung.*
 
-**1.** Alle aber waret ihr niedrig⸗gesinnet, und gar nicht aufgeblasen.
+**1.** Alle aber waret ihr niedrig-gesinnet, und gar nicht aufgeblasen.
 
 **2.** Ihr unterwarffet euch lieber selber, als daß ihr euch andere unterworffen hättet; und wolltet lieber geben als annehmen.
 
-**3.** Ihr waret mit göttlichen Reys⸗Kosten (und mit GOttes Zehrpfenning) zufrieden, und gabet fleissig Acht auf seine Worte.
+**3.** Ihr waret mit göttlichen Reys-Kosten (und mit GOttes Zehrpfenning) zufrieden, und gabet fleissig Acht auf seine Worte.
 
 **4.** Ihr waret munteren Geistes, und seine Leiden hattet ihr vor euren Augen.
 
@@ -11344,7 +11344,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **7.** Und Cain sprach zu seinem Bruder Abel: Lasset uns aufs Feld gehen! Und es begab sich, als sie auf dem Felde waren, erhub sich Cain wider seinen Bruder Abel, und schlug ihn todt.
 
-**8.** Mercket, liebe Brüder, wie der Neid und Eifer (oder die Zancksucht) einen Bruder⸗Mord angerichtet (und einen Bruder⸗Mörder gemacht) hat.
+**8.** Mercket, liebe Brüder, wie der Neid und Eifer (oder die Zancksucht) einen Bruder-Mord angerichtet (und einen Bruder-Mörder gemacht) hat.
 
 **9.** Um des Neids willen mußte unser Vater Jacob vor seinem Bruder Esau fliehen.
 
@@ -11370,17 +11370,17 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **3.** Lasset uns die guten Apostel vor unsere Augen stellen.
 
-**4.** Wegen des ungerechten Neids hat Petrus nicht etwa zwey oder drey⸗ sondern viel mehr Ungemach erdultet: und nachdem er also zu todt gemartert (und ein Zeuge Christi) worden, ist er an den gehörigen Ort der Herrlichkeit gekommen.
+**4.** Wegen des ungerechten Neids hat Petrus nicht etwa zwey oder drey- sondern viel mehr Ungemach erdultet: und nachdem er also zu todt gemartert (und ein Zeuge Christi) worden, ist er an den gehörigen Ort der Herrlichkeit gekommen.
 
-**5.** Paulus hat vom Neid den Siegs⸗Lohn der Gedult darvongetragen: siebenmal hat er die Ketten getragen; ist gegeisselt und gesteinigt worden.
+**5.** Paulus hat vom Neid den Siegs-Lohn der Gedult darvongetragen: siebenmal hat er die Ketten getragen; ist gegeisselt und gesteinigt worden.
 
-**6.** Nach angetretenem Lehr⸗Amt ist in den Morgen⸗ und Abend⸗Ländern seines herrlichen Glaubens Lob erschollen, da er die gantze Welt Gerechtigkeit gelehret.
+**6.** Nach angetretenem Lehr-Amt ist in den Morgen- und Abend-Ländern seines herrlichen Glaubens Lob erschollen, da er die gantze Welt Gerechtigkeit gelehret.
 
-**7.** Und als er ans Ziel der Abend⸗Länder gekommen, (unter denen Kaysern gezeuget) und von den Fürsten hingerichtet worden; ist er aus der Welt geschieden, und an den heiligen Ort gegangen, uns aber ein theures Vorbild der Gedult worden.
+**7.** Und als er ans Ziel der Abend-Länder gekommen, (unter denen Kaysern gezeuget) und von den Fürsten hingerichtet worden; ist er aus der Welt geschieden, und an den heiligen Ort gegangen, uns aber ein theures Vorbild der Gedult worden.
 
 ### Das VI. Capitel
 
-*Mehr Exempel der Märtyrer aus der Kirchen⸗Historie.*
+*Mehr Exempel der Märtyrer aus der Kirchen-Historie.*
 
 **1.** Diesen Männern, die so göttlich gewandelt haben, ist eine grose Menge der Auserwählten zugesellet worden,
 
@@ -11440,7 +11440,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **8.** Ruhet (höret auf) von euren Bosheiten; lernet Gutes thun; bittet um gesunden Verstand; befreyet den Unterdruckten (der Unrecht leidet); helffet den Waysen, und schaffet den Widwen Recht.
 
-**9.** Alsdann kommet, spricht er, so wollen wir uns unterreden (und es mündlich ausmachen): und wann eure Sünden wären wie Purpur, so will ich sie schnee⸗weiß machen; und wenn sie Scharlach⸗roth wären, will ich sie so weiß als Wolle machen.
+**9.** Alsdann kommet, spricht er, so wollen wir uns unterreden (und es mündlich ausmachen): und wann eure Sünden wären wie Purpur, so will ich sie schnee-weiß machen; und wenn sie Scharlach-roth wären, will ich sie so weiß als Wolle machen.
 
 **10.** Und wann ihr wollet, und mir gehorchet, so sollt ihr das Gute des Landes geniessen:
 
@@ -11504,7 +11504,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **2.** Womit der Herrscher kund that, daß er diejenigen nicht verlasse so auf ihn hoffen; hergegen die Abtrünnigen (so sich anderswohin wenden) zur Strafe und Pein bestimme.
 
-**3.** Sein Weib aber, das mit ihm zugleich ausgegangen war, als sie anderer Meynung (und abtrünnig) wurde, und nicht eins⸗gesinnet bliebe, ward zu solchem Zeichen gesetzt, daß sie zur Saltzsäule worden bis auf diesen Tag.
+**3.** Sein Weib aber, das mit ihm zugleich ausgegangen war, als sie anderer Meynung (und abtrünnig) wurde, und nicht eins-gesinnet bliebe, ward zu solchem Zeichen gesetzt, daß sie zur Saltzsäule worden bis auf diesen Tag.
 
 **4.** Aufdaß damit allen offenbar würde, wie die Zweifelmüthigen, (Unbeständigen und Doppelhertzigen,) und die an GOttes Macht verzagen, zum Gericht und zum Zeichen allen Geschlechten werden.
 
@@ -11606,9 +11606,9 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 *Wie der demüthige Christus und sein Leiden dem Demüthigen allein nützet.*
 
-**1.** Denn Christus ist vor die Demüthig⸗gesinnten / nicht vor die so sich über seine Heerde erheben.
+**1.** Denn Christus ist vor die Demüthig-gesinnten / nicht vor die so sich über seine Heerde erheben.
 
-**2.** Der Scepter der Majestät GOttes, unser HErr JEsus Christus, kam nicht in eingebildeter Aufgeblasenheit oder Ueberhebung, wiewol er mächtig war, sondern in niedrig⸗gesinntem Geiste.
+**2.** Der Scepter der Majestät GOttes, unser HErr JEsus Christus, kam nicht in eingebildeter Aufgeblasenheit oder Ueberhebung, wiewol er mächtig war, sondern in niedrig-gesinntem Geiste.
 
 **3.** Gleichwie der heilige Geist von ihm geredet hat. Dann er spricht:
 
@@ -11642,7 +11642,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **18.** Weil er keine Sünde gethan, und kein Betrug in seinem Munde ist erfunden worden; so will auch der HErr ihn aus Nöthen erretten.
 
-**19.** So ihr ihn (zum Lösgelt) vor eure Sünde gebet, wird eure Seele einen lang⸗lebenden Samen sehen.
+**19.** So ihr ihn (zum Lösgelt) vor eure Sünde gebet, wird eure Seele einen lang-lebenden Samen sehen.
 
 **20.** Und der HErr will seine Seele aus der Noth erretten, und ihm das Licht leuchten lassen, und das Verständniß eröffnen:
 
@@ -11668,7 +11668,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 *Abermalige Exempel aus dem A. T.*
 
-**1.** Lasset uns deren Nachfolger seyn, die in Schaf⸗ und Ziegen⸗Fellen und cameelhärinen Kleidern umhergegangen sind, und die Zukunfft Christi verkündiget haben.
+**1.** Lasset uns deren Nachfolger seyn, die in Schaf- und Ziegen-Fellen und cameelhärinen Kleidern umhergegangen sind, und die Zukunfft Christi verkündiget haben.
 
 **2.** Wir sagen aber von Elia und Elisa / deßgleichen von Ezechiel / denen Profeten, und von denen die nebst diesen ein Zeugniß überkommen haben.
 
@@ -11718,7 +11718,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **13.** Verwirff mich nicht von deinem Angesicht, und nimm deinen Heiligen Geist nicht von mir.
 
-**14.** Gib mir wieder die Freude deines Heyls, und mit deinem herrlichsten (Fürsten⸗) Geist bevestige mich.
+**14.** Gib mir wieder die Freude deines Heyls, und mit deinem herrlichsten (Fürsten-) Geist bevestige mich.
 
 **15.** So will ich die Ungerechten deine Wege lehren, daß sich die Gottlosen zu dir bekehren.
 
@@ -11726,7 +11726,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **17.** Dann soll meine Zunge deine Gerechtigkeit erheben. Wann du meinen Mund aufthun wirst, dann sollen meine Lippen dein Lob verkündigen.
 
-**18.** Denn wenn du hättest Opffer gewollt, so hätte ich sie gerne gegeben. An Brand⸗Opffern (aber) hast du keine Lust.
+**18.** Denn wenn du hättest Opffer gewollt, so hätte ich sie gerne gegeben. An Brand-Opffern (aber) hast du keine Lust.
 
 **19.** Ein Opffer GOttes ist ein zerbrochener Geist; ein zerknirscht und erniedrigt Hertz wird GOtt nicht verachten.
 
@@ -11758,19 +11758,19 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **4.** Die schwangere Erde bringt nach seinem Willen zu seiner Zeit Menschen und Vieh und allen Thieren, die darinnen sind, allerhand Speise: sie hält nicht inne, sie verändert nichts, was von ihm beschlossen ist.
 
-**5.** Die unerforschlichen Abgründe und tiefen Gerichts⸗Oerter, davon man nichts aussprechen kan, werden eben durch diese Befehle erhalten.
+**5.** Die unerforschlichen Abgründe und tiefen Gerichts-Oerter, davon man nichts aussprechen kan, werden eben durch diese Befehle erhalten.
 
 **6.** Des unermeßlichen Meers Tiefe, wie es in der Schöpffung in Haufen zusammengesetzet ist, übergehet nicht die vorgesetzten Grentzen, sondern thut also, wie er befohlen hat.
 
 **7.** Denn er hat gesagt: Bis hieher sollt du kommen, und allhier sollen deine Wellen gebrochen werden.
 
-**8.** Das grose Welt⸗Meer, das die Menschen nicht durchschiffen können, und die Welten (oder Länder) die hinter demselben sind, werden eben durch diese Verordnungen des HErrn regiret.
+**8.** Das grose Welt-Meer, das die Menschen nicht durchschiffen können, und die Welten (oder Länder) die hinter demselben sind, werden eben durch diese Verordnungen des HErrn regiret.
 
 **9.** Die Zeiten des Frühlings, Sommers, Herbsts und Winters, folgen auf einander im Frieden.
 
 **10.** Die Winde verrichten ihr Amt zu ihrer Zeit ohne Hinderniß.
 
-**11.** Auch die stäts⸗währenden Brunnquellen, die zum Gebrauch und Gesundheit gemacht sind, geben ihre Brüste (oder Springwasser) denen Menschen zum Leben ohne Aufhören.
+**11.** Auch die stäts-währenden Brunnquellen, die zum Gebrauch und Gesundheit gemacht sind, geben ihre Brüste (oder Springwasser) denen Menschen zum Leben ohne Aufhören.
 
 **12.** Ja auch die kleinesten Thiere kommen in Einigkeit und Friede zusammen.
 
@@ -11798,7 +11798,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **6.** Lasset uns den HErrn JEsum Christum / dessen Blut für uns gegeben ist / hoch achten;
 
-**7.** Unsere Vorgesetzte ehren; die Aeltesten unter uns werth halten; die Neu⸗bekehrten in der Zucht zur Furcht GOttes vermahnen;
+**7.** Unsere Vorgesetzte ehren; die Aeltesten unter uns werth halten; die Neu-bekehrten in der Zucht zur Furcht GOttes vermahnen;
 
 **8.** Unsere Weiber zum Guten regiren, damit sie liebreiche Sitten der Keuschheit erweisen, und einen aufrichtigen Willen ihrer Sanfftmuth bezeigen,
 
@@ -11838,7 +11838,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **1.** Der in allen barmhertzige und gütige Vater hat innerliche Bewegung über die so ihn fürchten:
 
-**2.** Und denen, die zu ihm mit einfältigem Geist kommen, schencket er seine Gnaden⸗Gaben gütig und lieblich.
+**2.** Und denen, die zu ihm mit einfältigem Geist kommen, schencket er seine Gnaden-Gaben gütig und lieblich.
 
 **3.** Darum lasset uns nicht zweifelmüthig (oder doppelhertzig) seyn, und unsere Seelen müssen seine überschwängliche und herrliche Gaben für keine Einbildung halten.
 
@@ -11874,7 +11874,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **1.** Wir wollen das wunderbare Zeichen ansehen, welches in den Orten gegen Morgen geschehen soll, das ist, um Arabia herum.
 
-**2.** Denn es ist ein Vogel, der Phönix heisset: dieser soll der einige von seinem Geschlecht seyn, und fünff⸗hundert Jahr leben.
+**2.** Denn es ist ein Vogel, der Phönix heisset: dieser soll der einige von seinem Geschlecht seyn, und fünff-hundert Jahr leben.
 
 **3.** Wenn er nun dem Tod nahe ist, bauet er ihm selbst einen Sarg aus Weihrauch, Myrrhen und andern Gewürtzen, worein er zu rechter Zeit gehet und stirbet.
 
@@ -11884,7 +11884,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **6.** Und fleugt am Tage, daß es alle sehen, setzt ihn auf den Altar der Sonnen, und gehet also wieder zurück, von wannen er gekommen.
 
-**7.** Die Priester aber sehen genau auf die Jahrs⸗Rechnung, und finden, daß er nach verflossenen fünff⸗hundert Jahren wiedergekommen.
+**7.** Die Priester aber sehen genau auf die Jahrs-Rechnung, und finden, daß er nach verflossenen fünff-hundert Jahren wiedergekommen.
 
 ### Das XXVI. Capitel
 
@@ -11976,7 +11976,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **10.** Das Zeugniß unserer guten Wercke muß uns von andern gegeben werden, wie es unsern gerechten Vätern gegeben ward.
 
-**11.** Verwegenheit und Selbst⸗Liebe und Kühnheit kommt denen zu / die von GOtt verflucht sind.
+**11.** Verwegenheit und Selbst-Liebe und Kühnheit kommt denen zu / die von GOtt verflucht sind.
 
 **12.** Aber Gütigkeit / Demuth und Sanfftmuth / ist bey denen die von GOtt gesegnet sind.
 
@@ -12104,7 +12104,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **14.** Mercket doch das, die ihr GOttes vergesset! daß er nicht einmal reisse wie ein Löwe, und kein Erretter da sey.
 
-**15.** Das Lob⸗Opffer wird mich ehren; und da ist der Weg, alwo ich ihm zeigen werde das Heyl GOttes.
+**15.** Das Lob-Opffer wird mich ehren; und da ist der Weg, alwo ich ihm zeigen werde das Heyl GOttes.
 
 ### Das XXXVI. Capitel
 
@@ -12148,7 +12148,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 ### Das XXXVIII. Capitel
 
-*Pflicht aller Glieder Christi / mit Ermahnung zur Demuth an die Geistlich⸗gesinnten.*
+*Pflicht aller Glieder Christi / mit Ermahnung zur Demuth an die Geistlich-gesinnten.*
 
 **1.** So müsse dann unser gantzer Leib in Christo JEsu erhalten werden, und ein ieder müsse seinem Nächsten unterthan seyn, wie er gesetzet ist in seiner Gabe.
 
@@ -12176,11 +12176,11 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **3.** Denn es stehet geschrieben: Es war kein Bild vor meinen Augen, sondern ich hörte Dampff und einen Schall.
 
-**4.** Was ists aber? Wird auch ein irdischer Dampff⸗Mensch vor dem HErrn rein seyn? oder ein Mann von seinen Wercken untadelich,
+**4.** Was ists aber? Wird auch ein irdischer Dampff-Mensch vor dem HErrn rein seyn? oder ein Mann von seinen Wercken untadelich,
 
 **5.** Wenn er an seinen Knechten was mißbilliget, und an seinen Boten etwas ungleiches anmercket?
 
-**6.** Auch der Himmel ist nicht rein vor ihm; vielweniger die in Laymen⸗Häusern (oder Leibern) wohnen, aus welchem auch wir von eben dem Laymen sind.
+**6.** Auch der Himmel ist nicht rein vor ihm; vielweniger die in Laymen-Häusern (oder Leibern) wohnen, aus welchem auch wir von eben dem Laymen sind.
 
 **7.** Er hat sie zertreten wie eine Made, und vom Morgen an bis an den Abend sind sie nicht mehr.
 
@@ -12218,11 +12218,11 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 ### Das XLI. Capitel
 
-*Ein ieder soll seines Amts warten / nach göttlicher in⸗ und auswendigen Ordnung.*
+*Ein ieder soll seines Amts warten / nach göttlicher in- und auswendigen Ordnung.*
 
 **1.** Ein ieder unter euch, lieben Brüder, dancke GOtt in seiner eigenen Ordnung, und habe ein gut Gewissen, und übergehe die ihm vorgesetzte ebene Bahn seines Dienstes nicht, sondern bleibe in der Ehrbarkeit.
 
-**2.** Lieben Brüder, es werden ja nicht überall stätige Opffer gebracht; entweder Danck⸗Opffer, oder Sünd⸗ und Schuld⸗Opffer: sondern allein in Jerusalem.
+**2.** Lieben Brüder, es werden ja nicht überall stätige Opffer gebracht; entweder Danck-Opffer, oder Sünd- und Schuld-Opffer: sondern allein in Jerusalem.
 
 **3.** Und daselbst wird nicht an iedem Ort geopffert, sondern vor dem Tempel auf dem Altar, wann zuvor das Geopfferte fleissig besehen worden, von dem Hohenpriester und den gedachten Dienern.
 
@@ -12266,7 +12266,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **7.** Und sprach zu ihnen: Ihr Männer und Brüder, welches Stammes Stab grünen wird, diesen hat GOtt erwählet, daß er sein Priester sey, und ihm diene.
 
-**8.** Als es aber Morgen ward, rief er gantz Israel zusammen, sechsmal hundert⸗tausend Mann, wiese den Fürsten die (unversehrten) Sigel, öffnete die Hütte des Zeugnisses, und brachte die Stäbe hervor.
+**8.** Als es aber Morgen ward, rief er gantz Israel zusammen, sechsmal hundert-tausend Mann, wiese den Fürsten die (unversehrten) Sigel, öffnete die Hütte des Zeugnisses, und brachte die Stäbe hervor.
 
 **9.** Und die Ruthe Aarons ward nicht allein blühend funden, sondern auch Früchte tragend.
 
@@ -12278,7 +12278,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 *Wie die Aufseher und Aeltesten / deßgleichen die Diener oder Diaconi, zu der Apostel Zeit erwählet worden.*
 
-**1.** Auch unsere Apostel haben durch unsern HErrn JEsum Christum gewußt, daß wegen des Namens des Aufseher⸗ (oder Bischoff⸗) Amts Streit entstehen würde.
+**1.** Auch unsere Apostel haben durch unsern HErrn JEsum Christum gewußt, daß wegen des Namens des Aufseher- (oder Bischoff-) Amts Streit entstehen würde.
 
 **2.** Deßwegen, da sie vollkommene Vorwissenheit hatten, haben sie die vorhin Erwähnte eingesetzt, und hernach die erbliche Verordnung gemacht, daß, wenn diese entschliefen, andere bewährte Männer ihr Amt annehmen sollen.
 
@@ -12286,7 +12286,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **4.** Diese, halten wir, können mit Recht nicht von ihrem Amt gesetzet werden.
 
-**5.** Dann es wird uns keine geringe Sünde seyn, wann wir die (vom Bischoffs⸗Amt) verstossen sollten, die ihre Gaben (des Geistes, und die Gaben ihrer Aufsicht,) heilig und untadelich opffern (oder darbringen).
+**5.** Dann es wird uns keine geringe Sünde seyn, wann wir die (vom Bischoffs-Amt) verstossen sollten, die ihre Gaben (des Geistes, und die Gaben ihrer Aufsicht,) heilig und untadelich opffern (oder darbringen).
 
 **6.** Selig sind die Aeltesten, die den Weg vorangeganaen sind, welche eine fruchtbare und vollkommene Auflösung erlangt haben! Sie därffen sich nicht besorgen, daß sie iemand von ihrem bestimmten Ort wegtreibe.
 
@@ -12304,17 +12304,17 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **4.** Dieses lidten sie, und ertrugens mit grosem Ruhm.
 
-**5.** Dann, lieben Brüder, was sollen wir sagen? Ist Daniel von denen, die GOtt gefürchtet, in die Löwen⸗Grube geworffen worden?
+**5.** Dann, lieben Brüder, was sollen wir sagen? Ist Daniel von denen, die GOtt gefürchtet, in die Löwen-Grube geworffen worden?
 
-**6.** Sind Ananias, Asarias und Misael, von denen in den Feur⸗Ofen geworffen worden, die den herrlichen und grosen Dienst des Höchsten thaten? Das sey ferne!
+**6.** Sind Ananias, Asarias und Misael, von denen in den Feur-Ofen geworffen worden, die den herrlichen und grosen Dienst des Höchsten thaten? Das sey ferne!
 
-**7.** Wer sind denn nun die, so das thun? Die ein Gräuel und aller Bosheit voll waren, die wurden in so grosem Zorn entbrannt, daß sie die in Feur⸗Ofen warffen, welche GOtt in heiligem und untadelhafftem Vorsatz dieneten.
+**7.** Wer sind denn nun die, so das thun? Die ein Gräuel und aller Bosheit voll waren, die wurden in so grosem Zorn entbrannt, daß sie die in Feur-Ofen warffen, welche GOtt in heiligem und untadelhafftem Vorsatz dieneten.
 
 **8.** Sie wußten aber nicht, daß der Allerhöchste ein Beschützer und Vertheidiger derer ist, die seinen herrlichen Namen mit reinem Gewissen ehren.
 
 **9.** Welchem sey Ehre in alle Ewigkeit. Amen!
 
-**10.** Die aber im Vertrauen aushielten, die haben Herrlichkeit und Ehre ererbet, und sind von GOTT erhaben und hell⸗leuchtend gemacht, zu ihrem Andencken, in alle Ewigkeit. Amen!
+**10.** Die aber im Vertrauen aushielten, die haben Herrlichkeit und Ehre ererbet, und sind von GOTT erhaben und hell-leuchtend gemacht, zu ihrem Andencken, in alle Ewigkeit. Amen!
 
 ### Das XLVI. Capitel
 
@@ -12354,7 +12354,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **3.** Aber jene Partheylichkeit hat euch weniger Sünde gebracht: denn ihr hienget an berufenen Aposteln, und an einem Mann (an Apollo) der von ihnen war bewährt erfunden.
 
-**4.** Nun aber gehorchet ihr denen die euch verkehren, und die Würde (oder Zierde) eurer berühmten Bruder⸗Liebe verringern.
+**4.** Nun aber gehorchet ihr denen die euch verkehren, und die Würde (oder Zierde) eurer berühmten Bruder-Liebe verringern.
 
 **5.** Meine Lieben, schändliche, gar zu schändliche Dinge, und die dem Wandel in Christo nicht anstehen, höret man, daß die allervesteste und alte Gemeinde der Corinther um einer oder zwey Personen willen wider die Aeltesten sich aufflehne.
 
@@ -12368,7 +12368,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **1.** So lasset uns dann diß geschwind aus dem Wege thun, niederfallen vor dem HErrn, weynen und ihm flehen, daß er barmhertzig sey, und mit uns (oder euch) versöhnet werde,
 
-**2.** Und uns wiederum in den ehrbaren und reinen Umgang der Bruder⸗Liebe versetze.
+**2.** Und uns wiederum in den ehrbaren und reinen Umgang der Bruder-Liebe versetze.
 
 **3.** Denn diß ist das zum Leben eröffnete Thor der Gerechtigkeit, wie geschrieben stehet: Thut mir auf die Thore der Gerechtigkeit, daß ich da hinein gehe, und den HErrn lobe.
 
@@ -12378,7 +12378,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **6.** In welchem alle, die da eingegangen, selig sind, und ihren Wandel in Heiligkeit und Gerechtigkeit geführet haben, indem sie alles ohne Zerrüttung verrichtet.
 
-**7.** Es sey einer glaubig, er sey mächtig die Erkenntniß auszusprechen, er sey weise in Prüf⸗(und Unterscheid)ung der Worte, er sey rein in Wercken;
+**7.** Es sey einer glaubig, er sey mächtig die Erkenntniß auszusprechen, er sey weise in Prüf-(und Unterscheid)ung der Worte, er sey rein in Wercken;
 
 **8.** Destomehr soll er niedrig gesinnet seyn, ie gröser er zu seyn scheinet, und soll das suchen, was allen nutzet, und nicht das Seine.
 
@@ -12452,7 +12452,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **3.** Die Armen sehen es und freuen sich.
 
-**4.** Und abermal spricht er: Opffere GOtt ein Lob⸗Opffer, und bezahle dem Höchsten deine Gelübde.
+**4.** Und abermal spricht er: Opffere GOtt ein Lob-Opffer, und bezahle dem Höchsten deine Gelübde.
 
 **5.** Und rufe mich an am Tage der Trübsal, so will ich dich erretten, und du wirst mich preisen. Dann ein Opffer für GOtt ist ein zerknirschter Geist.
 
@@ -12468,7 +12468,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **4.** Sie sind geschwind von dem Weg gewichen, den du ihnen befohlen hast, und haben ihnen gegossene Bilder gemacht.
 
-**5.** Und der HErr sprach zu ihm: Ich habe dirs ein⸗ und andermal gesagt, und gesprochen: Ich habe diß Volck besehen, und siehe es ist ein halsstarrig Volck.
+**5.** Und der HErr sprach zu ihm: Ich habe dirs ein- und andermal gesagt, und gesprochen: Ich habe diß Volck besehen, und siehe es ist ein halsstarrig Volck.
 
 **6.** Laß mich, daß ich sie verderbe, und ihren Namen unter dem Himmel vertilge: so will ich dich zum grosen und wunderbaren Volck machen, vielmehr als dieses ist.
 
@@ -12538,7 +12538,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **11.** Im Hunger wird er dich vom Tod befreyen: im Krieg wird er dich von der Hand des Schwerds erlösen.
 
-**12.** Vor der verleumderischen Zunge wird er dich verbergen; und vor dem künfftig⸗einbrechenden Uebel wirst du dich nicht förchten.
+**12.** Vor der verleumderischen Zunge wird er dich verbergen; und vor dem künfftig-einbrechenden Uebel wirst du dich nicht förchten.
 
 **13.** Die Ungerechten und Gottlosen wirst du verlachen; und die wilden Thiere nicht scheuen: denn die wilden Thiere werden mit dir friedsam seyn.
 
@@ -12576,7 +12576,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 ### Das LVIII. Capitel
 
-*Schluß⸗Wunsch und Gruß.*
+*Schluß-Wunsch und Gruß.*
 
 **1.** GOtt, der Aufseher aller Dinge, der Herrscher der Geister und Herr alles Fleisches, der den HErrn JEsum Christum, und uns durch ihn zu einem eigenen Volck erwählet hat,
 
@@ -12610,7 +12610,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **6.** Was für Lob wollen wir ihm geben, oder was für Geschencke für die Gaben, die wir empfangen haben, da wir im Verstand blind waren,
 
-**7.** Stein und Holtz, Gold und Silber, Ertz und Menschen⸗Wercke, anbeteten, und unser gantzes Leben nichts anders war als ein Tod?
+**7.** Stein und Holtz, Gold und Silber, Ertz und Menschen-Wercke, anbeteten, und unser gantzes Leben nichts anders war als ein Tod?
 
 **8.** Da nun solche Dunckelheit um uns war, und wir im Gesicht so sehr benebelt waren; da sahen wir auf, und legten die Wolcke, die um uns war, nach seinem Willen ab.
 
@@ -12624,7 +12624,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 *Vom Wachsthum der Kirchen/ und Beruf der Sünder zur Busse.*
 
-**1.** Freue dich du Unfruchtbare, die du nicht gebiehrest! Brich aus und schreye, die du keine Geburts⸗Schmertzen gehabt hast.
+**1.** Freue dich du Unfruchtbare, die du nicht gebiehrest! Brich aus und schreye, die du keine Geburts-Schmertzen gehabt hast.
 
 **2.** Denn der Einsamen Kinder sind mehr, als die den Mann hat.
 
@@ -12702,7 +12702,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **2.** Dann indem wirs zu besitzen verlangen, so fallen wir von dem Weg der Gerechtigkeit ab.
 
-**3.** Dann der HErr spricht: Kein Knecht (oder Haushalter) kan zweyen Herren dienen. Wann wir GOtt und dem Mammon (oder Weltwesen) dienen wollen, so ists uns unnütz (nicht allein, sondern auch höchst⸗schädlich).
+**3.** Dann der HErr spricht: Kein Knecht (oder Haushalter) kan zweyen Herren dienen. Wann wir GOtt und dem Mammon (oder Weltwesen) dienen wollen, so ists uns unnütz (nicht allein, sondern auch höchst-schädlich).
 
 **4.** Denn was hilfft es, wann einer die gantze Welt gewönne, und an seiner Seelen Schaden nähme!
 
@@ -12738,7 +12738,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 *Strafe der faulen Streiter.*
 
-**1.** Wir müssen uns aber erinnern, daß derjenige, welcher einen irdischen Kampff kämpffet, und einen Fehler begehet, gegeisselt und verstossen, und aus dem Kampff⸗Platz hinaus⸗geworffen wird.
+**1.** Wir müssen uns aber erinnern, daß derjenige, welcher einen irdischen Kampff kämpffet, und einen Fehler begehet, gegeisselt und verstossen, und aus dem Kampff-Platz hinaus-geworffen wird.
 
 **2.** Was meynet ihr, wer den überirdischen Kampff verderbet, was der wol leiden werde?
 
@@ -12756,7 +12756,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **3.** Dann wie ein Töpffer, wann er ein Gefäß machet, und es in seinen Händen verbeuget oder zerreibet, es wieder aufs neue formirt;
 
-**4.** Wann er ihm aber fürnimmt, es in den Feur⸗Ofen zu werffen, so wird er ihm nicht mehr helffen:
+**4.** Wann er ihm aber fürnimmt, es in den Feur-Ofen zu werffen, so wird er ihm nicht mehr helffen:
 
 **5.** Also auch wir, so lange wir in dieser Welt sind, nämlich in diesem Fleisch, lasset uns von dem, was wir Böses gethan haben, von gantzem Hertzen uns bekehren, aufdaß wir vom HErrn erhalten werden, so lange wir zur Bekehrung Zeit haben.
 
@@ -12830,7 +12830,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **6.** Denn er ist getreu, der verheissen hat, einem ieden nach seinen Wercken die Vergeltung zu thun.
 
-**7.** Wann wir nun vor GOtt die Gerechtigkeit thun, so gehen wir in sein Reich hinein, und empfangen die Verheissungen, die kein Ohr gehört, kein Auge gesehen, und in keines Menschen⸗Hertz aufgestiegen sind.
+**7.** Wann wir nun vor GOtt die Gerechtigkeit thun, so gehen wir in sein Reich hinein, und empfangen die Verheissungen, die kein Ohr gehört, kein Auge gesehen, und in keines Menschen-Hertz aufgestiegen sind.
 
 **8.** So lasset uns nun stündlich auf das Reich GOttes warten, in Liebe und Gerechtigkeit, weil wir den Tag der Erscheinung GOttes nicht wissen.
 
@@ -12846,7 +12846,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **14.** Und das Männliche samt dem Weiblichen weder Mann noch Weib. Das ist: Der Zorn ist der Mann, die Liebe ist das Weib. Wann nun der Zorn die Liebe wird angezogen haben, so ist die Seele weder Mann noch Weib, sondern den Engeln gleich, und wir allzumal Einer in Christo. Amen!
 
-## Der Smyrnischen Gemeinde Brief von dem Marter⸗Tod des heiligen Polycarpi
+## Der Smyrnischen Gemeinde Brief von dem Marter-Tod des heiligen Polycarpi
 
 ### Das I. Capitel
 
@@ -12858,7 +12858,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **3.** Wir haben euch, lieben Brüder, geschrieben von denen Märtyrern und dem seligen Polycarpo/ welcher die Verfolgung mit seiner Marter gleichsam versigelt (und gestillet) hat.
 
-**4.** Denn fast alle Vorbereitungen sind darum geschehen, damit uns der HErr den alten Evangelischen Marter⸗Stand bekannt machte.
+**4.** Denn fast alle Vorbereitungen sind darum geschehen, damit uns der HErr den alten Evangelischen Marter-Stand bekannt machte.
 
 **5.** Er wartete aber, bis er übergeben wurde, gleichwie auch der HErr, aufdaß wir auch seine Nachfolger würden;
 
@@ -12896,7 +12896,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **13.** Ihnen aber vom HErrn gezeiget wurden, als die nicht mehr Menschen, sondern Engel waren.
 
-**14.** Deßgleichen hat man auch diejenigen, so denen wilden Thieren vorgeworffen sind, lange Zeit qualen lassen, sie (nackend) auf spitzige See⸗Muscheln geleget, und allerley Qual angethan:
+**14.** Deßgleichen hat man auch diejenigen, so denen wilden Thieren vorgeworffen sind, lange Zeit qualen lassen, sie (nackend) auf spitzige See-Muscheln geleget, und allerley Qual angethan:
 
 **15.** Damit, so es möglich wäre, der Tyrann sie durch die anhaltende Peinigung zur Verläugnung (Christi) bringen mögte.
 
@@ -12912,7 +12912,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **4.** Weil er viel lieber geschwind aus ihrem ungerechten und gesetzlosen Leben gehen wollte.
 
-**5.** Dahero verwunderte sich die gantze Menge über die Tapfferkeit des GOtt⸗liebenden und GOtt⸗dienenden Geschlechts der Christen, und schrye:
+**5.** Dahero verwunderte sich die gantze Menge über die Tapfferkeit des GOtt-liebenden und GOtt-dienenden Geschlechts der Christen, und schrye:
 
 **6.** Aus dem Weg mit solchen Atheisten! Man suche Polycarpum hervor!
 
@@ -12952,13 +12952,13 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 *Polycarpus wird verrathen.*
 
-**1.** Als ihn aber die Häscher aufsuchten, entwiech er (auf bittliches Anhalten und aus Liebe gegen seine Mit⸗Christen) an einen andern Ort: und kaum war er weg, so waren seine Verfolger alda.
+**1.** Als ihn aber die Häscher aufsuchten, entwiech er (auf bittliches Anhalten und aus Liebe gegen seine Mit-Christen) an einen andern Ort: und kaum war er weg, so waren seine Verfolger alda.
 
 **2.** Und als sie ihn nicht funden, fiengen sie zween Jünglinge; deren einer, durch die Folter gezwungen, ihn verrieth.
 
 **3.** Also war es unmöglich, daß er länger verborgen seyn konte, weil seine Verräther seine eigene Hausgenossen waren.
 
-**4.** Der Stadt⸗Richter aber, welcher auch sonst Cleronomus heisset, namens Herodes, eilete ihn in den Schauplatz zu führen.
+**4.** Der Stadt-Richter aber, welcher auch sonst Cleronomus heisset, namens Herodes, eilete ihn in den Schauplatz zu führen.
 
 **5.** Also gieng es dem seligen Polycarpo wie dem HErrn Christo.
 
@@ -12968,7 +12968,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 *Polycarpus wird gefunden/ thut wol seinen Verfolgern/ und betet.*
 
-**1.** Da sie also den Jüngling mit sich hatten, giengen sie um die Zeit des Abend⸗essens zu Fuß und zu Pferd, mit ihren gewöhnlichen Waffen, als zu einem Mörder.
+**1.** Da sie also den Jüngling mit sich hatten, giengen sie um die Zeit des Abend-essens zu Fuß und zu Pferd, mit ihren gewöhnlichen Waffen, als zu einem Mörder.
 
 **2.** Und als sie des abends ihn antraffen, fanden sie ihn oben in einer Schlafkammer auf der Ruhbanck sitzen.
 
@@ -13000,7 +13000,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **3.** Kam die Stunde des Aufbruchs herbey, da sie ihn auf einen Esel setzten, und (des andern Morgens) in die Stadt brachten, gerad am Tag des grosen Sabbaths.
 
-**4.** Es kamen ihm aber entgegen der Stadt⸗Richter Herodes und dessen Vater Nicetes;
+**4.** Es kamen ihm aber entgegen der Stadt-Richter Herodes und dessen Vater Nicetes;
 
 **5.** Die nahmen ihn zu sich auf ihren Wagen, setzten ihm mit vielen Worten zu, (daß er doch den Göttern opffen sollte,) und sagten:
 
@@ -13034,7 +13034,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **6.** Als nun dieser solches mit Ja beantwortete, ermahnte jener ihn zu verläugnen, und sprach:
 
-**7.** Schone deines Alters! und dergleichen Beweg⸗Reden mehr, wie sie gewohnet sind; sagte auch:
+**7.** Schone deines Alters! und dergleichen Beweg-Reden mehr, wie sie gewohnet sind; sagte auch:
 
 **8.** Schwöre bey dem Glück des Kaisers; besinne dich recht, sage: Weg mit denen Atheisten!
 
@@ -13106,7 +13106,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **7.** Nachdem sie dieses gesagt, schryen und baten sie Philippum, den Statthalter in Asien, daß er einen Löwen auf Polycarpum los liesse.
 
-**8.** Philippus aber antwortete; er könte solches nicht thun, weil die Zeit zu den Kampff⸗spielen (um die Menschen in denselben von wilden Thieren zerreissen zu lassen) schon vorbey wäre.
+**8.** Philippus aber antwortete; er könte solches nicht thun, weil die Zeit zu den Kampff-spielen (um die Menschen in denselben von wilden Thieren zerreissen zu lassen) schon vorbey wäre.
 
 **9.** Darauf haben sie einhällig gerufen; man mögte Polycarpum lebendig verbrennen!
 
@@ -13122,7 +13122,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **1.** Kaum hatten (nun) jene solches geredet, so fieng man es schon auszurichten an.
 
-**2.** Jederman holete schleunig aus den Werckstätten und Badstuben, und von allen Orten, Holtz und Reiser zum Holtz⸗haufen zusammen.
+**2.** Jederman holete schleunig aus den Werckstätten und Badstuben, und von allen Orten, Holtz und Reiser zum Holtz-haufen zusammen.
 
 **3.** Am meisten haben die Juden hierzu mit Freuden, wie sie gewohnet sind, geholffen.
 
@@ -13132,7 +13132,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **6.** Denn wegen seines guten Wandels that man ihm auch vor der Marter alle Ehre an.
 
-**7.** Darauf legte man ihm das Brand⸗Geräth an. Als man ihn aber auch an den Pfal auf dem Holtzhaufen annageln wollte, sprach er:
+**7.** Darauf legte man ihm das Brand-Geräth an. Als man ihn aber auch an den Pfal auf dem Holtzhaufen annageln wollte, sprach er:
 
 **8.** Lasset mich also! Denn der mir Krafft gebet das Feur zu erdulten, der wird mir auch Vermögen geben, ohne eure Annagelung das Feur unbeweglich auszustehen.
 
@@ -13172,9 +13172,9 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **3.** Die wir auch darum erhalten sind, daß wir andern, was sich begeben, verkündigen mögten.
 
-**4.** Dann als der Holtz⸗Haufen in vollem Feur stund, schiene die Flamme um Polycarpum her wie ein Gewölb (oder gewölbter Ofen), und war gleichwie ein Schiff⸗Segel vom Wind ausgedehnet, und umgab also des Märtyrers Leib, ohne denselben zu berühren.
+**4.** Dann als der Holtz-Haufen in vollem Feur stund, schiene die Flamme um Polycarpum her wie ein Gewölb (oder gewölbter Ofen), und war gleichwie ein Schiff-Segel vom Wind ausgedehnet, und umgab also des Märtyrers Leib, ohne denselben zu berühren.
 
-**5.** Der Leib aber schiene mitten drinnen nicht als gebraten Fleisch, sondern als weiß⸗gebacken Brod, oder als Gold und Silber im Schmältz⸗Tiegel.
+**5.** Der Leib aber schiene mitten drinnen nicht als gebraten Fleisch, sondern als weiß-gebacken Brod, oder als Gold und Silber im Schmältz-Tiegel.
 
 **6.** Wir rochen auch einen so lieblichen Geruch, als ob Weihrauch oder eine andere kostbare Specerey angezündet wäre.
 
@@ -13192,7 +13192,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **5.** Der zu unseren Zeiten ein Apostolischer und Profetischer Lehrer gewesen ist, und der rechtglaubigen Kirche zu Smyrnen Aufseher.
 
-**6.** Denn alle Worte, die aus seinem Munde gegangen, sind entweder schon⸗ oder werden noch erfüllet werden.
+**6.** Denn alle Worte, die aus seinem Munde gegangen, sind entweder schon- oder werden noch erfüllet werden.
 
 ### Das XVII. Capitel
 
@@ -13228,7 +13228,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **2.** Also haben wir endlich seine Gebeine, welche wir höher achten als die köstlichsten Edelgesteine, und bewährter als Gold, aufgehoben, und an einen gebührlichen Ort beygesetzt.
 
-**3.** GOtt wird verleihen, daß wir dieses Märtyrers Geburts⸗Tag an selbigem Ort feyrlich begehen mögen:
+**3.** GOtt wird verleihen, daß wir dieses Märtyrers Geburts-Tag an selbigem Ort feyrlich begehen mögen:
 
 **4.** Beydes, daß wir uns der heiligen Märtyrer daran erinnern, und uns zur Nachfolge bereiten und aufmuntern mögen; als auch, daß die zukünfftigen dadurch geübet und angespornet werden.
 
@@ -13268,11 +13268,11 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 ### Das XXI. Capitel
 
-*Benennung der Marter⸗Zeit/ Wunsch an die Filadelfier/ und Lob GOttes.*
+*Benennung der Marter-Zeit/ Wunsch an die Filadelfier/ und Lob GOttes.*
 
 **1.** Es hat aber Polycarpus die Marter gelidten den 26. Märtz am grosen Sabbathtag, des nachmittags um 2 Uhr.
 
-**2.** Er ist von Herode gefangen genommen worden, als Philippus von Trallis die geist⸗ und weltliche Oberherrschafft hatte, und Statius Quadratus Präsident war;
+**2.** Er ist von Herode gefangen genommen worden, als Philippus von Trallis die geist- und weltliche Oberherrschafft hatte, und Statius Quadratus Präsident war;
 
 **3.** Und als JEsus Christus in die Ewigkeiten regirte: welchem sey Herrlichkeit, Ehre, Majestät und der ewige Thron, von Geschlecht zu Geschlecht; Amen!
 
@@ -13336,7 +13336,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **5.** Der aber, so ihn aus den Todten auferwecket hat, wird auch uns auferwecken, wenn wir seinen Willen thun, und in seinen Geboten wandeln, und lieben was er geliebet hat;
 
-**6.** Und uns enthalten von aller Ungerechtigkeit, von der Begierde viel zu haben, von der Gelt⸗Liebe, Verleumdung, falschem Zeugniß:
+**6.** Und uns enthalten von aller Ungerechtigkeit, von der Begierde viel zu haben, von der Gelt-Liebe, Verleumdung, falschem Zeugniß:
 
 **7.** Wenn wir nicht Böses mit Bösem vergelten, oder Scheltworte mit Scheltworten, oder Schlag mit Schlag, oder Fluch mit Fluch;
 
@@ -13372,7 +13372,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 *Warnung vor dem Geitz. Pflicht der Eheweiber und Widwen.*
 
-**1.** Ein Anfang aber alles Bösen ist die Gelt⸗Liebe.
+**1.** Ein Anfang aber alles Bösen ist die Gelt-Liebe.
 
 **2.** Weil wir nun wissen, daß wir nichts mit in die Welt gebracht haben, auch nichts mit wegnehmen können; so lasset uns bewaffnen mit den Waffen der Gerechtigkeit,
 
@@ -13382,13 +13382,13 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **5.** Die Widwen sollen tugendhafft seyn im Glauben des HErrn, und unaufhörlich für alle beten;
 
-**6.** Sich entschlagen alles Verleumdens, Affterredens, falschen Zeugnisses, der Gelt⸗Liebe und alles Bösen:
+**6.** Sich entschlagen alles Verleumdens, Affterredens, falschen Zeugnisses, der Gelt-Liebe und alles Bösen:
 
-**7.** Und sollen wissen, daß sie ein Opffer⸗Altar GOttes seyen, und daß er alles in uns genau besichtiget, und ihm nichts verborgen ist, weder unsere Anschläge noch innerste Gedancken, noch etwas von dem Verborgenen des Hertzens.
+**7.** Und sollen wissen, daß sie ein Opffer-Altar GOttes seyen, und daß er alles in uns genau besichtiget, und ihm nichts verborgen ist, weder unsere Anschläge noch innerste Gedancken, noch etwas von dem Verborgenen des Hertzens.
 
 ### Das V. Capitel
 
-*Pflicht der Kirchen⸗Diener / Neu⸗bekehrten und Jungfrauen.*
+*Pflicht der Kirchen-Diener / Neu-bekehrten und Jungfrauen.*
 
 **1.** Dieweil wir nun wissen, daß sich GOtt nicht spotten läßt, so sollen wir nach seinen Geboten und zu seinen Ehren würdiglich wandeln.
 
@@ -13420,7 +13420,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **3.** Sich enthalten alles Zorns, Ansehens der Person, und ungerechten Urtheils.
 
-**4.** Sie sollen ferne seyn von aller Gelt⸗Liebe, nicht zu geschwind wider iemand etwas glauben, nicht zu streng (oder scharf) im Urtheil, und sollen wissen (und bedencken), daß wir alle Schuldner der Sünde sind (und unsere Gebrechen haben).
+**4.** Sie sollen ferne seyn von aller Gelt-Liebe, nicht zu geschwind wider iemand etwas glauben, nicht zu streng (oder scharf) im Urtheil, und sollen wissen (und bedencken), daß wir alle Schuldner der Sünde sind (und unsere Gebrechen haben).
 
 **5.** Wenn wir nun den HErrn bitten, daß er uns vergeben wolle, so müssen wir auch vergeben.
 
@@ -13572,7 +13572,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **9.** Lebet wol in JEsu Christo, und seine Gnade sey mit euch allen: Amen!
 
-## Philonis von Tarsen und Agathopedis Brief von dem Marter⸗Tod des heiligen Ignatii
+## Philonis von Tarsen und Agathopedis Brief von dem Marter-Tod des heiligen Ignatii
 
 ### Das I. Capitel
 
@@ -13588,7 +13588,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **5.** In sich selbst aber war er sehr betrübt, daß er noch nicht zur höchsten Liebe gegen Christum und in die Classe der vollkommenen Jünger gelanget wäre.
 
-**6.** Denn er war der Meynung, das Bekenntniß durch den Marter⸗Tod würde ihn Christo ähnlicher machen.
+**6.** Denn er war der Meynung, das Bekenntniß durch den Marter-Tod würde ihn Christo ähnlicher machen.
 
 **7.** Nachdem er aber noch einige Jahre bey der Gemeinde geblieben war, und als ein göttlich Licht durch die Erklärung der heiligen Schrifft eines ieden Gemüth erleuchtet hatte, so erlangte er darauf seinen Wunsch.
 
@@ -13618,7 +13618,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **11.** Denn da ich Christum zum himmlischen König habe, so mache ich ihre Anschläge zunichte.
 
-**12.** Trajanus sagte: Wer ist denn ein GOttes⸗Träger (oder Theophorus)?
+**12.** Trajanus sagte: Wer ist denn ein GOttes-Träger (oder Theophorus)?
 
 **13.** Ignatius antwortete: Der Christum im Hertzen hat.
 
@@ -13658,7 +13658,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **3.** Alwo er mit grosen Freuden aus dem Schiff stieg, und den Aufseher zu Smyrna, Polycarpum, zu sehen eilete.
 
-**4.** Denn sie waren beyde ehemals Lehr⸗Jünger des heiligen Apostels Johannis gewesen.
+**4.** Denn sie waren beyde ehemals Lehr-Jünger des heiligen Apostels Johannis gewesen.
 
 **5.** Als er von diesem wol aufgenommen worden, und ihm mancher geistlichen Gabe theilhafftig gemacht hatte;
 
@@ -13672,7 +13672,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **10.** Damit er sich aber auch gegen die Gemeinden, die ihm durch ihre Vorsteher entgegengegangen waren, erkenntlich erwiese;
 
-**11.** So schickte er Dancksagungs⸗Schreiben an sie, die voll geistlicher Gnaden⸗Kräffte, voll nachdrücklicher Ermahnungen und guter Wünsche, waren.
+**11.** So schickte er Dancksagungs-Schreiben an sie, die voll geistlicher Gnaden-Kräffte, voll nachdrücklicher Ermahnungen und guter Wünsche, waren.
 
 **12.** Weil er nun sahe, daß die meisten sehr geneigt gegen ihn gesinnet waren;
 
@@ -13684,7 +13684,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 *Abreyse von Smyrna; Fortsetzung der Reyse zu Land und Wasser bis in den Römischen Hafen.*
 
-**1.** Nachdem er nun durch diesen Brief diejenigen von den Brüdern zu Rom, welche seinen Marter⸗Tod nicht gern sahen, dahin zu vermögen gesucht, daß sie ihm seinen Willen lassen sollten; so fuhr er ab von Smyrna, und eilete nach Troada.
+**1.** Nachdem er nun durch diesen Brief diejenigen von den Brüdern zu Rom, welche seinen Marter-Tod nicht gern sahen, dahin zu vermögen gesucht, daß sie ihm seinen Willen lassen sollten; so fuhr er ab von Smyrna, und eilete nach Troada.
 
 **2.** (Denn es ward unser Christophorus von den Soldaten sehr gedrungen, damit er vor der bestimmten Zeit der öffentlichen Schauspiele in der grosen Stadt Rom seyn mögte;
 
@@ -13692,7 +13692,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **4.** Von Troada wurde er nach Neapolis geführt, reysete zu Land über Philippen durch Macedonien, und durchs Gebiet der Stadt Epidamnus.
 
-**5.** Und als er daselbst (bey dem Stück von Epirus, das gegen Epidamnus liegt,) ein Schiff an der See antraff, so gieng er mit demselben durch das Adriatische⸗ und sodann weiter ins Tyrrhenische Meer.
+**5.** Und als er daselbst (bey dem Stück von Epirus, das gegen Epidamnus liegt,) ein Schiff an der See antraff, so gieng er mit demselben durch das Adriatische- und sodann weiter ins Tyrrhenische Meer.
 
 **6.** Als ihm nun hier, indem er vor den Inseln und Städten vorbeyschiffte / der Hafen Puteoli gezeiget ward; so wollte er geschwind heraussteigen, und die Fußstapffen Pauli betreten.
 
@@ -13712,13 +13712,13 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 ### Das V. Capitel
 
-*Ankunfft in dem Römischen Hafen; Empfang der Brüder / Letzung mit ihnen / und darauf sein Marter⸗Tod.*
+*Ankunfft in dem Römischen Hafen; Empfang der Brüder / Letzung mit ihnen / und darauf sein Marter-Tod.*
 
 **1.** Von dem Ort, Porto genannt, stiessen sie ihn mit der grösesten Eilfertigkeit fort, weil der Ruf von diesem Märtyrer schon erschollen war.
 
 **2.** Die Brüder, so mit ihm waren, waren theils voll Furcht, theils voll Freude.
 
-**3.** Voll Freuden darum, daß sie GOtt des Umgangs mit dem GOttes⸗Träger gewürdiget hatte: voll Furcht aber deßwegen, weil ein solcher Mann zum Tode geführt wurde.
+**3.** Voll Freuden darum, daß sie GOtt des Umgangs mit dem GOttes-Träger gewürdiget hatte: voll Furcht aber deßwegen, weil ein solcher Mann zum Tode geführt wurde.
 
 **4.** Er ermahnete aber ihrer etliche, stille zu seyn, die etwas hitzig waren,
 
@@ -13748,13 +13748,13 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 ### Das VI. Capitel
 
-*Schluß/ und Eröffnung des Zustandes Ignatii nach erlidtenem Marter⸗Tod.*
+*Schluß/ und Eröffnung des Zustandes Ignatii nach erlidtenem Marter-Tod.*
 
 **1.** Es ist dieses geschehen den 20sten December, unter den Bürgermeistern zu Rom Sura und Senecio dem andern.
 
 **2.** Wir haben es selber alles mit angesehen, und zu Haus die Nacht mit vielen Thränen zugebracht,
 
-**3.** Und GOtt mit vielem Flehen gebeten, er mögte uns doch eine völlige Gewißheit geben von dem was geschehen: ob ihm dieser Marter⸗Tod recht wolgefällig gewesen.
+**3.** Und GOtt mit vielem Flehen gebeten, er mögte uns doch eine völlige Gewißheit geben von dem was geschehen: ob ihm dieser Marter-Tod recht wolgefällig gewesen.
 
 **4.** Kaum aber waren wir ein wenig eingeschlafen, so haben einige von uns den heiligen Ignatium sehen bey uns stehen und uns umfassen.
 
@@ -13764,7 +13764,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **7.** So haben wir GOtt, als den Geber alles Guten, gelobet, und diesen heiligen Mann selig gepriesen.
 
-**8.** Euch aber haben wir den Tag und die Zeit kund gethan, damit, wenn wir um die Zeit seines Marter⸗Todes zum Andencken desselben zusammenkommen, wir die Gemeinschafft bezeugen mögen mit diesem Streiter und heldenmüthigen Märtyrer Christi,
+**8.** Euch aber haben wir den Tag und die Zeit kund gethan, damit, wenn wir um die Zeit seines Marter-Todes zum Andencken desselben zusammenkommen, wir die Gemeinschafft bezeugen mögen mit diesem Streiter und heldenmüthigen Märtyrer Christi,
 
 **9.** Der nunmehr den Satan völlig unter seine Füsse getreten, und den Lauff seiner Begierde nach Christo vollendet hat, in Christo JEsu unserm HErrn:
 
@@ -13782,7 +13782,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **2.** Durch das wahrhafftige Leiden, nach dem Willen GOttes des Vaters, und des HErrn JEsu Christi unsers Heylandes:
 
-**3.** Der wol⸗seligen Gemeinde viel Freude in JEsu Christo und in der untadelichen Gnade zuvor!
+**3.** Der wol-seligen Gemeinde viel Freude in JEsu Christo und in der untadelichen Gnade zuvor!
 
 **4.** Euer viel geliebter Name ist mir in GOtt sehr angenehm gewesen;
 
@@ -13830,7 +13830,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **2.** Denn ob ich wol gebunden bin um des Namens (GOttes) willen, so bin ich doch noch nicht vollkommen worden in JEsu Christo.
 
-**3.** Denn nun fange ich erst an ein Lehr⸗Jünger zu seyn, und rede euch an als meine Mit⸗Lehrer (oder Collegen).
+**3.** Denn nun fange ich erst an ein Lehr-Jünger zu seyn, und rede euch an als meine Mit-Lehrer (oder Collegen).
 
 **4.** Denn ich sollte wol von euch angesporet (und erinnert) werden, zum Glauben, zur Aufmunterung, zur Gedult und Gelassenheit.
 
@@ -13850,7 +13850,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **3.** Durch diese eure Einigkeit und übereinstimmende Liebe wird JEsus Christus verherrlichet.
 
-**4.** Es sollen aber auch alle und iede ein Chor (und ein ieder für sich mit einstimmig) seyn, daß ihr gleich⸗lautend in der Harmonie (und übereinstimmend in der Gleichheit des Sinnes) einen göttlichen Gesang annehmet, und aus einem Ton durch Christum JEsum den Vater verherrlichet:
+**4.** Es sollen aber auch alle und iede ein Chor (und ein ieder für sich mit einstimmig) seyn, daß ihr gleich-lautend in der Harmonie (und übereinstimmend in der Gleichheit des Sinnes) einen göttlichen Gesang annehmet, und aus einem Ton durch Christum JEsum den Vater verherrlichet:
 
 **5.** Damit er euch auch erhöre, und an eurem Thun erkenne, daß ihr Glieder seines Sohnes seyt.
 
@@ -13906,7 +13906,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das VIII. Capitel
 
-*Bewahrung des Friedens / Unterscheid der Fleisch⸗ und Geistlich⸗gesinnten.*
+*Bewahrung des Friedens / Unterscheid der Fleisch- und Geistlich-gesinnten.*
 
 **1.** So lasset euch dann niemand verführen, wie ihr dann euch auch nicht verführen lasset, die ihr gantz GOttes seyt.
 
@@ -13914,7 +13914,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **3.** Ich bin euer Auskehricht, und wünsche ein Söhnopffer zu werden für die Gemeinde zu Efeso, deren Andencken ewig blühet (und berühmt ist).
 
-**4.** Die Fleischlich⸗gesinnten können nicht geistliche Dinge thun, noch die Geistlich⸗gesinnten fleischliche Wercke.
+**4.** Die Fleischlich-gesinnten können nicht geistliche Dinge thun, noch die Geistlich-gesinnten fleischliche Wercke.
 
 **5.** Gleichwie auch der Glaube nicht thut was des Unglaubens ist, noch der Unglaube was des Glaubens ist.
 
@@ -13922,7 +13922,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das IX. Capitel
 
-*Der Efeser Betragen gegen die Irrgeister / und ihr geistlicher Tempel⸗Bau.*
+*Der Efeser Betragen gegen die Irrgeister / und ihr geistlicher Tempel-Bau.*
 
 **1.** Ich weiß aber, daß etliche da durchgereyset sind, die eine böse Lehre führen, welchen ihr nicht verstattet habt solche unter euch auszustreuen:
 
@@ -13934,7 +13934,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **5.** Euer Glaube aber ist euer Aufführer (oder Wegweiser aufwärts), und die Liebe der Weg, der zu GOtt aufführet.
 
-**6.** Derohalben seyt ihr auch alle Reysgefährten GOttes⸗träger, Tempel⸗träger, Christi⸗träger, Heiligen⸗träger;
+**6.** Derohalben seyt ihr auch alle Reysgefährten GOttes-träger, Tempel-träger, Christi-träger, Heiligen-träger;
 
 **7.** In allen Stücken geziert mit den Geboten JEsu Christi:
 
@@ -14030,7 +14030,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **9.** Die sich also für Christen ausgeben, werden erkannt an ihrem Thun.
 
-**10.** Denn das ist nicht ein Werck bloser Verheissung (oder des Ruhms und der Bekenntniß), sondern (es bestehet) in der Glaubens⸗Krafft, so man (darinnen) bis ans Ende erfunden wird.
+**10.** Denn das ist nicht ein Werck bloser Verheissung (oder des Ruhms und der Bekenntniß), sondern (es bestehet) in der Glaubens-Krafft, so man (darinnen) bis ans Ende erfunden wird.
 
 #### Das XV. Capitel
 
@@ -14058,7 +14058,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das XVI. Capitel
 
-*Strafe geist⸗ und leiblicher Hurerey.*
+*Strafe geist- und leiblicher Hurerey.*
 
 **1.** Irret nicht, meine Brüder! die Geschlechtschänder (und Hurer, welche gantze Häuser verführen,) werden das Reich GOttes nicht ererben
 
@@ -14076,11 +14076,11 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **2.** Ihr müsset euch nicht salben lassen mit dem häßlichen Gestanck der Lehre des Fürsten dieser Welt.
 
-**3.** Lasset euch nicht gefangen nehmen (oder wegführen und abhalten) von dem vorgesteckten Lebens⸗Ziel.
+**3.** Lasset euch nicht gefangen nehmen (oder wegführen und abhalten) von dem vorgesteckten Lebens-Ziel.
 
 **4.** Warum sind (oder werden) wir aber nicht alle klug, nach empfangener Erkenntniß GOttes (oder, und nehmen diese an,) welche JEsus Christus ist?
 
-**5.** Warum verderben wir so töhricht, und erkennen nicht die Gnaden⸗Gabe, die der HErr wahrhafftig gesandt hat?
+**5.** Warum verderben wir so töhricht, und erkennen nicht die Gnaden-Gabe, die der HErr wahrhafftig gesandt hat?
 
 #### Das XVIII. Capitel
 
@@ -14144,7 +14144,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das XXI. Capitel
 
-*Beschluß / Abschied / und Liebes⸗Wunsch:*
+*Beschluß / Abschied / und Liebes-Wunsch:*
 
 **1.** Ich müsse an eurer Seelen Statt seyn, (und mein Leben für euch zu geben) und an deren die ihr zur Ehre GOttes (hieher) gen Smyrnen gesandt habt, von dannen ich auch an euch schreibe,
 
@@ -14172,7 +14172,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **3.** Und wünsche ihr in GOtt dem Vater und in JEsu Christo viel Heyl und Freude zuvor.
 
-**4.** Nachdem ich eure, nach göttlichem Vorbild, wol⸗geordnete Liebe erkannt, habe ich beschlossen, voller Freuden, in dem Glauben JEsu Christi euch zu sprechen.
+**4.** Nachdem ich eure, nach göttlichem Vorbild, wol-geordnete Liebe erkannt, habe ich beschlossen, voller Freuden, in dem Glauben JEsu Christi euch zu sprechen.
 
 **5.** Denn weil ich bin würdig geachtet des Namens der GOtt am meisten anstehet (zukommt und gemäß ist,) in den Banden die ich umtrage;
 
@@ -14216,7 +14216,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das IV. Capitel
 
-*Bestrafung der unordentlich⸗Wandlenden.*
+*Bestrafung der unordentlich-Wandlenden.*
 
 **1.** Es geziemet sich dann, daß man nicht allein ein Christ genannt werde, sondern auch sey.
 
@@ -14238,13 +14238,13 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **4.** Also hat auch eine iegliche von ihnen ihr eigen Gepräge (und Ueberschrifft):
 
-**5.** Die Unglaubigen (das Kennzeichen) dieser Welt, die Glaubigen ab⸗ das Kennzeichen der Liebe GOttes des Vaters, durch JEsum Christum.
+**5.** Die Unglaubigen (das Kennzeichen) dieser Welt, die Glaubigen ab- das Kennzeichen der Liebe GOttes des Vaters, durch JEsum Christum.
 
 **6.** So wir durch ihn nicht gutwillig wollen absterben, zur Gemeinschafft seines Leidens, so ist auch sein Leben nicht in uns.
 
 #### Das VI. Capitel
 
-*Von Amts⸗Personen in der Gemeinde / und Vereinigung mit denselben.*
+*Von Amts-Personen in der Gemeinde / und Vereinigung mit denselben.*
 
 **1.** Weil ich nun an vorgedachten Personen die gantze Gemeinde im Glauben und in der Liebe beschauet (und erkannt) habe;
 
@@ -14252,7 +14252,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **3.** Da der Aufseher an GOttes statt sitzet, und die Aeltesten anstatt der Apostolischen Versammlung.
 
-**4.** Den Kirchen⸗Dienern aber, meinen sehr Geliebten, ist anvertrauet die Bedienung JEsu Christi,
+**4.** Den Kirchen-Dienern aber, meinen sehr Geliebten, ist anvertrauet die Bedienung JEsu Christi,
 
 **5.** Welcher vor der Zeit der Welt (und von Ewigkeit her) beym Vater war, und am Ende erschienen ist.
 
@@ -14316,9 +14316,9 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **4.** Durch welches Geheimniß wir den Glauben empfangen haben, und deßwegen gedultig leiden (oder mit aller Gedult dabey verharren):
 
-**5.** Aufdaß wir mögen erfunden werden als Lehr⸗Jünger JEsu Christi, unsers einigen Lehrers:
+**5.** Aufdaß wir mögen erfunden werden als Lehr-Jünger JEsu Christi, unsers einigen Lehrers:
 
-**6.** Wie sollten wir ohne ihn leben können? Da auch die Profeten, die seine Lehr⸗Jünger waren, ihn im Geist als einen Lehrer erwarteten.
+**6.** Wie sollten wir ohne ihn leben können? Da auch die Profeten, die seine Lehr-Jünger waren, ihn im Geist als einen Lehrer erwarteten.
 
 **7.** Darum hat auch derjenige, auf den sie rechtmässig hoffeten, bey seiner Zukunfft sie von den Todten auferwecket.
 
@@ -14330,7 +14330,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **2.** Denn so er uns vergelten sollte (und wollte) nach unserm Thun, so wären wir verlohren.
 
-**3.** Derowegen lasset uns, die wir seine Lehr⸗Jünger worden, lernen dem Christenthum gemäß leben.
+**3.** Derowegen lasset uns, die wir seine Lehr-Jünger worden, lernen dem Christenthum gemäß leben.
 
 **4.** Denn wer sich mit einem andern Namen nennet, als mit diesem, der gehöret GOtt nicht an.
 
@@ -14378,7 +14378,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das XIII. Capitel
 
-*Ermahnung zur geist⸗ und leiblichen Einigkeit.*
+*Ermahnung zur geist- und leiblichen Einigkeit.*
 
 **1.** Befleissiget euch also, daß ihr in den Lehren des HErrn und der Apostel bevestiget werdet:
 
@@ -14412,7 +14412,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das XV. Capitel
 
-*Gruß und Abschieds⸗Wunsch.*
+*Gruß und Abschieds-Wunsch.*
 
 **1.** Es grüssen euch die Efeser aus Smyrnen, von dannen ich dieses an euch schreibe;
 
@@ -14446,7 +14446,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das II. Capitel
 
-*Gute Ordnung der Trallier / und Berichts von den Kirchen⸗Dienern.*
+*Gute Ordnung der Trallier / und Berichts von den Kirchen-Dienern.*
 
 **1.** Denn weil ihr dem Aufseher euch unterwerffet, gleichwie JEsu Christo;
 
@@ -14460,7 +14460,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **6.** In welchem wir wünschen mit dem Wandel erfunden zu werden.
 
-**7.** Es müssen aber auch die Kirchen⸗Diener als Bediente der Geheimnisse auf alle Weise iederman gefällig seyn.
+**7.** Es müssen aber auch die Kirchen-Diener als Bediente der Geheimnisse auf alle Weise iederman gefällig seyn.
 
 **8.** Denn sie sind nicht Diener der Speise und des Trancks, sondern der Gemeinde GOttes.
 
@@ -14470,7 +14470,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 *Von den heiligen Aemtern der Gemeinde / und deren Pflicht. Lob des Polybii.*
 
-**1.** Deßgleichen sollen alle die Kirchen⸗Diener ehren, welche JEsum Christum abbilden: gleichwie auch den Aufseher, welcher ist das Bild des Vaters: die Aeltesten aber als eine Raths⸗Versammlung GOttes und Apostolische Gesellschafft.
+**1.** Deßgleichen sollen alle die Kirchen-Diener ehren, welche JEsum Christum abbilden: gleichwie auch den Aufseher, welcher ist das Bild des Vaters: die Aeltesten aber als eine Raths-Versammlung GOttes und Apostolische Gesellschafft.
 
 **2.** Ohne derselben (Gutachten) wird die Gemeinde nicht zusammen gerufen.
 
@@ -14514,7 +14514,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **4.** Beydes die sichtbaren und unsichtbaren Dinge.
 
-**5.** Wiewol ich hierinnen nur ein Lehr⸗Jünger bin.
+**5.** Wiewol ich hierinnen nur ein Lehr-Jünger bin.
 
 **6.** Denn es mangelt uns darum noch viel, damit wir nicht von GOtt abfallen.
 
@@ -14690,9 +14690,9 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das II. Capitel
 
-*Ermahnung / daß sie ihn der Marter⸗Crone durch unzeitige Liebe nicht berauben sollten.*
+*Ermahnung / daß sie ihn der Marter-Crone durch unzeitige Liebe nicht berauben sollten.*
 
-**1.** Denn ich will nicht, daß ihr sollet Menschen⸗Gunst suchen, (und bitte auch darum, daß ihr in diesem Stück nicht auf das sehet, was Menschen gefället,) sondern GOtt (sollt ihr) gefallen, wie ihr ihm denn auch gefallet.
+**1.** Denn ich will nicht, daß ihr sollet Menschen-Gunst suchen, (und bitte auch darum, daß ihr in diesem Stück nicht auf das sehet, was Menschen gefället,) sondern GOtt (sollt ihr) gefallen, wie ihr ihm denn auch gefallet.
 
 **2.** Denn (ich glaube) ich werde (nach diesem) nie wieder eine solche Gelegenheit haben, GOtt zu erlangen:
 
@@ -14702,9 +14702,9 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **5.** Ihr könnet mir also keinen grösern Dienst erweisen, als wenn ihr mich lasset GOtt geopffert werden, da der Altar anietzo noch bereitet ist;
 
-**6.** Und euch (sodenn) in der Liebe zusammenthut, und dem Vater in JEsu Christo (ein Danck⸗Lied) singet:
+**6.** Und euch (sodenn) in der Liebe zusammenthut, und dem Vater in JEsu Christo (ein Danck-Lied) singet:
 
-**7.** Daß GOtt den Aufseher in Syrien gewürdiget, in den Abend⸗Ländern (als ein Märtyrer) gefunden zu werden, nachdem er von Morgen dahin gebracht ist.
+**7.** Daß GOtt den Aufseher in Syrien gewürdiget, in den Abend-Ländern (als ein Märtyrer) gefunden zu werden, nachdem er von Morgen dahin gebracht ist.
 
 **8.** Denn es ist mir gut, daß ich der Welt untergehe, und zu GOtt komme, damit ich in ihm wiederum aufgehen könne.
 
@@ -14752,7 +14752,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **9.** Doch befehle ich euch nichts wie Petrus und Paulus.
 
-**10.** Denn jene waren Apostel, ich aber ein Verurtheilter (und Verdammungs⸗würdiger Sünder): Jene waren Freye, ich aber bin noch ein Knecht (und gebunden) bis ietzt.
+**10.** Denn jene waren Apostel, ich aber ein Verurtheilter (und Verdammungs-würdiger Sünder): Jene waren Freye, ich aber bin noch ein Knecht (und gebunden) bis ietzt.
 
 **11.** Wenn ich aber werde leiden (und sterben), da werde ich ein Freygelassener Christi seyn, und in ihm auferstehen als ein Freyer.
 
@@ -14780,7 +14780,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **9.** Haltet mirs zu gut (und vergebet mir, daß ich also schreibe). Ich weiß am besten, was mir nützlich ist.
 
-**10.** Nun fange ich (erst) an ein Jünger zu seyn (da ich dem Märtyrer⸗Tod nahe komme).
+**10.** Nun fange ich (erst) an ein Jünger zu seyn (da ich dem Märtyrer-Tod nahe komme).
 
 **11.** Ich will nichts nichts mehr, weder von sichtbaren noch unsichtbaren Dingen, begehren, damit ich nur Christum gewinne.
 
@@ -14862,7 +14862,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **6.** Ich habe euch nicht nach dem Fleisch (und meinem Gutdüncken) geschrieben, sondern nach dem Sinn (und Willen) GOttes.
 
-**7.** Komme ich nun zum Leiden (und Marter⸗Tod), so habt ihr gewollt (und euch mir gewogen bezeugt): Werde ich aber verworffen (und komme nicht dazu), so habt ihr mich gehasset.
+**7.** Komme ich nun zum Leiden (und Marter-Tod), so habt ihr gewollt (und euch mir gewogen bezeugt): Werde ich aber verworffen (und komme nicht dazu), so habt ihr mich gehasset.
 
 #### Das IX. Capitel
 
@@ -14960,7 +14960,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 *Vereinigung der Gemeinde beym Abendmahl.*
 
-**1.** Befleissiget euch dann, daß ihr ein einiges Liebes⸗Mahl gebrauchet.
+**1.** Befleissiget euch dann, daß ihr ein einiges Liebes-Mahl gebrauchet.
 
 **2.** Denn es ist ein einiges Fleisch unsers HErrn JEsu Christi, und ein einiger Kelch zur Vereinigung seines Blutes:
 
@@ -14988,19 +14988,19 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **8.** In welchem sie auch, weil sie an ihn geglaubet, sind erhalten worden in der Einigkeit JEsu Christi:
 
-**9.** Da sie liebens⸗ und bewunderns⸗würdige Heilige waren.
+**9.** Da sie liebens- und bewunderns-würdige Heilige waren.
 
 **10.** Die von JEsu Christo das Zeugniß bekommen (und um seinet willen auch gelidten) haben, und zur gemeinen Hoffnung des Evangelii mitgezählet sind.
 
 #### Das VI. Capitel
 
-*Warnung vor den Jüdisch⸗gesinnten Irrgeistern.*
+*Warnung vor den Jüdisch-gesinnten Irrgeistern.*
 
 **1.** So aber iemand euch wollte das Judenthum erklären, so höret ihn nicht.
 
 **2.** Denn es ist besser, von einem beschnidtenen Mann das Christenthum zu hören, als von einem unbeschnidtenen das Judenthum.
 
-**3.** So sie aber alle beyde nicht von (und nach) JEsu Christo reden (und ihn den Seelen anpreisen), so halte ich sie für Grabmaale und Leichensteine, (oder sie kommen mir vor wie Todten⸗säulen,) worauf nur allein Namen der Menschen geschrieben stehen.
+**3.** So sie aber alle beyde nicht von (und nach) JEsu Christo reden (und ihn den Seelen anpreisen), so halte ich sie für Grabmaale und Leichensteine, (oder sie kommen mir vor wie Todten-säulen,) worauf nur allein Namen der Menschen geschrieben stehen.
 
 **4.** So meidet nun die bösen Künste und Nachstellungen des Fürsten dieser Welt;
 
@@ -15042,7 +15042,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das VIII. Capitel
 
-*Fernere Ermahnung zur Eintracht mit dem Aufseher / und Warnung für Buchstaben⸗Streit.*
+*Fernere Ermahnung zur Eintracht mit dem Aufseher / und Warnung für Buchstaben-Streit.*
 
 **1.** Ich habe also das Meinige gethan, als ein Mensch der zur Eintracht zugerichtet ist.
 
@@ -15096,15 +15096,15 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **5.** Wann ihr es aber GOttes Namen zu Ehren thun wollet, so ist es nicht unmöglich.
 
-**6.** Gleichwie auch die nächst⸗gelegenen Gemeinden ihre Aufseher dahin gesandt haben, andere aber ihre Aeltesten und Diener.
+**6.** Gleichwie auch die nächst-gelegenen Gemeinden ihre Aufseher dahin gesandt haben, andere aber ihre Aeltesten und Diener.
 
 #### Das XI. Capitel
 
-*Dancksagung für die Liebe / die man seinen Reyß⸗Brüdern erwiesen / und letzter Segen.*
+*Dancksagung für die Liebe / die man seinen Reyß-Brüdern erwiesen / und letzter Segen.*
 
 **1.** Was aber Philonem, den Diener aus Cilicien, belanget, einen Mann der ein gut Zeugniß hat;
 
-**2.** Der auch ietzt mir am Worte dienet, samt Rheo⸗Agathopode, dem auserwählten Mann,
+**2.** Der auch ietzt mir am Worte dienet, samt Rheo-Agathopode, dem auserwählten Mann,
 
 **3.** Der aus Syrien her mich begleitet, und diesem Leben abgesagt hat; die auch euch ein gut Zeugniß geben:
 
@@ -15128,7 +15128,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **1.** Ignatius, der auch Theophorus heisset, der Gemeinde GOttes des Vaters und seines geliebten Sohnes JEsu Christi;
 
-**2.** Die Barmhertzigkeit erlanget hat in allerley Gnaden⸗Gaben, und erfüllet ist mit Glauben und Liebe, und keinen Mangel hat an irgend einer Gabe (oder Gutem);
+**2.** Die Barmhertzigkeit erlanget hat in allerley Gnaden-Gaben, und erfüllet ist mit Glauben und Liebe, und keinen Mangel hat an irgend einer Gabe (oder Gutem);
 
 **3.** Der in GOtt würdigen, und eines heiligen Wandels geflissenen (Gemeinde),
 
@@ -15158,7 +15158,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 *Daß GOtt in Christo einen wahrhafftigen menschlichen Leib gehabt / und menschlich gelidten habe.*
 
-**1.** Denn alles dieses hat er unsert⸗halben gelidten, aufdaß wir selig würden.
+**1.** Denn alles dieses hat er unsert-halben gelidten, aufdaß wir selig würden.
 
 **2.** Und er hat wahrhafftig gelidten, gleichwie er auch wahrhafftig sich selbst auferwecket hat.
 
@@ -15170,7 +15170,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das III. Capitel
 
-*Ignatius bezeuget als ein Augen⸗Zeug die leibliche Auferstehung Christi und auch auferstandener Heiligen.*
+*Ignatius bezeuget als ein Augen-Zeug die leibliche Auferstehung Christi und auch auferstandener Heiligen.*
 
 **1.** Dann ich habe ihn auch nach seiner Auferstehung im Fleisch gesehen, und ich glaube daß ers war.
 
@@ -15218,7 +15218,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **5.** Was hilffts mich aber, so mich iemand lobet, und meinen HErrn lästert, indem er nicht bekennet, daß er einen Leib habe?
 
-**6.** Wer aber solches nicht saget, der verläugnet ihn gäntzlich, und ist ein Leichnams⸗träger (das ist, er trägt sich mit einem todten Leib, und hat einen solchen an sich).
+**6.** Wer aber solches nicht saget, der verläugnet ihn gäntzlich, und ist ein Leichnams-träger (das ist, er trägt sich mit einem todten Leib, und hat einen solchen an sich).
 
 **7.** Ihre Namen habe ich zu schreiben nicht gut gefunden, weil sie unglaubig sind.
 
@@ -15244,7 +15244,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das VII. Capitel
 
-*Absonderung vom Liebes⸗Mahl / und was dasselbe sey.*
+*Absonderung vom Liebes-Mahl / und was dasselbe sey.*
 
 **1.** Sie enthalten sich des Liebesmahls und des Gebehts:
 
@@ -15278,7 +15278,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **6.** Wo der Aufseher erscheinet, da sey auch die Gemeinde: gleichwie wo Christus JEsus ist, alda ist die allgemeine Kirche.
 
-**7.** Es ist nicht erlaubt ohne den Aufseher weder zu tauffen noch das Liebes⸗Mahl zu halten.
+**7.** Es ist nicht erlaubt ohne den Aufseher weder zu tauffen noch das Liebes-Mahl zu halten.
 
 **8.** Sondern was er billiget, solches ist GOtt wolgefällig; aufdaß alles beständig und gewiß zugehe.
 
@@ -15304,9 +15304,9 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das X. Capitel
 
-*Die Liebe der Smyrner wird ferner gepriesen und davor gedancket. Segens⸗Wunsch.*
+*Die Liebe der Smyrner wird ferner gepriesen und davor gedancket. Segens-Wunsch.*
 
-**1.** Ihr habt wol gethan, daß ihr Philonem und Rheum⸗Agathopedem, die mir zum Dienst am Wort GOttes gefolget sind, als Diener Christi und GOttes aufgenommen habt.
+**1.** Ihr habt wol gethan, daß ihr Philonem und Rheum-Agathopedem, die mir zum Dienst am Wort GOttes gefolget sind, als Diener Christi und GOttes aufgenommen habt.
 
 **2.** Sie dancken auch dem HErrn euerthalben, daß ihr sie auf alle Weise erquicket habt.
 
@@ -15322,7 +15322,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **1.** Euer Gebeht ist gekommen zu der Antiochischen Gemeinde in Syrien.
 
-**2.** Von dannen ich, gebunden mit GOtt⸗gefälligen Banden, alle grüsse:
+**2.** Von dannen ich, gebunden mit GOtt-gefälligen Banden, alle grüsse:
 
 **3.** Der ich nicht werth bin einer aus ihnen zu seyn, als der Geringste unter ihnen.
 
@@ -15368,7 +15368,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 *Mehr Grüsse an besondere Häuser und Brüder / nebst dem Schluß.*
 
-**1.** Ich grüsse auch die Häuser (und Hausgenossen) meiner Brüder, mit Weib⸗ und Kindern:
+**1.** Ich grüsse auch die Häuser (und Hausgenossen) meiner Brüder, mit Weib- und Kindern:
 
 **2.** Und die Jungfrauen und auserwählte Widwen.
 
@@ -15376,7 +15376,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **4.** Es grüsset euch Philo nebst mir.
 
-**5.** Ich grüsse das Haus Tavia, welcher ich wünsche, daß sie im Glauben und in der geist⸗ und leiblichen Liebe (immer mehr) gegründet werde.
+**5.** Ich grüsse das Haus Tavia, welcher ich wünsche, daß sie im Glauben und in der geist- und leiblichen Liebe (immer mehr) gegründet werde.
 
 **6.** Ich grüsse auch die Alcen, welches mir ein lieber und erwünschter Name ist.
 
@@ -15388,13 +15388,13 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das I. Capitel
 
-*Gruß und hertzliche Ermahnung zu treuer Amts⸗Verwaltung.*
+*Gruß und hertzliche Ermahnung zu treuer Amts-Verwaltung.*
 
 **1.** Ignatius, der auch Theophorus heisset, Polycarpo, dem Aufseher der Gemeinde zu Smyrnen, ja vielmehr, der auf GOtt den Vater und den HErrn JEsum Christum gesehen hat (und auf den von GOtt gesehen worden),
 
 **2.** Viel Freude (und Heyl) zuvor!
 
-**3.** Nachdem ich deinen in GOtt als auf einen unbeweglichen Felsen vest⸗gegründeten Sinn erkannt habe;
+**3.** Nachdem ich deinen in GOtt als auf einen unbeweglichen Felsen vest-gegründeten Sinn erkannt habe;
 
 **4.** So preise ich (GOtt) hoch, daß er mich würdig gemacht, dein untadelich Angesicht zu sehen, daran ich mich in GOtt zu ergötzen wünsche.
 
@@ -15428,7 +15428,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **2.** Es lassen sich nicht alle Wunden mit Einem Pflaster heylen.
 
-**3.** Die hefftigsten Zufälle der Kranckheit stille mit Einflösen (und Haupt⸗stärckungen).
+**3.** Die hefftigsten Zufälle der Kranckheit stille mit Einflösen (und Haupt-stärckungen).
 
 **4.** Sey klug wie eine Schlange in allem, und ohne Arg (oder Falsch) wie eine Daube.
 
@@ -15436,7 +15436,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **6.** Damit dir nichts mangele, und du die Fülle habest an allerley Gabe.
 
-**7.** Die Zeit wartet auf dich, wie die Steurleute auf die Winde, und wie ein vom Sturm herum⸗getriebener auf den Hafen, daß du zu GOtt kommest.
+**7.** Die Zeit wartet auf dich, wie die Steurleute auf die Winde, und wie ein vom Sturm herum-getriebener auf den Hafen, daß du zu GOtt kommest.
 
 **8.** Halte dich nüchtern, als ein Kämpffer GOttes.
 
@@ -15482,7 +15482,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das V. Capitel
 
-*Von der Eheleute Pflicht / und der nöthigen Demuth der Keusch⸗gesinnten; wie auch junge Leure ihre Ehe heilig anfangen sollen.*
+*Von der Eheleute Pflicht / und der nöthigen Demuth der Keusch-gesinnten; wie auch junge Leure ihre Ehe heilig anfangen sollen.*
 
 **1.** Meide die bösen Künste, ja rede nicht einmal davon.
 
@@ -15494,13 +15494,13 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **5.** Wird er sich dessen rühmen, so ist er verdorben; und so er vor höher will angesehen seyn als der Aufseher, so ist er verlohren.
 
-**6.** Bey denen aber, die heurathen und verheurathet werden wollen, will sich gebühren, daß sie (Bräutigam und Braut) mit Gutachten des Aufsehers sich verehelichen, aufdaß die Hochzeit (und der Ehestand) dem HErrn gefällig sey, und nicht zur Fleisches⸗Lust (der Zweck gerichtet sey).
+**6.** Bey denen aber, die heurathen und verheurathet werden wollen, will sich gebühren, daß sie (Bräutigam und Braut) mit Gutachten des Aufsehers sich verehelichen, aufdaß die Hochzeit (und der Ehestand) dem HErrn gefällig sey, und nicht zur Fleisches-Lust (der Zweck gerichtet sey).
 
 **7.** Lasset alles geschehen zur Ehre GOttes.
 
 #### Das VI. Capitel
 
-*Ermahnung zu allerhand Glaubens⸗Pflichten.*
+*Ermahnung zu allerhand Glaubens-Pflichten.*
 
 **1.** Sehet Acht auf den Aufseher, wie auch GOtt auf euch.
 
@@ -15518,7 +15518,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **8.** Eure Taufe sey und bleibe euch anstatt der Waffen: der Glaube sey der Helm; die Liebe wie der Wurffspieß; die Gedult wie der gantze Harnisch.
 
-**9.** Eure Beylage lasset eure Wercke seyn, aufdaß ihr auch euer Gnaden⸗Gelt würdiglich empfangen möget.
+**9.** Eure Beylage lasset eure Wercke seyn, aufdaß ihr auch euer Gnaden-Gelt würdiglich empfangen möget.
 
 **10.** Seyt dann gegen einander langmüthig in der Sanfftmuth, wie auch GOtt gegen euch ist.
 
@@ -15534,7 +15534,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **3.** Wenn ich nur durch Leiden zu GOtt komme, damit ich in der Auferstehung euer Jünger erfunden werde.
 
-**4.** Es will sich gebühren, in GOtt seligster Polycarpe, daß ihr einen GOtt⸗gefälligen Rath haltet, und einen erwählet, der euch sehr lieb, und der unverdrossen ist;
+**4.** Es will sich gebühren, in GOtt seligster Polycarpe, daß ihr einen GOtt-gefälligen Rath haltet, und einen erwählet, der euch sehr lieb, und der unverdrossen ist;
 
 **5.** Den man einen göttlichen Boten nennen mag, und der Ehre würdige, daß er in Syrien reyse, zu rühmen eure unverdrossene Liebe, Christo zu Ehren.
 
@@ -15548,7 +15548,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das VIII. Capitel
 
-*Empfehlung der Antiochischen Gemeinde an Polycarpum / Gruß und Schluß⸗Wunsch.*
+*Empfehlung der Antiochischen Gemeinde an Polycarpum / Gruß und Schluß-Wunsch.*
 
 **1.** Weil ich aber nicht allen Gemeinden habe schreiben können, indem ich schleunig von Troas gen Neapolis zu schiffen Befehl erhalten,
 
@@ -15578,7 +15578,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 ### Das erste Gesicht
 
-*Wider ausschweiffende unzüchtige Gedancken, und von des Hermä nachläßigen Kinder⸗Zucht.*
+*Wider ausschweiffende unzüchtige Gedancken, und von des Hermä nachläßigen Kinder-Zucht.*
 
 #### Das I. Capitel
 
@@ -15604,7 +15604,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **3.** Wenn mir das zur Sünde gerechnet wird, wie will ich denn selig werden? oder welchergestalt soll ich dem HErrn meine manchfaltige Sünden abbitten? mit was für Worten soll ich zum HErrn flehen, daß er mir gnädig sey?
 
-**4.** Indem ich also gedachte, und solches in meinem Hertzen überlegte; sahe ich gegen mir über einen grosen Sessel, von schnee⸗weisser Wolle zubereitet.
+**4.** Indem ich also gedachte, und solches in meinem Hertzen überlegte; sahe ich gegen mir über einen grosen Sessel, von schnee-weisser Wolle zubereitet.
 
 **5.** Und es kam eine ansehnliche alte Frau in gläntzenden Kleidern, die hatte ein Buch in der Hand.
 
@@ -15726,9 +15726,9 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **10.** Denn der HErr hat bey seiner Herrlichkeit über seine Auserwählten geschworen,
 
-**11.** Nachdem er diesen Tag bestimmet hat, daß, so iemand auch nun (und wer nach dieser bestimmten Buß⸗Zeit wieder) sündigen würde, derselbe nicht sollte selig werden.
+**11.** Nachdem er diesen Tag bestimmet hat, daß, so iemand auch nun (und wer nach dieser bestimmten Buß-Zeit wieder) sündigen würde, derselbe nicht sollte selig werden.
 
-**12.** Denn die Buß⸗Zeit der Gerechten hat ihre Grentzen (oder ist verflossen), und die Tage der Busse für alle Heiligen sind erfüllt:
+**12.** Denn die Buß-Zeit der Gerechten hat ihre Grentzen (oder ist verflossen), und die Tage der Busse für alle Heiligen sind erfüllt:
 
 **13.** Den Heyden aber stehet die Busse offen bis an den jüngsten Tag.
 
@@ -15826,7 +15826,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **8.** Und ich sahe einen Sessel daselbst gestellet. Es war ein leinenes Hauptküssen, und über dem leinenen lag ein subtiles Tuch von feiner Leinwand ausgebreitet.
 
-**9.** Da ich nun sahe, wie dieses also dahin gesetzt⸗ und doch niemand an dem Ort war; fieng ich an stutzig zu werden, daß mir die Haare zu Berge stunden, und es überfiel mich ein Grauen, weil ich alleine war.
+**9.** Da ich nun sahe, wie dieses also dahin gesetzt- und doch niemand an dem Ort war; fieng ich an stutzig zu werden, daß mir die Haare zu Berge stunden, und es überfiel mich ein Grauen, weil ich alleine war.
 
 **10.** Als ich aber wieder zu mir selbst kam, und der Herrlichkeit GOttes gedachte (oder GOtt lobete); bekam ich einen Muth, beugete meine Knie, und bekennete GOtt abermals meine vorige Sünden.
 
@@ -15854,7 +15854,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das II. Capitel
 
-*Ferner vom Sitzen zur Rechten und Lincken Christi. Beschreibung des herrlichen Thurn⸗Baus der Kirchen.*
+*Ferner vom Sitzen zur Rechten und Lincken Christi. Beschreibung des herrlichen Thurn-Baus der Kirchen.*
 
 **1.** Ich sprach zu ihr: Liebwerthe Frau, ich mögte wol wissen, was sie gelidten haben.
 
@@ -15864,7 +15864,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **4.** Denen übrigen aber gehöret die lincke Seite (des Heiligthums).
 
-**5.** Doch haben beyde, sowol die zur Rechten als die zur Lincken sitzen, ihre Gnaden⸗Belohnungen und Verheissungen; nur daß die zur Rechten einige Herrkeit (voraus) haben.
+**5.** Doch haben beyde, sowol die zur Rechten als die zur Lincken sitzen, ihre Gnaden-Belohnungen und Verheissungen; nur daß die zur Rechten einige Herrkeit (voraus) haben.
 
 **6.** Du aber verlangest bey denen zur Rechten zu sitzen, da du doch noch voller Gebrechen bist: doch sollt du davon gereiniget werden;
 
@@ -15938,7 +15938,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **12.** Ich fragte sie dann: Warum, ehrwürdige Frau, ist der Thurn auf Gewässer erbauet?
 
-**13.** (Darauf antwortete sie mir: Das ist wieder ein Zeugniß dessen, was) ich dir schon vorhin gesagt, daß du schlau warest, in genauer Erkundigung der Umstände dieses Thurn⸗Baus! Darum wirst du auch die Wahrheit finden.
+**13.** (Darauf antwortete sie mir: Das ist wieder ein Zeugniß dessen, was) ich dir schon vorhin gesagt, daß du schlau warest, in genauer Erkundigung der Umstände dieses Thurn-Baus! Darum wirst du auch die Wahrheit finden.
 
 **14.** So höre nun die Ursach, warum der Thurn auf dem Gewässer erbauet wird: (nämlich)
 
@@ -15956,7 +15956,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **3.** Denn durch diese soll der Bau des Thurns vollendet werden.
 
-**4.** Wer sind aber (fragte ich) die übrigen / so die Steine herzu⸗bringen (oder herbeytragen?)
+**4.** Wer sind aber (fragte ich) die übrigen / so die Steine herzu-bringen (oder herbeytragen?)
 
 **5.** Auch diese (gab sie zur Antwort) sind heilige Engel (oder Boten) des HErrn: doch sind jene vortrefflicher als diese.
 
@@ -15976,9 +15976,9 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **1.** Höre nun auch ferner von den Steinen / die im Bau liegen.
 
-**2.** Nämlich jene weisse Quader⸗Steine / deren Fugen sich so wol in einander schicken, sind die Apostel und Aufseher, Lehrer und Diener (der Gemeinde);
+**2.** Nämlich jene weisse Quader-Steine / deren Fugen sich so wol in einander schicken, sind die Apostel und Aufseher, Lehrer und Diener (der Gemeinde);
 
-**3.** Die in göttlicher Sanfftmuth einhergegangen, und ihr Aufseher⸗Amt wol geführet, und gelehret, auch heiliglich und bescheidentlich den Auserwählten GOttes gedienet haben;
+**3.** Die in göttlicher Sanfftmuth einhergegangen, und ihr Aufseher-Amt wol geführet, und gelehret, auch heiliglich und bescheidentlich den Auserwählten GOttes gedienet haben;
 
 **4.** Welche theils entschlafen sind, theils noch leben, und mit jenen allezeit übereingestimmt, und den Frieden unter sich bewahret, und einander gehorchet haben.
 
@@ -16146,7 +16146,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **6.** Und eignet euch die Geschöpffe GOttes (und deren Genuß) nicht alleine zu, sondern theilet reichlicher den Dürfftigen mit.
 
-**7.** Denn einige laden sich durch allzu⸗viele Speisen (und überflüssiges Essen) Kranckheiten auf den Hals, und schänden ihr Fleisch.
+**7.** Denn einige laden sich durch allzu-viele Speisen (und überflüssiges Essen) Kranckheiten auf den Hals, und schänden ihr Fleisch.
 
 **8.** Andere aber, die nichts zu essen haben, vergehen (und verwelcken) am Fleisch, darum daß sie nicht genugsame Nahrung haben, und ihr Leib wird verzehret (oder ihr Fleisch verschwindet).
 
@@ -16218,7 +16218,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **2.** Weißst du, warum dir in dem ersten Gesicht eine alte Frau erschienen sey, die auf einem Lehnstul saß? Weil euer Geist veraltet und verwelcket ist, und keine Macht (oder Krafft) mehr hat, vonwegen eurer Schwachheiten und Hertzens Zweifel.
 
-**3.** Dann gleichwie alte Leute, die keine Hoffnung haben sich wieder zu verneuern (und zu verjüngern), nichts anders erwarten als ihren Todes⸗schlaf:
+**3.** Dann gleichwie alte Leute, die keine Hoffnung haben sich wieder zu verneuern (und zu verjüngern), nichts anders erwarten als ihren Todes-schlaf:
 
 **4.** Also seyt ihr auch träg worden zum Guten, nachdem ihr von weltlichen Geschäfften geschwächt seyt, und habt euer Anliegen nicht auf den HErrn geworffen: eure Sinnen sind zerstreuet, und ihr seyt in euren eitelen Sorgen veraltet.
 
@@ -16296,7 +16296,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **10.** Die Sonne aber blickte ein wenig hervor: und siehe, da sahe ich eine grose Bestie, so gros wie ein Wallfisch, und aus ihrem Mund kamen feurige Heuschrecken hervor.
 
-**11.** Es war aber die Grose dieses Wunderthiers bey hundert Fuß lang, und es hatte einen Kopff der einem Wein⸗Krug gleichete.
+**11.** Es war aber die Grose dieses Wunderthiers bey hundert Fuß lang, und es hatte einen Kopff der einem Wein-Krug gleichete.
 
 **12.** Ich aber fieng an mit Thränen den HErrn anzurufen, daß er mich hievon erretten mögte.
 
@@ -16314,7 +16314,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 *Die Jungfrau erscheinet dem Hermä / tröstet und unterweiset ihn.*
 
-**1.** Nachdem ich nun vor demselben vorbey⸗ und etwa noch dreyssig Schuh weiter gegangen war; siehe da begegnete mir eine Jungfrau / als eine Braut geschmückt, gantz weiß gekleidet, und mit weissen Schuhen angethan.
+**1.** Nachdem ich nun vor demselben vorbey- und etwa noch dreyssig Schuh weiter gegangen war; siehe da begegnete mir eine Jungfrau / als eine Braut geschmückt, gantz weiß gekleidet, und mit weissen Schuhen angethan.
 
 **2.** Ihr Hauptschmuck saß bis an die Augen, und ihre gläntzende (schneeweisse) Haare deckten ihre Schultern.
 
@@ -16380,7 +16380,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 ### Vorrede oder Einleitung
 
-**1.** Als ich zu hause mein Gebeht verrichtet / und mich auf einem Bett (oder Ruhebanck) niedergesetzt hatte; trat zu mir ein Mann herein ehrwürdiges Ansehens / in einem Hirten⸗Kleid / mit einem langen weissen Rock angethan / trug ein Felleisen (oder Hirtentasche) auf den Schultern / und einen Stab in der Hand:
+**1.** Als ich zu hause mein Gebeht verrichtet / und mich auf einem Bett (oder Ruhebanck) niedergesetzt hatte; trat zu mir ein Mann herein ehrwürdiges Ansehens / in einem Hirten-Kleid / mit einem langen weissen Rock angethan / trug ein Felleisen (oder Hirtentasche) auf den Schultern / und einen Stab in der Hand:
 
 **2.** Derselbige grüßte mich; und ich grüßte ihn dann wieder.
 
@@ -16462,7 +16462,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **6.** Denn gleichwie ers vom HErrn empfangen hat, so hat ers verwaltet (und seinen Dienst vollbracht), unbekümmert (und ohne sich mit Zweifel aufzuhalten,) wem er was geben oder nicht geben sollte;
 
-**7.** Und hat solchen Liebes⸗Dienst einfältiglich GOtt zu Ehren gethan.
+**7.** Und hat solchen Liebes-Dienst einfältiglich GOtt zu Ehren gethan.
 
 **8.** Demnach halte (und beobachte) dieses Gebot, wie ich dirs gesagt habe: aufdaß deine Busse einfältig möge erfunden werden (und ungeheuchelt seyn), und es deinem Hause wol gehen möge.
 
@@ -16684,7 +16684,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **7.** Solches alles nun ist töhricht, vergeblich und eitel, vor Knechte GOttes (auch schädlich denen die GOTT dienen).
 
-**8.** Die Sanfftmuth (und Gemüths⸗Gelassenheit) aber ist starck und tapffer, (gros und mächtig,) und hat eine grose Krafft: sie sitzet in hohen Ehren, ist frölich, frohlecket, lebet ruhig, und verherrlichet den HErrn allezeit in sanffter Bewegung.
+**8.** Die Sanfftmuth (und Gemüths-Gelassenheit) aber ist starck und tapffer, (gros und mächtig,) und hat eine grose Krafft: sie sitzet in hohen Ehren, ist frölich, frohlecket, lebet ruhig, und verherrlichet den HErrn allezeit in sanffter Bewegung.
 
 **9.** Sie hat nichts bitteres in sich, sondern beharret bey einem ieden in Gelindigkeit und Ruhe.
 
@@ -16746,7 +16746,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das II. Capitel
 
-*Von zweyerley Seelen⸗Geburt des Geistes / in Sanfftmuth oder im Zorn.*
+*Von zweyerley Seelen-Geburt des Geistes / in Sanfftmuth oder im Zorn.*
 
 **1.** Höre nun, sprach er, zuerst vom Glauben. Denn (du sollt wissen,) daß zwey Geister bey dem Menschen sind, ein guter und ein böser.
 
@@ -16860,7 +16860,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **15.** Ich meyne ja, daß sie den Knechten und Dienerinnen GOttes sehr schädlich (und bös an ihnen) seyen! Darum soll man sich von allen diesen enthalten.
 
-**16.** So enthalte dich nun von allen diesen, damit du GOtt⸗gefällig leben mögest, und unter die Enthaltenden mit eingeschrieben werdest.
+**16.** So enthalte dich nun von allen diesen, damit du GOtt-gefällig leben mögest, und unter die Enthaltenden mit eingeschrieben werdest.
 
 **17.** Jenes sind dann also die Wercke und Dinge, wovon du dich enthalten sollt.
 
@@ -16934,7 +16934,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **14.** So reinige dann dem Hertz von allem Zweifel, und ziehe den Glauben an, weil er innere Krafft hat, und vertraue GOtt; so wirst du alle deine Bitten erlangen.
 
-**15.** Im Fall du aber einmal um etwas bätest, und es nicht alsobald erlangetest; so zweiffle nur nicht darum, daß du deines Hertzens⸗Begehren nicht gleich erhaltest.
+**15.** Im Fall du aber einmal um etwas bätest, und es nicht alsobald erlangetest; so zweiffle nur nicht darum, daß du deines Hertzens-Begehren nicht gleich erhaltest.
 
 **16.** Denn allerdings wirst du versuchet, oder wegen einer unerkannten Sünde nicht erhöret.
 
@@ -16964,7 +16964,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das I. Capitel
 
-*Von der Melancholie und bösen Traurigkeit / und von den Lügen⸗Profeten.*
+*Von der Melancholie und bösen Traurigkeit / und von den Lügen-Profeten.*
 
 **1.** Treibe von dir weg die Traurigkeit: denn diese ist eine Schwester des Zweifels und des Zorns.
 
@@ -16972,17 +16972,17 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **3.** Ehe ich dirs bedeute, sprach er, kanst du diß nicht verstehen.
 
-**4.** Verstehest du aber nicht, daß die Traurigkeit die allerschlimmste Gemüths⸗Bewegung sey, und den Knechten GOttes am schädlichsten?
+**4.** Verstehest du aber nicht, daß die Traurigkeit die allerschlimmste Gemüths-Bewegung sey, und den Knechten GOttes am schädlichsten?
 
-**5.** Sie verderbet dem Menschen alle Lebens⸗Geister, und betrübet den heiligen Geist: hingegen machet sie auch selig.
+**5.** Sie verderbet dem Menschen alle Lebens-Geister, und betrübet den heiligen Geist: hingegen machet sie auch selig.
 
 **6.** Mein Herr, ich bin unverständig, sprach ich, und verstehe diesen Bericht nicht, wie die Traurigkeit könne betrüben und auch selig machen: ich begreiffe das nicht.
 
 **7.** Höre, sprach er, und vernimms. Diejenigen, welche niemalen die Wahrheit gründlich untersuchet, noch die innere Krafft derselben erforschet, sondern nur (blindlings) geglaubet (und den Glauben so obenhin angenommen) haben, die sind verwickelt in den Geschäfften und Gütern heydnischer Menschen.
 
-**8.** Wenn nun ein Lügen⸗Profet kommt, der die Sinnen der Knechte GOttes zerrüttet, nämlich der Zweifelmüthigen, nicht aber deren die völlig an GOtt glauben: so laufen jene Unbevestigte dahin, als ob sie zum heiligen Geist kämen, und fragen ihn, was ihnen hinkünfftig begegnen werde.
+**8.** Wenn nun ein Lügen-Profet kommt, der die Sinnen der Knechte GOttes zerrüttet, nämlich der Zweifelmüthigen, nicht aber deren die völlig an GOtt glauben: so laufen jene Unbevestigte dahin, als ob sie zum heiligen Geist kämen, und fragen ihn, was ihnen hinkünfftig begegnen werde.
 
-**9.** Und der Lügen⸗Profet, der keine Wahrheit noch Krafft des heiligen Geistes GOttes in sich hat, antwortet ihnen nach Gelegenheit ihrer Frage,
+**9.** Und der Lügen-Profet, der keine Wahrheit noch Krafft des heiligen Geistes GOttes in sich hat, antwortet ihnen nach Gelegenheit ihrer Frage,
 
 **10.** Und erfüllet ihre Hertzen mit süssen Verheissungen, wie sie es selbst haben wollen.
 
@@ -17218,7 +17218,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **14.** Ich mögte gern wissen, mein Herr, sprach ich, auf welcherley Weise ich der guten Lust dienen müsse.
 
-**15.** Höre, sprach er, wircke Gerechtigkeit und wahrhaffte Tugenden, und Furcht des HErrn, und Glauben und Liebe und Hertzens⸗Demuth, und Armuth des Geistes, und alles was diesen gleich ist.
+**15.** Höre, sprach er, wircke Gerechtigkeit und wahrhaffte Tugenden, und Furcht des HErrn, und Glauben und Liebe und Hertzens-Demuth, und Armuth des Geistes, und alles was diesen gleich ist.
 
 **16.** Wann du solches thust, so wirst du ein bewährter Knecht des HErrn seyn, und gottselig leben.
 
@@ -17314,13 +17314,13 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **8.** Denn der Teufel versuchet die Knechte GOttes; und wenn er sie lär findet, so stürtzet er sie ins Verderben.
 
-**9.** Denn gleichwie ein Mensch, der einige Flaschen mit gutem Wein angefüllet, und neben dieselben Flaschen auch einige halb⸗gefüllte hingestellet hat,
+**9.** Denn gleichwie ein Mensch, der einige Flaschen mit gutem Wein angefüllet, und neben dieselben Flaschen auch einige halb-gefüllte hingestellet hat,
 
 **10.** Und dann kommt zu prüfen und die Flaschen kostet; so versuchet er nicht die angefüllten: denn davon weiß er, daß sie gut bleiben.
 
-**11.** Die halb⸗vollen aber prüfet er, ob sie auch kahnicht und saur worden.
+**11.** Die halb-vollen aber prüfet er, ob sie auch kahnicht und saur worden.
 
-**12.** Denn die halb⸗gefüllten Flaschen werden leicht saur, und verliehren den Geschmack des Weins.
+**12.** Denn die halb-gefüllten Flaschen werden leicht saur, und verliehren den Geschmack des Weins.
 
 **13.** Also kommt auch der Teufel zu den Knechten GOttes, daß er sie versuche.
 
@@ -17330,7 +17330,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das IV. Capitel
 
-*Ernstliche Vermahnung zur Busse und Glaubens⸗Freymüthigkeit.*
+*Ernstliche Vermahnung zur Busse und Glaubens-Freymüthigkeit.*
 
 **1.** Darum ermahne ich euch, als ein Bote der Busse, daß ihr euch vor dem Teufel nicht förchtet.
 
@@ -17366,7 +17366,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **1.** Und er sprach zu mir: Ihr wisset, die ihr Knechte GOttes seyt, daß ihr in der Fremde euch aufhaltet. Denn eure Stadt ist weit von dieser Stadt entfernet.
 
-**2.** Wann ihr nun eure Stadt kennet, darinnen er zu wohnen gedencket; was kaufet ihr dann hier (in der Fremde) Aecker, und bauet Häuser, eitele Wohnungen und Lust⸗Häuser?
+**2.** Wann ihr nun eure Stadt kennet, darinnen er zu wohnen gedencket; was kaufet ihr dann hier (in der Fremde) Aecker, und bauet Häuser, eitele Wohnungen und Lust-Häuser?
 
 **3.** Denn wer sich solche Dinge in dieser Stadt (und Welt) anschaffet, der gibt damit zu erkennen, daß er nicht gedencket in seine rechte Stadt wieder zu kommen.
 
@@ -17434,7 +17434,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **12.** Wie, mein Herr, antwortete ich, mehr als der Weinstock?
 
-**13.** Wann der Weinstock, gab er zur Antwort, am Ulmbaum aufgebunden wird, so trägt er ja viele und gute Früchte: Wenn er aber auf der Erde lieget, so gibt er sehr wenig⸗ und darzu noch schlechte Früchte.
+**13.** Wann der Weinstock, gab er zur Antwort, am Ulmbaum aufgebunden wird, so trägt er ja viele und gute Früchte: Wenn er aber auf der Erde lieget, so gibt er sehr wenig- und darzu noch schlechte Früchte.
 
 **14.** Diese Gleichniß nun ist denen Knechten GOttes gegeben (und vorgelegt), dem Armen und Reichen.
 
@@ -17540,7 +17540,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 ### Das Fünffte Gleichniß
 
-*Von einem getreuen Knecht des Weinbergs, verglichen mit einem wahren Christen und dessen in⸗ und auswendigen Tugenden: worin unter anderm vom Fasten und äusserlichen Reinigkeiten gehandelt wird.*
+*Von einem getreuen Knecht des Weinbergs, verglichen mit einem wahren Christen und dessen in- und auswendigen Tugenden: worin unter anderm vom Fasten und äusserlichen Reinigkeiten gehandelt wird.*
 
 #### Das I. Capitel
 
@@ -17554,17 +17554,17 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **4.** Er sprach: Was ist denn eine Fasten? Mein Herr, gab ich nochmalen zur Antwort, ich faste nach meiner Gewohnheit.
 
-**5.** Ihr wisset nicht, sprach er, GOtt⸗gefällig zu fasten: und das ist keine rechte Fasten, die ihr fastet; damit ist GOtt nichts gedienet.
+**5.** Ihr wisset nicht, sprach er, GOtt-gefällig zu fasten: und das ist keine rechte Fasten, die ihr fastet; damit ist GOtt nichts gedienet.
 
 **6.** Warum, sprach ich, redet mein Herr also?
 
 **7.** Ich sage mit Wahrheit, antwortete er, daß das keine Fasten sey, die ihr vermeynet zu fasten.
 
-**8.** Ich will dich aber lehren, was eine vollkommene GOtt⸗gefällige Fasten sey.
+**8.** Ich will dich aber lehren, was eine vollkommene GOtt-gefällige Fasten sey.
 
 **9.** Höre, sprach er, GOtt der HErr verlanget solch unnöthig Fasten nicht; du verrichtest damit kein gut Werck.
 
-**10.** Halte aber folgender⸗gestalt eine wahre Fasten:
+**10.** Halte aber folgender-gestalt eine wahre Fasten:
 
 **11.** Dein lebenlang thue nichts Böses, sondern diene GOtt mit reinem Gewissen.
 
@@ -17572,23 +17572,23 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **13.** Glaube aber dem HErrn.
 
-**14.** Wirst du dieses thun, und die Furcht des HErrn bewahren, von allen bösen Wercken ablassen, und GOtt⸗gefällig leben;
+**14.** Wirst du dieses thun, und die Furcht des HErrn bewahren, von allen bösen Wercken ablassen, und GOtt-gefällig leben;
 
-**15.** Wirst du dieses thun, so haltest du eine grose GOtt⸗gefällige Fasten.
+**15.** Wirst du dieses thun, so haltest du eine grose GOtt-gefällige Fasten.
 
 #### Das II. Capitel
 
-*Eine Parabel von einem getreuen Knecht / der vom Herrn freygesprochen / und zum Mit⸗Erben seines Sohns gesetzet worden.*
+*Eine Parabel von einem getreuen Knecht / der vom Herrn freygesprochen / und zum Mit-Erben seines Sohns gesetzet worden.*
 
 **1.** Höre ein Gleichniß, das ich dir sagen will, die Fasten betreffend.
 
-**2.** Ein gewisser Mann, der ein Land⸗Gut und viel leibeigene Knechte hatte, legte an einem Ort seines Landguts einen Weinberg an, vor seine künfftige Erben.
+**2.** Ein gewisser Mann, der ein Land-Gut und viel leibeigene Knechte hatte, legte an einem Ort seines Landguts einen Weinberg an, vor seine künfftige Erben.
 
 **3.** Darauf wollte er verreysen, erwählte aber zuvor einen Knecht, den er vor den treuesten erkannt und bewährt erfunden hatte:
 
 **4.** Demselben übergab er den Weinberg, und befahl ihm, daß er die Weinstöcke an ihre Pfäle binden sollte.
 
-**5.** Wenn er solches treulich würde verrichtet⸗ und seinen Befehl vollführet haben, so versprach er ihm die Freyheit zu schencken.
+**5.** Wenn er solches treulich würde verrichtet- und seinen Befehl vollführet haben, so versprach er ihm die Freyheit zu schencken.
 
 **6.** Weiter befahl er ihm gar nichts, das er darinnen hätte thun dürffen: Darauf verreysete er in ferne Lande.
 
@@ -17704,7 +17704,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das V. Capitel
 
-*Aufschluß der Parabel vom Landgut / Herrn / Sohn / Knecht und Freunden / ꝛc.*
+*Aufschluß der Parabel vom Landgut / Herrn / Sohn / Knecht und Freunden / etc.*
 
 **1.** Er antwortete und sprach: Ich sagte dir vorhin, daß du listig und kühn wärest, nach dem Aufschluß der Gleichnissen zu fragen.
 
@@ -17776,7 +17776,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **16.** Demnach zog er den Sohn (oder den H. Geist JEsu), und darneben auch die guten Engel, zu Rath:
 
-**17.** Daß nämlich diesem Leib, der dem Heiligen Geist ohne Murren gedienet, ein Bleib⸗Ort (oder Ruhe⸗Platz) sollte gegeben werden:
+**17.** Daß nämlich diesem Leib, der dem Heiligen Geist ohne Murren gedienet, ein Bleib-Ort (oder Ruhe-Platz) sollte gegeben werden:
 
 **18.** Damit es nicht scheinen mögte, als ob er keine Belohnung seiner Knechtschafft erhalten habe.
 
@@ -17812,7 +17812,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **11.** Denn beyde sind vereiniget (und haben Theil an einander), und einer kan ohne den andern nicht allein beflecket werden.
 
-**12.** Darum bewahre alle beyde rein, so wirst du GOtt⸗gefällig leben.
+**12.** Darum bewahre alle beyde rein, so wirst du GOtt-gefällig leben.
 
 ### Das Sechste Gleichniß
 
@@ -17848,7 +17848,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **13.** Laßt euch dieses gesagt seyn.
 
-**14.** Nachdem er solches mit mir geredet hatte sprach er endlich zu mir: Laßt uns aufs Feld gehen, so will ich dir Vieh⸗Hirten zeigen.
+**14.** Nachdem er solches mit mir geredet hatte sprach er endlich zu mir: Laßt uns aufs Feld gehen, so will ich dir Vieh-Hirten zeigen.
 
 **15.** Ich sprach: Wolan, mein Herr, laßt uns gehen.
 
@@ -17856,7 +17856,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **17.** Daselbst zeigte er mir einen jungen Hirten / der mit einem zärtlichen langen scharlachenen Rock bekleidet war;
 
-**18.** Welcher eine grose Heerd Schafe weydete, die in groser Wollust und vieler Zärtlichkeit lebten, und lustig hüpffeten, und muthwillig hie⸗ und dahin sprungen,
+**18.** Welcher eine grose Heerd Schafe weydete, die in groser Wollust und vieler Zärtlichkeit lebten, und lustig hüpffeten, und muthwillig hie- und dahin sprungen,
 
 **19.** Der Hirt selbst aber hatte seine gröste Freude und Wolgefallen an den Schafen, und sprung lustig unter ihnen mit herum.
 
@@ -17900,7 +17900,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **17.** Darauf giengen wir ein wenig weiter, da zeigte er mir einen andern grosen Hirten / der aussahe wie ein Baur /
 
-**18.** Mit einem weissen Ziegenfell bekleidet, und eine Hirten⸗Tasche hieng ihm über die Schultern herab;
+**18.** Mit einem weissen Ziegenfell bekleidet, und eine Hirten-Tasche hieng ihm über die Schultern herab;
 
 **19.** Und er hatte einen dicken harten knotichten Stock in der Hand, samt einer Peitsche.
 
@@ -17918,7 +17918,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das III. Capitel
 
-*Deutung des strengen Buß⸗Hirten.*
+*Deutung des strengen Buß-Hirten.*
 
 **1.** Als ich sie nun solchergestalt sahe peitschen und viel Elend ausstehen, jammerte mich ihrer, daß sie so gequälet wurden, und gantz keine Ruhe hatten.
 
@@ -18100,7 +18100,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 ### Das achte Gleichniß
 
-*Von einem grosen Weidenbaum, an dessen Zweigen alle Glaubige geprüfet und erkannt worden. Ein Buß⸗spiegel für die Glaubigen.*
+*Von einem grosen Weidenbaum, an dessen Zweigen alle Glaubige geprüfet und erkannt worden. Ein Buß-spiegel für die Glaubigen.*
 
 #### Das I. Capitel
 
@@ -18130,7 +18130,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **12.** Andere reicheten zwar auch verdorrete Zweige dar, doch waren sie nicht wurmstichig. Auch diese hieß er alleine stellen.
 
-**13.** Noch andere überlieferten halb⸗verdorrete Zweige: diese stellte man ebenmässig besonders.
+**13.** Noch andere überlieferten halb-verdorrete Zweige: diese stellte man ebenmässig besonders.
 
 **14.** Etliche gaben ihre Zweige halb verdorret hin, und die waren dabey geborsten: welche gleichfalls allein gestellet wurden.
 
@@ -18166,13 +18166,13 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **3.** Mit denselben krönte der heilige Bote diejenigen Männer, an deren Zweigen er die Schößlein samt der Frucht gefunden hatte;
 
-**4.** Und befahl ihnen weiß⸗gekleidet in einen herrlichen Thurn zu gehen.
+**4.** Und befahl ihnen weiß-gekleidet in einen herrlichen Thurn zu gehen.
 
 **5.** Aber auch diejenigen Männer sandte er in den Thurn, an deren Zweigen er die Schößlein, obwol noch ohne Frucht, befunden hatte; und gab ihnen ein Sigel.
 
 **6.** Denn sie bekamen einerley Kleidung, nämlich weiß wie der Schnee, womit er sie in den Thurn hieß gehen.
 
-**7.** Nichtweniger auch diejenigen, welche ihre Zweige grün, wie sie solche empfangen hatten, wiedergaben; nachdem sie ein hell⸗leuchtend Kleid erhalten, hieß er selbige also in den Thurn hineingehen.
+**7.** Nichtweniger auch diejenigen, welche ihre Zweige grün, wie sie solche empfangen hatten, wiedergaben; nachdem sie ein hell-leuchtend Kleid erhalten, hieß er selbige also in den Thurn hineingehen.
 
 **8.** Als dieses vollbracht war, sprach er zu demjenigen Hirten (der bey mir war): Ich gehe weg, du aber lasse diese innerhalb der Maur ieden an dem Ort wohnen wo und wie er es verdienet hat, wann du zuvor ihre Zweige genau besehen hast.
 
@@ -18280,7 +18280,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **12.** Die ihre grüne gebracht hatten, solche hieß er besonders stehen: Welche aber die verdorreten und verfaulten hatten, die hieß er an den vorigen Ort gehen.
 
-**13.** Hernach reichten auch die ihre Zweige dar, welche halb⸗verdorrete gehabt hatten mit Rissen: viele von denen übergaben sie grünend und ohne Risse.
+**13.** Hernach reichten auch die ihre Zweige dar, welche halb-verdorrete gehabt hatten mit Rissen: viele von denen übergaben sie grünend und ohne Risse.
 
 **14.** Einiger ihre waren grünend, und hatten Schößlein gewonnen, daran Früchte hiengen: eben wie deren ihre, die gekrönet in den Thurn gegangen waren.
 
@@ -18344,7 +18344,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **9.** Ich sprach zu ihm: Nun, mein Herr, erkläre mir auch, was ein ieder von denen, die ihre Zweige dargebracht haben, vor einen Platz (und Stelle) erlange, und wie sie zu sitzen kommen:
 
-**10.** Damit es diejenigen hören, welche das Gebot nicht völlig bewahret, sondern das einmal⸗erlangte Sigel (des Geistes) verdorben haben,
+**10.** Damit es diejenigen hören, welche das Gebot nicht völlig bewahret, sondern das einmal-erlangte Sigel (des Geistes) verdorben haben,
 
 **11.** Und, wann sie es glauben, nach Erkenntniß ihrer Sünden Busse thun mögen;
 
@@ -18380,11 +18380,11 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 *Fernere Erklärung der Zweiffler / Verleumder und Hochmüthigen.*
 
-**1.** Höre aber auch von denen, die halb⸗verdorrete, und auch die gespaltene Zweige hatten.
+**1.** Höre aber auch von denen, die halb-verdorrete, und auch die gespaltene Zweige hatten.
 
-**2.** Solche Halb⸗Verdorrete sind die Zweifelmüthigen: denn diese sind weder recht lebendig, noch auch recht todt.
+**2.** Solche Halb-Verdorrete sind die Zweifelmüthigen: denn diese sind weder recht lebendig, noch auch recht todt.
 
-**3.** Die aber zugleich halb⸗dürre und gespaltene Zweige darbrachten, das sind die Zweifelmüthigen und dabey Verleumder;
+**3.** Die aber zugleich halb-dürre und gespaltene Zweige darbrachten, das sind die Zweifelmüthigen und dabey Verleumder;
 
 **4.** Die von denen Abwesenden übel reden, und niemals in Frieden mit einander leben, sondern einander beneiden.
 
@@ -18410,7 +18410,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **15.** Denn das Leben derer, welche die Befehle des HErrn bewahren, bestehet in Haltung der Gebote GOttes, nicht in der Oberstelle, noch einiger Würde.
 
-**16.** Durch Gedult und Hertzens⸗Demuth werden die Menschen das Leben erlangen.
+**16.** Durch Gedult und Hertzens-Demuth werden die Menschen das Leben erlangen.
 
 **17.** Durch Aufruhr aber und Verachtung des Gesetzes werden sie sich in den Tod stürzen.
 
@@ -18418,7 +18418,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 *Stand der Geschäfftigen und Wollüstigen.*
 
-**1.** Die aber halb⸗verdorrete und halb⸗grüne Zweige hatten, sind diejenigen, welche sich in allerhand Händel (Gewerb und Geschäffte) verwickeln, und den Heiligen sich doch beyfügen (oder auch, heiligen Dingen nicht ergeben sind).
+**1.** Die aber halb-verdorrete und halb-grüne Zweige hatten, sind diejenigen, welche sich in allerhand Händel (Gewerb und Geschäffte) verwickeln, und den Heiligen sich doch beyfügen (oder auch, heiligen Dingen nicht ergeben sind).
 
 **2.** Daher sind sie halb todt und halb lebendig.
 
@@ -18450,7 +18450,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das IX. Capitel
 
-*Stand der Buß⸗ und Unbußfertigen / der Reichen und Vornehmen.*
+*Stand der Buß- und Unbußfertigen / der Reichen und Vornehmen.*
 
 **1.** Die aber ihre Zweige herzubrachten, deren zwey Theile verdorret, das dritte Theil aber grün war; die sind zwar Glaubige gewesen, aber reich und begütert worden;
 
@@ -18480,7 +18480,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das X. Capitel
 
-*Busse der in Hertzens⸗Lüsten und Gedancken ihr sündiges Wesen Treibenden / auch in Gewohnheits⸗Sünden Lebenden.*
+*Busse der in Hertzens-Lüsten und Gedancken ihr sündiges Wesen Treibenden / auch in Gewohnheits-Sünden Lebenden.*
 
 **1.** Aber die, welche ihre Zweige grün überreichet haben, ausgenommen an den Spitzen nicht, die allein verdorret waren, und welche dabey Spalten hatten;
 
@@ -18512,7 +18512,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das XI. Capitel
 
-*Schluß⸗Vermahnung zur Busse.*
+*Schluß-Vermahnung zur Busse.*
 
 **1.** Nachdem er nun die Deutung aller Zweige vollendet hatte, sprach er zu mir:
 
@@ -18528,7 +18528,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **7.** Denn ich glaube, daß ein ieder seine Missethaten erkennen, und in der Furcht GOttes Busse thun werde.
 
-**8.** Er antwortete mir: Alle die von gantzem Hertzen Busse thun werden, und sich reinigen von aller vorhin⸗bemeldten Bosheit;
+**8.** Er antwortete mir: Alle die von gantzem Hertzen Busse thun werden, und sich reinigen von aller vorhin-bemeldten Bosheit;
 
 **9.** Auch von nun an nicht mehr ihre vorige Sünden mit neuen Sünden häuffen:
 
@@ -18580,7 +18580,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **14.** Der dritte voll Disteln und Dornen.
 
-**15.** Der vierte hatte halb⸗verwelckte Kräuter, woran die Spitzen grüneten, das übrige bis an die Wurtzel war verdorret: etliche Kräuter verwelckten auch vollends, da die Sonne heiß schien.
+**15.** Der vierte hatte halb-verwelckte Kräuter, woran die Spitzen grüneten, das übrige bis an die Wurtzel war verdorret: etliche Kräuter verwelckten auch vollends, da die Sonne heiß schien.
 
 **16.** Der fünffte Berg war sehr rauh und uneben, hatte aber doch grüne Kräuter.
 
@@ -18600,9 +18600,9 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das II. Capitel
 
-*Er siehet einen grosen Felsen mit einer Ehren⸗Pforte / samt 12 Jungfrauen.*
+*Er siehet einen grosen Felsen mit einer Ehren-Pforte / samt 12 Jungfrauen.*
 
-**1.** Mitten auf dem Feld aber zeigte er mir einen weiß⸗gläntzenden sehr grosen Felsen / der aus dem Feld selbst entstanden war.
+**1.** Mitten auf dem Feld aber zeigte er mir einen weiß-gläntzenden sehr grosen Felsen / der aus dem Feld selbst entstanden war.
 
 **2.** Derselbe Felsen übertraff an Höhe alle vorbemeldte Berge, und war viereckicht, auch so starck, daß er die gantze Welt hätte tragen mögen.
 
@@ -18658,7 +18658,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **8.** Darauf befahlen jene sechs Männer, man sollte aus einer gewissen Tiefe (des Wassers) Steine herausholen, und zum Bau des Thurns anwenden.
 
-**9.** Und es wurden zehen weiß⸗gläntzende viereckichte und schön⸗behauene Steine heraus gehoben.
+**9.** Und es wurden zehen weiß-gläntzende viereckichte und schön-behauene Steine heraus gehoben.
 
 **10.** Als nun jene sechs die Jungfrauen herbeygerufen, befahlen sie ihnen,
 
@@ -18692,7 +18692,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das IV. Capitel
 
-*Des Thurn⸗Baus Fortgang mit Steinen von jenen 12 Bergen.*
+*Des Thurn-Baus Fortgang mit Steinen von jenen 12 Bergen.*
 
 **1.** Zum andern mal befahlen jene sechs Männer der Menge die arbeiteten, daß sie von vorbemeldten zwölff Bergen Steine herzubrächten zum Bau eben desselben Thurns.
 
@@ -18742,7 +18742,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **9.** Damit, wo er etwan einige Steine, die nicht gut wären, darin finden mögte, solche mögen verändert werden. Denn dieser Thurn wird nach seinem Willen erbauet.
 
-**10.** Mein Herr, sprach ich, ich mögte wol gern wissen, was dieser Thurn⸗Bau bedeute:
+**10.** Mein Herr, sprach ich, ich mögte wol gern wissen, was dieser Thurn-Bau bedeute:
 
 **11.** Deßgleichen auch, was der Felsen sey, und die Pforte, und die Berge, und die Jungfrauen,
 
@@ -18794,9 +18794,9 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **12.** Die Bauleute aber fragten ihn; aus welchem Berg ihm gefiele daß sie dieselbigen holen sollten, um solche an die Statt der verworffenen zu legen?
 
-**13.** Er aber wollte nicht haben, daß man solche von den Bergen nehmen sollte; sondern befahl, sie aus einem gewissen nah⸗gelegenen Feld herbeyzubringen.
+**13.** Er aber wollte nicht haben, daß man solche von den Bergen nehmen sollte; sondern befahl, sie aus einem gewissen nah-gelegenen Feld herbeyzubringen.
 
-**14.** Sie gruben dann auf demselben Feld, und funden hell⸗leuchtende Quadersteine, auch einige runde.
+**14.** Sie gruben dann auf demselben Feld, und funden hell-leuchtende Quadersteine, auch einige runde.
 
 **15.** Man brachte aber alle die Steine herzu, die in demselben Feld waren;
 
@@ -18884,7 +18884,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **20.** Viele nun von denselben wurden gantz schwartz befunden: solche ließ er auch zu den verworffenen thun.
 
-**21.** Die übrigen aber waren gantz weiß⸗gläntzend, welche von den Jungfrauen aufgehoben, und in dem Bau angebracht wurden.
+**21.** Die übrigen aber waren gantz weiß-gläntzend, welche von den Jungfrauen aufgehoben, und in dem Bau angebracht wurden.
 
 **22.** Sie kamen aber auswärts zu liegen, weil sie gantz waren, also daß sie die mittleren zusammenhalten konten.
 
@@ -18900,9 +18900,9 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das IX. Capitel
 
-*Von den runden Steinen und des Thurn⸗Baus Vollendung insoweit.*
+*Von den runden Steinen und des Thurn-Baus Vollendung insoweit.*
 
-**1.** Endlich kam er zu denjenigen Steinen, welche zwar weiß⸗gläntzend, aber dabey rund waren, um sie zu beschauen.
+**1.** Endlich kam er zu denjenigen Steinen, welche zwar weiß-gläntzend, aber dabey rund waren, um sie zu beschauen.
 
 **2.** Und er sprach zu mir: Was fangen wir mit diesen Steinen an?
 
@@ -18972,11 +18972,11 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **10.** Darauf sprach er zu mir: Es ist nun alles rein gemacht.
 
-**11.** Wann der HErr kommen wird, den Thurn⸗Bau zu vollenden, so wird er über nichts zu klagen haben.
+**11.** Wann der HErr kommen wird, den Thurn-Bau zu vollenden, so wird er über nichts zu klagen haben.
 
 **12.** Als er das gesagt hatte, wollte er weggehen.
 
-**13.** Ich aber ergrieff ihn bey der Hirten⸗tasche, und bat ihn um des HErrn willen, daß er mir alles, was er mir gezeiget hatte, erklären mögte.
+**13.** Ich aber ergrieff ihn bey der Hirten-tasche, und bat ihn um des HErrn willen, daß er mir alles, was er mir gezeiget hatte, erklären mögte.
 
 **14.** Er sprach zu mir: Ich habe noch ein wenig zu verrichten; aber ich will dir alles erklären: warte nur meiner allhier, bis ich wiederkomme.
 
@@ -18996,7 +18996,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das XI. Capitel
 
-*Hermä heiliger Wandel unter den Jungfrauen: ein Bild des jungfräulichen Geistes⸗Lebens.*
+*Hermä heiliger Wandel unter den Jungfrauen: ein Bild des jungfräulichen Geistes-Lebens.*
 
 **1.** Es sprachen darauf die Jungfrauen zu mir: Heute wird der Hirt nicht wieder hieher kommen.
 
@@ -19094,7 +19094,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **18.** Er sprach: Diese alle sind Boten von groser Würde. Mit diesen ist der HErr umgeben wie mit einer Maur.
 
-**19.** Die Pforte aber ist der (Mensch⸗gewordene) Sohn GOttes, dadurch allein der Zugang zu GOtt ist.
+**19.** Die Pforte aber ist der (Mensch-gewordene) Sohn GOttes, dadurch allein der Zugang zu GOtt ist.
 
 **20.** Anderst kan demnach niemand zu GOtt eingehen, als durch seinen Sohn.
 
@@ -19104,7 +19104,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **23.** Derselbe hochansehnliche Mann, sprach er, ist der Sohn GOttes.
 
-**24.** Und jene sechs sind vor den andern, die zur Rechten und Lincken um ihn her stehen, hoch⸗ehrwürdige Männer (Boten und Engel).
+**24.** Und jene sechs sind vor den andern, die zur Rechten und Lincken um ihn her stehen, hoch-ehrwürdige Männer (Boten und Engel).
 
 **25.** Dennoch kan keiner von diesen so würdigen Boten ohne ihn zu GOtt kommen.
 
@@ -19206,7 +19206,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **13.** Höre dann, sprach er: Der Name des Sohns GOttes ist gros und unermeßlich, und die gantze Welt wird durch ihn erhalten (von ihm getragen und unterstützet).
 
-**14.** Wann dann nun, sprach ich, alles Geschöpff GOttes durch dessen Sohn erhalten wird; warum erhält er nicht auch uns, die wir von ihm berufen sind, und seinen Namen tragen, und in seinen Geboten einher⸗wandeln?
+**14.** Wann dann nun, sprach ich, alles Geschöpff GOttes durch dessen Sohn erhalten wird; warum erhält er nicht auch uns, die wir von ihm berufen sind, und seinen Namen tragen, und in seinen Geboten einher-wandeln?
 
 **15.** Siehest du denn nicht, sprach er, daß er diejenigen erhält, die von gantzem Hertzen seinen Namen tragen?
 
@@ -19294,7 +19294,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **15.** Darum sind sie auch zugleich mit ihnen aus der Tiefe heraufgekommen, und haben sich beysammen geschicket in den Bau des Thurns;
 
-**16.** Sind auch nicht behauen, sondern wie sie waren gantz in den Thurn⸗Bau geleget worden:
+**16.** Sind auch nicht behauen, sondern wie sie waren gantz in den Thurn-Bau geleget worden:
 
 **17.** Weil sie voller Gerechtigkeit und in höchster Keuschheit abgestorben sind:
 
@@ -19344,7 +19344,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **3.** Wer aber den HErrn kennet, der muß allerdings sich von aller Bosheit enthalten, und mehr und mehr das Gute vollbringen (oder der Frommkeit sich ergeben).
 
-**4.** Sündiget nun derjenige nicht schwerer, der dem Guten folgen sollte, und erwählet doch die Partey des Bösen; als derjenige welcher den Tugend⸗Weg GOttes nicht erkennet, und sündiget?
+**4.** Sündiget nun derjenige nicht schwerer, der dem Guten folgen sollte, und erwählet doch die Partey des Bösen; als derjenige welcher den Tugend-Weg GOttes nicht erkennet, und sündiget?
 
 **5.** Demnach sind jene zwar des Todes schuldig; diese aber, die den HErrn erkannt, und seine wunderbare Wercke gesehen haben, wo sie gottlos leben, sollen zwiefache Strafe leiden, und des ewigen Todes sterben.
 
@@ -19358,7 +19358,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **10.** Dann wird die Gemeinde Ein Leib, Ein Geist, Ein Glaube und Eine Liebe unter ihnen seyn.
 
-**11.** Sodann wird auch der Sohn GOttes sich mit und unter ihnen erfreuen, und aus gantz⸗geneigtem Willen sein Volck auf⸗ und annehmen.
+**11.** Sodann wird auch der Sohn GOttes sich mit und unter ihnen erfreuen, und aus gantz-geneigtem Willen sein Volck auf- und annehmen.
 
 **12.** Und ich sprach: Mein Herr, das alles schicket sich trefflich und herrlich! Nun wollest du mir die Wirkung und Krafft eines ieglichen Bergs auch erklären:
 
@@ -19388,7 +19388,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **9.** Darum, sprach er, haben diese, vermittelst der Busse, eine Bekehrung zum Leben, weil sie den HErrn nicht gelästert haben, auch keine Verräther der Knechte GOttes worden sind:
 
-**10.** Sondern aus einiger Gelt⸗Liebe und Begierde Gaben zu empfangen haben sie die Menschen betrogen, und sie angeführt wie es die Sünder selbst gelüstete.
+**10.** Sondern aus einiger Gelt-Liebe und Begierde Gaben zu empfangen haben sie die Menschen betrogen, und sie angeführt wie es die Sünder selbst gelüstete.
 
 **11.** Darum werden sie dafür ihre Strafe leiden. Doch ist ihnen Busse zu thun gegeben, darum daß sie den HErrn nicht verlästert haben.
 
@@ -19396,7 +19396,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 *Vom dritten Berg der Reichen und Beschäfftigten.*
 
-**1.** Die vom dritten Berg / welcher Dorn⸗ und Disteln trug, sind zum theil die Reichen / zum theil auch in vielen Händeln und Geschäfften verwickelte Glaubige.
+**1.** Die vom dritten Berg / welcher Dorn- und Disteln trug, sind zum theil die Reichen / zum theil auch in vielen Händeln und Geschäfften verwickelte Glaubige.
 
 **2.** Denn die Disteln bedeuten Reichthum: die Dornen aber sind die vielen Geschäffte, womit sich manche verstricken.
 
@@ -19414,7 +19414,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **9.** Aber auch allen diesen ist vermittelst der Busse Raum zur Bekehrung gegeben, doch daß sie bald umkehren:
 
-**10.** Damit, was sie die vergangene Tage Gutes zu thun versäumet haben, sie solches die übrige Zeit durch Gutes⸗thun wieder einholen mögen.
+**10.** Damit, was sie die vergangene Tage Gutes zu thun versäumet haben, sie solches die übrige Zeit durch Gutes-thun wieder einholen mögen.
 
 **11.** Wann sie also, nach gethaner Busse, Wercke der Liebe verrichten, so werden sie ewig leben.
 
@@ -19422,7 +19422,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das XXI. Capitel
 
-*Vom vierten Berg der Zweifelhafften und Maul⸗Christen.*
+*Vom vierten Berg der Zweifelhafften und Maul-Christen.*
 
 **1.** Was den vierten Berg anlangt, der viele Kräuter hatte, die oben grün waren, unten an der Wurtzel aber verdorret, einige auch von der Sonnen Hitze gäntzlich verwelcketen;
 
@@ -19450,11 +19450,11 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das XXII. Capitel
 
-*Vom fünfften Berg der aufgeblasenen Selbst⸗Gefälligen.*
+*Vom fünfften Berg der aufgeblasenen Selbst-Gefälligen.*
 
 **1.** Der fünffte Berg / welcher rauh und felsicht war, iedoch grüne Kräuter hatte,
 
-**2.** Bedeutet diejenigen, die glaubig worden, auch Glaubige sind, aber Wahnglaubige / Kühne und Selbst⸗Gefällige:
+**2.** Bedeutet diejenigen, die glaubig worden, auch Glaubige sind, aber Wahnglaubige / Kühne und Selbst-Gefällige:
 
 **3.** Die angesehen wollen seyn, als ob sie alles wüßten, und wissen doch gar nichts.
 
@@ -19522,7 +19522,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **3.** Und ie mehr sie davon assen, ie besser wuchsen die Kräuter wieder:
 
-**4.** Das sind die einfältige treu⸗erfundene Glaubige / die keinen Zwiespalt unter sich haben, sondern sich allezeit über die Knechte GOttes erfreuen.
+**4.** Das sind die einfältige treu-erfundene Glaubige / die keinen Zwiespalt unter sich haben, sondern sich allezeit über die Knechte GOttes erfreuen.
 
 **5.** Sie sind bekleidet mit dem Geist dieser Jungfrauen;
 
@@ -19614,7 +19614,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das XXVII. Capitel
 
-*Vom zehenden Berg der heiligen Aufseher / Aeltesten und Diener der Liebes⸗Wercke.*
+*Vom zehenden Berg der heiligen Aufseher / Aeltesten und Diener der Liebes-Wercke.*
 
 **1.** Vom zehenden Berg aber, darauf Bäume stunden, die das Vieh bedeckten,
 
@@ -19688,7 +19688,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 *Vom zwölfften Berg der getreuen kindlichen Seelen.*
 
-**1.** Vom zwölfften weiß⸗gläntzenden Berg sind die kindlichen Redlichen Glaubigen, denen keine Bosheit in den Sinn gekommen;
+**1.** Vom zwölfften weiß-gläntzenden Berg sind die kindlichen Redlichen Glaubigen, denen keine Bosheit in den Sinn gekommen;
 
 **2.** Die auch nicht wissen was Bosheit sey, sondern allezeit in der Aufrichtigkeit verblieben sind.
 
@@ -19698,11 +19698,11 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **5.** Sondern sie sind ihr lebtag treu verblieben, in einerley Sinn.
 
-**6.** Alle die ihr nun wie die Kinder bleibet, und keine Bosheit habt, werdet vor allen Bisher⸗Genannten die Geehrtesten seyn.
+**6.** Alle die ihr nun wie die Kinder bleibet, und keine Bosheit habt, werdet vor allen Bisher-Genannten die Geehrtesten seyn.
 
 **7.** Denn alle Kinder sind werth geachtet bey dem HErrn, und sind die Obersten.
 
-**8.** Selig seyt ihr dann, die ihr alle Bosheit von euch ableget, und ein unschuldig Kinder⸗wesen anziehet: weil ihr bey GOtt die Ersten seyn werdet.
+**8.** Selig seyt ihr dann, die ihr alle Bosheit von euch ableget, und ein unschuldig Kinder-wesen anziehet: weil ihr bey GOtt die Ersten seyn werdet.
 
 **9.** Als er nun alle Berge erkläret hatte, sprach ich zu ihm: Nun, mein Herr, deute mir auch die Steine, die aus dem Feld herzugebracht worden, und an der verworffenen Stelle zu dem Bau des Thurns gekommen;
 
@@ -19780,7 +19780,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **13.** Aufdaß der Herr der Schafe sich über euch erfreuen möge.
 
-**14.** Er wird sich aber freuen, wann er alle wird gesund⸗ und keinen verirret finden.
+**14.** Er wird sich aber freuen, wann er alle wird gesund- und keinen verirret finden.
 
 **15.** Wehe aber den Hirten, wenn er ein Glied der Heerde wird in der Irre (und Zerstreuung) antreffen!
 
@@ -19836,7 +19836,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das XXXIII. Capitel
 
-*Schluß⸗Vermahnung / und von den Gruben / die ausgefüllt worden.*
+*Schluß-Vermahnung / und von den Gruben / die ausgefüllt worden.*
 
 **1.** Dieses alles, was bisher geschrieben worden, habe ich Hirte und Bote zur Busse euch gezeiget, und denen Knechten GOttes verkündiget.
 
@@ -19862,7 +19862,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 ### Das zehende Gleichniß
 
-*Aufmunterung zur beständigen Busse und Almosen⸗geben.*
+*Aufmunterung zur beständigen Busse und Almosen-geben.*
 
 #### Das I. Capitel
 
@@ -19882,7 +19882,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **7.** So wandele in den Geboten, die ich dir gegeben habe.
 
-**8.** Dann wirst du über alle Hertzens⸗Unart herrschen.
+**8.** Dann wirst du über alle Hertzens-Unart herrschen.
 
 **9.** Denn wo du diese Lehren bewahrest, so wird dir alle Begierde und Wollust dieser Welt unterworffen seyn: hingegen werden dir alle gute Wercke gelingen.
 
@@ -19968,7 +19968,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das IV. Capitel
 
-*Schluß⸗Vermahnung.*
+*Schluß-Vermahnung.*
 
 **1.** Darauf sprach er zu mir: Halte dich männlich in diesem deinem Beruf,
 

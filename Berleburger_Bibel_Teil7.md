@@ -12,7 +12,7 @@
 
 **1.** Nachdem GOtt vor alters durch vielerley Theile und vielerley Weisen geredet hat zu den Vätern in den Profeten;
 
-**2.** So hat er in diesen letzten Tagen zu uns geredet in dem Sohn: welchen er zum Erben aller Dinge gesetzet hat; durch welchen er auch die Welt⸗Läuffe gemacht hat:
+**2.** So hat er in diesen letzten Tagen zu uns geredet in dem Sohn: welchen er zum Erben aller Dinge gesetzet hat; durch welchen er auch die Welt-Läuffe gemacht hat:
 
 **3.** Welcher, dieweil er ist der Wiederschein der Herrlichkeit, und das ausgedruckte Bild seiner Selbständigkeit, der alle Dinge träget durch das Wort seiner Krafft, und durch sich selbst die Reinigung unserer Sünde gemacht hat, hat er sich gesetzt an der Rechten der Majestät in den Höhen:
 
@@ -22,7 +22,7 @@
 
 **6.** Wenn er aber den Erstgebohrnen wieder in die Welt einführet, da sagt er: Und es sollen ihn alle Engel GOttes anbeten.
 
-**7.** Zwar auch auf die Engel spricht er: Der seine Engel zu Geistern machet, und seine Diener zur Feur⸗Flamme.
+**7.** Zwar auch auf die Engel spricht er: Der seine Engel zu Geistern machet, und seine Diener zur Feur-Flamme.
 
 **8.** Auf den Sohn aber: Dein Thron, o GOtt, ist in die Ewigkeit der Ewigkeit! Der Scepter deines Königreichs ist ein Scepter der Richtigkeit.
 
@@ -40,7 +40,7 @@
 
 ### Das II. Capitel
 
-*Vorzug der Lehre des Evangelii. Beweg⸗Ursach der Menschwerdung und des Leidens Christi.*
+*Vorzug der Lehre des Evangelii. Beweg-Ursach der Menschwerdung und des Leidens Christi.*
 
 **1.** Deßwegen müssen wir fürtrefflich mehr Acht haben auf das Gehörte, damit wir nicht etwan es vorbeyrinnen lassen.
 
@@ -60,7 +60,7 @@
 
 **9.** Wir sehen aber, daß der JEsus eine kurtze Zeit geringer als die Engel gemacht worden, der für die Erdultung des Todes mit Herrlichkeit und Ehre gekrönet ist, damit er durch GOttes Gnade für einen ieden den Tod schmäcken mögte.
 
-**10.** Dann es ziemete dem, um deß willen alle Dinge sind, und durch den alle Dinge sind, den Ertz⸗Führer ihres Heyls, der viel Kinder in die Herrlichkeit geführet, durch Leiden vollkommen zu machen.
+**10.** Dann es ziemete dem, um deß willen alle Dinge sind, und durch den alle Dinge sind, den Ertz-Führer ihres Heyls, der viel Kinder in die Herrlichkeit geführet, durch Leiden vollkommen zu machen.
 
 **11.** Dann beydes der da heiliget, und die geheiliget werden, sind alle aus Einem. Um welcher Ursach willen er sich nicht schämet sie Brüder zu heissen,
 
@@ -68,7 +68,7 @@
 
 **13.** Und wiederum: Ich werde meine Zuversicht auf ihn setzen. Und wiederum: Siehe da, ich und die Kinder, die mir GOtt gegeben hat!
 
-**14.** Nachdem nun die Kinder Fleisches und Blutes theilhafftig sind, so hat auch er selbst ebener⸗masen derselben sich theilhafftig gemacht; aufdaß er durch den Tod mögte zunichtmachen den der die Stärcke des Todes hat, das ist, den Teufel,
+**14.** Nachdem nun die Kinder Fleisches und Blutes theilhafftig sind, so hat auch er selbst ebener-masen derselben sich theilhafftig gemacht; aufdaß er durch den Tod mögte zunichtmachen den der die Stärcke des Todes hat, das ist, den Teufel,
 
 **15.** Und die erlösen mögte, die mit Furcht des Todes durchs gantze Leben der Knechtschafft unterworffen waren.
 
@@ -114,7 +114,7 @@
 
 **16.** Dann etliche, die zugehöret, haben ihn erbittert: aber nicht alle, die aus Egypten ausgegangen sind durch Mosen.
 
-**17.** Ueber welche aber war er entrüstet vierzig Jahr? War es nicht über die die gesündiget hatten? deren Leibes⸗Glieder in der Wüsten verfallen sind.
+**17.** Ueber welche aber war er entrüstet vierzig Jahr? War es nicht über die die gesündiget hatten? deren Leibes-Glieder in der Wüsten verfallen sind.
 
 **18.** Welchen aber schwur er, daß sie nicht hineinkommen sollten in seine Ruhe, als nur denen die ungehorsam gewesen?
 
@@ -140,7 +140,7 @@
 
 **8.** Denn so Josua sie hätte zur Ruhe gebracht, würde er nicht nach diesem von einem andern Tag reden.
 
-**9.** So ist nun noch eine Sabbaths⸗Feyrung übrig für das Volck GOttes.
+**9.** So ist nun noch eine Sabbaths-Feyrung übrig für das Volck GOttes.
 
 **10.** Dann wer in seine Ruhe eingekommen ist, der ruhet selbst auch von seinen Wercken, gleichwie GOtt von seinen eigenen.
 
@@ -154,13 +154,13 @@
 
 **15.** Denn wir haben nicht einen Hohenpriester, der nicht könte Mitleiden haben mit unsern Schwachheiten, sondern der versucht ist in allen Stücken, nach der Gleichheit, ohne Sünde.
 
-**16.** So lasset uns nun mit Freymüthigkeit hinzugehen zu dem Thron der Gnade, aufdaß wir Barmhertzigkeit mögen empfangen und Gnade finden zu einer recht⸗zeitigen Hülffe.
+**16.** So lasset uns nun mit Freymüthigkeit hinzugehen zu dem Thron der Gnade, aufdaß wir Barmhertzigkeit mögen empfangen und Gnade finden zu einer recht-zeitigen Hülffe.
 
 ### Das V. Capitel
 
-*Unterscheid unter dem Hohenpriester des alten und neuen Testaments; unter den Milch⸗Kindern und Erwachsenen im Christenthum.*
+*Unterscheid unter dem Hohenpriester des alten und neuen Testaments; unter den Milch-Kindern und Erwachsenen im Christenthum.*
 
-**1.** Dann ein ieder Hoherpriester, der aus Menschen genommen wird, wird für Menschen bestellet in den Sachen bey GOtt, aufdaß er opffere beydes Gaben und Schlacht⸗opffer für die Sünden:
+**1.** Dann ein ieder Hoherpriester, der aus Menschen genommen wird, wird für Menschen bestellet in den Sachen bey GOtt, aufdaß er opffere beydes Gaben und Schlacht-opffer für die Sünden:
 
 **2.** Der einiger masen Mitleiden haben kan mit den Unwissenden und Irrenden, dieweil er auch selbst mit Schwachheit umgeben ist.
 
@@ -192,9 +192,9 @@
 
 *Ursachen und Gefahr des Abfalls. Gründe zur Beständigkeit.*
 
-**1.** Derowegen lasset uns die Rede des Anfangs Christi weglassen, und zur Vollkommenheit fortfahren, und nicht wiederum Grund legen der Sinnes⸗Aenderung von todten Wercken und des Glaubens an GOtt,
+**1.** Derowegen lasset uns die Rede des Anfangs Christi weglassen, und zur Vollkommenheit fortfahren, und nicht wiederum Grund legen der Sinnes-Aenderung von todten Wercken und des Glaubens an GOtt,
 
-**2.** Der Lehre von den Taufen und der Hände⸗Aufflegung; und der Auferstehung der Todten, und des ewigen Gerichts.
+**2.** Der Lehre von den Taufen und der Hände-Aufflegung; und der Auferstehung der Todten, und des ewigen Gerichts.
 
 **3.** Und diß wollen wir thun, so es anderst GOtt erlaubet.
 
@@ -202,7 +202,7 @@
 
 **5.** Und geschmäckt haben das gute Wort GOttes, und die Kräfften des künfftigen Weltlauffs,
 
-**6.** Und abgefallen sind, wiederum zu erneuern zur Sinnes⸗Aenderung; als die ihnen selbst den Sohn GOttes wiederum creutzigen und offentlich zur Schau stellen.
+**6.** Und abgefallen sind, wiederum zu erneuern zur Sinnes-Aenderung; als die ihnen selbst den Sohn GOttes wiederum creutzigen und offentlich zur Schau stellen.
 
 **7.** Dann die Erde, die den Regen trincket, der offt über sie kommt, und bequem Kraut herfürbringt, denen durch welche sie auch gebauet wird, überkommt Segen von GOtt.
 
@@ -240,13 +240,13 @@
 
 **2.** Welchem auch Abraham den Zehenden von allem ertheilte. Aufs erste wird er verdolmetschet ein König der Gerechtigkeit; darnach aber auch ein König Salems, das ist, ein König des Friedens.
 
-**3.** Ohne Vater, ohne Mutter, ohne Geschlecht⸗Register, der weder Anfang der Tage noch Ende des Lebens hatte; der aber dem Sohn GOttes verglichen ist, und Priester bleibet fort und fort.
+**3.** Ohne Vater, ohne Mutter, ohne Geschlecht-Register, der weder Anfang der Tage noch Ende des Lebens hatte; der aber dem Sohn GOttes verglichen ist, und Priester bleibet fort und fort.
 
 **4.** Schauet aber wie gros dieser war, dem auch Abraham der Patriarch von den besten Dingen den Zehenden gab.
 
 **5.** Und zwar die aus den Kindern Levi, die das Priesterthum empfangen, haben ein Gebot, von dem Volck den Zehenden zu nehmen nach dem Gesetz, das ist, von ihren Brüdern, wiewol dieselben auch aus den Lenden Abrahams herausgekommen sind.
 
-**6.** Der aber, der kein Geschlecht⸗Register aus ihnen hat, hat von Abraham den Zehenden genommen, und den der die Verheissung hatte gesegnet.
+**6.** Der aber, der kein Geschlecht-Register aus ihnen hat, hat von Abraham den Zehenden genommen, und den der die Verheissung hatte gesegnet.
 
 **7.** Ohn alles Widersprechen aber wird das Geringere von dem Bessern gesegnet.
 
@@ -290,7 +290,7 @@
 
 **27.** Der nicht täglich uöthig hat, gleichwie die Hohenpriester, zuerst für die eigene Sünden Opffer zu bringen, darnach für des Volcks Sünden. Dann diß hat er einmal gethan, da er sich selbst aufgeopffert hat.
 
-**28.** Denn das Gesetz bestellet Menschen zu Hohenpriestern, die Schwachheit haben: das Wort aber des Eydschwurs, der nach dem Gesetz geschehen, den in Ewigkeit vollkommen⸗gemachten Sohn.
+**28.** Denn das Gesetz bestellet Menschen zu Hohenpriestern, die Schwachheit haben: das Wort aber des Eydschwurs, der nach dem Gesetz geschehen, den in Ewigkeit vollkommen-gemachten Sohn.
 
 ### Das VIII. Capitel
 
@@ -298,7 +298,7 @@
 
 **1.** Das Hauptstück aber in denen Dingen, davon gesprochen wird, ist: Wir haben einen solchen Hohenpriester, der sich gesetzet hat an der Rechten des Throns der Majestät in den Himmeln;
 
-**2.** Als ein offentlicher Bediener der heiligen Dinge, und der wahren Hütte, welche der HErr zusammen⸗gehäfftet hat, und kein Mensch.
+**2.** Als ein offentlicher Bediener der heiligen Dinge, und der wahren Hütte, welche der HErr zusammen-gehäfftet hat, und kein Mensch.
 
 **3.** Dann ein ieder Hoherpriester wird bestellet zu opffern Gaben und Schlachtopffer: Dahero es nöthig, daß auch dieser was habe, daß er opffere.
 
@@ -334,7 +334,7 @@
 
 **4.** Die hatte ein gölden Rauchfaß, und den Kasten des Bundes, allenthalben mit Gold überdecket, worin ein göldener Krug war, der das Manna hatte, und der Stecken Aarons, der blühend ausgeschlagen, und die Tafeln des Bundes.
 
-**5.** Oben drüber aber waren Cherubim der Herrlichkeit, die den Versöhn⸗Deckel überschatteten: von welchen Dingen ietzt nichts zu sagen ist nach einem ieden Theil.
+**5.** Oben drüber aber waren Cherubim der Herrlichkeit, die den Versöhn-Deckel überschatteten: von welchen Dingen ietzt nichts zu sagen ist nach einem ieden Theil.
 
 **6.** Da aber diese Dinge also zugerichtet waren, so giengen zwar die Priester allezeit in die vordere Hütte, und vollbrachten die Gottesdienste:
 
@@ -362,13 +362,13 @@
 
 **18.** Daher auch das erste nicht ohne Blut eingeweihet ist.
 
-**19.** Denn da alles Gebot nach dem Gesetz von Mose ausgeredet war zu all dem Volck, nahm er das Blut der Kälber und Böcke mit Wasser und Scharlach⸗Wolle und Ysop, und besprengte beydes selbst das Buch und alles Volck,
+**19.** Denn da alles Gebot nach dem Gesetz von Mose ausgeredet war zu all dem Volck, nahm er das Blut der Kälber und Böcke mit Wasser und Scharlach-Wolle und Ysop, und besprengte beydes selbst das Buch und alles Volck,
 
 **20.** Und sprach: Diß ist das Blut des Bundes, den euch GOtt geboten hat.
 
 **21.** Und die Hütte und auch alle die Gefässe des Gottesdiensts besprengte er deßgleichen mit dem Blut.
 
-**22.** Und es wird fast alles mit Blut gereiniget nach dem Gesetz, und ohne Blut⸗vergiessung geschicht keine Vergebung.
+**22.** Und es wird fast alles mit Blut gereiniget nach dem Gesetz, und ohne Blut-vergiessung geschicht keine Vergebung.
 
 **23.** So war es nun nöthig, daß die Bilder derer Dingen die in den Himmeln sind durch diese Dinge gereinigt würden; aber sie selbst, die himmlischen Dinge, durch bessere Schlachtopffer, dann diese waren.
 
@@ -376,7 +376,7 @@
 
 **25.** Auch nicht, daß er sich selbst offtmals opffere; gleichwie der Hohepriester alle Jahr in das Heiligthum eingehet mit fremdem Blut.
 
-**26.** Sonst hätte er offt müssen leiden von Grundlegung der Welt her. Nun aber ist er einmal, bey Endigung der Welt⸗Läuffen, zur Abschaffung der Sünde, durch sein eigen Schlacht⸗opffer offenbar worden.
+**26.** Sonst hätte er offt müssen leiden von Grundlegung der Welt her. Nun aber ist er einmal, bey Endigung der Welt-Läuffen, zur Abschaffung der Sünde, durch sein eigen Schlacht-opffer offenbar worden.
 
 **27.** Und soweit den Menschen oblieget einmal zu sterben, darnach aber ein Gericht:
 
@@ -388,19 +388,19 @@
 
 **1.** Denn das Gesetz, weil es einen Schatten hat der künfftigen Güter, nicht selbst das Bild der Sachen, kan mit den einerley Opffern, die sie alle Jahr unaufhörlich darbringen, nimmermehr die Hinzugehende vollkommen machen.
 
-**2.** Sonst würden sie aufgehört haben geopffert zu werden: dieweil die, so Gottesdienst thun, kein Sünden⸗Gewissen mehr haben würden, als die einmal gereiniget wären.
+**2.** Sonst würden sie aufgehört haben geopffert zu werden: dieweil die, so Gottesdienst thun, kein Sünden-Gewissen mehr haben würden, als die einmal gereiniget wären.
 
 **3.** Sondern es geschicht in denselben eine Erinnerung der Sünden alle Jahr.
 
 **4.** Dann es ist unmöglich, daß das Blut der Ochsen und Böcke die Sünden wegnehmen sollte.
 
-**5.** Darum, als er in die Welt kommt, spricht er: Schlachtopffer und Opffer⸗Gaben hast du nicht gewollt, einen Leib aber hast du mir zugerichtet.
+**5.** Darum, als er in die Welt kommt, spricht er: Schlachtopffer und Opffer-Gaben hast du nicht gewollt, einen Leib aber hast du mir zugerichtet.
 
 **6.** An Brandopffern und Sündopffern hast du kein Wolgefallen.
 
 **7.** Da sprach ich: Siehe ich komme, (im Anfang des Buchs ist von mir geschrieben,) zu thun, o GOtt, deinen Willen!
 
-**8.** Als er oben sprach: Schlachtopffer und Opffer⸗Gaben und Brandopffer und Sünd⸗Opffer hast du nicht gewollt, auch kein Wolgefallen dran; (die doch nach dem Gesetz geopffert werden.)
+**8.** Als er oben sprach: Schlachtopffer und Opffer-Gaben und Brandopffer und Sünd-Opffer hast du nicht gewollt, auch kein Wolgefallen dran; (die doch nach dem Gesetz geopffert werden.)
 
 **9.** Da sagte er: Siehe ich komme, zu thun, o GOtt, deinen Willen! Da hebet er das erste auf, daß er das zweyte vestsetzen mögte.
 
@@ -424,7 +424,7 @@
 
 **19.** Dieweil wir dann, Brüder, Freymüthigkeit haben zum Eingang des Heiligthums in dem Blut JEsu,
 
-**20.** Welchen er uns eingeweihet hat zu einem neu⸗gebahnten und lebendigen Weg durch den Vorhang, das ist, durch sein Fleisch;
+**20.** Welchen er uns eingeweihet hat zu einem neu-gebahnten und lebendigen Weg durch den Vorhang, das ist, durch sein Fleisch;
 
 **21.** Auch einen grosen Priester über das Haus GOttes:
 
@@ -448,7 +448,7 @@
 
 **31.** Schröcklich ists, in die Hände des lebendigen GOttes fallen!
 
-**32.** Gedencket aber an die vorigen Tage, in welchen ihr, nachdem ihr erleuchtet worden, vielen Leidens⸗Kampff beharrlich erdultet habt:
+**32.** Gedencket aber an die vorigen Tage, in welchen ihr, nachdem ihr erleuchtet worden, vielen Leidens-Kampff beharrlich erdultet habt:
 
 **33.** Einstheils zwar, indem ihr durch Schmähungen und Drangsalen ein Schauspiel worden; anderntheils aber, da ihr Mitgenossen worden derer, mit denen man so umgehet.
 
@@ -466,13 +466,13 @@
 
 ### Das XI. Capitel
 
-*Glaubens⸗Exempel aus der Kirchen⸗Historie A. T.*
+*Glaubens-Exempel aus der Kirchen-Historie A. T.*
 
 **1.** Es ist aber Glaube ein selbständiges Wesen der Dinge die man hoffet, eine Ueberzeugung der Sachen die man nicht siehet.
 
 **2.** Dann in demselben haben die Alten ein Zeugniß bekommen.
 
-**3.** Durch Glauben verstehen wir, daß die Welt⸗Läuffe durch GOttes Wort zugerichtet seyen, also daß die Dinge, die gesehen werden, aus denen die nicht erscheinen, worden sind.
+**3.** Durch Glauben verstehen wir, daß die Welt-Läuffe durch GOttes Wort zugerichtet seyen, also daß die Dinge, die gesehen werden, aus denen die nicht erscheinen, worden sind.
 
 **4.** Durch Glauben hat Abel GOtt ein besser Opffer geopffert vor Cain, wodurch er Zeugniß bekommen, daß er gerecht wäre, da GOtt über seinen Gaben Zeugniß gab; und durch denselbigen redet er noch, wiewol er gestorben.
 
@@ -484,7 +484,7 @@
 
 **8.** Durch Glauben war Abraham, als er berufen ward, gehorsam, um auszugehen an den Ort, den er zum Erbtheil empfangen sollte, und gieng aus, nicht wissend, wo er hinkäme.
 
-**9.** Durch Glauben war er ein Beywohner in dem Land der Verheissung, als in einem fremden, und wohnete in Hütten mit Isaac und Jacob, den Mit⸗Erben derselbigen Verheissung.
+**9.** Durch Glauben war er ein Beywohner in dem Land der Verheissung, als in einem fremden, und wohnete in Hütten mit Isaac und Jacob, den Mit-Erben derselbigen Verheissung.
 
 **10.** Denn er erwartete die Stadt, die die Gründe hat, deren Künstler und Werckmeister GOtt ist.
 
@@ -522,7 +522,7 @@
 
 **27.** Durch Glauben verließ er Egypten, und förchtete nicht des Königs Grimm: dann er hielte sich vest an den Unsichtbaren, als sähe er ihn.
 
-**28.** Im Glauben machte er das Pascha und die Blut⸗Vergiessung, damit der Verderber ihre Erstgeburten nicht antastete.
+**28.** Im Glauben machte er das Pascha und die Blut-Vergiessung, damit der Verderber ihre Erstgeburten nicht antastete.
 
 **29.** Im Glauben giengen sie durchs rothe Meer als durchs Trockene; welches die Egypter auch versuchten, und ersoffen.
 
@@ -532,15 +532,15 @@
 
 **32.** Und was soll ich noch mehr sagen? Dann es würde mir an Zeit gebrechen, wann ich erzehlen sollte von Gedeon und Barak, und Samson und Jefta, und David und Samuel, und den Profeten,
 
-**33.** Die durch Glauben Königreiche überwältiget, Gerechtigkeit gewircket, Verheissungen erlangt, Löwen⸗Mäuler verstopfft,
+**33.** Die durch Glauben Königreiche überwältiget, Gerechtigkeit gewircket, Verheissungen erlangt, Löwen-Mäuler verstopfft,
 
-**34.** Feurs⸗Gewalt ausgelöschet, des Schwerdts Schärfe entflohen, innerlich kräfftig worden von Schwachheit, starck worden im Krieg, der Fremden Heerläger in die Flucht gebracht.
+**34.** Feurs-Gewalt ausgelöschet, des Schwerdts Schärfe entflohen, innerlich kräfftig worden von Schwachheit, starck worden im Krieg, der Fremden Heerläger in die Flucht gebracht.
 
 **35.** Weiber haben ihre Todten aus einer Auferstehung empfangen: andere aber sind aus einander gespannet, und haben die Erlösung nicht angenommen, aufdaß sie eine bessere Auferstehung erlangten.
 
 **36.** Andere aber haben Verspottungen und Geisseln versucht, auch noch Bande und Gefängniß,
 
-**37.** Sind gesteinigt, zersägt, versucht worden, durch des Schwerdts Mord gestorben: sind in Peltzen, in Ziegen⸗Fellen, umhergegangen, haben Mangel erlidten, sind bedrängt und übel gehalten worden:
+**37.** Sind gesteinigt, zersägt, versucht worden, durch des Schwerdts Mord gestorben: sind in Peltzen, in Ziegen-Fellen, umhergegangen, haben Mangel erlidten, sind bedrängt und übel gehalten worden:
 
 **38.** Deren die Welt nicht werth war; die in den Wüsteneyen und Bergen und Hölen und Löchern der Erden in der Irre umhergegangen.
 
@@ -558,7 +558,7 @@
 
 **3.** Bedencket dann wiederum den, der ein solches Widersprechen von den Sündern wider sich beharrlich erdultet hat, damit ihr nicht ermüdet, und in euren Seelen matt werdet.
 
-**4.** Ihr habt noch nicht bis aufs Blut widerstanden mit ringendem Gegen⸗kämpffen wider die Sünde,
+**4.** Ihr habt noch nicht bis aufs Blut widerstanden mit ringendem Gegen-kämpffen wider die Sünde,
 
 **5.** Und habt vergessen des Trostes, der zu euch als Kindern spricht: Mein Kind, achte nicht gering des HErrn Züchtigung, und werde nicht muthlos, wenn du von ihm bestraft wirst.
 
@@ -576,7 +576,7 @@
 
 **12.** Darum richtet auf die lässigen Hände und die erlahmten Knie,
 
-**13.** Und machet richtige Weg⸗Geleyse euren Füssen, damit nicht was lahm ist sich hinauswende, sondern vielmehr gesund werde.
+**13.** Und machet richtige Weg-Geleyse euren Füssen, damit nicht was lahm ist sich hinauswende, sondern vielmehr gesund werde.
 
 **14.** Jaget nach dem Frieden mit allen, und der Heiligung, ohne welche niemand den HErrn wird sehen.
 
@@ -584,11 +584,11 @@
 
 **16.** Duß nicht iemand sey ein Hurer oder Unheiliger, wie Esau, der gegen eine Speise seine Erstgeburt weggegeben.
 
-**17.** Dann ihr wisset, daß er auch hernach, als er den Segen ererben wollte, verworffen ward: dann er fand keinen Platz zur Sinnes⸗Aenderung, wiewol er sie mit Thränen fleissig suchte.
+**17.** Dann ihr wisset, daß er auch hernach, als er den Segen ererben wollte, verworffen ward: dann er fand keinen Platz zur Sinnes-Aenderung, wiewol er sie mit Thränen fleissig suchte.
 
 **18.** Dann ihr seyt nicht gekommen zu einem Berg den man tasten kan, und zu einem brennenden Feur, und Dunckelheit und Finsterniß und Ungewitter,
 
-**19.** Und zum Posaunen⸗Schall, und zur Stimme der Worten, welche die so es gehöret ausschlugen, daß zu denselben nicht ein Wort mehr mögte hinzugesetzt werden.
+**19.** Und zum Posaunen-Schall, und zur Stimme der Worten, welche die so es gehöret ausschlugen, daß zu denselben nicht ein Wort mehr mögte hinzugesetzt werden.
 
 **20.** Dann sie kontens nicht ertragen was da geboten ward: So auch ein Thier den Berg anrühren würde, das sollte gesteinigt, oder mit einem Pfeil durchschossen werden.
 
@@ -596,7 +596,7 @@
 
 **22.** Sondern ihr seyt gekommen zu dem Berg Sion, und zur Stadt des lebendigen GOttes, dem himmlischen Jerusalem, und zu den Millionen der Engeln,
 
-**23.** Zur allgemeinen Versammlung und Gemeine der Erstgebohrnen, die im Himmel aufgeschrieben sind, und zu GOtt, der aller Richter ist, und zu den Geistern der vollkommen⸗gemachten Gerechten,
+**23.** Zur allgemeinen Versammlung und Gemeine der Erstgebohrnen, die im Himmel aufgeschrieben sind, und zu GOtt, der aller Richter ist, und zu den Geistern der vollkommen-gemachten Gerechten,
 
 **24.** Und zu des neuen Testaments Mittler JEsu, und zum Blut der Besprengung, das bessere Dinge redet als Abel.
 
@@ -612,9 +612,9 @@
 
 ### Das XIII. Capitel
 
-*Ermahnungen zur Liebes⸗Uebung; und der Beschluß.*
+*Ermahnungen zur Liebes-Uebung; und der Beschluß.*
 
-**1.** Die Bruder⸗Liebe soll bleiben.
+**1.** Die Bruder-Liebe soll bleiben.
 
 **2.** Der Herbergsamkeit vergesset nicht: dann dadurch haben etliche ohn ihr Wissen Engel beherberget.
 
@@ -622,7 +622,7 @@
 
 **4.** In allen Dingen sey die Ehe in Ehren und das Ehebett unbefleckt. Die Hurer aber und Ehebrecher wird GOtt richten.
 
-**5.** Der Wandel sey ohne Gelt⸗Liebe. Seyt vergnügt mit dem Gegenwärtigen. Denn er selbst hat gesagt: Ich will dich gar nicht lassen; auch gar nicht verlassen!
+**5.** Der Wandel sey ohne Gelt-Liebe. Seyt vergnügt mit dem Gegenwärtigen. Denn er selbst hat gesagt: Ich will dich gar nicht lassen; auch gar nicht verlassen!
 
 **6.** Also daß wir getrost sagen: Der HErr ist mein Helffer, und ich will mich nicht förchten, was mir ein Mensch thun werde!
 
@@ -642,7 +642,7 @@
 
 **14.** Denn wir haben hier keine bleibende Stadt, sondern nach der zukünfftigen trachten wir.
 
-**15.** So lasset uns dann durch ihn GOtt allwege hinaufbringen ein Lob⸗Opffer, das ist, die Frucht der Lippen deren die seinen Namen bekennen.
+**15.** So lasset uns dann durch ihn GOtt allwege hinaufbringen ein Lob-Opffer, das ist, die Frucht der Lippen deren die seinen Namen bekennen.
 
 **16.** Der Gutthätigkeit aber und Gemeinschafft vergesset nicht: dann mit dergleichen Opffern gefällt man GOtt.
 
@@ -680,15 +680,15 @@
 
 **5.** So es aber einem unter euch an Weißheit mangelt, der bitte von GOtt, der allen gibt einfältig, und nicht schmähet: so wird sie ihm gegeben werden.
 
-**6.** Er bitte aber im Glauben und zweiffle nichts. Dann wer da zweifelt, ist gleich einer Meeres⸗Welle, die vom Winde hin und her getrieben und geworffen wird.
+**6.** Er bitte aber im Glauben und zweiffle nichts. Dann wer da zweifelt, ist gleich einer Meeres-Welle, die vom Winde hin und her getrieben und geworffen wird.
 
 **7.** Dann derselbe Mensch meyne nicht, daß er etwas von dem HErrn empfangen werde.
 
-**8.** Ein doppel⸗seelischer Mann ist unbeständig in allen seinen Wegen.
+**8.** Ein doppel-seelischer Mann ist unbeständig in allen seinen Wegen.
 
 **9.** Es rühme sich aber der niedrige Bruder in seiner Höhe:
 
-**10.** Der Reiche aber in seiner Niedrigkeit; weil er wie eine Grases⸗Blume vorbeygehen wird.
+**10.** Der Reiche aber in seiner Niedrigkeit; weil er wie eine Grases-Blume vorbeygehen wird.
 
 **11.** Dann die Sonne ist aufgegangen mit Hitze, und hat das Gras verdorret, und seine Blume ist abgefallen, und die Zierde ihres äusserlichen Ansehens ist verdorben: Also wird auch der Reiche in seinen Wegen verdorren.
 
@@ -708,7 +708,7 @@
 
 **19.** So sey dann, meine geliebte Brüder, ein ieder Mensch geschwind zum Hören, langsam zum Reden, langsam zum Zorn.
 
-**20.** Dann Manns⸗Zorn wircket nicht GOttes Gerechtigkeit.
+**20.** Dann Manns-Zorn wircket nicht GOttes Gerechtigkeit.
 
 **21.** Darum so leget ab alle Unsauberkeit und Ueberfluß der Bosheit, und nehmet in Sanfftmuth an das eingepflantzte Wort, das eure Seelen erretten kan.
 
@@ -738,7 +738,7 @@
 
 **5.** Höret, meine geliebte Brüder; hat nicht GOtt erwählet die Armen dieser Welt, die im Glauben reich sind, und Erben des Königreichs, welches er verheissen hat denen die ihn lieben?
 
-**6.** Ihr aber habt den Armen verunehret. Sinds nicht die Reichen die Gewalt über euch üben, und ziehen euch für die Gerichts⸗stüle?
+**6.** Ihr aber habt den Armen verunehret. Sinds nicht die Reichen die Gewalt über euch üben, und ziehen euch für die Gerichts-stüle?
 
 **7.** Verlästern sie nicht den guten Namen, davon ihr genennet seyt?
 
@@ -794,9 +794,9 @@
 
 **5.** Also auch die Zunge ist ein klein Glied, und rühmt sich groser Dingen. Siehe ein klein Feur was für einen grosen Wald zündets an!
 
-**6.** Ja die Zunge ist auch ein Feur, die Welt der Ungerechtigkeit. Also ist die Zunge unter unsern Gliedern bestellt, die den gantzen Leib beflecket, und das Rad der Geburt in eine Flamme bringt, und von dem tiefen Höllen⸗Ort angeflammet wird.
+**6.** Ja die Zunge ist auch ein Feur, die Welt der Ungerechtigkeit. Also ist die Zunge unter unsern Gliedern bestellt, die den gantzen Leib beflecket, und das Rad der Geburt in eine Flamme bringt, und von dem tiefen Höllen-Ort angeflammet wird.
 
-**7.** Dann alle Natur beydes der wilden Thiere und der Vögel, beydes der kriechenden und der Meer⸗Thiere, wird gezähmet und ist gezähmet durch die menschliche Natur.
+**7.** Dann alle Natur beydes der wilden Thiere und der Vögel, beydes der kriechenden und der Meer-Thiere, wird gezähmet und ist gezähmet durch die menschliche Natur.
 
 **8.** Aber die Zunge kan kein Mensch zähmen, als ein unbändiges Uebel, voll tödliches Giffts.
 
@@ -804,7 +804,7 @@
 
 **10.** Aus eben demselben Mund kommt heraus Segen und Fluch. Es sollten nicht, meine Brüder, diese Dinge also geschehen.
 
-**11.** Quillet auch ein Brunn aus eben demselben Loch Süß⸗ und Bitteres?
+**11.** Quillet auch ein Brunn aus eben demselben Loch Süß- und Bitteres?
 
 **12.** Kan auch, meine Brüder, ein Feigenbaum Oliven bringen, oder ein Weinstock Feigen? Also kan auch kein Brunn saltzig und süß Wasser bringen.
 
@@ -870,11 +870,11 @@
 
 **4.** Siehe der Arbeiter Lohn, die eure Ländereyen abgemähet haben, der von euch abgekürtzet ist, schreyet! und das Rufen derer die geerndet haben ist in die Ohren des HErrn der Heerschaaren eingekommen!
 
-**5.** Ihr habt in zärtlichem Wolleben und in Wollüsten gelebet auf Erden: ihr habt eure Hertzen weydlich genähret als an einem Schlacht⸗Tag.
+**5.** Ihr habt in zärtlichem Wolleben und in Wollüsten gelebet auf Erden: ihr habt eure Hertzen weydlich genähret als an einem Schlacht-Tag.
 
 **6.** Ihr habt verurtheilet und getödtet den Gerechten: Er stellet sich euch nicht entgegen.
 
-**7.** So seyt nun langmüthig, Brüder, bis zur Zukunfft des HErrn. Siehe, der Landmann wartet auf die werthe Frucht der Erden, und ist langmüthig darüber, bis sie empfahe Früh⸗ und Spat⸗Regen.
+**7.** So seyt nun langmüthig, Brüder, bis zur Zukunfft des HErrn. Siehe, der Landmann wartet auf die werthe Frucht der Erden, und ist langmüthig darüber, bis sie empfahe Früh- und Spat-Regen.
 
 **8.** So seyt auch ihr langmüthig, bevestiget eure Hertzen; dann die Zukunfft des HErrn hat sich genahet.
 
@@ -892,7 +892,7 @@
 
 **15.** Und das Gebeht des Glaubens wird den Matten erhalten, und der HErr wird ihn aufrichten: und wann er auch Sünden gethan, werden sie ihm erlassen werden.
 
-**16.** Bekennet einander heraus die Sünden⸗Fälle, und betet für einander, daß ihr gesund werdet. Ein innerlich kräfftiges Gebeht eines Gerechten vermag viel.
+**16.** Bekennet einander heraus die Sünden-Fälle, und betet für einander, daß ihr gesund werdet. Ein innerlich kräfftiges Gebeht eines Gerechten vermag viel.
 
 **17.** Elias war ein Mensch gleiches Leidens wie wir, und er betete hefftig, daß es nicht regnen sollte; und es regnete nicht auf die Erde drey Jahr und sechs Monat.
 
@@ -910,7 +910,7 @@
 
 **1.** Petrus ein Apostel JEsu Christi; den auserwählten Beysassen der Zerstreuung, in Pontus, Galatien, Cappadocien, Asien, und Bithynien:
 
-**2.** Nach der Vor⸗Erkenntniß GOttes des Vaters, in der Heiligung des Geistes, zum Gehorsam und Besprengung des Bluts JEsu Christi. Gnade und Friede werde euch vermanchfaltiget!
+**2.** Nach der Vor-Erkenntniß GOttes des Vaters, in der Heiligung des Geistes, zum Gehorsam und Besprengung des Bluts JEsu Christi. Gnade und Friede werde euch vermanchfaltiget!
 
 **3.** Gesegnet sey der GOtt und Vater unsers HErrn JEsu Christi, der uns nach seiner vielen Barmhertzigkeit wiedergebohren hat zu einer lebendigen Hoffnung durch die Auferstehung JEsu Christi aus den Todten;
 
@@ -944,17 +944,17 @@
 
 **18.** Und wisset, daß ihr nicht mit verderblichen Dingen, Silber oder Gold, erlöset worden aus eurem von den Vätern überlieferten eitelen Wandel;
 
-**19.** Sondern mit dem theur⸗werthen Blut Christi, als eines untadelichen und unbefleckten Lamms;
+**19.** Sondern mit dem theur-werthen Blut Christi, als eines untadelichen und unbefleckten Lamms;
 
-**20.** Der zwar vor⸗erkannt gewesen vor der Welt Grundlegung, aber geoffenbahret worden in den letzten Zeiten, um euert willen,
+**20.** Der zwar vor-erkannt gewesen vor der Welt Grundlegung, aber geoffenbahret worden in den letzten Zeiten, um euert willen,
 
 **21.** Die ihr durch ihn an GOtt glaubet, der ihn aus den Todten auferwecket hat, und ihm Herrlichkeit gegeben, aufdaß euer Glauben und Hoffnung auf GOtt seyn mögte.
 
-**22.** So reiniget eure Seelen im Gehorsam der Wahrheit durch den Geist zu unheuchlerischer Bruder⸗Liebe, und liebet einander aus reinem Hertzen brünstig;
+**22.** So reiniget eure Seelen im Gehorsam der Wahrheit durch den Geist zu unheuchlerischer Bruder-Liebe, und liebet einander aus reinem Hertzen brünstig;
 
 **23.** Als die da wiedergebohren sind, nicht aus verderblichem, sondern unverderblichem Samen, nämlich durchs lebendige und in Ewigkeit bleibende Wort GOttes.
 
-**24.** Denn alles Fleisch ist wie Gras, und alle Herrlichkeit des Menschen wie eine Grases⸗Blume. Das Gras ist verdorret, und seine Blume ist abgefallen.
+**24.** Denn alles Fleisch ist wie Gras, und alle Herrlichkeit des Menschen wie eine Grases-Blume. Das Gras ist verdorret, und seine Blume ist abgefallen.
 
 **25.** Aber das Wort des HErrn bleibet in Ewigkeit. Diß aber ist das Wort, das an euch verkündiget ist.
 
@@ -964,13 +964,13 @@
 
 **1.** So leget nun ab alle Bosheit und allen Betrug, und die Heucheleyen und Beneidungen und alle Verleumdungen;
 
-**2.** Und als ietzt⸗gebohrne Kindlein habt ein Verlangen nach der vernünfftigen unverfälschten Milch, aufdaß ihr durch dieselbe wachsen möget:
+**2.** Und als ietzt-gebohrne Kindlein habt ein Verlangen nach der vernünfftigen unverfälschten Milch, aufdaß ihr durch dieselbe wachsen möget:
 
 **3.** So ihr anderst geschmäcket habt, daß der HErr milde ist.
 
 **4.** Zu welchem so ihr hinzugehet, als zum lebendigen Stein, der von den Menschen zwar verworffen, aber bey GOtt auserwählt und sehr werth ist;
 
-**5.** So werdet ihr auch selbst als lebendige Steine auferbauet, zu einem geistlichen Hause, zu einem heiligen Priesterthum, zu opffern geistliche Schlacht⸗opffer, die GOtt sehr angenehm sind durch JEsum Christum.
+**5.** So werdet ihr auch selbst als lebendige Steine auferbauet, zu einem geistlichen Hause, zu einem heiligen Priesterthum, zu opffern geistliche Schlacht-opffer, die GOtt sehr angenehm sind durch JEsum Christum.
 
 **6.** Darum ist auch in der Schrifft enthalten: Siehe ich lege in Sion einen äussersten Eckstein, der auserwählt und sehr kostbar ist: und wer an ihn glaubet, der wird nicht zu schanden werden.
 
@@ -996,7 +996,7 @@
 
 **17.** Habt iederman werth. Liebet die Brüderschafft. Förchtet GOtt. Ehret den König.
 
-**18.** Ihr Haus⸗Diener unterwerffet euch mit aller Furcht den Herren, nicht allein den gütigen und gelinden, sondern auch den krummen.
+**18.** Ihr Haus-Diener unterwerffet euch mit aller Furcht den Herren, nicht allein den gütigen und gelinden, sondern auch den krummen.
 
 **19.** Denn das ist Gnade, wenn iemand um des Gewissens willen zu GOtt Betrübnissen erdultet, und unrecht leidet.
 
@@ -1014,13 +1014,13 @@
 
 ### Das III. Capitel
 
-*Der rechte Weiber⸗Schmuck. Die rechte Glückseligkeit: Kan auch im Leiden erhalten werden. Christi Lebens⸗Früchten, bis unter die Erde reichend.*
+*Der rechte Weiber-Schmuck. Die rechte Glückseligkeit: Kan auch im Leiden erhalten werden. Christi Lebens-Früchten, bis unter die Erde reichend.*
 
 **1.** Desgleichen ihr Weiber unterwerffet euch euren eigenen Männern, aufdaß auch, so einige dem Wort ungehorsam sind, sie durch der Weiber Wandel ohne Wort mögen gewonnen werden;
 
 **2.** Wann sie ansehen euren reinen Wandel in der Furcht.
 
-**3.** Deren Schmuck nicht soll auswendig seyn, mit Haar⸗flechten und Umlegung der Gold⸗Geschmeide, oder Kleider⸗Anziehen:
+**3.** Deren Schmuck nicht soll auswendig seyn, mit Haar-flechten und Umlegung der Gold-Geschmeide, oder Kleider-Anziehen:
 
 **4.** Sondern der verborgene Mensch des Hertzens, in dem Unverderblichen des sanfften und stillen Geistes: das ist sehr köstlich in GOttes Augen.
 
@@ -1030,7 +1030,7 @@
 
 **7.** Desgleichen ihr Männer, wohnet bey ihnen nach der Erkenntniß, und ertheilet dem Weiblichen als einem schwächern Gefaß Ehre, als die auch Miterben sind der Gnade des Lebens, aufdaß eure Gebehte nicht aufgehalten werden.
 
-**8.** Endlich aber seyt alle gleiches Sinnes, mitleidig, Brüder⸗liebend, voll hertzlicher Liebe, freundlich.
+**8.** Endlich aber seyt alle gleiches Sinnes, mitleidig, Brüder-liebend, voll hertzlicher Liebe, freundlich.
 
 **9.** Und vergeltet nicht Böses mit Bösem, oder Schmähwort mit Schmähwort: Im Gegentheil aber segnet, und wisset, daß ihr dazu berufen seyt, aufdaß ihr den Segen ererben möget.
 
@@ -1056,7 +1056,7 @@
 
 **20.** Die ehmals ungehorsam waren, da GOttes Langmüthigkeit einmal wartete in den Tagen Noä, als der Kasten zubereitet wurde, in welchem wenige, das ist, acht Seelen, gäntzlich erhalten worden durchs Wasser.
 
-**21.** Dessen Gegenbild auch uns nun erhält, nämlich die Taufe, (nicht die da ist eine Ablegung des Fleisches⸗Unflats, sondern eine Anorderung eines guten Gewissens an GOtt,) durch die Auferstehung JEsu Christi;
+**21.** Dessen Gegenbild auch uns nun erhält, nämlich die Taufe, (nicht die da ist eine Ablegung des Fleisches-Unflats, sondern eine Anorderung eines guten Gewissens an GOtt,) durch die Auferstehung JEsu Christi;
 
 **22.** Welcher ist an der Rechten GOttes, nachdem er in den Himmel hingegangen, da ihm die Engel und Gewalten und Kräfften unterworffen sind
 
@@ -1068,7 +1068,7 @@
 
 **2.** Daß er nicht mehr der Menschen Begierden, sondern dem Willen GOttes, die übrige Zeit im Fleisch lebe.
 
-**3.** Dann es soll uns die vorbeygegangene Lebens⸗Zeit genug seyn, daß wir der Heyden Willen vollbracht haben, und dahingegangen in Ueppigkeiten, Begierden, Wein⸗Schwelgereyen, Fressereyen, Säuffereyen, und ungerechten Abgöttereyen.
+**3.** Dann es soll uns die vorbeygegangene Lebens-Zeit genug seyn, daß wir der Heyden Willen vollbracht haben, und dahingegangen in Ueppigkeiten, Begierden, Wein-Schwelgereyen, Fressereyen, Säuffereyen, und ungerechten Abgöttereyen.
 
 **4.** Das befremdet sie, wann ihr nicht mitlaufft in eben dieselbe Ausgelassenheit der Schlemmerey, und lästern.
 
@@ -1082,7 +1082,7 @@
 
 **9.** Seyt herbergsam unter einander ohne Murren.
 
-**10.** Wie ein ieglicher eine Gnaden⸗Gabe empfangen hat, so bedienet dieselbe gegen einander, als gute Haushalter der mancherley Gnade GOttes.
+**10.** Wie ein ieglicher eine Gnaden-Gabe empfangen hat, so bedienet dieselbe gegen einander, als gute Haushalter der mancherley Gnade GOttes.
 
 **11.** So iemand redet, daß es seyen Aussprüche GOttes. So iemand dienet, daß es geschehe aus Vermögen, das GOtt darreichet: aufdaß GOtt in allen Stücken verherrlichet werde durch JEsum Christum; welchem ist die Herrlichkeit und die Stärcke, in die Ewigkeiten der Ewigkeiten. Amen.
 
@@ -1104,15 +1104,15 @@
 
 ### Das V. Capitel
 
-*Amts⸗Pflichten der Eltesten und Seelen⸗Hirten: Allgemeine Christen⸗Pflichten: Der Beschluß.*
+*Amts-Pflichten der Eltesten und Seelen-Hirten: Allgemeine Christen-Pflichten: Der Beschluß.*
 
-**1.** Die Eltesten, die unter euch sind, ermahne ich, der ich ein Mit⸗Eltester bin und ein Zeuge der Leiden Christi, und auch ein Mitgenoß der Herrlichkeit, die künfftig offenbahret werden soll:
+**1.** Die Eltesten, die unter euch sind, ermahne ich, der ich ein Mit-Eltester bin und ein Zeuge der Leiden Christi, und auch ein Mitgenoß der Herrlichkeit, die künfftig offenbahret werden soll:
 
 **2.** Führet als Hirten die Heerde GOttes die unter euch ist, und haltet Aufsicht, nicht gezwungen, sondern williglich, noch um schändlichen Gewinns willen, sondern aus geneigtem Gemüth;
 
 **3.** Noch als solche die die durchs Loos zugefallene Erbtheile beherrschen, sondern werdet Fürbilder der Heerde:
 
-**4.** So werdet ihr, wann der Ertz⸗Hirt wird offenbahret werden, die unverwelckliche Crone der Herrlichkeit darvontragen.
+**4.** So werdet ihr, wann der Ertz-Hirt wird offenbahret werden, die unverwelckliche Crone der Herrlichkeit darvontragen.
 
 **5.** Desgleichen ihr Junge unterwerffet euch den Alten. Allesamt aber unterwerffe sich einer dem andern, und ziehet innerlich die Demuth an: dieweil GOtt den Hoffärtigen sich entgegenstellet, den Niedrigen aber Gnade giebet.
 
@@ -1120,7 +1120,7 @@
 
 **7.** Alle eure Sorge werffet auf ihn; dann er sorget für euch.
 
-**8.** Seyt nüchtern! seyt wachsam! dieweil euer Widersacher, der Teufel, als ein brüllender Löw, umher⸗wandelt, und suchet wen er verschlingen möge.
+**8.** Seyt nüchtern! seyt wachsam! dieweil euer Widersacher, der Teufel, als ein brüllender Löw, umher-wandelt, und suchet wen er verschlingen möge.
 
 **9.** Dem widerstehet vest im Glauben, und wisset, daß eben dieselben Leiden an eurer Brüderschafft, die in der Welt ist, vollbracht werden.
 
@@ -1140,19 +1140,19 @@
 
 *Zeige deinen Glauben in christlichen Tugenden. Verklärung Christi auf dem Berg. Haben wir die nicht gesehen, so haben wir doch das Wort, welches noch mehr ist.*
 
-**1.** Symeon Petrus, ein Knecht und Apostel JEsu Christi, denen die mit uns einen gleich⸗werthen Glauben erlangt haben in der Gerechtigkeit unsers GOttes und Heylandes JEsu Christi.
+**1.** Symeon Petrus, ein Knecht und Apostel JEsu Christi, denen die mit uns einen gleich-werthen Glauben erlangt haben in der Gerechtigkeit unsers GOttes und Heylandes JEsu Christi.
 
 **2.** Gnade und Friede werde euch vermanchfaltiget, in innerer Erkenntniß GOttes und JEsu unsers HErrn!
 
 **3.** Wie uns seine göttliche Krafft alles, was zum Leben und Gottseligkeit gehöret, geschencket hat, durch die innere Erkenntniß deß der uns berufen hat durch Herrlichkeit und Tugend;
 
-**4.** Durch welche uns die grösesten und theurwerthen Verheissungen geschencket sind, aufdaß ihr durch dieselbe göttlicher Natur theilhafftig werden mögtet, wenn ihr entflohen dem Verderben das durch die Lust⸗Begierde in der Welt ist.
+**4.** Durch welche uns die grösesten und theurwerthen Verheissungen geschencket sind, aufdaß ihr durch dieselbe göttlicher Natur theilhafftig werden mögtet, wenn ihr entflohen dem Verderben das durch die Lust-Begierde in der Welt ist.
 
 **5.** Und eben darum so wendet auch allen Fleiß an, und reichet dar in eurem Glauben die Tugend, in der Tugend aber die Erkenntniß;
 
 **6.** In der Erkenntniß aber die Enthaltung, in der Enthaltung aber die ausharrende Gedult, und in der Gedult die Gottseligkeit;
 
-**7.** In der Gottseligkeit aber die Bruder⸗Liebe, und in der Bruder⸗Liebe die Liebe.
+**7.** In der Gottseligkeit aber die Bruder-Liebe, und in der Bruder-Liebe die Liebe.
 
 **8.** Dann wann diese Stücke bey euch sind und reichlich sich hervorthun, so stellen sie euch nicht müssig noch unfruchtbar dar zur innern Erkenntniß unsers HErrn JEsu Christi.
 
@@ -1186,7 +1186,7 @@
 
 *Von der verfallenen Kirch und ihren Vorstehern, der letzten Zeit insonderheit.*
 
-**1.** Es waren aber auch falsche Profeten im Volck, wie auch unter euch seyn werden falsche Lehrer, die neben⸗einführen werden Secten des Verderbens, und verläugnen den HErrn der sie erkaufft hat, und führen über sich selbst ein geschwindes Verderben.
+**1.** Es waren aber auch falsche Profeten im Volck, wie auch unter euch seyn werden falsche Lehrer, die neben-einführen werden Secten des Verderbens, und verläugnen den HErrn der sie erkaufft hat, und führen über sich selbst ein geschwindes Verderben.
 
 **2.** Und viele werden ihren Verderbnissen nachfolgen, durch welche der Weg der Wahrheit wird verlästert werden:
 
@@ -1210,17 +1210,17 @@
 
 **12.** Diese aber, als unvernünfftige natürliche Thiere, die zum Fang und Verderben gebohren sind, lästern Dinge in welchen sie unwissend sind, und werden sich in ihrem Verderben gäntzlich verderben,
 
-**13.** Und den Lohn der Ungerechtigkeit darvontragen. Sie achten das tägliche Zärtel⸗Leben für Wollust; sind Schandflecken und Tadeler, die sich mästen in ihren Betrügereyen, wann sie mit euch zechen:
+**13.** Und den Lohn der Ungerechtigkeit darvontragen. Sie achten das tägliche Zärtel-Leben für Wollust; sind Schandflecken und Tadeler, die sich mästen in ihren Betrügereyen, wann sie mit euch zechen:
 
 **14.** Haben Augen voll Ehebruchs, und die von der Sünde nicht aufhören, locken unbevestigte Seelen, haben ein Hertz geübt in Geitzigkeiten, sind Kinder des Fluchs:
 
 **15.** Die den richtigen Weg verlassen und sich verirret haben, und nachgefolget sind dem Weg Balaams, des Sohns Bosor, welcher den Lohn der Ungerechtigkeit liebete;
 
-**16.** Hatte aber eine Bestrafung seiner eigenen Uebertretung: Ein sprachloses unterm Joch seyendes Thier redete mit einer Menschen⸗Stimme, und wehrete der Tohrheit des Profeten.
+**16.** Hatte aber eine Bestrafung seiner eigenen Uebertretung: Ein sprachloses unterm Joch seyendes Thier redete mit einer Menschen-Stimme, und wehrete der Tohrheit des Profeten.
 
 **17.** Diese sind Brunnen ohne Wasser, Wolcken vom Windwirbel getrieben, denen die Dunckelheit der Finsterniß in Ewigkeit behalten ist.
 
-**18.** Dann indem sie hoch aufgeschwollene eitele Worte reden, so locken sie mit Fleisches⸗Begierden, mit Geilheiten, diejenigen so denen die im Irrthum wandelten wahrhafftig entflohen waren,
+**18.** Dann indem sie hoch aufgeschwollene eitele Worte reden, so locken sie mit Fleisches-Begierden, mit Geilheiten, diejenigen so denen die im Irrthum wandelten wahrhafftig entflohen waren,
 
 **19.** Und verheissen ihnen Freyheit, da sie selbst Knechte des Verderbens sind. Dann von welchem iemand überwunden ist, dessen Knecht ist er auch worden.
 
@@ -1250,7 +1250,7 @@
 
 **8.** Diß einige aber sey euch unverborgen, ihr Geliebte, daß ein Tag bey dem HErrn ist wie tausend Jahre, und tausend Jahre wie ein Tag.
 
-**9.** Der HErr verzeucht nicht die Verheissung, wie es etliche für einen Verzug achten: sondern er ist langmüthig gegen uns, und will nicht daß einige verlohren werden, sondern daß alle zur Sinnes⸗Aenderung gelangen mögen.
+**9.** Der HErr verzeucht nicht die Verheissung, wie es etliche für einen Verzug achten: sondern er ist langmüthig gegen uns, und will nicht daß einige verlohren werden, sondern daß alle zur Sinnes-Aenderung gelangen mögen.
 
 **10.** Es wird aber des HErrn Tag kommen wie ein Dieb in der Nacht, an welchem die Himmel mit einem Geräusch werden vorbeygehen, die Elementen aber werden von Hitze angezündet und aufgelöset werden, und die Erde und die Wercke die darauf sind werden verbrennen.
 
@@ -1266,7 +1266,7 @@
 
 **16.** Wie auch in allen Briefen, wann er in denselben von diesen Dingen redet. Unter welchen etliche Stücke schwer zu verstehen sind, welche die Ungelehrigen und Unbevestigten verdrähen, wie auch die übrige Schrifften, zu ihrem eigenen Verderben.
 
-**17.** Weil ihr dann, Geliebte, das zuvor wisset, so verwahret euch, daß ihr nicht durch den Irrthum der Gesetz⸗losen mit hingeruckt werdet, und aus eurer eigenen Bevestigung verfallet.
+**17.** Weil ihr dann, Geliebte, das zuvor wisset, so verwahret euch, daß ihr nicht durch den Irrthum der Gesetz-losen mit hingeruckt werdet, und aus eurer eigenen Bevestigung verfallet.
 
 **18.** Wachset aber in der Gnade und Erkenntniß unsers HErrn und Heylandes JEsu Christi. Demselben sey die Herrlichkeit, beydes nun und auf den Tag der Ewigkeit. Amen.
 
@@ -1334,7 +1334,7 @@
 
 **17.** Und die Welt gehet vorbey, und ihre Begierde. Wer aber den Willen GOttes thut, der bleibet in Ewigkeit.
 
-**18.** Kindlein, es ist die letzte Stunde: und wie ihr gehöret habt, der Wider⸗Christ kommt; ja nun sind viel Wider⸗Christen worden: daher wir erkennen, daß die letzte Stunde sey.
+**18.** Kindlein, es ist die letzte Stunde: und wie ihr gehöret habt, der Wider-Christ kommt; ja nun sind viel Wider-Christen worden: daher wir erkennen, daß die letzte Stunde sey.
 
 **19.** Sie sind aus uns ausgegangen, aber sie waren nicht aus uns: dann so sie aus uns gewesen wären, so würden sie ie bey uns geblieben seyn; sondern aufdaß sie offenbar würden, daß sie nicht alle aus uns sind.
 
@@ -1342,7 +1342,7 @@
 
 **21.** Nicht hab ich euch geschrieben, weil ihr die Wahrheit nicht wisset, sondern weil ihr sie wisset, und daß keine Lügen aus der Wahrheit sey.
 
-**22.** Wer ist der Lügner, als der da läugnet, daß JEsus nicht der Christ sey? Dieser ist der Wider⸗Christ, der den Vater und den Sohn verläugnet.
+**22.** Wer ist der Lügner, als der da läugnet, daß JEsus nicht der Christ sey? Dieser ist der Wider-Christ, der den Vater und den Sohn verläugnet.
 
 **23.** Ein ieder der den Sohn verläugnet, der hat auch den Vater nicht.
 
@@ -1390,7 +1390,7 @@
 
 **14.** Wir wissen, daß wir aus dem Tod ins Leben hinübergegangen, dieweil wir die Brüder lieben. Wer den Bruder nicht liebet, der bleibet im Tod.
 
-**15.** Ein ieder der seinen Bruder hasset, der ist ein Menschen⸗Mörder: und ihr wisset, daß kein Menschen⸗Mörder das ewige Leben in sich bleibend hat.
+**15.** Ein ieder der seinen Bruder hasset, der ist ein Menschen-Mörder: und ihr wisset, daß kein Menschen-Mörder das ewige Leben in sich bleibend hat.
 
 **16.** Hierin erkennen wir die Liebe, daß derselbe sein Leben für uns dargeleget hat; und wir sind schuldig für die Brüder das Leben darzulegen.
 
@@ -1418,7 +1418,7 @@
 
 **2.** Hierin erkennet den Geist GOttes: Ein ieder Geist, der da bekennet JEsum Christum, der im Fleisch gekommen, der ist aus GOtt.
 
-**3.** Und ein ieder Geist, der nicht bekennet JEsum Christum, der im Fleisch gekommen, der ist nicht aus GOtt. Und diß ist der Geist des Wider⸗Christs, von dem ihr gehöret habt daß er komme; ja nun ist er schon in der Welt.
+**3.** Und ein ieder Geist, der nicht bekennet JEsum Christum, der im Fleisch gekommen, der ist nicht aus GOtt. Und diß ist der Geist des Wider-Christs, von dem ihr gehöret habt daß er komme; ja nun ist er schon in der Welt.
 
 **4.** Kindlein ihr seyt aus GOtt, und habt dieselben überwunden: dann der in euch ist gröser als der in der Welt ist.
 
@@ -1520,7 +1520,7 @@
 
 **6.** Und diß ist die Liebe, daß wir wandeln nach seinen Geboten. Diß ist das Gebot, wie ihr von Anfang gehöret habt, daß ihr in derselben wandelt.
 
-**7.** Dann es sind viel Verführer in die Welt hereingekommen, die nicht bekennen JEsum Christum, der im Fleisch kommt. Dieser ist der Verführer und der Wider⸗Christ.
+**7.** Dann es sind viel Verführer in die Welt hereingekommen, die nicht bekennen JEsum Christum, der im Fleisch kommt. Dieser ist der Verführer und der Wider-Christ.
 
 **8.** Sehet auf euch selbst, daß wir nicht verliehren, was wir gearbeitet haben, sondern vollen Lohn empfahen.
 
@@ -1592,13 +1592,13 @@
 
 **8.** Desselben gleichen thun ebenwol auch diese, die da träumen: das Fleisch beflecken sie, die Herrschafft aber verwerffen, und die Herrlichkeiten lästern sie.
 
-**9.** Der Engel⸗Fürst Michael aber, da er mit dem Teufel rechtete und vom Leib Mosis sich besprach, erkühnte sich nicht ein Urtheil der Lästerung über ihn zu bringen, sondern sprach: Der HErr bestrafe dich!
+**9.** Der Engel-Fürst Michael aber, da er mit dem Teufel rechtete und vom Leib Mosis sich besprach, erkühnte sich nicht ein Urtheil der Lästerung über ihn zu bringen, sondern sprach: Der HErr bestrafe dich!
 
 **10.** Diese aber lästern, was sie nicht einmal wissen. Wovon sie aber natürlich, wie die unvernünfftigen Thiere, Wissenschafft haben, darin verderben sie sich.
 
 **11.** Wehe ihnen! dieweil sie auf dem Weg Cains dahin gegangen, und durch Irrthum des Lohns Balaams dahin gerissen worden, und durch die Widersprechung des Korä verlohren gegangen.
 
-**12.** Diese sind Schandflecken in euren Liebes⸗Mahlen, wann sie mit zur Mahlzeit sind, und weyden sich selbst ohne Scheu. Sie sind wasserlose Wolcken, die von Winden umgetrieben werden, kahle wurmstichige Bäume, die unfruchtbar, zweymal erstorben, und ausgewurtzelt;
+**12.** Diese sind Schandflecken in euren Liebes-Mahlen, wann sie mit zur Mahlzeit sind, und weyden sich selbst ohne Scheu. Sie sind wasserlose Wolcken, die von Winden umgetrieben werden, kahle wurmstichige Bäume, die unfruchtbar, zweymal erstorben, und ausgewurtzelt;
 
 **13.** Wilde Wellen des Meers, die ihre eigene Schanden von sich schäumen, Irrsterne, denen das Dunckele der Finsterniß in die Ewigkeit behalten ist.
 
@@ -1702,7 +1702,7 @@
 
 **13.** Ich weiß deine Wercke, und wo du wohnest, da der Thron des Satans ist, und haltest vest an meinem Namen, und hast meinen Glauben nicht verläugnet, auch in den Tagen in welchen Antipas mein getreuer Zeuge war, der bey euch getödtet ist, alwo der Satan wohnet.
 
-**14.** Aber ich habe was weniges wider dich, daß du daselbsten hast, die an der Lehre Balaams vest halten, welcher durch den Balack lehrete ein Aergerniß legen vor die Augen der Kinder Israel, um Götzen⸗Opffer zu essen und zu huren.
+**14.** Aber ich habe was weniges wider dich, daß du daselbsten hast, die an der Lehre Balaams vest halten, welcher durch den Balack lehrete ein Aergerniß legen vor die Augen der Kinder Israel, um Götzen-Opffer zu essen und zu huren.
 
 **15.** Also hast du auch, die an der Lehre der Nicolaiten vest halten: Das hasse ich.
 
@@ -1714,7 +1714,7 @@
 
 **19.** Ich weiß deine Wercke und die Liebe und den Dienst und den Glauben und deine ausharrende Gedult, und deine Wercke, und daß der letzten mehr sind dann der ersten.
 
-**20.** Aber ich habe einige wenige Stücke wider dich, daß du lässest das Weib Jesabel, die da sagt, sie sey eine Profetin, lehren und meine Knechte verführen, um zu huren und Götzen⸗Opffer zu essen.
+**20.** Aber ich habe einige wenige Stücke wider dich, daß du lässest das Weib Jesabel, die da sagt, sie sey eine Profetin, lehren und meine Knechte verführen, um zu huren und Götzen-Opffer zu essen.
 
 **21.** Und ich habe ihr Zeit gegeben, daß sie ihren Sinn ändern mögte von ihrer Hurerey; und sie hat ihren Sinn nicht geändert
 
@@ -1790,7 +1790,7 @@
 
 **2.** Und alsobald war ich im Geist: und siehe ein Thron ward gesetzet im Himmel, und auf dem Thron saß einer.
 
-**3.** Und der da saß, war im Ansehen gleich einem Jaspis⸗ und Sardis⸗Stein: und war ein Regenbogen rings um den Thron, im Ansehen gleich einem Smaragd.
+**3.** Und der da saß, war im Ansehen gleich einem Jaspis- und Sardis-Stein: und war ein Regenbogen rings um den Thron, im Ansehen gleich einem Smaragd.
 
 **4.** Und rings um den Thron waren vier und zwantzig Thronen, und auf den Thronen sahe ich die vier und zwantzig Eltesten sitzen, mit weissen Kleidern angethan, und sie hatten auf ihren Häuptern göldene Cronen:
 
@@ -1832,7 +1832,7 @@
 
 **10.** Und hast uns unserm GOtt zu Königen und Priestern gemacht, daß wir sollen als Könige regiren auf der Erden.
 
-**11.** Und ich sahe, und hörte eine Stimme vieler Engeln rings um den Thron und um die lebendige Dinge, und um die Eltesten, und ihre Zahl war hundert⸗tausendmal hundert tausend und viel tausendmal tausend;
+**11.** Und ich sahe, und hörte eine Stimme vieler Engeln rings um den Thron und um die lebendige Dinge, und um die Eltesten, und ihre Zahl war hundert-tausendmal hundert tausend und viel tausendmal tausend;
 
 **12.** Die sprachen mit groser Stimme: Das Lämmlein, das geschlachtet ist, ist würdig zu empfangen die Krafft und Reichthum, und Weißheit und Stärcke, und Ehre und Herrlichkeit, und Benedeyung.
 
@@ -1844,7 +1844,7 @@
 
 *6 von den 7 Sigeln kommen hier zur Eröffnung.*
 
-**1.** Und ich sahe, daß das Lämmlein das erste von den Sigeln eröffnete: und ich hörete eines von den vier lebendigen Dingen sagen, wie eine Donner⸗stimme: Komm und sehe!
+**1.** Und ich sahe, daß das Lämmlein das erste von den Sigeln eröffnete: und ich hörete eines von den vier lebendigen Dingen sagen, wie eine Donner-stimme: Komm und sehe!
 
 **2.** Und ich sahe, und siehe ein weisses Pferd; und der darauf saß, hatte einen Bogen, und ihm wurde eine Crone gegeben, und er gieng aus als ein Ueberwinder und daß er überwinden mögte.
 
@@ -1890,13 +1890,13 @@
 
 **4.** Und ich hörete die Zahl der Versigelten: es waren hundert und vier und viertzig tausend Versigelte aus allen Stämmen der Kinder Israel.
 
-**5.** Aus dem Stamm Juda zwölff⸗tausend Versigelte; aus dem Stamm Ruben zwölff⸗tausend Versigelte; aus dem Stamm Gad zwölff⸗tausend Versigelte:
+**5.** Aus dem Stamm Juda zwölff-tausend Versigelte; aus dem Stamm Ruben zwölff-tausend Versigelte; aus dem Stamm Gad zwölff-tausend Versigelte:
 
-**6.** Aus dem Stamm Aser zwölff⸗tausend Versigelte; aus dem Stamm Nefthalim zwölff⸗tausend Versigelte; aus dem Stamm Manasse zwölff⸗tausend Versigelte:
+**6.** Aus dem Stamm Aser zwölff-tausend Versigelte; aus dem Stamm Nefthalim zwölff-tausend Versigelte; aus dem Stamm Manasse zwölff-tausend Versigelte:
 
-**7.** Aus dem Stamm Simeon zwölff⸗tausend Versigelte; aus dem Stamm Levi zwölff⸗tausend Versigelte; aus dem Stamm Isaschar zwölff⸗tausend Versigelte:
+**7.** Aus dem Stamm Simeon zwölff-tausend Versigelte; aus dem Stamm Levi zwölff-tausend Versigelte; aus dem Stamm Isaschar zwölff-tausend Versigelte:
 
-**8.** Aus dem Stamm Zabulon zwölff⸗tausend Versigelte; aus dem Stamm Josef zwölff⸗tausend Versigelte: aus dem Stamm Benjamin zwölff⸗tausend Versigelte.
+**8.** Aus dem Stamm Zabulon zwölff-tausend Versigelte; aus dem Stamm Josef zwölff-tausend Versigelte: aus dem Stamm Benjamin zwölff-tausend Versigelte.
 
 **9.** Darnach sahe ich, und siehe eine grose Menge die niemand zählen konte, aus allen Geschlechten und Stämmen und Völckern und Sprachen, die stunden vor dem Thron und vor dem Lamm, angethan mit langen weissen Röcken, und Palmzweige in ihren Händen,
 
@@ -1928,7 +1928,7 @@
 
 **4.** Und der Rauch des Rauchwercks stieg auf mit den Gebehten der Heiligen, aus der Hand des Engels, vors Angesicht GOttes.
 
-**5.** Und der Engel nahm das Weihrauch⸗Faß, und füllete es von dem Feur des Altars, und warffs auf die Erde: und es geschahen Stimmen und Donner und Blitzen und eine Bewegung.
+**5.** Und der Engel nahm das Weihrauch-Faß, und füllete es von dem Feur des Altars, und warffs auf die Erde: und es geschahen Stimmen und Donner und Blitzen und eine Bewegung.
 
 **6.** Und die sieben Engel, die die sieben Posaunen hatten, bereiteten sich, daß sie posauneten.
 
@@ -1944,7 +1944,7 @@
 
 **12.** Und der vierte Engel posaunete, und es ward geschlagen das dritte Theil der Sonne, und das dritte Theil des Monds, und das dritte Theil der Sternen, daß ihr drittes Theil verfinstert wurde, und der Tag sein drittes Theil nicht schien, und die Nacht deßgleichen.
 
-**13.** Und ich sahe und hörte einen Engel flügen im Mittel⸗Himmel, der sprach mit groser Stimme: Weh weh weh denen die auf der Erden wohnen, von den übrigen Stimmen der Posaune der drey Engel, die noch posaunen werden!
+**13.** Und ich sahe und hörte einen Engel flügen im Mittel-Himmel, der sprach mit groser Stimme: Weh weh weh denen die auf der Erden wohnen, von den übrigen Stimmen der Posaune der drey Engel, die noch posaunen werden!
 
 ### Das IX. Capitel
 
@@ -1962,11 +1962,11 @@
 
 **6.** Und in denselbigen Tagen werden die Menschen den Tod suchen, und werden ihn nicht finden: und sie werden begehren zu sterben, und der Tod wird von ihnen fliehen.
 
-**7.** Und die Gestalten der Heuschrecken sind gleich den zum Krieg bereiteten Pferden, und auf ihren Häuptern wie Cronen, dem Gold gleich, und ihre Angesichter wie Menschen⸗Angesichter.
+**7.** Und die Gestalten der Heuschrecken sind gleich den zum Krieg bereiteten Pferden, und auf ihren Häuptern wie Cronen, dem Gold gleich, und ihre Angesichter wie Menschen-Angesichter.
 
-**8.** Und sie hatten Haare wie Weiber⸗Haare, und ihre Zähne waren wie der Löwen.
+**8.** Und sie hatten Haare wie Weiber-Haare, und ihre Zähne waren wie der Löwen.
 
-**9.** Und sie hatten Brust⸗harnische wie eiserne Harnische, und die Stimme ihrer Flügel war wie das Rasseln der Wagen, wann viele Pferde zum Krieg laufen.
+**9.** Und sie hatten Brust-harnische wie eiserne Harnische, und die Stimme ihrer Flügel war wie das Rasseln der Wagen, wann viele Pferde zum Krieg laufen.
 
 **10.** Und sie haben Schwäntze gleich den Scorpionen, und es waren Stacheln in ihren Schwäntzen: und ihre Gewalt war, die Menschen fünff Monat lang zu beleydigen.
 
@@ -1980,9 +1980,9 @@
 
 **15.** Und die vier Engel wurden losgemacht, die bereit waren auf die Stunde und Tag und Monat und Jahr, daß sie tödteten das dritte Theil der Menschen.
 
-**16.** Und die Zahl der Kriegs⸗Heere zu Pferd war zweyhundert tausendmal tausend; und ich hörete ihre Zahl.
+**16.** Und die Zahl der Kriegs-Heere zu Pferd war zweyhundert tausendmal tausend; und ich hörete ihre Zahl.
 
-**17.** Auch sahe ich also die Pferde in dem Gesicht, und die darauf sassen, und feurige und hyacinthene und schwefelichte Brust⸗harnische hatten: und die Häupter der Pferde waren wie Löwen⸗Häupter, und aus ihren Mäulern gieng heraus Feur und Rauch und Schwefel.
+**17.** Auch sahe ich also die Pferde in dem Gesicht, und die darauf sassen, und feurige und hyacinthene und schwefelichte Brust-harnische hatten: und die Häupter der Pferde waren wie Löwen-Häupter, und aus ihren Mäulern gieng heraus Feur und Rauch und Schwefel.
 
 **18.** Von diesen dreyen ward ertödtet das dritte Theil der Menschen; nämlich von dem Feur, und von dem Rauch, und von dem Schwefel, so aus ihren Mäulern herausgieng.
 
@@ -1996,7 +1996,7 @@
 
 *Ein Trost vor die treuen Seelen, daß sie es ausstehen können.*
 
-**1.** Und ich sahe einen andern starcken Engel aus dem Himmel herabsteigen, der war mit einer Wolcke umkleidet, und ein Regenbogen war auf seinem Haupt, und sein Angesicht war wie die Sonne, und seine Füsse wie Feur⸗Säulen.
+**1.** Und ich sahe einen andern starcken Engel aus dem Himmel herabsteigen, der war mit einer Wolcke umkleidet, und ein Regenbogen war auf seinem Haupt, und sein Angesicht war wie die Sonne, und seine Füsse wie Feur-Säulen.
 
 **2.** Und er hatte in seiner Hand ein geöffnetes Büchlein, und setzte seinen rechten Fuß auf das Meer, den lincken aber auf die Erde.
 
@@ -2022,9 +2022,9 @@
 
 *Die Anstalt zur 7den Posaune, und die Posaune selbst.*
 
-**1.** Und es ward mir ein Rohrstab gegeben gleich einer Meß⸗Ruthen, und der Engel stund und sprach: Stehe auf, und messe den Tempel GOttes und den Altar, und die darin anbeten.
+**1.** Und es ward mir ein Rohrstab gegeben gleich einer Meß-Ruthen, und der Engel stund und sprach: Stehe auf, und messe den Tempel GOttes und den Altar, und die darin anbeten.
 
-**2.** Und den äussern Vor⸗hoff des Tempels wirff hinaus, und messe ihn nicht, dieweil er den Heyden gegeben ist; und sie werden die heilige Stadt zertreten zwey und viertzig Monat.
+**2.** Und den äussern Vor-hoff des Tempels wirff hinaus, und messe ihn nicht, dieweil er den Heyden gegeben ist; und sie werden die heilige Stadt zertreten zwey und viertzig Monat.
 
 **3.** Und ich will meinen zween Zeugen geben, daß sie weissagen sollen tausend zweyhundert und sechzig Tage, mit Säcken angethan.
 
@@ -2066,7 +2066,7 @@
 
 **1.** Und es erschien ein gros Zeichen im Himmel! Ein Weib mit der Sonne umkleidet, und der Mond unter ihren Füssen, und auf ihrem Haupt eine Crone von zwölff Sternen.
 
-**2.** Und sie war schwanger und schrye, als sie Geburt⸗schmertzen und Pein hatte zu gebähren.
+**2.** Und sie war schwanger und schrye, als sie Geburt-schmertzen und Pein hatte zu gebähren.
 
 **3.** Und es erschien ein ander Zeichen im Himmel, und siehe ein groser feurrother Drach, der hatte sieben Häupter und zehen Hörner, und auf seinen Häuptern sieben königliche Binden.
 
@@ -2146,7 +2146,7 @@
 
 **1.** Und ich sahe, und siehe ein Lämmlein stund auf dem Berg Sion, und mit demselben hundert und vier und vierzig tausend, die den Namen seines Vaters an ihren Stirnen geschrieben hatten.
 
-**2.** Und ich hörete eine Stimme aus dem Himmel, wie eine Stimme vieler Wasser und wie eine Stimme eines grosen Donners: auch hörte ich eine Stimme der Cithar⸗schläger, die auf ihren Citharen spielten.
+**2.** Und ich hörete eine Stimme aus dem Himmel, wie eine Stimme vieler Wasser und wie eine Stimme eines grosen Donners: auch hörte ich eine Stimme der Cithar-schläger, die auf ihren Citharen spielten.
 
 **3.** Und sie sungen wie ein neues Lied vor dem Thron, und vor den vier lebendigen Dingen und den Eltesten: und niemand konte das Lied lernen, dann nur die hundert und vier und vierzig tausend, die erkaufft sind von der Erden ab.
 
@@ -2154,7 +2154,7 @@
 
 **5.** Und in ihrem Munde ist kein Betrug gefunden: dann sie sind untadelich vor dem Thron GOttes.
 
-**6.** Und ich sahe einen andern Engel flügen im Mittel⸗Himmel, der hatte ein ewiges Evangelium, um es zu verkündigen denen die auf der Erde wohnen, und ieder Nation und Stamm und Sprache und Volck;
+**6.** Und ich sahe einen andern Engel flügen im Mittel-Himmel, der hatte ein ewiges Evangelium, um es zu verkündigen denen die auf der Erde wohnen, und ieder Nation und Stamm und Sprache und Volck;
 
 **7.** Der sprach mit groser Stimme: Förchtet GOtt, und gebet ihm Herrlichkeit; dann die Stunde seines Gerichts ist gekommen: und betet an den, der den Himmel und die Erde und das Meer und die Wasserbrunnen gemacht hat!
 
@@ -2186,7 +2186,7 @@
 
 ### Das XV. Capitel
 
-*Vorbereitung zu den 7 Zorn⸗schaalen.*
+*Vorbereitung zu den 7 Zorn-schaalen.*
 
 **1.** Und ich sahe ein ander Zeichen im Himmel, das war gros und wundersam; nämlich sieben Engel, die die letzten sieben Plagen hatten; dann mit denselbigen ist vollendet der Grimm GOttes.
 
@@ -2198,7 +2198,7 @@
 
 **5.** Und darnach sahe ich, und siehe es ward aufgethan der Tempel der Hütte des Zeugnisses im Himmel.
 
-**6.** Und die sieben Engel, die die sieben Plagen hatten, giengen aus dem Tempel heraus, angethan mit reinem und hell⸗leuchtendem Leinwand, und um die Brüste mit göldenen Gürteln umgürtet.
+**6.** Und die sieben Engel, die die sieben Plagen hatten, giengen aus dem Tempel heraus, angethan mit reinem und hell-leuchtendem Leinwand, und um die Brüste mit göldenen Gürteln umgürtet.
 
 **7.** Und eines von den vier lebendigen Dingen gab den sieben Engeln sieben göldene Schaalen voll des Grimms GOttes, der da lebet in die Ewigkeiten der Ewigkeiten.
 
@@ -2206,7 +2206,7 @@
 
 ### Das XVI. Capitel
 
-*Die 7 Zorn⸗schaalen.*
+*Die 7 Zorn-schaalen.*
 
 **1.** Und ich hörte eine grose Stimme aus dem Tempel, die sprach zu den sieben Engeln: Gehet hin und giesset die Schaalen des Grimms GOttes aus auf die Erde!
 
@@ -2234,7 +2234,7 @@
 
 **13.** Und ich sahe aus dem Mund des Drachen, und aus dem Mund des Thiers, und aus dem Mund des falschen Profeten, drey unreine Geister gleich den Fröschen.
 
-**14.** Dann sie sind Geister der Teufels⸗Geister, die Zeichen thun, welche ausgehen zu den Königen der Erden und der gantzen Welt, sie zu versammlen zum Krieg jenes grosen Tages GOttes des Allgewaltigen.
+**14.** Dann sie sind Geister der Teufels-Geister, die Zeichen thun, welche ausgehen zu den Königen der Erden und der gantzen Welt, sie zu versammlen zum Krieg jenes grosen Tages GOttes des Allgewaltigen.
 
 **15.** Siehe ich komme wie ein Dieb! Selig ist der da wachet, und seine Kleider bewahret, daß er nicht nacket wandele, und man seine Schande sehe.
 
@@ -2258,7 +2258,7 @@
 
 **2.** Mit welcher gehuret haben die Könige der Erden, und von dem Wein ihrer Hurerey truncken worden sind die die Erde bewohnen.
 
-**3.** Und er brachte mich im Geist hinweg in eine Wüsten: und ich sahe ein Weib sitzen auf einem scharlach⸗rothen Thier, das war voll Namen der Lästerung, und hatte sieben Häupter und zehen Hörner.
+**3.** Und er brachte mich im Geist hinweg in eine Wüsten: und ich sahe ein Weib sitzen auf einem scharlach-rothen Thier, das war voll Namen der Lästerung, und hatte sieben Häupter und zehen Hörner.
 
 **4.** Und das Weib war bekleidet mit Purpur und Scharlach, und vergüldet mit Gold und kostbarem Stein und Perlen, und hatte einen göldenen Becher in ihrer Hand, voller Gräuel und Unreinigkeit ihrer Hurerey.
 
@@ -2310,7 +2310,7 @@
 
 **8.** Deßhalben werden an einem Tag ihre Plagen kommen, Tod und Leydwesen und Hunger, und sie wird mit Feur verbrannt werden: dann es ist ein starcker HErr, der GOtt der sie richtet.
 
-**9.** Und es werden sie beweynen und ein Klaggeschrey über sie führen die Könige der Erden, die mit ihr gehuret und üppig gelebet haben, wann sie den Rauch ihrer Feurs⸗Brunst sehen werden,
+**9.** Und es werden sie beweynen und ein Klaggeschrey über sie führen die Könige der Erden, die mit ihr gehuret und üppig gelebet haben, wann sie den Rauch ihrer Feurs-Brunst sehen werden,
 
 **10.** Und von ferne stehen, wegen der Furcht ihrer Pein, und sprechen: Wehe, wehe du grose Stadt Babylon, du starcke Stadt! dieweil in einer Stunde dein Gericht gekommen ist.
 
@@ -2318,9 +2318,9 @@
 
 **12.** Ladung von Gold und Silber, und kostbarem Stein, und Perlen, und köstlichem Leinwand, und Purpur, und Seiden, und Scharlach; auch allerley wolriechend Holtz, und allerley elfenbeinern Gefäß, und allerley Gefäß aus dem kostbarsten Holtz, und aus Kupffer und Eisen, und aus Marmorstein.
 
-**13.** Auch Zimmet und Rauchwerck und Balsam und Weihrauch, und Wein und Oel, und Semmel⸗Mähl und Weitzen, und Last⸗Thiere und Schafe; und von Pferden und von Kutschen und von Leibern und Menschen⸗Seelen.
+**13.** Auch Zimmet und Rauchwerck und Balsam und Weihrauch, und Wein und Oel, und Semmel-Mähl und Weitzen, und Last-Thiere und Schafe; und von Pferden und von Kutschen und von Leibern und Menschen-Seelen.
 
-**14.** Und die Herbst⸗Frucht, wornach deine Seele begierig war, ist von dir weggegangen; und alles, was fett und gläntzend war, ist von dir weggegangen; und du wirst dasselbe fortan nicht mehr finden!
+**14.** Und die Herbst-Frucht, wornach deine Seele begierig war, ist von dir weggegangen; und alles, was fett und gläntzend war, ist von dir weggegangen; und du wirst dasselbe fortan nicht mehr finden!
 
 **15.** Die Kauffleute dieser Dinge, die von ihr sind reich worden, werden von ferne stehen, wegen Furcht ihrer Pein, und weynen und Leyd tragen,
 
@@ -2328,7 +2328,7 @@
 
 **17.** Und ein ieder Steurmann, und iede Gesellschafft auf den Schiffen, und die Schiffleute, und so viel ihr Werck auf dem Meer haben, stunden von ferne,
 
-**18.** Und schryen, als sie den Rauch ihrer Feurs⸗Brunst sahen, und sprachen: Welche war der grosen Stadt gleich?
+**18.** Und schryen, als sie den Rauch ihrer Feurs-Brunst sahen, und sprachen: Welche war der grosen Stadt gleich?
 
 **19.** Und sie warffen Staub auf ihre Häupter, und schryen, weynten und trugen Leyd, und sprachen: Weh weh die grose Stadt, in welcher reich worden alle die Schiffe auf dem Meer hatten, von ihrer Kostbarkeit; weil sie in einer Stunde verwüstet ist!
 
@@ -2336,7 +2336,7 @@
 
 **21.** Und ein starcker Engel hub einen Stein auf wie einen grosen Mühlstein, und warff ihn ins Meer, und sprach: Also wird mit einem Sturm Babylon die grose Stadt geworffen, und nicht mehr gefunden werden!
 
-**22.** Und die Stimme der Cithar⸗spieler und Musicanten und Pfeiffer und Trompeter soll in dir nicht mehr gehört werden: und kein einiger Künstler einiger Kunst soll mehr in dir gefunden werden: und die Stimme der Mühle soll nicht mehr in dir gehört werden!
+**22.** Und die Stimme der Cithar-spieler und Musicanten und Pfeiffer und Trompeter soll in dir nicht mehr gehört werden: und kein einiger Künstler einiger Kunst soll mehr in dir gefunden werden: und die Stimme der Mühle soll nicht mehr in dir gehört werden!
 
 **23.** Und das Licht der Leuchte soll nicht mehr in dir scheinen: und die Stimme des Bräutigams und der Braut soll nicht mehr in dir gehört werden! Dann deine Kauffleute waren die grosen Herren der Erden: dieweil durch deine Zauberey alle Heyden verführet worden;
 
@@ -2360,7 +2360,7 @@
 
 **7.** Lasset uns freuen und frölich hüpffen, und ihm die Herrlichkeit geben; dieweil die Hochzeit des Lämmleins gekommen ist, und sein Weib hat sich bereitet.
 
-**8.** Und es ward ihr gegeben, daß sie gekleidet wurde mit reinem und hell⸗leuchtendem köstlichem Leinwand. Dann diß köstliche Leinwand sind die Gerechtigkeiten der Heiligen.
+**8.** Und es ward ihr gegeben, daß sie gekleidet wurde mit reinem und hell-leuchtendem köstlichem Leinwand. Dann diß köstliche Leinwand sind die Gerechtigkeiten der Heiligen.
 
 **9.** Und er sprach zu mir: Schreibe; Selig sind, die zum Abendmahl der Hochzeit des Lämmleins beruffen sind! Und er sprach zu mir: Diß sind wahrhafftige Worte Gottes.
 
@@ -2368,7 +2368,7 @@
 
 **11.** Und ich sahe den Himmel aufgethan, und siehe ein weiß Pferd, und der darauf saß heisset treu und wahrhafftig, und richtet und führet Krieg in Gerechtigkeit.
 
-**12.** Seine Augen aber sind wie eine Feurflamme, und auf seinem Haupt viel königliche Haupt⸗Zierathen; und hat einen geschriebenen Namen, den niemand weiß dann nur er selbst.
+**12.** Seine Augen aber sind wie eine Feurflamme, und auf seinem Haupt viel königliche Haupt-Zierathen; und hat einen geschriebenen Namen, den niemand weiß dann nur er selbst.
 
 **13.** Und er ist angethan mit einem Kleid das in Blut getuncket ist: und sein Namen heisset; das Wort GOttes.
 
@@ -2378,19 +2378,19 @@
 
 **16.** Und er hat auf dem Kleid und auf seiner Hüffte den Namen geschrieben: Ein König der Könige und ein HErr der Herren.
 
-**17.** Und ich sahe einen Engel in der Sonne stehen, und er schrye mit groser Stimme, und sprach zu allen Vögeln, die im Mittel⸗Himmel flogen: Kommt und versammlet euch zum Abendmahl des grosen Gottes;
+**17.** Und ich sahe einen Engel in der Sonne stehen, und er schrye mit groser Stimme, und sprach zu allen Vögeln, die im Mittel-Himmel flogen: Kommt und versammlet euch zum Abendmahl des grosen Gottes;
 
 **18.** Daß ihr esset Fleisch der Könige, und Fleisch der Obersten über tausend, und Fleisch der Starcken, und Fleisch der Pferde und deren die darauf sitzen, und Fleisch aller Freyen und Knechte, und der Kleinen und Grosen.
 
 **19.** Und ich sahe das Thier und die Könige der Erden und ihre Kriegsheere versammlet, Krieg zu führen mit dem der auf dem Pferd saß, und mit seinem Kriegsheer.
 
-**20.** Und das Thier ward gegriffen, und mit diesem der falsche Profet, der die Zeichen vor dessen Angesicht gethan, mit welchen er irrgeführet hat die das Maalzeichen des Thiers annahmen, und dessen Bild anbeten. Lebendig wurden die beyde in den Feur⸗See geworffen, der mit Schwefel brennet.
+**20.** Und das Thier ward gegriffen, und mit diesem der falsche Profet, der die Zeichen vor dessen Angesicht gethan, mit welchen er irrgeführet hat die das Maalzeichen des Thiers annahmen, und dessen Bild anbeten. Lebendig wurden die beyde in den Feur-See geworffen, der mit Schwefel brennet.
 
 **21.** Und die übrigen wurden getödtet mit dem Schwerdt deß der auf dem Pferd saß, das aus seinem Munde gieng: und alle Vögel wurden gesättiget von ihrem Fleisch.
 
 ### Das XX. Capitel
 
-*Des Drachen Gericht. Die erste Auferstehung zum tausend⸗jährigen Reich Christi. Des Teufels letzter Anfall durch Gog und Magog. Allgemeine Auferstehung und jüngstes Gericht.*
+*Des Drachen Gericht. Die erste Auferstehung zum tausend-jährigen Reich Christi. Des Teufels letzter Anfall durch Gog und Magog. Allgemeine Auferstehung und jüngstes Gericht.*
 
 **1.** Und ich sahe einen Engel aus dem Himmel herabsteigen, der hatte den Schlüssel des Abgrunds, und eine grose Kette in seiner Hand.
 
@@ -2410,7 +2410,7 @@
 
 **9.** Und sie stiegen herauf auf die Breite der Erden, und umringeten das Heerlager der Heiligen und die geliebte Stadt. Und es fiel Feur herab von GOtt aus dem Himmel, und fraß sie.
 
-**10.** Und der Teufel, der sie verführte, ward in den Feur⸗ und Schwefel⸗See geworffen, allwo das Thier und der falsche Profet war; und sie werden gepeiniget werden Tag und Nacht in die Ewigkeiten der Ewigkeiten.
+**10.** Und der Teufel, der sie verführte, ward in den Feur- und Schwefel-See geworffen, allwo das Thier und der falsche Profet war; und sie werden gepeiniget werden Tag und Nacht in die Ewigkeiten der Ewigkeiten.
 
 **11.** Und ich sahe einen grosen weissen Thron, und den der darauf saß, vor dessen Angesicht die Erde und der Himmel flohe, und ward kein Ort für sie gefunden.
 
@@ -2418,9 +2418,9 @@
 
 **13.** Und das Meer gab die Todten, die in ihm waren; und der Tod und die Hölle gaben die Todten, die in ihnen waren: und sie wurden gerichtet, ein ieglicher nach seinen Wercken.
 
-**14.** Und der Tod und die Hölle wurden in den Feur⸗See geworffen. Diß ist der zweyte Tod.
+**14.** Und der Tod und die Hölle wurden in den Feur-See geworffen. Diß ist der zweyte Tod.
 
-**15.** Und so iemand nicht ward gefunden in dem Buch des Lebens geschrieben, der ward in den Feur⸗See geworffen.
+**15.** Und so iemand nicht ward gefunden in dem Buch des Lebens geschrieben, der ward in den Feur-See geworffen.
 
 ### Das XXI. Capitel
 
@@ -2440,7 +2440,7 @@
 
 **7.** Wer überwindet, der wird alles ererben, und ich will ihm zum GOtt seyn, und er soll mir der Sohn seyn.
 
-**8.** Den Furchtsamen aber und Unglaubigen und Gräulichen und Mördern und Hurern und Zauberern und Götzen⸗Dienern und allen Lügnern wird ihr Theil seyn in dem Pful, der mit Feur und Schwefel brennet, welches ist der zweyte Tod.
+**8.** Den Furchtsamen aber und Unglaubigen und Gräulichen und Mördern und Hurern und Zauberern und Götzen-Dienern und allen Lügnern wird ihr Theil seyn in dem Pful, der mit Feur und Schwefel brennet, welches ist der zweyte Tod.
 
 **9.** Und es kam zu mir einer der sieben Engeln, die da hatten die sieben Schaalen voll der sieben letzten Plagen, redete mit mir, und sprach: Komm, ich will dir die Braut zeigen, des Lämmleins Weib!
 
@@ -2456,13 +2456,13 @@
 
 **15.** Und der mit mir redete hatte einen göldenen Rohrstab, daß er die Stadt und ihre Thore und ihre Maur messen mögte.
 
-**16.** Und die Stadt liegt vierecket, und ihre Länge ist so gros wie auch die Breite. Und er maß die Stadt mit dem Rohrstab auf zwölff⸗tausend Stadien. Die Länge und die Breite und die Höhe derselben sind gleich.
+**16.** Und die Stadt liegt vierecket, und ihre Länge ist so gros wie auch die Breite. Und er maß die Stadt mit dem Rohrstab auf zwölff-tausend Stadien. Die Länge und die Breite und die Höhe derselben sind gleich.
 
 **17.** Und er maß ihre Maur hundert vier und vierzig Ehlen, eines Menschen Maß, welches ist eines Engels.
 
 **18.** Und der Bau ihrer Maur war Jaspis, und die Stadt reines Gold, gleich einem reinen Glas.
 
-**19.** Und die Gründe der Stadt⸗Maur waren mit allerley kostbaren Steinen geschmückt. Der erste Grund war ein Jaspis: der zweyte ein Saphir: der dritte ein Chalcedonier: der vierte ein Smaragd:
+**19.** Und die Gründe der Stadt-Maur waren mit allerley kostbaren Steinen geschmückt. Der erste Grund war ein Jaspis: der zweyte ein Saphir: der dritte ein Chalcedonier: der vierte ein Smaragd:
 
 **20.** Der fünffte ein Sardonix: der sechste ein Sardis: der siebende ein Chrysolith: der achte ein Beryll: der neunte ein Topazier: der zehende ein Chrysoprassus: der eilffte ein Hyacinth: der zwölffte ein Amethyst.
 
@@ -2484,9 +2484,9 @@
 
 *Die letzten Verheissungen und Erinnerungen nebst dem Sigel des Buchs.*
 
-**1.** Und er zeigte mir einen reinen Strom Wassers des Lebens, hell⸗gläntzend wie ein Crystall, der aus dem Thron GOttes und des Lämmleins herausgieng.
+**1.** Und er zeigte mir einen reinen Strom Wassers des Lebens, hell-gläntzend wie ein Crystall, der aus dem Thron GOttes und des Lämmleins herausgieng.
 
-**2.** In der Mitte ihrer Strassen und auf diß⸗ und jenseits des Stroms war Holtz des Lebens, das zwölff Früchte brachte, und einen ieden Monat seine Frucht abstattete: und die Blätter des Holtzes dieneten zur Heylung der Heyden.
+**2.** In der Mitte ihrer Strassen und auf diß- und jenseits des Stroms war Holtz des Lebens, das zwölff Früchte brachte, und einen ieden Monat seine Frucht abstattete: und die Blätter des Holtzes dieneten zur Heylung der Heyden.
 
 **3.** Und es wird nicht einige Verbannung mehr seyn; und der Thron GOttes und des Lämmleins wird in derselben seyn; und seine Knechte werden ihm dienen,
 
@@ -2512,9 +2512,9 @@
 
 **14.** Selig sind die seine Gebote thun, auf daß sie Macht haben zum Baum des Lebens, und durch die Thore eingehen mögen in die Stadt.
 
-**15.** Draussen aber sind die Hunde und die Zauberer und die Hurer und die Mörder und die Götzen⸗Diener, und ein ieder der Lügen liebet und thut.
+**15.** Draussen aber sind die Hunde und die Zauberer und die Hurer und die Mörder und die Götzen-Diener, und ein ieder der Lügen liebet und thut.
 
-**16.** Ich JEsus habe meinen Engel gesandt euch diese Dinge in den Gemeinen zu bezeugen. Ich bin die Wurtzel und das Geschlecht Davids, der hell⸗leuchtende Morgenstern.
+**16.** Ich JEsus habe meinen Engel gesandt euch diese Dinge in den Gemeinen zu bezeugen. Ich bin die Wurtzel und das Geschlecht Davids, der hell-leuchtende Morgenstern.
 
 **17.** Und der Geist und die Braut sprechen: Komm! Und wer es höret, der spreche: Komm! Und wen da dürstet, der komme; und wer da will, der nehme das Wasser des Lebens umsonst.
 
@@ -2582,9 +2582,9 @@
 
 **7.** Laßt uns mit köstlichem Wein und Salben uns anfüllen, und machen daß die Blühte der Lufft uns nicht vorbeygehe!
 
-**8.** Lasset uns mit Rosen⸗Knöpffen uns krönen, ehe sie verwelcken!
+**8.** Lasset uns mit Rosen-Knöpffen uns krönen, ehe sie verwelcken!
 
-**9.** Keiner von uns bleibe zurück von unserm Lustig⸗seyn. Lasset uns allenthalben Zeichen der Frölichkeit hinterlassen; weil dieses Theil unser ist und dieses Loos.
+**9.** Keiner von uns bleibe zurück von unserm Lustig-seyn. Lasset uns allenthalben Zeichen der Frölichkeit hinterlassen; weil dieses Theil unser ist und dieses Loos.
 
 **10.** Lasset uns den armen Gerechten unter unsere Herrschafft bringen, der Widwe nicht schonen, noch die grauen Haare des Alten scheuen.
 
@@ -2748,15 +2748,15 @@
 
 **21.** Den scharffen Zorn aber wird er zu einem Schwerdt wetzen; und die Welt wird mit ihm zugleich den Krieg ausführen wider die Unverständigen.
 
-**22.** Die geraden Pfeile der Blitzen werden ausgehen, und aus den Wolcken als von einem wol⸗gekrümmten Bogen zum Ziel schiessen.
+**22.** Die geraden Pfeile der Blitzen werden ausgehen, und aus den Wolcken als von einem wol-gekrümmten Bogen zum Ziel schiessen.
 
-**23.** Und aus dem Stein⸗werffenden Zorn wird ein dicker Hagel geworffen werden. Des Meeres Wasser wird wider sie zörnen; die Flüsse aber werden sie ohne Schonen überschwemmen.
+**23.** Und aus dem Stein-werffenden Zorn wird ein dicker Hagel geworffen werden. Des Meeres Wasser wird wider sie zörnen; die Flüsse aber werden sie ohne Schonen überschwemmen.
 
-**24.** Der Geist der Krafft wird ihnen widerstehen, und sie wie ein Sturm zerstäuben: und das Unrecht wird die gantze Erde verwüsten, und Uebels⸗thun die Thronen der Gewaltigen umkehren.
+**24.** Der Geist der Krafft wird ihnen widerstehen, und sie wie ein Sturm zerstäuben: und das Unrecht wird die gantze Erde verwüsten, und Uebels-thun die Thronen der Gewaltigen umkehren.
 
 ### Das VI. Capitel
 
-*Regenten⸗Lection. Der Weißheit Preis.*
+*Regenten-Lection. Der Weißheit Preis.*
 
 **1.** So höret nun, ihr Könige, und verstehet! Lernet ihr Richter der Grentzen der Erde!
 
@@ -2814,9 +2814,9 @@
 
 *Gleichheit der Menschen von Natur, wird durch die Weißheit und Gnade in einen Unterscheid gesetzt.*
 
-**1.** Ich bin zwar auch ein sterblicher Mensch, gleich allen, und ein Nachkömmling des erst⸗gebildeten Menschen, der aus der Erden gemacht war.
+**1.** Ich bin zwar auch ein sterblicher Mensch, gleich allen, und ein Nachkömmling des erst-gebildeten Menschen, der aus der Erden gemacht war.
 
-**2.** Und in Mutter⸗Leib bin ich als Fleisch gebildet innerhalb zehen Monaten, und zusammen geronnen in Blut aus Mannes⸗Samen, und indem die Lust im Schlaf darzu gekommen.
+**2.** Und in Mutter-Leib bin ich als Fleisch gebildet innerhalb zehen Monaten, und zusammen geronnen in Blut aus Mannes-Samen, und indem die Lust im Schlaf darzu gekommen.
 
 **3.** Und da ich gebohren bin, habe ich auch die gemeine Lufft an mich gezogen, und bin auf die Erde gefallen, die gleichen Leiden unterworffen ist.
 
@@ -2848,17 +2848,17 @@
 
 **17.** Dann Er hat mir gegeben untrügbare Erkenntuiß der Dinge, zu wissen die Zusammensetzung der Welt und die Wirckung der Elementen;
 
-**18.** Der Zeiten Anfang, Ende und Mittel, die Veränderungen der Sonnen⸗Umwendungen, und die Abwechslungen der Zeiten;
+**18.** Der Zeiten Anfang, Ende und Mittel, die Veränderungen der Sonnen-Umwendungen, und die Abwechslungen der Zeiten;
 
 **19.** Die Circkel der Jahre und die Stellungen der Sternen;
 
-**20.** Die Naturen der zahmen⸗ und die Grimmigkeiten der wilden Thiere, die Gewalt der Geister, und die Gedancken der Menschen, den Unterscheid der Pflantzen und die Kräffte der Wurtzeln.
+**20.** Die Naturen der zahmen- und die Grimmigkeiten der wilden Thiere, die Gewalt der Geister, und die Gedancken der Menschen, den Unterscheid der Pflantzen und die Kräffte der Wurtzeln.
 
 **21.** Was nur verborgen und offenbar ist, das hab ich erkannt. Dann die Künstlerin aller Dinge, die Weißheit, hat michs gelehret.
 
-**22.** Denn es ist in ihr der Geist der da verständig ist, heilig, eingebohren, manchfaltig, subtil, behend, beredt, unbefleckt, klar, sanfft, Gutes⸗liebend, scharff, frey, wolthätig,
+**22.** Denn es ist in ihr der Geist der da verständig ist, heilig, eingebohren, manchfaltig, subtil, behend, beredt, unbefleckt, klar, sanfft, Gutes-liebend, scharff, frey, wolthätig,
 
-**23.** Menschen⸗liebend, vest, gewiß, ohne Sorge, all⸗vermögend, auf alles sehend, und durch alle Geister gehend, wie verständig, rein und subtil sie sind.
+**23.** Menschen-liebend, vest, gewiß, ohne Sorge, all-vermögend, auf alles sehend, und durch alle Geister gehend, wie verständig, rein und subtil sie sind.
 
 **24.** Dann die Weißheit ist das Allerbeweglichste über alle Bewegung. Sie durchdringet und durchgehet alles vonwegen ihrer Reinigkeit.
 
@@ -2968,7 +2968,7 @@
 
 **2.** Und sie gab ihm Macht über alles zu herrschen.
 
-**3.** Als aber der Ungerechte von ihr abfiel in seinem Zorn, ist er über dem Bruder⸗mörderischen Grimm zugrundgegangen.
+**3.** Als aber der Ungerechte von ihr abfiel in seinem Zorn, ist er über dem Bruder-mörderischen Grimm zugrundgegangen.
 
 **4.** Und als die Erde um desselben willen mit der Sündfluht verderbet war, errettete sie die Weißheit wiederum daraus, und regirte den Gerechten durch ein geringes Holtz.
 
@@ -3014,7 +3014,7 @@
 
 **2.** Sie durchwanderten die unbewohnte Wüste, und in ungebahnten Oertern schlugen sie Zelten auf.
 
-**3.** Sie widerstunden den Krieg⸗süchtigen, und hielten ab die Feindseligen.
+**3.** Sie widerstunden den Krieg-süchtigen, und hielten ab die Feindseligen.
 
 **4.** Sie dursteten, und riefen dich an; und ihnen ward Wasser gegeben aus dem hohen Felsen, und die Heylung des Dursts aus dem harten Stein.
 
@@ -3022,7 +3022,7 @@
 
 **6.** Denn anstatt des immerwährenden Flusses, der mit Blut stinckend und trüb gemacht war,
 
-**7.** Zur Bestrafung des Befehls vom Kinder⸗Mord, hast du ihnen reichlich Wasser gegeben unverhofft.
+**7.** Zur Bestrafung des Befehls vom Kinder-Mord, hast du ihnen reichlich Wasser gegeben unverhofft.
 
 **8.** Da wiesest du durch den damaligen Durst, wie du die Widerwärtigen plagtest.
 
@@ -3044,7 +3044,7 @@
 
 **17.** Denn deine allmächtige Hand, so die Welt aus einer ungestalten Materie erschaffen, war nicht zu schwach, eine Menge Bären oder muthige Löwen über sie zu schicken.
 
-**18.** Oder unbekannte Thiere voll neu⸗erschaffenen Grimms; oder die Feur speyeten; oder die Dampff und Rauch ausbliesen, oder schröckliche Funcken aus den Augen blitzten:
+**18.** Oder unbekannte Thiere voll neu-erschaffenen Grimms; oder die Feur speyeten; oder die Dampff und Rauch ausbliesen, oder schröckliche Funcken aus den Augen blitzten:
 
 **19.** Deren Beschädigung sie nicht allein aufreiben konte, sondern auch ihr Anblick erschröcken und verderben.
 
@@ -3060,7 +3060,7 @@
 
 **25.** Wie bliebe aber etwas, wenn du nicht wolltest? Oder ist wol erhalten worden, was du nicht berufen hast?
 
-**26.** Du verschonest aber aller, dieweil sie dein sind, du HErr und Seelen⸗Freund!
+**26.** Du verschonest aber aller, dieweil sie dein sind, du HErr und Seelen-Freund!
 
 ### Das XII. Capitel
 
@@ -3074,9 +3074,9 @@
 
 **4.** Darüber daß sie die feindseligsten Wercke der Zaubereyen und unheilige Händel trieben;
 
-**5.** Als unbarmhertzige Kinder⸗Mörder, und welche das Eingeweyd des menschlichen Fleisches frassen und Blut soffen:
+**5.** Als unbarmhertzige Kinder-Mörder, und welche das Eingeweyd des menschlichen Fleisches frassen und Blut soffen:
 
-**6.** Und die Opffer⸗Priester des abscheulichen Diensts, und die Eltern welche die hülfflosen Seelen umbrachten, hast du mitten aus deinem Heiligthum ausrotten wollen durch die Hand unserer Väter:
+**6.** Und die Opffer-Priester des abscheulichen Diensts, und die Eltern welche die hülfflosen Seelen umbrachten, hast du mitten aus deinem Heiligthum ausrotten wollen durch die Hand unserer Väter:
 
 **7.** Aufdaß das Land, das bey dir das köstlichste war, eine würdige Wohnung der Kinder GOttes würde.
 
@@ -3122,7 +3122,7 @@
 
 ### Das XIII. Capitel
 
-*Eitelkeit und elender Zustand der Götzen⸗Diener.*
+*Eitelkeit und elender Zustand der Götzen-Diener.*
 
 **1.** Es sind zwar alle Menschen von Natur eitel, bey welchen GOttes Unerkenntniß war, und sie konten aus dem ersehenen Guten den nicht erkennen, der da ist; sie haben auch nicht auf die Wercke Achtung gegeben, und den Werckmeister erkannt:
 
@@ -3132,7 +3132,7 @@
 
 **4.** Sind sie aber über der Krafft und Wirkung erstaunet, so sollten sie an denselben gemerckt haben, wie viel mächtiger der sey, der dieselben zubereitet hat.
 
-**5.** Denn aus der Gröse und Schönheit der Geschöpffe wird Gleichniß⸗weise ihr Schöpfer beschauet.
+**5.** Denn aus der Gröse und Schönheit der Geschöpffe wird Gleichniß-weise ihr Schöpfer beschauet.
 
 **6.** Jedoch aber ist in diesen der Tadel gering. Denn vielleicht irren dieselben auch, indem sie GOtt suchen und finden wollen.
 
@@ -3248,13 +3248,13 @@
 
 **8.** Und der eine böse Arbeit vornimmt, bildet einen eiteln Gott aus eben dem Koth; der vor kurtzem aus der Erde gemacht ist, und in kurtzem dahin gehet, woraus er genommen ist, da die Schuld der Seele von ihm abgefordert wird.
 
-**9.** Aber seine Sorge ist, nicht daß er will arbeiten, noch weil er ein kurtzes Leben hat, sondern er eifert nach denen Gold⸗Arbeitern und Silber⸗Giessern, und thut es den Rothgiessern nach, und hält es für einen Ruhm, daß er falsche Dinge machet.
+**9.** Aber seine Sorge ist, nicht daß er will arbeiten, noch weil er ein kurtzes Leben hat, sondern er eifert nach denen Gold-Arbeitern und Silber-Giessern, und thut es den Rothgiessern nach, und hält es für einen Ruhm, daß er falsche Dinge machet.
 
 **10.** Sein Hertz ist Asche, und seine Hoffnung geringer als Erde, und sein Leben unehrlicher als Koth:
 
 **11.** Weil er den nicht erkannt hat, der ihn gebildet und ihm eine wirckende Seele eingeblasen, auch einen lebendigen Geist eingehauchet hat.
 
-**12.** Sie haben aber vielmehr gemeynet, unser Leben sey ein Spiel, und unser Aufenthalt ein gewinnsüchtiger Handel. Denn sie sagen, man müsse allenthalben⸗her, auch aus dem Bösen, Gewinn suchen.
+**12.** Sie haben aber vielmehr gemeynet, unser Leben sey ein Spiel, und unser Aufenthalt ein gewinnsüchtiger Handel. Denn sie sagen, man müsse allenthalben-her, auch aus dem Bösen, Gewinn suchen.
 
 **13.** Denn dieser weiß vor allen, daß er sündiget, der gebrechliche Gefässe und Bilder aus irdischer Materie bereitet.
 
@@ -3312,7 +3312,7 @@
 
 **19.** Bisweilen aber brennte die Flamme auch im Wasser über die Krafft des Feurs, daß es die Geburten des ungerechten Landes verderbete.
 
-**20.** Hingegen hast du dein Volck mit Engel⸗Speise gesättiget, und ihnen zubereitetes Brod vom Himmel gesandt ohne Mühe, welches alle Wollust vermogte, und sich zu allem Geschmack schickte.
+**20.** Hingegen hast du dein Volck mit Engel-Speise gesättiget, und ihnen zubereitetes Brod vom Himmel gesandt ohne Mühe, welches alle Wollust vermogte, und sich zu allem Geschmack schickte.
 
 **21.** Denn dein selbständiges Wesen hat gegen deine Kinder deine Süssigkeit offenbahret. Es wurde aber durch die Begierde deß was dazu kam deinen Knechten bestimmet, worzu ein ieder wollte.
 
@@ -3346,7 +3346,7 @@
 
 **5.** Auch hatte die Gewalt des Feurs keine Krafft zu leuchten, und die hellen Fackeln der Sternen unterstunden sich nicht zu scheinen in derselben Nacht.
 
-**6.** Es erschien ihnen aber nur ein selbst⸗entstandenes unversehenes Feur voller Schrecken: und da dieses Gauckelspiel nicht gesehen ward, erstauneten sie, und hielten noch für ärger was sie sahen.
+**6.** Es erschien ihnen aber nur ein selbst-entstandenes unversehenes Feur voller Schrecken: und da dieses Gauckelspiel nicht gesehen ward, erstauneten sie, und hielten noch für ärger was sie sahen.
 
 **7.** Es lag aber der Betrug der Zauberkunst darnieder, und die Ruhmsucht über dem Verstand wurde mit Spott überzeuget.
 
@@ -3416,7 +3416,7 @@
 
 **17.** Damals erschröckten sie plötzlich gar hefftig die Gesichter in Träumen, und unvermuthete Furcht war vorhanden.
 
-**18.** Und ein Halb⸗Todter lag auf dem andern, und zeigete die Ursach an, weßwegen er gestorben war.
+**18.** Und ein Halb-Todter lag auf dem andern, und zeigete die Ursach an, weßwegen er gestorben war.
 
 **19.** Denn die Träume, welche sie verwirreten, zeigten dieses zuvor an, damit sie nicht umkämen ohne zu wissen warum sie übels lidten.
 
@@ -3472,7 +3472,7 @@
 
 **18.** Denn die Elementen spieleten unter einander. Wie die Stimmen auf dem Psalter die Art des Reims verwechseln, also wechseln sie allezeit den Ton der da bleibet; welches genau zu ersehen ist aus dem Augenschein desjenigen was vorgegangen.
 
-**19.** Denn das Irdische wurde in Wässeriges verwandelt, und die Wasser⸗Thiere kamen auf die Erde.
+**19.** Denn das Irdische wurde in Wässeriges verwandelt, und die Wasser-Thiere kamen auf die Erde.
 
 **20.** Das Feur war kräfftig im Wasser über seine eigene Krafft, und das Wasser vergaß seiner auslöschenden Krafft.
 
@@ -3640,7 +3640,7 @@
 
 **21.** Was dir zugeordnet ist, das bedencke heiliglich. Denn verborgener Dinge hast du nicht nöthig.
 
-**22.** In den überflüssigen Dingen deiner Wercke handele nicht vorwitzig: denn es ist dir mehr über Menschen⸗Verstand dargezeiget.
+**22.** In den überflüssigen Dingen deiner Wercke handele nicht vorwitzig: denn es ist dir mehr über Menschen-Verstand dargezeiget.
 
 **23.** Denn gar viele hat ihre eitele Einbildung verführet, und böser Wahn hat ihren Sinn verderbet.
 
@@ -3804,7 +3804,7 @@
 
 **15.** Ein treuer Freund ist ein starcker Schirm: Wer ihn findet, der hat einen Schatz gefunden.
 
-**16.** Ein treuer Freund ist mit nichts zu vertauschen, und seiner Schönheit ist nichts gleich⸗wichtig.
+**16.** Ein treuer Freund ist mit nichts zu vertauschen, und seiner Schönheit ist nichts gleich-wichtig.
 
 **17.** Ein treuer Freund ist eine Artzney des Lebens, und die den HErrn fürchten, werden ihn finden.
 
@@ -3824,7 +3824,7 @@
 
 **25.** Höre mein Kind, und fasse meinen Sinn, und verachte meinen Rath nicht.
 
-**26.** Bringe deine Füsse in ihre Fässel hinein, und deinen Hals in ihre Hals⸗Eisen.
+**26.** Bringe deine Füsse in ihre Fässel hinein, und deinen Hals in ihre Hals-Eisen.
 
 **27.** Untergib deine Schultern, und trage sie, und sperre dich nicht wider ihre Bande.
 
@@ -3834,7 +3834,7 @@
 
 **30.** Denn am Letzten wirst du ihre Ruhe finden, und sie wird dir in Freude verwandelt werden.
 
-**31.** Und ihre Fässel werden dir ein starcker Schirm, und ihre Hals⸗Eisen ein Kleid der Herrlichkeit seyn.
+**31.** Und ihre Fässel werden dir ein starcker Schirm, und ihre Hals-Eisen ein Kleid der Herrlichkeit seyn.
 
 **32.** Ihr Schmuck ist gülden über sie, und ihre Bande sind hyacinthene Hauben.
 
@@ -3856,7 +3856,7 @@
 
 ### Das VII. Capitel
 
-*Allerhand gute Lebens⸗Regeln.*
+*Allerhand gute Lebens-Regeln.*
 
 **1.** Thue nichts Böses, so wird dich das Böse nicht ergreiffen.
 
@@ -3920,7 +3920,7 @@
 
 **31.** Liebe den der dich gemacht hat von gantzer Krafft, und seine Diener verlasse nicht.
 
-**32.** Förchte den HErrn, und den Priester ehre, und gib ihm sein Theil, wie dir befohlen ist: die Erstlinge und das Sünd⸗Opffer, und das Heb⸗Opffer, und das Opffer der Heiligung, und die Erstlinge des Heiligen.
+**32.** Förchte den HErrn, und den Priester ehre, und gib ihm sein Theil, wie dir befohlen ist: die Erstlinge und das Sünd-Opffer, und das Heb-Opffer, und das Opffer der Heiligung, und die Erstlinge des Heiligen.
 
 **33.** Gegen den Armen strecke deine Hand aus, daß dein Segen vollkommen werde.
 
@@ -3944,7 +3944,7 @@
 
 **4.** Streite nicht mit einem Schwätzer, und trage kein Holtz zu seinem Feur.
 
-**5.** Schertze nicht mit einem Ungezogenen, daß deine Vor⸗Eltern nicht verunehret werden.
+**5.** Schertze nicht mit einem Ungezogenen, daß deine Vor-Eltern nicht verunehret werden.
 
 **6.** Schmähe den Menschen nicht, der von der Sünde umkehret; und gedencke, daß wir alle noch zu bestrafen sind.
 
@@ -4128,7 +4128,7 @@
 
 **7.** Viel Herren sind sehr in Schmach verfallen, und Herrliche sind übergeben worden in die Hände anderer.
 
-**8.** Ehe du ausgeforschet habest, tadele nicht nach dem Hören⸗sagen: Erkenne es zuvor, und alsdenn bestrafe.
+**8.** Ehe du ausgeforschet habest, tadele nicht nach dem Hören-sagen: Erkenne es zuvor, und alsdenn bestrafe.
 
 **9.** Ehe du gehöret hast, antworte nicht; und mitten in der Rede falle nicht drein.
 
@@ -4188,7 +4188,7 @@
 
 **37.** Denn wer das Gute in Böses verwandelt, der handelt hinterlistig, und wird auch auserlesenen Dingen einen bittern Tadel beylegen
 
-**38.** Von einem kleinen Füncklein Feur wird ein groses Kohl⸗Feur vermehret, und ein sündiger Mensch lauret auf Blut.
+**38.** Von einem kleinen Füncklein Feur wird ein groses Kohl-Feur vermehret, und ein sündiger Mensch lauret auf Blut.
 
 **39.** Nimm dich in Acht für einem Böswicht; denn er dencket auf Böses: damit er dir nicht eine Schande in Ewigkeit anhänge.
 
@@ -4268,7 +4268,7 @@
 
 **8.** Er wird Gutes mit dir reden, und sagen: Was bedarffst du? und wird dich über seinen Speisen beschämen;
 
-**9.** Bis er dich zwey⸗ oder drey mal ausgeläret hat: und zuletzt wird er dich verspotten.
+**9.** Bis er dich zwey- oder drey mal ausgeläret hat: und zuletzt wird er dich verspotten.
 
 **10.** Und nach diesem wird er dich ansehen und verlassen, und sein Haupt über dir schütteln.
 
@@ -4444,7 +4444,7 @@
 
 **10.** Er erbarmte sich nicht über alles Volck des Verderbens, welche in ihren Sünden, die sie gethan hatten, ausgerottet wurden.
 
-**11.** Und also hat der HErr sechsmal⸗hundert⸗tausend Fußgänger, die in ihrer Hertzens⸗Härtigkeit sich zusammen gerottet hatten, gegeisselt, barmhertzig tractiret, geschlagen, geheylet, in Barmhertzigkeit und Zucht bewahret.
+**11.** Und also hat der HErr sechsmal-hundert-tausend Fußgänger, die in ihrer Hertzens-Härtigkeit sich zusammen gerottet hatten, gegeisselt, barmhertzig tractiret, geschlagen, geheylet, in Barmhertzigkeit und Zucht bewahret.
 
 **12.** Und wenn einer halsstarrig wäre, so wäre es wunder, wenn er ungestraft sollte bleiben.
 
@@ -4538,7 +4538,7 @@
 
 **21.** Der HErr aber, weil er gütig ist, und seiner Hände Werck kennet, hat sie weder von sich gelassen noch verlassen, indem er ihrer schonet.
 
-**22.** Denn die Barmhertzigkeit eines Mannes ist wie ein Sigel⸗Ring bey ihm, und die Gnade des Menschen wird er wie einen Augapffel bewahren: daß er seinen Söhnen und Töchtern Veränderung des Sinnes mittheile.
+**22.** Denn die Barmhertzigkeit eines Mannes ist wie ein Sigel-Ring bey ihm, und die Gnade des Menschen wird er wie einen Augapffel bewahren: daß er seinen Söhnen und Töchtern Veränderung des Sinnes mittheile.
 
 **23.** Nach diesem wird er aufstehen, und ihnen vergelten, und ihre Wiedervergeltung auf ihr Haupt geben.
 
@@ -4548,9 +4548,9 @@
 
 **26.** Kehre dich zu dem Höchsten, und wende dich von der Ungerechtigkeit, und hasse den Gräuel sehr. Denn er selbst wird dich aus der Finsterniß ins Licht der Genesung führen.
 
-**27.** Wer wird den Höchsten in der Hölle loben, anstatt derer die da leben, und Lob⸗Bekenntniß abstatten?
+**27.** Wer wird den Höchsten in der Hölle loben, anstatt derer die da leben, und Lob-Bekenntniß abstatten?
 
-**28.** Denn die Lob⸗Bekenntniß verdirbet bey einem Todten, als wäre er nicht. Ein Lebendiger und Gesunder im Hertzen wird den HErrn loben.
+**28.** Denn die Lob-Bekenntniß verdirbet bey einem Todten, als wäre er nicht. Ein Lebendiger und Gesunder im Hertzen wird den HErrn loben.
 
 **29.** Wie gros ist die Barmhertzigkeit unsers GOttes, und die Versöhnung denen die zu ihm sich heiliglich kehren!
 
@@ -4576,7 +4576,7 @@
 
 **6.** Wer wird die Stärcke seiner Gröse auszählen? und wer wird fortfahren können, seine Erbarmungen auszulegen?
 
-**7.** Es ist da weder ab⸗ noch zuzuthun, und die Wunder des HErrn sind nicht auszuforschen.
+**7.** Es ist da weder ab- noch zuzuthun, und die Wunder des HErrn sind nicht auszuforschen.
 
 **8.** Wenn der Mensch es schon vollendet haben würde, so fängt er nur an: und wenn er aufhören würde, so wird er noch zweifelhafft seyn, woher es komme.
 
@@ -4624,7 +4624,7 @@
 
 **30.** Und ein Unverständiger wird die Zeit nicht inachtnehmen.
 
-**31.** Ein ieder Verständiger kennet Weißheit und Zucht; und dem der sie findet gibt sie Lob⸗Bekenntniß.
+**31.** Ein ieder Verständiger kennet Weißheit und Zucht; und dem der sie findet gibt sie Lob-Bekenntniß.
 
 **32.** Die Verständigen sind auch in Worten weiser, und lassen gern scharffsinnige Sprüche wie einen Regen fliessen zum Leben, in Mässigkeit der Seele.
 
@@ -4656,7 +4656,7 @@
 
 **7.** Wiederhole eine Rede niemals, so wird dir nichts zur Vergeringerung ausschlagen.
 
-**8.** Erzehle nicht fremde Lebens⸗Art weder bey Freund noch Feind; und wenn du keine Sünde daran thust, so entdecke es nicht.
+**8.** Erzehle nicht fremde Lebens-Art weder bey Freund noch Feind; und wenn du keine Sünde daran thust, so entdecke es nicht.
 
 **9.** Denn wenn er dich gehöret hat, und auf dich Acht gehabt; so wird er dich zu gelegener Zeit hassen.
 
@@ -4720,7 +4720,7 @@
 
 **6.** Wer im Reden überflüssig ist, wird ein Gräuel seyn: und wer sich zu viel Gewalt anmasset, der wird gehasset werden.
 
-**7.** Wie gut ists, wenn ein Bestrafter seine Hertzens⸗Aenderung zeiget! denn also wird er vorsetzliche Sünde meiden.
+**7.** Wie gut ists, wenn ein Bestrafter seine Hertzens-Aenderung zeiget! denn also wird er vorsetzliche Sünde meiden.
 
 **8.** Ein sündiger Mann hat Fortgang im Bösen, und es ist ihm ein Gewinn zu seinem Schaden.
 
@@ -4740,7 +4740,7 @@
 
 **16.** Ein Narr wird sagen: Ich habe keinen Freund, und habe keinen Danck für mein Gutes. Die mein Brod essen, sind mit der Zunge faul.
 
-**17.** Wie offt und wie viele werden ihn auslachen! Denn er hat auch nicht das Haben in rechtem Verstand empfangen, und das Nicht⸗haben ist ihm gleichfalls eben das.
+**17.** Wie offt und wie viele werden ihn auslachen! Denn er hat auch nicht das Haben in rechtem Verstand empfangen, und das Nicht-haben ist ihm gleichfalls eben das.
 
 **18.** Ein Fall vom Dach ist besser als mit der Zunge: Also wird der Fall der Bösen schnell kommen.
 
@@ -4816,19 +4816,19 @@
 
 **20.** Wie ein eingefallen Haus, also ist dem Narren die Weißheit; und die Erkenntniß eines Unverständigen sind unerforschliche Worte.
 
-**21.** Fässel an den Füssen ist den Unbesonnenen eine Zucht, und als Arm⸗Fässel über die rechte Hand.
+**21.** Fässel an den Füssen ist den Unbesonnenen eine Zucht, und als Arm-Fässel über die rechte Hand.
 
 **22.** Ein Narr erhebet seine Stimme im Lachen; ein kluger Mann aber lächelt kaum sachte.
 
 **23.** Die Zucht ist dem Verständigen wie ein Schmuck des Goldes, und wie ein Geschmeid am rechten Arm.
 
-**24.** Der Fuß eines Narren ist geschwind zum Haus hinein; aber ein viel⸗erfahrner Mann wird sich vor dem Angesicht schämen.
+**24.** Der Fuß eines Narren ist geschwind zum Haus hinein; aber ein viel-erfahrner Mann wird sich vor dem Angesicht schämen.
 
-**25.** Ein Unbesonnener gucket durch die Thür ins Haus hinein; ein wol⸗gezogener Mann aber wird haussen stehen bleiben.
+**25.** Ein Unbesonnener gucket durch die Thür ins Haus hinein; ein wol-gezogener Mann aber wird haussen stehen bleiben.
 
 **26.** Es ist Ungezogenheit von einem Menschen, wenn er an der Thür horchet: ein Verständiger aber wird von der Unehre beschweret werden.
 
-**27.** Die Lippen der Viel⸗schwätzigen werden Dinge erzehlen die sie nicht angehen: Die Worte aber der Verständigen werden auf einer Gold⸗Wage gewogen werden.
+**27.** Die Lippen der Viel-schwätzigen werden Dinge erzehlen die sie nicht angehen: Die Worte aber der Verständigen werden auf einer Gold-Wage gewogen werden.
 
 **28.** In dem Mund der Narren ist ihr Hertz: aber in dem Hertzen der Weisen ist ihr Mund.
 
@@ -4876,7 +4876,7 @@
 
 **18.** Es ist leichter Sand und Saltz und ein Stück Eisen zu tragen, als einen unverständigen Menschen.
 
-**19.** Ein höltzern Band, das zum Bau in einander gefüget ist, wird in der Erschütterung nicht aufgelöst werden: also wird ein Hertz, das auf wol⸗bedachten Rath bevestiget ist, zu allen Zeiten nicht furchtsam seyn.
+**19.** Ein höltzern Band, das zum Bau in einander gefüget ist, wird in der Erschütterung nicht aufgelöst werden: also wird ein Hertz, das auf wol-bedachten Rath bevestiget ist, zu allen Zeiten nicht furchtsam seyn.
 
 **20.** Ein Hertz, das auf Ueberlegung des Verstandes gegründet ist, ist wie ein zierlicher Tünch an einer schlechten Wand.
 
@@ -4920,7 +4920,7 @@
 
 **5.** Und daß ich nicht falle vor meinen Widersachern, und mein Feind sich über mich freue, von welchem die Hoffnung deiner Barmhertzigkeit ferne ist.
 
-**6.** HErr, Vater und GOtt meines Lebens, gib mir nicht Erhebung der Augen, und wende von deinen Knechten allezeit eine Riesen⸗Seele!
+**6.** HErr, Vater und GOtt meines Lebens, gib mir nicht Erhebung der Augen, und wende von deinen Knechten allezeit eine Riesen-Seele!
 
 **7.** Eitele Hoffnung und Lust wende von mir ab, und erhalte allezeit den der dir dienen will.
 
@@ -5014,7 +5014,7 @@
 
 **12.** In der geliebten Stadt hat er mich gleichermasen zur Ruhe gebracht, und in Jerusalem ist meine Gewalt.
 
-**13.** Und ich habe eingewurtzelt in einem herrlich⸗gemachten Volck, in dem Theil des HErrn als seines Erbtheils.
+**13.** Und ich habe eingewurtzelt in einem herrlich-gemachten Volck, in dem Theil des HErrn als seines Erbtheils.
 
 **14.** Wie ein Cedern bin ich erhöhet auf Libanon, und wie ein Cypressen auf den Bergen Hermon.
 
@@ -5022,7 +5022,7 @@
 
 **16.** Wie ein zierlicher Oelbaum in dem Felde, und wie ein Ahornbaum am Wasser bin ich aufgeschosset!
 
-**17.** Wie Zimmet und Würtz⸗Küchlein habe ich einen Geruch gegeben, und wie auserlesene Myrrhen habe ich lieblichen Geruch ausgelassen.
+**17.** Wie Zimmet und Würtz-Küchlein habe ich einen Geruch gegeben, und wie auserlesene Myrrhen habe ich lieblichen Geruch ausgelassen.
 
 **18.** Wie Galban und Onyx und köstlich Oel, und wie der Rauch des Weihrauchs in der Hütten.
 
@@ -5032,7 +5032,7 @@
 
 **21.** Ich bin eine Mutter der guten Liebe, und der Furcht und der Erkenntniß und der heiligen Hoffnung.
 
-**22.** Ich gebe aber allen meinen Kindern stäts⸗währende Dinge, denen die von ihm genennet werden.
+**22.** Ich gebe aber allen meinen Kindern stäts-währende Dinge, denen die von ihm genennet werden.
 
 **23.** Kommet her zu mir, die ihr mein begehret, und sättiget euch mit meinen Früchten!
 
@@ -5086,7 +5086,7 @@
 
 **6.** Viel Erfahrung ist der Alten Crone, und ihr Ruhm ist des HErrn Furcht.
 
-**7.** Neun wol⸗bedachte Dinge habe ich selig gepriesen im Hertzen, und das zehende will ich sagen mit der Zunge.
+**7.** Neun wol-bedachte Dinge habe ich selig gepriesen im Hertzen, und das zehende will ich sagen mit der Zunge.
 
 **8.** Ein Mensch der sich freuet über seine Kinder: einer der lebet, und siehet den Fall der Feinde.
 
@@ -5164,7 +5164,7 @@
 
 **15.** Die Freundlichkeit eines Weibs wird ihren Mann ergötzen, und ihre Wissenschafft wird seine Gebeine fett machen.
 
-**16.** Ein verschwiegen und wolgesinnet Weib ist des HErrn Gabe, und ist keine Vergleichung einer wol⸗gezogenen Seele.
+**16.** Ein verschwiegen und wolgesinnet Weib ist des HErrn Gabe, und ist keine Vergleichung einer wol-gezogenen Seele.
 
 **17.** Ein schamhafft und getreu Weib ist Gnade über Gnade, und kein Gewichte ist werth ihrer mässigen Seele.
 
@@ -5172,7 +5172,7 @@
 
 **19.** Eine Lampe die auf dem heiligen Leuchter hervorleuchtet, und die Schönheit des Angesichts im besten Alter.
 
-**20.** Wie göldene Säulen auf einem silbernen Fuß, und schöne Füsse auf der Brust des vest⸗stehenden, ist ein fromm Weib.
+**20.** Wie göldene Säulen auf einem silbernen Fuß, und schöne Füsse auf der Brust des vest-stehenden, ist ein fromm Weib.
 
 **21.** Kind, erhalte die Krafft deines Alters gesund, und gib deine Stärcke nicht den Fremden.
 
@@ -5192,7 +5192,7 @@
 
 **29.** Eines frommen Weibes Mann ist selig: denn die Zahl der Tage seines Lebens wird doppelt seyn.
 
-**30.** Ein starck⸗schreyend und schwätzig Weib wird gesehen werden den Feind zu verjagen.
+**30.** Ein starck-schreyend und schwätzig Weib wird gesehen werden den Feind zu verjagen.
 
 **31.** Die Seele aber eines ieden Menschen, der also geartet ist, wird mit seinem Gemüth im Krieg der Unruh leben.
 
@@ -5206,7 +5206,7 @@
 
 ### Das XXVII. Capitel
 
-*Allerhand schöne Lehr⸗Sprüche von verschiedenen Materien.*
+*Allerhand schöne Lehr-Sprüche von verschiedenen Materien.*
 
 **1.** Um deß willen, was gleichviel heißt, haben viele gesündiget; und wer da suchet viel zu haben, der wird sein Auge abwenden.
 
@@ -5222,7 +5222,7 @@
 
 **7.** Vor der Rede lobe keinen Mann: denn dieses ist die Prüfung der Menschen.
 
-**8.** Wenn du dem auf dem Fuß nachfolgest was recht ist, so wirst du es ergreiffen, und dasselbe anziehen wie ein langes Ehren⸗Kleid.
+**8.** Wenn du dem auf dem Fuß nachfolgest was recht ist, so wirst du es ergreiffen, und dasselbe anziehen wie ein langes Ehren-Kleid.
 
 **9.** Die Vögel herbergen bey ihres gleichen und die Wahrheit wird zu denen wieder kommen, welche sie wircken.
 
@@ -5348,7 +5348,7 @@
 
 **5.** Er wird seine Hand küssen, bis ers bekommen hat, und seine Stimme klein machen über dem Gelt des Nächsten.
 
-**6.** Und zur Zeit der Wieder⸗erstattung wird er die Zeit verzögern, und verdrießliche Worte geben, und die Zeit vorschützen.
+**6.** Und zur Zeit der Wieder-erstattung wird er die Zeit verzögern, und verdrießliche Worte geben, und die Zeit vorschützen.
 
 **7.** Wenn ers zu geben vermag, so wird er kaum die Hälffte bringen, und dasselbe vor einen Fund halten.
 
@@ -5404,9 +5404,9 @@
 
 ### Das XXX. Capitel
 
-*Früchte rechter und schlechter Kinder⸗Zucht. Gesundheit hochzuhalten, und Traurigkeit zu meiden.*
+*Früchte rechter und schlechter Kinder-Zucht. Gesundheit hochzuhalten, und Traurigkeit zu meiden.*
 
-**1.** Wer seinen Sohn liebet, der wird mit der Zucht⸗Ruthe stäts anhalten, damit er an seinem Ende gutes Muths sey.
+**1.** Wer seinen Sohn liebet, der wird mit der Zucht-Ruthe stäts anhalten, damit er an seinem Ende gutes Muths sey.
 
 **2.** Wer seinen Sohn züchtiget, wird über ihm frölich werden, und unter den Bekannten sich seiner rühmen.
 
@@ -5436,7 +5436,7 @@
 
 **15.** Es ist besser ein gesunder Armer, der in seiner Krafft starck ist; als ein Reicher, der an seinem Leib gegeisselt wird.
 
-**16.** Gesundheit und Wol⸗aufseyn ist besser als alles Gold, und ein starcker Leib mehr als unermeßlich Gut.
+**16.** Gesundheit und Wol-aufseyn ist besser als alles Gold, und ein starcker Leib mehr als unermeßlich Gut.
 
 **17.** Reichthum ist nicht besser als Gesundheit des Leibes, und ein guter Muth ist nicht über die Freude des Hertzens.
 
@@ -5460,7 +5460,7 @@
 
 ### Das XXXI. Capitel
 
-*Reichthums Gefahr und rechter Gebrauch. Tisch⸗ und Speis⸗Regeln: auch wie man sich beym Wein zu verhalten.*
+*Reichthums Gefahr und rechter Gebrauch. Tisch- und Speis-Regeln: auch wie man sich beym Wein zu verhalten.*
 
 **1.** Die Schlaflosigkeit über dem Reichthum verzehret das Fleisch, und seine Sorge benimmt den Schlaf.
 
@@ -5502,7 +5502,7 @@
 
 **20.** Und wenn du unter vielen sitzest, so strecke nicht am ersten deine Hand aus vor ihnen.
 
-**21.** Wie genüget einem wol⸗gezogenen Menschen ein weniges! und auf seinem Bette keuchet er nicht.
+**21.** Wie genüget einem wol-gezogenen Menschen ein weniges! und auf seinem Bette keuchet er nicht.
 
 **22.** Der Schlaf der Gesundheit ist bey einem mässigen Leib: er stehet früh auf, und seine Seele mit ihm.
 
@@ -5532,7 +5532,7 @@
 
 **35.** Die Trunckenheit machet den Zorn eines Unverständigen hefftiger zum Anstoß, vermindert die Krafft, und verursachet ihm Wunden.
 
-**36.** Bey dem Wein⸗trincken schilt deinen Nächsten nicht, und verachte ihn nicht in seiner Frölichkeit.
+**36.** Bey dem Wein-trincken schilt deinen Nächsten nicht, und verachte ihn nicht in seiner Frölichkeit.
 
 **37.** Sage ihm kein Wort der Schmach, und dränge ihn nicht im Fordern.
 
@@ -5552,11 +5552,11 @@
 
 **6.** Ein Sigel des Carfunckels auf einem göldenen Schmuck ist die Harmonie der Musik beym Wein.
 
-**7.** Ein Sigel des Smaragds auf einem göldenen Kleinod ist das Lieder⸗spielen beym süssen Wein.
+**7.** Ein Sigel des Smaragds auf einem göldenen Kleinod ist das Lieder-spielen beym süssen Wein.
 
 **8.** Rede o Jüngling, wenn dirs noth ist, kaum zweymal, wenn du gefraget wirst.
 
-**9.** Bringe die Rede in kurtze Haupt⸗Puncten, in wenigem vieles: Sey als einer ders erkennet, und doch dabey schweiget.
+**9.** Bringe die Rede in kurtze Haupt-Puncten, in wenigem vieles: Sey als einer ders erkennet, und doch dabey schweiget.
 
 **10.** Mitten unter grosen Herren mache dich ihnen nicht gleich; und wenn ein anderer redet, so plaudere nicht viel.
 
@@ -5590,7 +5590,7 @@
 
 ### Das XXXIII. Capitel
 
-*Unterscheid der Tage und Menschen. Haus⸗Regiment nicht zu übergeben, und wie da Knechte zu tractiren.*
+*Unterscheid der Tage und Menschen. Haus-Regiment nicht zu übergeben, und wie da Knechte zu tractiren.*
 
 **1.** Wer den HErrn fürchtet, dem wird kein übels begegnen, als nur in der Versuchung; und er wird ihn wieder herausreissen.
 
@@ -5710,7 +5710,7 @@
 
 **21.** Der schlachtet einen Sohn vor seinem Vater, welcher von dem Gut der Armen Opffer bringt.
 
-**22.** Das Brod der Dürfftigen ist das Leben der Armen: Welcher dasselbe raubet, der ist ein Blut⸗Mensch.
+**22.** Das Brod der Dürfftigen ist das Leben der Armen: Welcher dasselbe raubet, der ist ein Blut-Mensch.
 
 **23.** Wer die Nahrung wegnimmt, der ermordet seinen Nächsten: und der vergiesset Blut, wer den Lohn des Taglöhners entziehet.
 
@@ -5728,7 +5728,7 @@
 
 **1.** Wer das Gesetz hält, der gibt reichlich Opffer: und wer auf die Gebote Acht hat, der opffert heylsamlich.
 
-**2.** Wer Danck wieder abstattet, der bringt Semmel⸗Opffer: und wer Barmhertzigkeit thut, der bringt ein Lobopffer.
+**2.** Wer Danck wieder abstattet, der bringt Semmel-Opffer: und wer Barmhertzigkeit thut, der bringt ein Lobopffer.
 
 **3.** Das Wolgefallen des HErrn ist, von der Bosheit abstehen; und die Aussöhnung ist, von der Ungerechtigkeit ablassen.
 
@@ -5816,7 +5816,7 @@
 
 **19.** Der Gaumen kostet die Speisen der Jagt, also ein verständig Hertz lügenhaffte Reden.
 
-**20.** Ein falsches Hertz wird Traurigkeit bringen; und ein viel⸗erfahrner Mensch wird ihm vergelten.
+**20.** Ein falsches Hertz wird Traurigkeit bringen; und ein viel-erfahrner Mensch wird ihm vergelten.
 
 **21.** Ein iedes Knäblein wird ein Weib annehmen; es ist aber eine Tochter besser als die andere.
 
@@ -5828,7 +5828,7 @@
 
 **25.** Wo kein Zaun ist, wird das Gut verwüstet werden: und wo kein Weib ist, wird der Mensch irrend seuffzen.
 
-**26.** Denn wer wird einem wol⸗gerüsteten Strassenräuber trauen, der aus einer Stadt in die andere schleicht? Also auch einem Menschen, der kein Nest hat, und herberget wo es nur Nacht wird.
+**26.** Denn wer wird einem wol-gerüsteten Strassenräuber trauen, der aus einer Stadt in die andere schleicht? Also auch einem Menschen, der kein Nest hat, und herberget wo es nur Nacht wird.
 
 ### Das XXXVII. Capitel
 
@@ -5850,7 +5850,7 @@
 
 **8.** Bewahre deine Seele vor dem Rathgeber, und erkenne zuvor, ob du ihn bedarffst: denn er wird auch vor sich selbsten Rath geben.
 
-**9.** Damit er nicht über dir das Loos werffe, und zu dir spreche: Dein Weg ist gut; und stehe denn hernach gegen⸗über, zu sehen, was dir begegnen werde.
+**9.** Damit er nicht über dir das Loos werffe, und zu dir spreche: Dein Weg ist gut; und stehe denn hernach gegen-über, zu sehen, was dir begegnen werde.
 
 **10.** Rathschlage nicht mit dem der ein falsch Auge auf dich hat, und vor denen die dich beneiden verbirg den Rath.
 
@@ -6136,7 +6136,7 @@
 
 **20.** Das Leben eines genügsamen Arbeiters wird versüsset werden: und über beydes ist der so einen Schatz findet.
 
-**21.** Kinder und Städte⸗bauen bestätigen den Namen: und über beydes wird ein untadelich Weib gerechnet.
+**21.** Kinder und Städte-bauen bestätigen den Namen: und über beydes wird ein untadelich Weib gerechnet.
 
 **22.** Wein und Musik erfreuen das Hertz; und über beydes ist die Liebe der Weißheit.
 
@@ -6160,7 +6160,7 @@
 
 **32.** Ein Mann der auf einen fremden Tisch siehet, dessen Leben ist vor kein Leben zu rechnen.
 
-**33.** Er wird seine Seele in fremden Speisen beflecken: ein weiser und wol⸗gezogener Mann aber wird sich hüten.
+**33.** Er wird seine Seele in fremden Speisen beflecken: ein weiser und wol-gezogener Mann aber wird sich hüten.
 
 **34.** In dem Mund eines Unverschämten wird das Betteln süsse werden; aber in seinem Bauch wird es wie Feur brennen.
 
@@ -6292,7 +6292,7 @@
 
 **31.** Er ist weder vergrösert noch verringert, und hat auch keines Rathgebers darzu gebraucht.
 
-**32.** Wie begehrens⸗würdig sind alle seine Wercke! und man kan sie schauen nur wie einen Funcken.
+**32.** Wie begehrens-würdig sind alle seine Wercke! und man kan sie schauen nur wie einen Funcken.
 
 **33.** Alles dieses lebet und bleibet in die Ewigkeit in allem Gebrauch, und alles gehorchet ihm.
 
@@ -6382,7 +6382,7 @@
 
 ### Das XLIV. Capitel
 
-*Lob berühmter Ertz⸗Väter vor dem Gesetz.*
+*Lob berühmter Ertz-Väter vor dem Gesetz.*
 
 **1.** Lasset uns nun berühmte Männer loben, und unsere Väter nach dem Geschlecht!
 
@@ -6600,7 +6600,7 @@
 
 **24.** In seinem Glauben ward der Profet bewährt, und ward durch seine Worte getreu erfunden in Gesichtern.
 
-**25.** Und er rief an den HErrn den Herrscher, indem ihn die Feinde ringsum drängeten, im Opffer eines Milch⸗Lämmleins.
+**25.** Und er rief an den HErrn den Herrscher, indem ihn die Feinde ringsum drängeten, im Opffer eines Milch-Lämmleins.
 
 **26.** Und der HErr donnerte vom Himmel, und ließ seine Stimme mit grosem Schall hören;
 
@@ -6640,7 +6640,7 @@
 
 **11.** Dem Heiligen und Höchsten hat er gesungen mit Worten der Herrlichkeit, und von seinem gantzen Hertzen den HErrn geliebet, der ihn gemacht hatte.
 
-**12.** Und er stellete Psalm⸗Sänger vor den Altar, und von ihrem Schall sind die Lieder süsse, und sie werden täglich mit ihren Gesängen loben.
+**12.** Und er stellete Psalm-Sänger vor den Altar, und von ihrem Schall sind die Lieder süsse, und sie werden täglich mit ihren Gesängen loben.
 
 **13.** Er ordnete die Festtage herrlich, und schmückte die gewissen Zeiten bis ans Ende:
 
@@ -6702,7 +6702,7 @@
 
 **3.** Im Wort des HErrn schloß er den Himmel zu, und brachte also dreymal Feur herab aus dem Himmel.
 
-**4.** Wie herrlich bist du worden Elia in deinen Wunder⸗Zeichen! und wer ist dir gleich sich zu rühmen?
+**4.** Wie herrlich bist du worden Elia in deinen Wunder-Zeichen! und wer ist dir gleich sich zu rühmen?
 
 **5.** Der du einen Verstorbenen erwecket hast aus dem Tode, und die Seele aus der Hölle im Wort des Höchsten.
 
@@ -6826,7 +6826,7 @@
 
 **7.** Wie die Sonne, wenn sie auf den Tempel des Höchsten scheinet: und wie der Regenbogen, wenn er die Wolcken der Herrlichkeit erleuchtet.
 
-**8.** Wie die Blühte der Rosen in den Tagen der neuen Zeit, wie die Lilien an den Ausgängen des Wassers, wie ein Zweig des Weihrauch⸗Baums in den Tagen des Sommers.
+**8.** Wie die Blühte der Rosen in den Tagen der neuen Zeit, wie die Lilien an den Ausgängen des Wassers, wie ein Zweig des Weihrauch-Baums in den Tagen des Sommers.
 
 **9.** Wie Feur und Weihrauch im Rauchfaß; wie ein gülden Gefäß, das dicht und mit allerley köstlichen Steinen geschmückt ist.
 
@@ -6838,7 +6838,7 @@
 
 **13.** Wenn er aber die Opfferstücke aus den Händen der Priester empfieng, und er selbst bey dem Herd des Altars stund; so war um ihn herum eine Crone der Brüder,
 
-**14.** Wie ein Reis des Cederbaums auf Libanon, und umgaben ihn wie Palm⸗Zweige:
+**14.** Wie ein Reis des Cederbaums auf Libanon, und umgaben ihn wie Palm-Zweige:
 
 **15.** Und alle die Söhne Aarons in ihrer Herrlichkeit: und das Opffer des HErrn war in ihren Händen vor der gantzen Gemeine Israels.
 
