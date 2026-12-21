@@ -1088,7 +1088,7 @@
 
 **13.** Sie verschleissen ihre Tage im Wolstand: im Augenblick aber fahren sie zur Hölle hinab!
 
-**14.** Die da sagen zu GOtt: Weiche von uns! und an der Erkentniß deiner Wege haben wir keinen Gefallen!
+**14.** Die da sagen zu GOtt: Weiche von uns! und an der Erkenntniß deiner Wege haben wir keinen Gefallen!
 
 **15.** Was ist der Allmächtige / daß wir ihm dienen sollten? Oder was haben wir vor Nutzen / so wir ihn anlauffen?
 
@@ -1106,7 +1106,7 @@
 
 **22.** Will man GOtt die Erkenntniß lehren / daß er die Hohen richten möge?
 
-**23.** Dieser stirbt da er eben in seiner Vollkommenheit ist / da er ganz stolz und ruhig ist:
+**23.** Dieser stirbt da er eben in seiner Vollkommenheit ist / da er gantz stoltz und ruhig ist:
 
 **24.** Da seine Milch⸗Gefässe voll Milch sind / und das Marck seiner Gebeine angefeuchtet wird.
 
@@ -1276,7 +1276,7 @@
 
 **20.** Es wird sein vergessen die natürliche Mutter: die Würme werden ihm süsse seyn: sein wird nicht mehr gedacht werden. So wird die Ungerechtigkeit wie ein Baum zerbrochen werden.
 
-**21.** Er zehrte die Unfruchtbare auf / die nicht gebiehrt / und thät der Widwen kein Guts.
+**21.** Er zehrte die Unfruchtbare auf / die nicht gebiehret / und thät der Widwen kein Guts.
 
 **22.** Auch hat er die Mächtigen mit seiner Krafft herbeygezogen. Machte er sich auf / so traute man dem Leben nicht.
 
@@ -1326,7 +1326,7 @@
 
 **10.** Er hat oben über den Wassern ein Ziel abgezirckelt / bis zum Ende des Lichts neben der Finsterniß.
 
-**11.** Die Säulen des Himels erzittern und entsetzen sich für seinem Schelten.
+**11.** Die Säulen des Himmels erzittern und entsetzen sich für seinem Schelten.
 
 **12.** Durch seine Krafft beweget er das Meer / und durch seinen Verstand schlägt er den Stoltzen darnieder.
 
@@ -1912,7 +1912,7 @@
 
 **14.** Ihre Seele wird in dem kindischen Wesen sterben / und ihr Leben wird unter den Hurern seyn.
 
-**15.** Den Elenden erretet er in seinem Elend / und öffnet ihr Ohr in der Trübsal.
+**15.** Den Elenden errettet er in seinem Elend / und öffnet ihr Ohr in der Trübsal.
 
 **16.** So würde er auch dich gezogen haben aus dem Angst⸗Loch auf einen geraumen Ort / darunter keine Beängstigung ist: und was auf deinen Tisch kommt würde voll Fettes seyn.
 
@@ -2284,7 +2284,7 @@
 
 **2.** Ich erkenne / daß du alles vermagst / und kein Gedancken ist dir zu schwer.
 
-**3.** Wer ist der der den Rath so verborgen geführt ohne Verstand? Darum zeige ich es an / daß ichs nicht verstanden habe. Es sind Dinge die mir zu wunderbar sind / daß ichs nicht erkannt habe.
+**3.** Wer ist der der den Rath so verborgen geführet ohne Verstand? Darum zeige ich es an / daß ichs nicht verstanden habe. Es sind Dinge die mir zu wunderbar sind / daß ichs nicht erkannt habe.
 
 **4.** Höre doch / so will ich reden! ich will dich fragen / und thue du mirs kund.
 
@@ -2748,7 +2748,7 @@
 
 **10.** Sie haben sich verschlossen in ihrem Fett: sie reden mit ihrem Munde hochtrabend.
 
-**11.** In unserem Gang haben sie uns ietzt umgeben: Ihre Augen richten sie dahin daß sie uns zur Erden stürtzen.
+**11.** In unserm Gang haben sie uns ietzt umgeben: Ihre Augen richten sie dahin daß sie uns zur Erden stürtzen.
 
 **12.** Er ist gleichwie ein Löw / der zu rauben begehret; und wie ein junger Löw / der in verborgenen Oertern sitzet.
 
@@ -3602,7 +3602,7 @@
 
 ### Der XXXVIII. Psalm
 
-*Ein Gebet Christi und eines ieden Glaubigen bey dem Gefühl der tödtlichen Kranckheit der Sünde.*
+*Ein Gebeht Christi und eines ieden Glaubigen bey dem Gefühl der tödtlichen Kranckheit der Sünde.*
 
 **1.** Ein Psalm Davids / um sich zu erinnern.
 
@@ -3724,7 +3724,7 @@
 
 ### Der XLI. Psalm
 
-*Ein Gebet Christi in dem Stand seiner Demüthigung und Leiden.*
+*Ein Gebeht Christi in dem Stand seiner Demüthigung und Leiden.*
 
 **1.** Dem Fürsänger: ein Psalm Davids.
 
@@ -4118,7 +4118,7 @@
 
 **20.** Thue wol an Zion nach deinem Wolgefallen: Baue die Mauren zu Jerusalem!
 
-**21.** Alsdann wirst du Lust haben an den Opffern der Gerechtigkeit / am Brandopffer und am gantzen Opffer: alsdann werden sie Farren auf deinem Altar opffern.
+**21.** Alsdann wirst du Lust haben an den Opffern der Gerechtigkeit / am Brandopfer und am gantzen Opfer: alsdann werden sie Farren auf deinem Altar opffern.
 
 ### Der LII. Psalm
 
@@ -4328,7 +4328,7 @@
 
 ### Der LIX. Psalm
 
-*Ein Davidisches Gebet wider die Hinterlist der Feinde um Rettung.*
+*Ein Davidisches Gebeht wider die Hinterlist der Feinde um Rettung.*
 
 **1.** Dem Vorsänger: Wollest nicht verderben! Davids göldenes Kleinod / da Saul hinsandte / und sie das Haus bewahreten / daß er ihn tödtete.
 
@@ -4452,7 +4452,7 @@
 
 ### Der LXIII. Psalm
 
-*Ein Gebet der Kirchen in der Wüsten wider ihre Feinde.*
+*Ein Gebeht der Kirchen in der Wüsten wider ihre Feinde.*
 
 **1.** Ein Psalm Davids / da er war in der Wüsten Juda.
 
@@ -4632,7 +4632,7 @@
 
 **14.** Wann ihr zwischen den Schranken werdet liegen / werdet ihr seyn wie die Flügel einer Dauben / die mit Silber bedeckt ist / und deren Fittige mit grüngelbem Golde.
 
-**15.** Da der Almächtige die Könige darinnen zerstreuete / warest du schneeweiß auf Zalmon.
+**15.** Da der Allmächtige die Könige darinnen zerstreuete / warest du schneeweiß auf Zalmon.
 
 **16.** Ein groser Berg ist der Berg Basan: ein hügelichter Berg ist der Berg Basan!
 
@@ -4696,7 +4696,7 @@
 
 **8.** Dann um deinet willen trage ich Schmach: Schande hat mein Angesicht bedecket.
 
-**9.** Ich bin fremd worden meinen Brüdern / und unbekant meiner Mutter Kindern.
+**9.** Ich bin fremd worden meinen Brüdern / und unbekannt meiner Mutter Kindern.
 
 **10.** Dann der Eifer für dein Haus hat mich verzehret / und die Schmähworte deren die dich schmähen sind auf mich gefallen.
 
@@ -4772,7 +4772,7 @@
 
 ### Der LXXI. Psalm
 
-*Ein Gebet des verfolgten Davids um Errettung.*
+*Ein Gebeht des verfolgten Davids um Errettung.*
 
 **1.** Zu dir / HErr / habe ich Zuflucht genommen: Laß mich nicht beschämt werden in Ewigkeit!
 
@@ -6192,7 +6192,7 @@
 
 ### Der CV. Psalm
 
-*Ein Lob⸗Lied und kurtzer Begrif der Israelitischen Kirchen⸗Historie.*
+*Ein Lob⸗Lied und kurtzer Begriff der Israelitischen Kirchen⸗Historie.*
 
 **1.** Dancket dem HErrn / und prediget von seinem Namen; machet bekannt unter den Völckern seine Thaten!
 
@@ -6836,7 +6836,7 @@
 
 *Preis des göttlichen Worts und eines gottseligen Wandels.*
 
-**1.** Selig sind / die vollkommenes Weges sind / die im Gesetz des HERRn einhergehen!
+**1.** Selig sind / die vollkommenes Weges sind / die im Gesetz des HErrn einhergehen!
 
 **2.** Selig sind / die seine Zeugnisse halten / die ihn mit gantzem Hertzen suchen!
 
@@ -7728,7 +7728,7 @@
 
 **1.** Ein Psalm von David. HErr höre mein Gebeht / nimm zu Ohren mein Flehen: nach deiner Wahrheit erhöre mich / ja nach deiner Gerechtigkeit!
 
-**2.** Und gebe nicht ins Gericht mit deinem Knecht; Dann es wird kein Lebendiger vor deinem Angesicht gerecht seyn.
+**2.** Und gehe nicht ins Gericht mit deinem Knecht; Dann es wird kein Lebendiger vor deinem Angesicht gerecht seyn.
 
 **3.** Dann der Feind verfolget meine Seele; er unterdrückt mein Leben zur Erden: er lässet mich sitzen in finstern Oertern / wie die so längst todt sind.
 
@@ -8278,7 +8278,7 @@
 
 **2.** Bist du verstrickt durch die Reden deines Mundes / und gefangen mit den Reden deines Mundes:
 
-**3.** So thue dieses nun / mein Sohn / und errette dich! Dann du bist deinem Nächsten in die Hand gekomen: Gehe hin / unterwirff dich / und stränge deinen Nächsten an.
+**3.** So thue dieses nun / mein Sohn / und errette dich! Dann du bist deinem Nächsten in die Hand gekommen: Gehe hin / unterwirff dich / und stränge deinen Nächsten an.
 
 **4.** Verstatte deinen Augen keinen Schlaf / noch einen Schlummer deinen Augenliedern.
 
@@ -8716,9 +8716,9 @@
 
 *Licht und Finsterniß / mit ihren Wirckungen.*
 
-**1.** Ein weiser Sohn höret des Vaters Zucht ; ein Spötter aber auch das Schelten nicht.
+**1.** Ein weiser Sohn höret des Vaters Zucht; ein Spötter aber auch das Schelten nicht.
 
-**2.** Von der Frucht des Mundes eines Mannes wird er Gutes essen ; aber die Seele der Treulosen die Gewaltthätigkeit.
+**2.** Von der Frucht des Mundes eines Mannes wird er Gutes essen; aber die Seele der Treulosen die Gewaltthätigkeit.
 
 **3.** Wer seinen Mund hält / der bewahret sein Leben: Wer aber seine Lippen aufsperret / der wird Schrecken haben.
 
@@ -8804,7 +8804,7 @@
 
 **17.** Ein Gähzorniger begehet Tohrheit / und ein tückischer Mann wird gehasset.
 
-**18.** Die Alberen erben Tohrheit ; aber die Witzigen werden mit Erkenntniß gekrönet.
+**18.** Die Alberen erben Tohrheit; aber die Witzigen werden mit Erkenntniß gekrönet.
 
 **19.** Die Bösen werden sich bücken vor den Guten / und die Gottlosen vor den Thoren des Gerechten.
 
@@ -8820,7 +8820,7 @@
 
 **25.** Ein treuer Zeuge errettet die Seelen; aber der Lügen aussprenget / der ist ein Betrüger.
 
-**26.** In des HErrn Forcht ist eine starcke Zuversicht ; und dessen Kinder werden eine Zuflucht haben.
+**26.** In des HErrn Forcht ist eine starcke Zuversicht; und dessen Kinder werden eine Zuflucht haben.
 
 **27.** Die Forcht des HErrn ist eine Quelle des Lebens / daß man weiche von den Stricken des Todes.
 
@@ -8972,7 +8972,7 @@
 
 **29.** Ein frevelhaffter Mann locket seinen Nächsten / und führet ihn auf keinen guten Weg.
 
-**30.** Wer mit seinen Augen winckt / verkehrte Dinge zu bedencken / und wer mit seinen Lippen deutet / hat Böses beschlossen.
+**30.** Wer mit seinen Augen wincket / verkehrte Dinge zu bedencken / und wer mit seinen Lippen deutet / hat Böses beschlossen.
 
 **31.** Graue Haare sind eine zierliche Crone / die auf dem Wege der Gerechtigkeit wird gefunden werden.
 
@@ -9358,7 +9358,7 @@
 
 **4.** Bemühe dich nicht reich zu werden: Laß ab von deiner Vernunfft.
 
-**5.** Wilst du deine Augen darauf flügen lassen / das doch nichts ist? Dann dasselbe wird ihm allerdings Flügel machen / und wie ein Adler gen Himmel flügen.
+**5.** Willst du deine Augen darauf flügen lassen / das doch nichts ist? Dann dasselbe wird ihm allerdings Flügel machen / und wie ein Adler gen Himmel flügen.
 
 **6.** Iß nicht das Brod dessen der ein arges Auge hat / und laß dich nicht gelüsten seiner schmackhafften Speisen.
 
@@ -10138,7 +10138,7 @@
 
 **14.** Dann ein solcher Reichthum / so von böser Bemühung kommt / wird umkommen: und so er einen Sohn gezeuget hat / dem wird gar nichts in seiner Hand bleiben.
 
-**15.** Gleichwie er ist von seiner Mutter Leib gekommen / so wird er nackend wieder dahingehen / gleichwie er gekomen ist / und wird nicht das geringste von seiner Arbeit mitnehmen / das er mit seiner Hand könte darvon bringen.
+**15.** Gleichwie er ist von seiner Mutter Leib gekommen / so wird er nackend wieder dahingehen / gleichwie er gekommen ist / und wird nicht das geringste von seiner Arbeit mitnehmen / das er mit seiner Hand könte darvon bringen.
 
 **16.** So ist auch dieses ein kränckendes Uebel: Allerdings wie er gekommen ist / also wird er hingehen: Und was für ein überbleibendes Gut wird er haben / daß er in den Wind gearbeitet hat.
 
@@ -10146,7 +10146,7 @@
 
 **18.** Siehe was ich gesehen habe! das Gute / welches fein ist: daß man esse und trincke und das Gute geniesse in aller seiner Arbeit / darin man arbeitet unter der Sonnen / die wenige Tage seines Lebens / die einem GOtt gibt. Dann das ist sein Theil.
 
-**19.** Welchem Menschen nur auch GOtt gegeben hat Reichthum und Güter / und ihm Gewalt gegeben / daß er davon isset und sein Theil davon nimt / und sich freuet in seiner Arbeit; dieses das ist eine Gabe Gottes.
+**19.** Welchem Menschen nur auch GOtt gegeben hat Reichthum und Güter / und ihm Gewalt gegeben / daß er davon isset und sein Theil davon nimmt / und sich freuet in seiner Arbeit; dieses das ist eine Gabe Gottes.
 
 **20.** Dann er wird nicht viel gedenken der Tage seines Lebens: dann GOtt erhöret ihn in der Freude seines Hertzens.
 
@@ -10554,7 +10554,7 @@
 
 **14.** Narden und Saffran / Kalmus und Zimmet / mit allerley Bäumen des Weihrauchs / Myrrhen und Aloe / nebst allen fürtrefflichsten Gewürtzen.
 
-**15.** Ein Spring⸗Brunnen der wärten / ein Brunn lebendiges Wassers / die vom Libanon fliessen.
+**15.** Ein Spring⸗Brunnen der Gärten / ein Brunn lebendiges Wassers / die vom Libanon fliessen.
 
 **16.** Stehe auf Nordwind / und komm Sudwind / durchwähe meinen Garten / daß seine Gewürtze fliessen! Mein Geliebter komme in seinen Garten / und esse seiner edelsten Früchte.
 

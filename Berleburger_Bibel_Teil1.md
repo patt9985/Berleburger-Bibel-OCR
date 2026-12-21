@@ -1012,7 +1012,7 @@
 
 **7.** Und sprach: Ach meine Brüder thut nicht so übel!
 
-**8.** Sehet doch ich habe zwo Töchter / die haben noch keinen Mann erkennet: die will ich herausführen zu euch / und thut ihnen was euch gefället. Allein diesen Männern thut nichts: Denn darum sind sie unter den Schatten meines Dachs eingegangen.
+**8.** Sehet doch ich habe zwo Töchter / die haben noch keinen Mann erkennet: die will ich herausführen zu euch / und thut ihnen was euch gefället. Allein diesen Männern thut nichts: Dann darum sind sie unter den Schatten meines Dachs eingegangen.
 
 **9.** Sie aber sprachen: Weiche dorthin! Da sprachen sie: Sollte der Einige gekommen seyn sich als ein Fremdling aufzuhalten / und immer richten wollen! Wolan wir wollen dich mehr plagen dann jene! Und sie drungen hart auf den Mann Loth / und traten hinzu die Thür aufzubrechen.
 
@@ -3438,7 +3438,7 @@
 
 **5.** Aufdaß sie glauben / daß dir erschienen sey der HErr / der GOtt ihrer Väter / der GOtt Abrahams / der GOtt Isaacs / und der GOtt Jacobs.
 
-**6.** Und der HErr sprach weiter zu ihm: Stecke jetzt deine Hand in deinen Busen. Und er steckte seine Hand in seinen Busen / und zog sie heraus; siehe da war seine Hand aussätzig wie der Schnee.
+**6.** Und der HErr sprach weiter zu ihm: Stecke ietzt deine Hand in deinen Busen. Und er steckte seine Hand in seinen Busen / und zog sie heraus; siehe da war seine Hand aussätzig wie der Schnee.
 
 **7.** Und er sprach: Thue deine Hand wieder in deinen Busen. Und er thät seine Hand wieder in seinen Busen / und zog sie aus seinem Busen heraus; siehe da war sie wieder worden wie sein Fleisch.
 
@@ -3552,7 +3552,7 @@
 
 **4.** So hab ich auch meinen Bund mit ihnen aufgerichtet / daß ich ihnen geben will das Land Canaan / das Land ihrer Wallfahrten / darinnen sie sich als Fremdlinge aufgehalten haben.
 
-**5.** Ferner hab ich auch gehöret das Seufzen der Kinder Israel / wie die Egypter sie zu dienen zwingen / und habe an meinen Bund gedacht.
+**5.** Ferner hab ich auch gehöret das Seuffzen der Kinder Israel / wie die Egypter sie zu dienen zwingen / und habe an meinen Bund gedacht.
 
 **6.** Darum sage den Kindern Israel: Ich bin der HErr / und will euch ausführen unter den Lasten der Egypter / und will euch erretten aus ihrem Dienst / und will euch erlösen durch einen ausgestreckten Arm und durch grose Gerichte.
 
@@ -3916,7 +3916,7 @@
 
 **13.** Und das Blut soll euch zu einem Zeichen seyn an den Häusern darinnen ihr seyt / daß ich das Blut sehe / und für euch übergehe / und keine Plage unter euch komme zum Verderben / wann ich in Egyptenland schlagen werde.
 
-**14.** Und dieser Tag soll euch zum Denckmaal seyn / und sollt ihn feyren dem HErrn zum Fest; ihr sollt es bey euren Nachkomen zur ewigen Satzung feyren.
+**14.** Und dieser Tag soll euch zum Denckmaal seyn / und sollt ihn feyren dem HErrn zum Fest; ihr sollt es bey euren Nachkommen zur ewigen Satzung feyren.
 
 **15.** Sieben Tage sollt ihr ungesäuert Brod essen: ja am ersten Tage sollt ihr den Sauerteig aus euren Häusern wegschaffen. Dann wo nur iemand was gesäuertes isset / vom ersten Tag an bis auf den siebenden Tag / so soll dieselbe Seele ausgerottet werden von Israel.
 
@@ -4014,7 +4014,7 @@
 
 **9.** Darum soll dirs seyn zum Zeichen auf deiner Hand und zum Denckmaal zwischen deinen Augen / aufdaß des HErrn Gesetz sey in deinem Munde / daß der HErr dich mit mächtiger Hand aus Egypten geführet hat.
 
-**10.** Darum halte diese Satzung auf seine bestimmte Zeit / von Jahr zu Jahr.
+**10.** Darum halte diese Satzung auff seine bestimmte Zeit / von Jahr zu Jahr.
 
 **11.** Und es soll geschehen / wann dich der HErr in das Land der Cananiter gebracht hat / wie er dir und deinen Vätern geschworen hat / und dir es gegeben;
 
@@ -4426,7 +4426,7 @@
 
 **17.** Laß dich nicht gelüsten deines Nächsten Haus: laß dich nicht gelüsten deines Nächsten Weibs / noch seines Knechts / noch seiner Magd / noch seines Ochsen / noch seines Esels / noch alles das dein Nächster hat.
 
-**18.** Und das gantze Volck sahe das Donnern und die fackelnde Flammen / und den Thon der Posaune / und den rauchenden Berg. Da aber das Volck solches sahe / wichen sie und traten von ferne /
+**18.** Und das gantze Volck sahe das Donnern und die fackelnde Flammen / und den Thon der Posaune / und den rauchenden Berg. Da aber das Volck solches sahe / wiechen sie und traten von ferne /
 
 **19.** Und sprachen zu Moseh: Rede du mit uns / so wollen wir gehorchen; und laß GOtt nicht mit uns reden / damit wir nicht sterben!
 
@@ -4694,7 +4694,7 @@
 
 **17.** Und das Ansehen der Herrlichkeit des HErrn war wie ein verzehrend Feuer auf der Spitze des Berges / für den Augen der Kinder Israel.
 
-**18.** Und Mose gieng mitten in die Wolke / als er auf den Berg gestiegen war: und Moseh war auf dem Berge vierzig Tage und vierzig Nächte.
+**18.** Und Mose gieng mitten in die Wolcke / als er auf den Berg gestiegen war: und Moseh war auf dem Berge vierzig Tage und vierzig Nächte.
 
 ### Das XXV. Capitel
 
@@ -5014,7 +5014,7 @@
 
 **8.** Hernach sollst du seine Söhne lassen herzunahen / und ihnen die Unterröcke anziehen:
 
-**9.** Und du sollst sie mit dem Gürtel umgürten / Aharon und seine Söhne / und ihnen die Hauben aufbinden ; daß sie das Priesterthum haben zu einer ewigen Satzung ; und sollst die Hand Aharons und die Hand seiner Söhne füllen.
+**9.** Und du sollst sie mit dem Gürtel umgürten / Aharon und seine Söhne / und ihnen die Hauben aufbinden; daß sie das Priesterthum haben zu einer ewigen Satzung; und sollst die Hand Aharons und die Hand seiner Söhne füllen.
 
 **10.** Und du sollst den Farren herbeybringen lassen vor die Hütte der Zusammenkunfft / und Aharon samt seinen Söhnen sollen sich mit ihren Händen auf des Farren Haupt lehnen.
 
@@ -5040,19 +5040,19 @@
 
 **21.** Und du sollst von dem Blut das auf dem Altar ist nehmen / und vom Salböle / und Aharon und seine Kleider / und seine Söhne und seiner Söhne Kleider nebst ihm / besprengen: so wird er und seine Kleider / und seine Söhne und seiner Söhne Kleider nebst ihm / heilig seyn.
 
-**22.** Darnach sollst du nehmen von dem Widder das Fett und den Schwantz / und das Fett so das Eingeweyd bedecket / und das Netz der Leber / und die zwo Nieren mit dem Fett so an denselben ist / und die rechte Schulter ; dann es ist ein Widder der Füll⸗Opffer:
+**22.** Darnach sollst du nehmen von dem Widder das Fett und den Schwantz / und das Fett so das Eingeweyd bedecket / und das Netz der Leber / und die zwo Nieren mit dem Fett so an denselben ist / und die rechte Schulter; dann es ist ein Widder der Füll⸗Opffer:
 
 **23.** Und einen Laib Brod / und einen Kuchen von dem Brod mit Oel / und einen Fladen aus dem Korb der ungesäurten Brode / der vor dem Angesicht des HErrn stehet:
 
 **24.** Und du sollst das alles auf die Hände Aharons und auf die Hände seiner Söhne legen / und sie hin und her bewegen zum Webe⸗Opffer vor dem Angesicht des HErrn.
 
-**25.** Darnach sollst du diese Dinge von ihrer Hand nehmen / und auf dem Altar anzünden lassen über dem Brandopffer / zum lieblichen Geruch vor dem Angesicht des HErrn : Das ist ein Feur⸗Opffer des HErrn.
+**25.** Darnach sollst du diese Dinge von ihrer Hand nehmen / und auf dem Altar anzünden lassen über dem Brandopffer / zum lieblichen Geruch vor dem Angesicht des HErrn: Das ist ein Feur⸗Opffer des HErrn.
 
 **26.** Und du sollst die Brust nehmen vom Widder der Füll⸗Opffer der vor Aharon ist / und sollst sie zum Webe⸗Opffer weben vor dem Angesicht des HErrn / und sie soll dir zu theil werden.
 
 **27.** Und sollst also heiligen die Brust des Webe⸗Opffers und die Schulter des Hebopffers / die gewebet und die da aufgehaben worden ist von dem Widder der Füll⸗Opffer / von dem der für Aharon und von dem der für seine Söhne ist.
 
-**28.** Und sie soll Aharons und seiner Söhne seyn zur ewigen Satzung von den Kindern Israel ; dann es ist ein Hebe⸗Opffer : und das Hebe⸗Opffer von den Kindern Israel soll von ihren Danck⸗Opffern seyn ; ihr Heb⸗Opffer soll vor den HErrn seyn.
+**28.** Und sie soll Aharons und seiner Söhne seyn zur ewigen Satzung von den Kindern Israel; dann es ist ein Hebe⸗Opffer: und das Hebe⸗Opffer von den Kindern Israel soll von ihren Danck⸗Opffern seyn; ihr Heb⸗Opffer soll vor den HErrn seyn.
 
 **29.** Und die heilige Kleider / die Aharon gehabt / sollen seine Söhne nach ihm haben / sie darinnen zu salben / und ihre Hand darinnen zu füllen.
 
@@ -5064,11 +5064,11 @@
 
 **33.** Und sie sollen die Dinge essen / mit welchen die Versöhnung geschehen ist / zu füllen ihre Hand / und sie zu heiligen. Aber ein Fremder soll sie nicht essen: dann sie sind heilig.
 
-**34.** Und wann etwas überbleiben wird von dem Fleisch der Füll⸗Opffer und von dem Brod bis an den Morgen / so sollst du das Uebergebliebene mit Feuer verbrennen: es soll nicht gegessen werden ; dann es ist heilig.
+**34.** Und wann etwas überbleiben wird von dem Fleisch der Füll⸗Opffer und von dem Brod bis an den Morgen / so sollst du das Uebergebliebene mit Feuer verbrennen: es soll nicht gegessen werden; dann es ist heilig.
 
-**35.** Und du sollst Aharon und seinen Söhnen also thun nach allem / das ich dir geboten hab : sieben Tage sollst du ihre Hand füllen.
+**35.** Und du sollst Aharon und seinen Söhnen also thun nach allem / das ich dir geboten hab: sieben Tage sollst du ihre Hand füllen.
 
-**36.** Du sollst auch täglich einen Farren des Sündopffers zubereiten um der Versöhnungen willen / und sollst den Altar entsündigen / wann du auf demselbigen versöhnest ; und sollst ihn salben ihn zu heiligen.
+**36.** Du sollst auch täglich einen Farren des Sündopffers zubereiten um der Versöhnungen willen / und sollst den Altar entsündigen / wann du auf demselbigen versöhnest; und sollst ihn salben ihn zu heiligen.
 
 **37.** Sieben Tage sollst du eine Versöhnung thun für den Altar / und sollst ihn heiligen / daß der Altar sey das Allerheiligste. Alles was den Altar anrühret soll heilig seyn.
 
@@ -5076,7 +5076,7 @@
 
 **39.** Das eine Lamm sollst du am Morgen zubereiten / und das andere Lamm sollst du zwischen den beyden Abenden zubereiten:
 
-**40.** Nebst einem Zehenden Semmelmähls / gemängt mit einem Viertel Hin gestossenen Oels ; und zum Tranck⸗Opffer ein Viertel Hin Weins: zu dem einen Lamm.
+**40.** Nebst einem Zehenden Semmelmähls / gemängt mit einem Viertel Hin gestossenen Oels; und zum Tranck⸗Opffer ein Viertel Hin Weins: zu dem einen Lamm.
 
 **41.** Und das ander Lamm sollst du zwischen den beyden Abenden zubereiten: wie mit dem Speis⸗Opffer des morgens und wie mit dessen Tranck⸗Opffer sollst du ihm thun / zum lieblichen Geruch. Es ist ein Feuer⸗Opffer dem HErrn.
 
@@ -5084,7 +5084,7 @@
 
 **43.** Ja daselbst will ich mich mit den Kindern Israel vereinigen: aufdaß man durch meine Herrlichkeit geheiliget werde.
 
-**44.** Also will ich die Hütte der Zusammenkunfft und den Altar heiligen ; und Aharon und seine Söhne will ich heiligen / daß sie des Priester⸗Amts bey mir pflegen.
+**44.** Also will ich die Hütte der Zusammenkunfft und den Altar heiligen; und Aharon und seine Söhne will ich heiligen / daß sie des Priester⸗Amts bey mir pflegen.
 
 **45.** Und ich will mitten in den Kindern Israel wohnen / und ich will ihr GOtt seyn.
 
@@ -5096,9 +5096,9 @@
 
 **1.** Du sollst auch einen Altar machen um Rauchwerck anzuzünden: von Sittimholtz sollst du ihn machen.
 
-**2.** Eine Ehle soll seine Länge / und eine Ehle seine Breite seyn ; er soll vierecket seyn: und zwo Ehlen dessen Höhe. Seine Hörner sollen aus ihm seyn.
+**2.** Eine Ehle soll seine Länge / und eine Ehle seine Breite seyn; er soll vierecket seyn: und zwo Ehlen dessen Höhe. Seine Hörner sollen aus ihm seyn.
 
-**3.** Und du sollst ihn mit reinem Gold überziehen / sein Dach und seine Wände rings⸗umher und seine Hörner ; und sollst ihm einen göldenen Krantz machen rings⸗umher.
+**3.** Und du sollst ihn mit reinem Gold überziehen / sein Dach und seine Wände rings⸗umher und seine Hörner; und sollst ihm einen göldenen Krantz machen rings⸗umher.
 
 **4.** Und du sollst zween göldene Ringe an ihn machen unter dessen Krantz: an dessen beyden Ecken sollst du sie an seinen zweyen Seiten machen / daß sie zun Oertern für die Stangen seyen / um ihn mit denselben zu tragen.
 
@@ -5110,19 +5110,19 @@
 
 **8.** Und wann Aharon die Lampen anstecket zwischen den beyden Abenden / soll er es anzünden. Das soll das tägliche Rauchwerck seyn vor dem Angesicht des HErrn bey euren Nachkommen.
 
-**9.** Ihr sollt kein fremd Rauchwerck darauf bringen / auch weder Brandopffer noch Speisopffer ; und sollst kein Tranckopffer darauf giessen.
+**9.** Ihr sollt kein fremd Rauchwerck darauf bringen / auch weder Brandopffer noch Speisopffer; und sollst kein Tranckopffer darauf giessen.
 
 **10.** Und Aharon soll auf seinen Hörnern versöhnen einmal im Jahr: er soll von dem Blut des Sündopffers der Versöhnung einmal im Jahr auf demselben versöhnen bey euren Nachkommen. Das ist das Allerheiligste des HErrn.
 
 **11.** Und der HErr redete zu Moseh und sprach:
 
-**12.** Wann du die Summe der Kinder Israel aufnehmen wirst / nach denen Gezählten von ihnen ; so sollen sie ein ieglicher ein Lösegelt seiner Seele dem HErrn geben / wann du sie zählest: aufdaß nicht eine Plage unter ihnen entstehe / wann du sie zählest.
+**12.** Wann du die Summe der Kinder Israel aufnehmen wirst / nach denen Gezählten von ihnen; so sollen sie ein ieglicher ein Lösegelt seiner Seele dem HErrn geben / wann du sie zählest: aufdaß nicht eine Plage unter ihnen entstehe / wann du sie zählest.
 
 **13.** Dieses sollen sie geben / ein ieder der zu den Gezählten übergehet / die Hälffte des Seckels / nach dem Seckel des Heiligthums. Der Seckel ist zwanzig Gera: die Hälffte des Seckels soll das Hebopffer dem HErrn seyn.
 
 **14.** Wer nur zu den Gezählten übergehet / von zwantzig Jahr alt und drüber; der soll das Hebopffer des HErrn geben.
 
-**15.** Der Reiche soll nicht mehr geben / und der Arme soll nicht weniger geben / dann die Hälffte des Seckels ; wann man gibt das Hebopffer des HErrn / eure Seelen zu versöhnen.
+**15.** Der Reiche soll nicht mehr geben / und der Arme soll nicht weniger geben / dann die Hälffte des Seckels; wann man gibt das Hebopffer des HErrn / eure Seelen zu versöhnen.
 
 **16.** Du sollst aber das Gelt der Versöhnungen nehmen von den Kindern Israel / und sollst es zum Dienst der Hütten der Zusammenkunfft geben / daß es sey den Kindern Israel zum Denckmaal vor dem Angesicht des HErrn / eure Seelen zu versöhnen.
 
@@ -5138,9 +5138,9 @@
 
 **22.** Und der HErr redete zu Moseh und sprach:
 
-**23.** Nimm auch zu dir von den vortrefflichsten balsamischen Gewürtzen: der edelsten Myrrhen fünffhundert; und der Gewürtze von Cimmet die Hälffte davon / zweyhundert und fünffzig ; und der Gewürtze von Kalmes zweyhundert und fünffzig;
+**23.** Nimm auch zu dir von den vortrefflichsten balsamischen Gewürtzen: der edelsten Myrrhen fünffhundert; und der Gewürtze von Cimmet die Hälffte davon / zweyhundert und fünffzig; und der Gewürtze von Kalmes zweyhundert und fünffzig;
 
-**24.** Und von Casien fünffhundert / nach dem Seckel des Heiligthums ; und Baumöl ein Hin:
+**24.** Und von Casien fünffhundert / nach dem Seckel des Heiligthums; und Baumöl ein Hin:
 
 **25.** Und mache daraus ein Oel der heiligen Salbung / eine gemängte Salbe nach Apothecker⸗Kunst. Es soll ein Oel der heiligen Salbung seyn.
 
@@ -5160,15 +5160,15 @@
 
 **33.** Derjenige welcher deßgleichen als eine Salbe mängen wird / und wer von demselben auf was fremdes thun wird / der soll von seinem Volck ausgerottet werden.
 
-**34.** Und der HErr sprach zu Moseh: Nimm zu dir wolriechende Specereyen / Stacten und Onyche / und Galben ; diese wolriechende Specereyen nebst reinem Weihrauch das soll ein iedes besonders seyn.
+**34.** Und der HErr sprach zu Moseh: Nimm zu dir wolriechende Specereyen / Stacten und Onyche / und Galben; diese wolriechende Specereyen nebst reinem Weihrauch das soll ein iedes besonders seyn.
 
 **35.** Und du sollst ein Rauchwerck draus machen / das gemängt ist / nach Apotheckers⸗Kunst. Es soll mit Saltz versehen seyn / eine reine und heilige Sache.
 
 **36.** Und du sollst von demselben zu Pulver stossen / und sollst von demselben thun vor das Zeugniß in der Hütte der Zusammenkunfft / woselbst ich mich mit dir vereinigen will. Das soll bey euch das Allerheiligste seyn.
 
-**37.** Und das Rauchwerck / das du machen wirst / sollt ihr nach seiner Zubereitung bey euch nicht machen : es soll bey dir heilig seyn dem HErrn.
+**37.** Und das Rauchwerck / das du machen wirst / sollt ihr nach seiner Zubereitung bey euch nicht machen: es soll bey dir heilig seyn dem HErrn.
 
-**38.** Derjenige welcher deßgleichen machen wird / um damit einen Geruch zu machen ; der soll von seinem Volck ausgerottet werden.
+**38.** Derjenige welcher deßgleichen machen wird / um damit einen Geruch zu machen; der soll von seinem Volck ausgerottet werden.
 
 ### Das XXXI. Capitel
 
@@ -5182,7 +5182,7 @@
 
 **4.** Künstliche Dinge auszudencken / zu arbeiten in Gold / und in Silber / und in Ertz;
 
-**5.** Und in Stein zu schneiden / um einzusetzen ; und in Holtz zu schneiden: um von allerley Arbeit zu machen.
+**5.** Und in Stein zu schneiden / um einzusetzen; und in Holtz zu schneiden: um von allerley Arbeit zu machen.
 
 **6.** Und siehe ich habe ihm zugegeben den Oholiab / den Sohn Ahisamach / vom Stamm Dan; und habe allen die weises Hertzens sind Weißheit ins Hertz gegeben: daß sie machen sollen alles was ich dir geboten habe.
 
@@ -5214,7 +5214,7 @@
 
 *Die Abgötterey mit dem Kalb / und die Rache deßwegen.*
 
-**1.** Da aber das Volck sahe / daß Moseh verzog vom Berge herabzukommen; da versammlete sich das Volck zu Aharon / und sprachen zu ihm: Mache dich auf und mache uns Götter / die vor uns hergehen! Dann was diesen Mann Moseh anbetrifft / der uns aus Egyptenland heraufgeführet hat ; so wissen wir nicht / was demselben widerfahren ist.
+**1.** Da aber das Volck sahe / daß Moseh verzog vom Berge herabzukommen; da versammlete sich das Volck zu Aharon / und sprachen zu ihm: Mache dich auf und mache uns Götter / die vor uns hergehen! Dann was diesen Mann Moseh anbetrifft / der uns aus Egyptenland heraufgeführet hat; so wissen wir nicht / was demselben widerfahren ist.
 
 **2.** Und Aharon sprach zu ihnen: Reisset ab die göldenen Ohren⸗Ringe / die an den Ohren euerer Weiber / eurer Söhne und euerer Töchter sind / und bringet sie zu mir.
 
@@ -5226,7 +5226,7 @@
 
 **6.** Und sie stunden des andern Tages früh auf / und opfferten Brandopffer / und brachten Danckopffer hinzu. Und das Volck setzte sich nieder zu essen und zu trincken / und stunden auf zu spielen.
 
-**7.** Und der HErr redete zu Moseh: Gehe steige hinab ; dann dein Volck / das du aus Egyptenland heraufgeführet hast / hats verderbet.
+**7.** Und der HErr redete zu Moseh: Gehe steige hinab; dann dein Volck / das du aus Egyptenland heraufgeführet hast / hats verderbet.
 
 **8.** Sie sind schnell abgewichen von dem Wege / den ich ihnen geboten habe! Sie haben ihnen ein gegossen Kalb gemacht / und haben sich vor ihm gebücket / und ihm geopffert / und gesagt: Dieses sind deine Götter Israel / die dich aus Egyptenland heraufgeführet haben.
 
@@ -5258,15 +5258,15 @@
 
 **22.** Da sprach Aharon: Laß den Zorn nicht entbrennen / mein Herr! Du kennest diß Volck / daß es im Argen liegt.
 
-**23.** Dann sie sprachen zu mir: Mache uns Götter / die vor uns hergehen. Dann was diesen Mann Moseh anbetrifft / der uns aus Egyptenland heraufgeführet hat ; so wissen wir nicht was ihm widerfahren ist.
+**23.** Dann sie sprachen zu mir: Mache uns Götter / die vor uns hergehen. Dann was diesen Mann Moseh anbetrifft / der uns aus Egyptenland heraufgeführet hat; so wissen wir nicht was ihm widerfahren ist.
 
 **24.** Und ich sprach zu ihnen: Wer Gold hat / die reissen es ab / und geben mirs. Und ich warffs ins Feur / so ist dieses Kalb herausgekommen.
 
-**25.** Da nun Moseh das Volck ansahe / daß es entblöset war ; dann Aharon hatte es entblöset zur Schmach unter ihren Widerwärtigen:
+**25.** Da nun Moseh das Volck ansahe / daß es entblöset war; dann Aharon hatte es entblöset zur Schmach unter ihren Widerwärtigen:
 
 **26.** Da blieb Moseh stehen im Thor des Lägers / und sprach: Her zu mir wer dem HErrn angehöret! Da versammleten sich zu ihm alle Kinder Levi.
 
-**27.** Und er sprach zu ihnen: So spricht der HErr / der GOtt Israel: Leget ein ieglicher sein Schwerdt an seine Hüffte ; gehet hin und wieder herdurch von Thor zu Thor in dem Lager / und erwürget ein ieglicher seinen Bruder / und ein ieglicher seinen Freund / und ein ieglicher seinen Verwandten.
+**27.** Und er sprach zu ihnen: So spricht der HErr / der GOtt Israel: Leget ein ieglicher sein Schwerdt an seine Hüffte; gehet hin und wieder herdurch von Thor zu Thor in dem Lager / und erwürget ein ieglicher seinen Bruder / und ein ieglicher seinen Freund / und ein ieglicher seinen Verwandten.
 
 **28.** Und die Kinder Levi thaten nach dem Wort Moseh / und es fiel vom Volck an demselben Tage bey dreytausend Mann.
 
@@ -5292,11 +5292,11 @@
 
 **2.** Und ich will vor dir hersenden einen Engel / und ausstossen die Cananiter / die Amoriter / und die Hethiter / und die Pheresiter / und die Heviter / und die Jebusiter.
 
-**3.** Ins Land das von Milch und Honig fleußt. Dann ich will nicht in deinem Mittel hinaufziehen ; dieweil du ein hartnäckig Volck bist: damit ich dich nicht aufreibe auf dem Wege.
+**3.** Ins Land das von Milch und Honig fleußt. Dann ich will nicht in deinem Mittel hinaufziehen; dieweil du ein hartnäckig Volck bist: damit ich dich nicht aufreibe auf dem Wege.
 
 **4.** Und als das Volck diese böse Rede hörete / da trugen sie Leyd / und niemand legte seinen Schmuck an sich.
 
-**5.** Und der HErr sprach zu Moseh: Sage zu den Kindern Israel: Ihr seyt ein hartnäckig Volck ; ich mögte in einem Augenblick in deinem Mittel aufsteigen / und dich aufreiben. So lege nun deinen Schmuck von dir ab / daß ich wisse was ich dir thun soll.
+**5.** Und der HErr sprach zu Moseh: Sage zu den Kindern Israel: Ihr seyt ein hartnäckig Volck; ich mögte in einem Augenblick in deinem Mittel aufsteigen / und dich aufreiben. So lege nun deinen Schmuck von dir ab / daß ich wisse was ich dir thun soll.
 
 **6.** Also riessen sich die Kinder Israel ihren Schmuck ab / von dem Berge Horeb weg.
 
@@ -5310,7 +5310,7 @@
 
 **11.** Der HErr aber redete zu Moseh von Angesicht zu Angesicht / wie ein Mann zu seinem Freund redet. Hernach kehrte er wieder zum Läger: sein Diener Josua aber / der Sohn Nun / der Jüngling / wiech nicht mitten aus der Hütten.
 
-**12.** Und Moseh sprach zu dem HErrn: Siehe du sprichst zu mir ; Führe dieses Volck hinauf: Du lässest mich aber nicht wissen / wen du mit mir senden willst ; und du hast gesagt: Ich kenne dich mit Namen / und hast auch Gnade gefunden in meinen Augen.
+**12.** Und Moseh sprach zu dem HErrn: Siehe du sprichst zu mir; Führe dieses Volck hinauf: Du lässest mich aber nicht wissen / wen du mit mir senden willst; und du hast gesagt: Ich kenne dich mit Namen / und hast auch Gnade gefunden in meinen Augen.
 
 **13.** Und nun / wann ich ja Gnade gefunden habe in deinen Augen / so gib mir doch deinen Weg zu erkennen / daß ich dich erkenne / aufdaß ich Gnade finden möge in deinen Augen. Ja siehe es an / daß diese Nation dein Volck ist.
 
@@ -5338,13 +5338,13 @@
 
 *Die Offenbahrung des HErrn an Moseh / Erneuerung des Bundes / und Glantz seines Angesichts.*
 
-**1.** Und der HErr sprach zu Moseh: Haue dir zwo steinerne Tafeln wie die ersten waren ; so will ich auf die Tafeln schreiben die Worte die auf den ersten Tafeln waren / welche du zerbrochen hast.
+**1.** Und der HErr sprach zu Moseh: Haue dir zwo steinerne Tafeln wie die ersten waren; so will ich auf die Tafeln schreiben die Worte die auf den ersten Tafeln waren / welche du zerbrochen hast.
 
 **2.** Und sey bereit auf den Morgen / daß du an dem Morgen auf den Berg Sinai hinaufsteigest / und dich daselbst vor mir stellest auf die Spitze des Berges.
 
 **3.** Und laß niemand mit dir hinaufsteigen / daß auch niemand gesehen werde auf dem gantzen Berg: auch kein Schaf noch Rind laß weyden gegen diesem Berg über.
 
-**4.** Und er hieb zwo steinerne Tafeln / wie die ersten waren: und Moseh stund an dem Morgen früh auf / und stieg auf den Berg Sinai / wie ihm der HErr geboten hatte ; und er nahm die zwo steinerne Tafeln in seine Hand.
+**4.** Und er hieb zwo steinerne Tafeln / wie die ersten waren: und Moseh stund an dem Morgen früh auf / und stieg auf den Berg Sinai / wie ihm der HErr geboten hatte; und er nahm die zwo steinerne Tafeln in seine Hand.
 
 **5.** Da stieg der HErr hernieder in der Wolken / und stellte sich daselbst bey ihn / und predigte von dem Namen HErr.
 
@@ -5384,7 +5384,7 @@
 
 **23.** Dreymal im Jahr soll alle deine Mannschafft erscheinen vor dem Angesicht des Herrschers des HErrn / des GOttes Israel.
 
-**24.** Wann ich die Heyden werde vor deinem Angesicht ausgestossen / und deine Grentze erweitert haben ; so soll niemand deines Landes begehren / indem du hinaufgehest zu erscheinen vor dem Angesicht des HErrn deines GOttes dreymal im Jahr.
+**24.** Wann ich die Heyden werde vor deinem Angesicht ausgestossen / und deine Grentze erweitert haben; so soll niemand deines Landes begehren / indem du hinaufgehest zu erscheinen vor dem Angesicht des HErrn deines GOttes dreymal im Jahr.
 
 **25.** Du sollst das Blut meines Opffers nicht schlachten bey gesäuertem Brod / und das Opffer des Paschah⸗Fests soll nicht über nacht bleiben bis an den Morgen.
 
@@ -5398,7 +5398,7 @@
 
 **30.** Und Aharon und alle Kinder Israel sahen Moseh an / und siehe die Haut seines Angesichts gläntzete: da forchten sie sich zu ihm zu nahen.
 
-**31.** Und Moseh rief ihnen zu: Da kehrten sie sich um zu ihm / Aharon und alle Obersten in der Gemeinde ; und Moseh redete zu ihnen.
+**31.** Und Moseh rief ihnen zu: Da kehrten sie sich um zu ihm / Aharon und alle Obersten in der Gemeinde; und Moseh redete zu ihnen.
 
 **32.** Und nach diesem naheten alle Kinder Israel herbey: und er gebot ihnen alles was der HErr mit ihm geredet hatte auf dem Berg Sinai.
 
@@ -5406,7 +5406,7 @@
 
 **34.** Und wann Moseh hineingieng vor das Angesicht des HErrn mit ihm zu reden / thät er die Decke ab / bis daß er herausgieng. Und wann er herauskam / so redete er zu den Kindern Israel das was ihm war geboten worden.
 
-**35.** Und als die Kinder Israel das Angesicht Moseh sahen / daß die Haut des Angesichts Moseh gläntzete ; so thät Moseh die Decke wieder auf sein Angesicht / bis er hineingieng mit ihm zu reden.
+**35.** Und als die Kinder Israel das Angesicht Moseh sahen / daß die Haut des Angesichts Moseh gläntzete; so thät Moseh die Decke wieder auf sein Angesicht / bis er hineingieng mit ihm zu reden.
 
 ### Das XXXV. Capitel
 
@@ -5558,7 +5558,7 @@
 
 **36.** Und er machte zu demselben vier Säulen von Sittimholtz / und überzog sie mit Golde: ihre Haken waren von Golde / und er goß zu jenen vier silberne Füsse.
 
-**37.** Und er machte eine Decke zur Thür der Hütten / von himmelblauer Wolle / und von Purpur⸗Wolle / und von Carmosin⸗Wolle / und von gezwirntem fein⸗Linnen⸗Garn / von gesticketer Arbeit:
+**37.** Und er machte eine Decke zur Thür der Hütten / von himmelblauer Wolle / und von Purpur⸗Wolle / und von Carmosin⸗Wolle / und von gezwirntem fein⸗Linnen⸗Garn / von gestickter Arbeit:
 
 **38.** Und fünff Säulen darzu mit ihren Haken; und überzog ihre Knöpffe und ihre Stangen mit Gold: nebst fünff ehernen Füssen von jenen.
 
@@ -5628,7 +5628,7 @@
 
 *Die Verfertigung des Brandopffer⸗Altars / Waschfasses / Vorhoffs; und das verarbeitete Gold / Silber und Ertz.*
 
-**1.** Und er machte den Brandopffers⸗Altar von Sittimholtz: fünff Ehlen war dessen Länge und fünff Ehlen dessen Breite; er war viereckt: und drey Ehlen dessen Höhe.
+**1.** Und er machte den Brandopffers⸗Altar von Sittimholtz: fünff Ehlen war dessen Länge und fünff Ehlen dessen Breite; er war vierecket: und drey Ehlen dessen Höhe.
 
 **2.** Und er machte dessen Hörner an seinen vier Ecken; seine Hörner giengen aus demselben: und überzog ihn mit Ertz.
 
@@ -5710,7 +5710,7 @@
 
 **8.** Und er machte das Brust⸗Schildlein von künstlicher Arbeit / nach der Arbeit des Leibrocks / von Gold / himmelblauer Wolle / und Purpur⸗Wolle / und Carmosin⸗Wolle / und gezwirntem fein-Linnen⸗Garn.
 
-**9.** Es war viereckt; und sie machten das Brust⸗Schildlein doppelt: Eine Spanne war seine Länge / und eine Spanne seine Breite / und doppelt.
+**9.** Es war vierecket; und sie machten das Brust⸗Schildlein doppelt: Eine Spanne war seine Länge / und eine Spanne seine Breite / und doppelt.
 
 **10.** Und sie fülleten darein vier Reihen Steine. Eine Reihe war ein Sarder / ein Topaser / und ein Carfunckel: das war die erste Reihe.
 
@@ -5866,7 +5866,7 @@
 
 *Die freywilligen Brand⸗Opffer.*
 
-**1.** Und rief dem Moseh / und es redete der HErr zu ihm aus der Hütte der Zusamenkunfft und sprach:
+**1.** Und rief dem Moseh / und es redete der HErr zu ihm aus der Hütte der Zusammenkunfft und sprach:
 
 **2.** Rede zu den Kindern Israel und sprich zu ihnen: Wann ein Mensch von euch dem HErrn ein Opffer will herzubringen / so sollt ihr euer Opffer von dem Vieh bringen / von den Rindern oder von den Schafen.
 
@@ -5966,7 +5966,7 @@
 
 **13.** Und er soll seine Hand auf ihr Haupt legen / und sie schlachten vor der Hütte der Zusammenkunfft: und die Söhne Aharons sollen ihr Blut auf dem Altar umher sprengen.
 
-**14.** Und er soll von derselben opffern sein Opffer zum Feueropffer dem HErrn: das Fett so das Eingeweyd bedeckt / und alles Fett welches am Eingeweyde ist;
+**14.** Und er soll von derselben opffern sein Opffer zum Feueropffer dem HErrn: das Fett so das Eingeweyd bedecket / und alles Fett welches am Eingeweyde ist;
 
 **15.** Und die zwo Nieren / mit dem Fett das daran ist / welches an den Därmen ist; und das Netz über der Leber das soll er mit den Nieren abreissen.
 
@@ -6348,7 +6348,7 @@
 
 **17.** Und er brachte herzu das Speisopffer / und füllete davon seine Hand / und zündete es an auf dem Altar / ausser des Morgens Brandopffer.
 
-**18.** Darnach schlachtete er den Ochsen und den Widder zum Opffer des Danckopffers das für das Volck war / und Aharons Söhne lieferten das Blut an ihn / und er sprengete es an dem Altar umher.
+**18.** Darnach schlachtete er den Ochsen und den Widder zum Opffer des Danckopfers das für das Volck war / und Aharons Söhne lieferten das Blut an ihn / und er sprengete es an dem Altar umher.
 
 **19.** Wie auch alle das Fett von dem Ochsen und von dem Widder / den Schwantz / und das Zwerch⸗Fell / und die Nieren und das Netz der Leber.
 
@@ -6704,7 +6704,7 @@
 
 **27.** Und der Priester soll mit seinem rechten Finger vom Oele das in seiner lincken Hand ist siebenmal sprengen vor dem Angesicht des HErrn.
 
-**28.** Und der Priester soll vom Oele das in seiner Hand ist auf das Läpplein des rechten Ohrs dessen der gereinigt wird / und auf den Daumen seiner rechten Hand / und auf den grosen Zehen seines rechten Fusses / thun / auf den Ort da das Blut des Schuld⸗Opffers ist.
+**28.** Und der Priester soll vom Oele das in seiner Hand ist auf das Läpplein des rechten Ohrs dessen der gereinigt wird / und auf den Daumen seiner rechten Hand / und auf den grosen Zehen seines rechten Fusses / thun / auf den Ort da das Blut des Schuld⸗Opfers ist.
 
 **29.** Was aber übergeblieben ist vom Oele so in des Priesters Hand ist soll er auf das Haupt dessen der gereinigt wird thun / ihn zu versöhnen vor dem Angesicht des HErrn.
 
@@ -8242,7 +8242,7 @@
 
 **16.** Ein Ziegenbock zum Sündopfer.
 
-**17.** Und zum Dankopfer zwey Rinder / fünf Widder / fünf Böcke / fünf Lämer eines Jahrs alt. Diß war das Opffer Nahesson / des Sohns Amminadab.
+**17.** Und zum Dankopfer zwey Rinder / fünf Widder / fünf Böcke / fünf Lämmer eines Jahrs alt. Diß war das Opffer Nahesson / des Sohns Amminadab.
 
 **18.** Am andern Tage brachte herzu Nethaneel / der Sohn Zuar / der Fürst Isaschar.
 
@@ -8376,13 +8376,13 @@
 
 **83.** Und zum Danckopfer zwey Rinder / fünff Widder / fünff Böcke / fünff Lämmer eines Jahrs alt. Diß war das Opfer Ahira / des Sohns Enans.
 
-**84.** Diß war die Einweihung des Altars (am Tage da er gesalbet wurde) von den Fürsten Israels: zwölff silberne Schüsseln / zwölff silberne Spreng⸗Becken / zwölff göldene Schaalen.
+**84.** Diß war die Einweihung des Altars (am Tage da er gesalbet wurde) von den Fürsten Israels: zwölf silberne Schüsseln / zwölf silberne Spreng⸗Becken / zwölf göldene Schaalen.
 
 **85.** Hundert und dreyssig Seckel war eine silberne Schüssel / und siebenzig ein Spreng⸗Becken. Alles Silber an den Gefässen war zwey⸗tausend und vierhundert Seckel nach dem Seckel des Heiligthums.
 
 **86.** Zwölff göldene Schaalen voll Rauchwercks. Es hatte ie zehen Seckel eine Schaale / nach dem Seckel des Heiligthums. Alles Gold an den Schaalen war hundert und zwantzig Seckel.
 
-**87.** Aller Rinder zum Brandopfer waren zwölff Farren / zwölff Widder / zwölff Lämmer eines Jahrs alt / samt ihrem Speisopfer / und zwölff Ziegenböcke zum Sündopfer.
+**87.** Aller Rinder zum Brandopfer waren zwölf Farren / zwölf Widder / zwölf Lämmer eines Jahrs alt / samt ihrem Speisopfer / und zwölff Ziegenböcke zum Sündopfer.
 
 **88.** Und aller Rinder zum Danckopfer waren vier und zwantzig Farren / sechzig Widder / sechzig Böcke / sechzig Lämmer eines Jahrs alt. Diß war die Einweihung des Altars / nachdem er war gesalbet worden.
 
@@ -8810,7 +8810,7 @@
 
 **28.** Sprich zu ihnen: So wahr ich lebe / spricht der HErr / ich will euch also thun wie ihr für meinen Ohren geredet habt!
 
-**29.** Eure Leichname sollen in dieser Wüste hinfallen / und alle die ihr gezählt seyt nach eurer gantzen Anzahl / von zwantzig Jahren alt und drüber / die ihr wider mich gemurret habt.
+**29.** Eure Leichname sollen in dieser Wüste hinfallen / und alle die ihr gezählt seyt nach eurer gantzen Anzahl / von zwanzig Jahren alt und drüber / die ihr wider mich gemurret habt.
 
 **30.** Ihr sollt nicht in das Land kommen / darüber ich meine Hand habe aufgehaben / daß ich euch darinnen wohnen liesse: ohne Caleb / der Sohn Jephunne / und Josua / der Sohn Nun.
 
@@ -9198,7 +9198,7 @@
 
 **7.** Und der HErr redete zu Moseh und sprach:
 
-**8.** Nimm den Stab und versammle die Gemeine du und dein Bruder Aharon / und redet zu dem Felsen vor ihren Augen; so wird er sein Wasser geben. Also sollst du ihnen Wasser aus dem Felsen herausbringen / und die Gemeine tränken und ihr Vieh.
+**8.** Nimm den Stab und versammle die Gemeine du und dein Bruder Aharon / und redet zu dem Felsen vor ihren Augen; so wird er sein Wasser geben. Also sollst du ihnen Wasser aus dem Felsen herausbringen / und die Gemeine träncken und ihr Vieh.
 
 **9.** Da nahm Moseh den Stab vor dem Angesicht des HErrn weg / wie er ihm geboten hatte.
 
@@ -9534,7 +9534,7 @@
 
 **5.** Und Moseh sprach zu den Richtern Israels: Erwürget ein ieglicher seine Leute die sich an den Baal Peor gehänget haben!
 
-**6.** Und siehe ein Mann aus den Kindern Israel kam / und brachte zu seinen Brüdern eine Midianitin herben / vor den Augen Moseh und vor den Augen der gantzen Gemeine der Kinder Israel / da sie weyneten vor der Thür der Hütten der Zusammenkunfft.
+**6.** Und siehe ein Mann aus den Kindern Israel kam / und brachte zu seinen Brüdern eine Midianitin herbey / vor den Augen Moseh und vor den Augen der gantzen Gemeine der Kinder Israel / da sie weyneten vor der Thür der Hütten der Zusammenkunfft.
 
 **7.** Da das sahe Pinehas / der Sohn Eleazars / des Sohns Aharons / des Priesters; so stund er auf mitten aus der Gemeine / und nahm einen Spieß in seine Hand /
 
@@ -9662,7 +9662,7 @@
 
 **49.** Von Jezer das Geschlecht der Jezeriter; von Sillem das Geschlecht der Sillemiter.
 
-**50.** Diß sind die Geschlechte Naphthali nach ihren Geschlechten / und ihre Gezählten waren fünf und vierzig⸗tausend und vierhundert.
+**50.** Diß sind die Geschlechte Naphthali nach ihren Geschlechten / und ihre Gezählten waren fünff und vierzig⸗tausend und vierhundert.
 
 **51.** Diß sind die Gezählten der Söhne Israels / sechsmalhundert⸗tausend und ein tausend / siebenhundert und dreyssig.
 
@@ -9722,7 +9722,7 @@
 
 **12.** Und der HErr sprach zu Moseh: Steig auf diesen Berg Abarim / und besiehe das Land / das ich den Kindern Israel gegeben habe.
 
-**13.** Und wann du es gesehen hast / dann sollst du auch zu deinen Völckern versamlet werden / wie dein Bruder Aharon ist versamlet worden:
+**13.** Und wann du es gesehen hast / dann sollst du auch zu deinen Völckern versammlet werden / wie dein Bruder Aharon ist versammlet worden:
 
 **14.** Nachdem ihr meinem Wort seyt ungehorsam gewesen in der Wüsten Zin / bey dem Hader der Gemeine / daß ihr mich an dem Wasser geheiliget hättet vor ihren Augen. Das ist das Hader⸗Wasser zu Kades in der Wüsten Zin.
 
@@ -10374,7 +10374,7 @@
 
 **31.** Und ihr sollt keine Versöhnung nehmen für die Seele eines Todtschlägers / welcher selbst schuldig ist zu sterben / sondern er soll allerdings getödtet werden.
 
-**32.** Auch sollt ihr keine Versöhnung nehmen für den der zu seiner Freystadt geflohen ist / daß er wieder kome zu wohnen im Lande / bis der Priester sterbe.
+**32.** Auch sollt ihr keine Versöhnung nehmen für den der zu seiner Freystadt geflohen ist / daß er wieder komme zu wohnen im Lande / bis der Priester sterbe.
 
 **33.** Und befleckt das Land nicht darinnen ihr seyt. Dann das Blut das wird das Land beflecken: und das Land kan nicht versöhnet werden wegen des Bluts das darinnen ist vergossen worden / ohne durch das Blut deß der es vergossen hat.
 
@@ -10422,11 +10422,11 @@
 
 **3.** Und es geschah im vierzigsten Jahr im eilfften Monat am ersten des Monats / da redete Moseh zu den Kindern Israel / nach allem dem was ihm der HErr an sie geboten hatte.
 
-**4.** Nachdem er den Sihon / den König der Amoriter / geschlagen hatte / der zu Heßbon wohnete : darzu den Og / den König zu Basan / der zu Astharoth in Edrei wohnete.
+**4.** Nachdem er den Sihon / den König der Amoriter / geschlagen hatte / der zu Heßbon wohnete: darzu den Og / den König zu Basan / der zu Astharoth in Edrei wohnete.
 
 **5.** Auf disseit des Jordans im Lande der Moabiter fieng Moseh an zu erklären diß Gesetz / und sprach:
 
-**6.** Der HErr unser GOtt redete zu uns auf Horeb / und sprach : Ihr seyt lang genug an diesem Berge geblieben.
+**6.** Der HErr unser GOtt redete zu uns auf Horeb / und sprach: Ihr seyt lang genug an diesem Berge geblieben.
 
 **7.** Wendet euch und ziehet hin daß ihr zum Gebirge der Amoriter kommet / und zu allen dessen Nachbaren / auf dem flachen Felde / auf dem Gebirge / und in dem Grunde / und gegen Mittag / und an der Meer Küste / ins Land der Canaaniter und zum Libanon / bis an den grosen Fluß / den Fluß Phrat.
 
@@ -10446,9 +10446,9 @@
 
 **15.** Und ich nahm die Häupter eurer Stämme / weise und erfahrne Männer / und setzte sie zu Häuptern über euch / zu Obersten über tausend / und zu Obersten über hundert / und zu Obersten über fünffzig / und zu Obersten über zehen / und zu Amtleuten unter euren Stämen.
 
-**16.** Und ich gebot euren Richtern zur selben Zeit und sprach : Haltet Verhör zwischen euren Brüdern / und richtet recht zwischen iedermann und zwischen seinem Bruder / und zwischen dem Fremdling bey ihm.
+**16.** Und ich gebot euren Richtern zur selben Zeit und sprach: Haltet Verhör zwischen euren Brüdern / und richtet recht zwischen iedermann und zwischen seinem Bruder / und zwischen dem Fremdling bey ihm.
 
-**17.** Ihr sollt keine Person im Gericht ansehen. Wie den Kleinen / so sollt ihr den Grosen hören. Ihr sollt euch für niemands Person scheuen. Dann das Gericht das ist GOttes. Die Sache aber / welche euch zu schwer seyn wird / sollt ihr an mich gelangen lassen : so will ich sie hören.
+**17.** Ihr sollt keine Person im Gericht ansehen. Wie den Kleinen / so sollt ihr den Grosen hören. Ihr sollt euch für niemands Person scheuen. Dann das Gericht das ist GOttes. Die Sache aber / welche euch zu schwer seyn wird / sollt ihr an mich gelangen lassen: so will ich sie hören.
 
 **18.** Also gebot ich euch zu derselben Zeit alle die Worte die ihr thun solltet.
 
@@ -10456,9 +10456,9 @@
 
 **20.** Da sprach ich zu euch: Ihr seyt bis zum Gebirge der Amoriter gekommen / das uns der HErr unser GOtt geben wird.
 
-**21.** Siehe der HErr dein GOtt hat das Land vor dein Angesicht gegeben; zeuch hinauf und besitze es erblich / wie der HErr / deiner Väter GOtt / dir geredet hat : Förchte dich nicht und erschrecke nicht!
+**21.** Siehe der HErr dein GOtt hat das Land vor dein Angesicht gegeben; zeuch hinauf und besitze es erblich / wie der HErr / deiner Väter GOtt / dir geredet hat: Förchte dich nicht und erschrecke nicht!
 
-**22.** Da tratet ihr her zu mir allesamt / und sprachet : Laßt uns Männer vor uns her senden / die uns das Land erforschen / und uns wieder sagen / durch welchen Weg wir in dasselbe hinaufziehen sollen / und die Städte / zu welchen wir kommen werden.
+**22.** Da tratet ihr her zu mir allesamt / und sprachet: Laßt uns Männer vor uns her senden / die uns das Land erforschen / und uns wieder sagen / durch welchen Weg wir in dasselbe hinaufziehen sollen / und die Städte / zu welchen wir kommen werden.
 
 **23.** Und die Sache gefiel mir in meinen Augen / und ich nahm von euch zwölff Männer / einen Mann von einem Stamm.
 
@@ -10498,7 +10498,7 @@
 
 **41.** Da antwortetet ihr und sprachet zu mir: Wir haben an dem HErrn gesündiget / wir wollen hinaufziehen und streiten / nach allem was uns der HErr unser GOtt geboten hat. Da ihr nun ein ieglicher sein Kriegs Gewehr angegürtet hattet / und willens waret hinaufzuziehen auf das Gebirge;
 
-**42.** Da sprach der HErr zu mir: Sage zu ihnen ; ihr sollt nicht hinaufziehen und sollt nicht streiten; dann ich bin nicht unter euch : aufdaß ihr nicht geschlagen werdet vor euren Feinden.
+**42.** Da sprach der HErr zu mir: Sage zu ihnen; ihr sollt nicht hinaufziehen und sollt nicht streiten; dann ich bin nicht unter euch: aufdaß ihr nicht geschlagen werdet vor euren Feinden.
 
 **43.** Da ich das zu euch redete / so gehorchtet ihr nicht / und wurdet ungehorsam dem Befehl des HErrn / und handeltet vermessentlich / und zoget hinauf aufs Gebirge.
 
@@ -10512,23 +10512,23 @@
 
 *Die Vermeidung anderer Grentzen und Ueberwindung des Sihons.*
 
-**1.** Darnach wandten wir uns und reysten in die Wüste / des Wegs am Schilffmeer / gleichwie der HErr zu mir geredt hatte : und wir umzogen das Gebirge Seir viele Tage.
+**1.** Darnach wandten wir uns und reysten in die Wüste / des Wegs am Schilffmeer / gleichwie der HErr zu mir geredt hatte: und wir umzogen das Gebirge Seir viele Tage.
 
 **2.** Da sprach der HErr zu mir und sagte:
 
-**3.** Ihr habt diß Gebirge nun genug umzogen ; wendet euch gegen Mitternacht.
+**3.** Ihr habt diß Gebirge nun genug umzogen; wendet euch gegen Mitternacht.
 
-**4.** Und gebeut dem Volck und sprich: Ihr werdet durch die Grentze eurer Brüder / der Kinder Esau / ziehen / die in Seir wohnen ; und sie werden sich für euch förchten / ihr aber sollt euch sehr verwahren.
+**4.** Und gebeut dem Volck und sprich: Ihr werdet durch die Grentze eurer Brüder / der Kinder Esau / ziehen / die in Seir wohnen; und sie werden sich für euch förchten / ihr aber sollt euch sehr verwahren.
 
-**5.** Ihr sollt euch nicht mit ihnen in Streit begeben : dann ich will euch nichts von ihrem Land geben / bis zu dem zu / was man mit der Fußsolen betreten mag. Dann das Gebirge Seir habe ich dem Esau zum Erbe gegeben.
+**5.** Ihr sollt euch nicht mit ihnen in Streit begeben: dann ich will euch nichts von ihrem Land geben / bis zu dem zu / was man mit der Fußsolen betreten mag. Dann das Gebirge Seir habe ich dem Esau zum Erbe gegeben.
 
-**6.** Speise sollt ihr um Gelt von ihnen kaufen / daß ihr esset : so auch das Wasser sollt ihr ums Gelt von ihnen kauffen / daß ihr trincket.
+**6.** Speise sollt ihr um Gelt von ihnen kaufen / daß ihr esset: so auch das Wasser sollt ihr ums Gelt von ihnen kauffen / daß ihr trincket.
 
-**7.** Dann der HErr dein GOtt hat dich gesegnet in allem Werck deiner Hand ; er kennet deinen Wandel durch diese grose Wüste : diese vierzig Jahr ist der HErr dein GOtt bey dir gewesen ; du hast an keinem Ding Mangel gehabt.
+**7.** Dann der HErr dein GOtt hat dich gesegnet in allem Werck deiner Hand; er kennet deinen Wandel durch diese grose Wüste: diese vierzig Jahr ist der HErr dein GOtt bey dir gewesen; du hast an keinem Ding Mangel gehabt.
 
-**8.** Da wir nun von unsern Brüdern / den Kindern Esau / vorbeygezogen waren / die in Seir wohneten / von dem Wege des flachen Feldes von Elath und von Ezjon⸗Gaber ; da wandten wir uns / und zogen herdurch des Weges in der Wüste der Moabiter.
+**8.** Da wir nun von unsern Brüdern / den Kindern Esau / vorbeygezogen waren / die in Seir wohneten / von dem Wege des flachen Feldes von Elath und von Ezjon⸗Gaber; da wandten wir uns / und zogen herdurch des Weges in der Wüste der Moabiter.
 
-**9.** Da sprach der HErr zu mir : Du sollt die Moabiter nicht beängstigen / noch dich mit ihnen in Streit begeben ; dann ich will dir von ihrem Land kein Erbe geben : Dann ich habe Ar den Kindern Lot zur erblichen Besitzung geben.
+**9.** Da sprach der HErr zu mir: Du sollt die Moabiter nicht beängstigen / noch dich mit ihnen in Streit begeben; dann ich will dir von ihrem Land kein Erbe geben: Dann ich habe Ar den Kindern Lot zur erblichen Besitzung geben.
 
 **10.** Die Emim haben zuvor drinnen gewohnet / ein groses und starckes und hohes Volck wie die Enakim.
 
@@ -10536,9 +10536,9 @@
 
 **12.** Und in Seir hatten vor diesem die Horiter gewohnt / und die Kinder Esau erbeten sie / und vertilgeten sie vor ihnen / und wohneten an ihrer Statt / gleichwie Israel dem Lande seiner erblichen Besitzung gethan hat / welches der HErr ihnen gegeben hat.
 
-**13.** So machet euch nun auf und ziehet über den Bach Sared ! Und wir zogen über den Bach Sared.
+**13.** So machet euch nun auf und ziehet über den Bach Sared! Und wir zogen über den Bach Sared.
 
-**14.** Die Tage aber die wir von KadesBarnea gezogen sind / bis wir über den Bach Sared hinübergegangen / sind acht und dreyssig Jahre ; bis daß das gantze Geschlecht der Kriegsleute aus dem Lager ein Ende hatte / wie der HErr ihnen geschworen hatte.
+**14.** Die Tage aber die wir von KadesBarnea gezogen sind / bis wir über den Bach Sared hinübergegangen / sind acht und dreyssig Jahre; bis daß das gantze Geschlecht der Kriegsleute aus dem Lager ein Ende hatte / wie der HErr ihnen geschworen hatte.
 
 **15.** Dazu war auch die Hand des HErrn wider sie / daß er sie mit Schrecken verstieß mitten aus dem Lager / bis daß ihrer ein Ende wurde.
 
@@ -10548,41 +10548,41 @@
 
 **18.** Du wirst heute durch die Grentze der Moabiter herdurchziehen / durch Ar;
 
-**19.** Und wirst nahe kommen gegen die Kinder Ammon über : Du sollst sie nicht beängstigen / noch dich mit ihnen in Streit begeben. Dann ich will dir vom Land der Kinder Ammon kein Erbe geben : Dann ich hab es den Kindern Lot zum Erbe gegeben.
+**19.** Und wirst nahe kommen gegen die Kinder Ammon über: Du sollst sie nicht beängstigen / noch dich mit ihnen in Streit begeben. Dann ich will dir vom Land der Kinder Ammon kein Erbe geben: Dann ich hab es den Kindern Lot zum Erbe gegeben.
 
-**20.** Es ist auch dasselbe für der Riesen Land geschätzet : es haben die Riesen vor diesem darinnen gewohnt ; und die Ammoniter hiessen sie Samsummim.
+**20.** Es ist auch dasselbe für der Riesen Land geschätzet: es haben die Riesen vor diesem darinnen gewohnt; und die Ammoniter hiessen sie Samsummim.
 
-**21.** Es war ein groses und starckes und hohes Volck wie die Enakim / und der HErr vertilgete sie vor ihnen / und sie nahmen sie erblich ein / und wohneten an ihrer statt :
+**21.** Es war ein groses und starckes und hohes Volck wie die Enakim / und der HErr vertilgete sie vor ihnen / und sie nahmen sie erblich ein / und wohneten an ihrer statt:
 
 **22.** Gleichwie er gethan hat mit den Kindern Esau / die in Seir wohnen / da er die Horiter vor ihnen vertilget / und sie dieselben erblich eingenommen und an ihrer statt gewohnet haben bis auf diesen Tag.
 
 **23.** Und was angehet die Avim / die zu Hazarim wohneten bis gen Gaza / die haben die Caphtorim / die aus Caphtor ausgezogen waren / vertilget / und haben an ihrer statt gewohnet.
 
-**24.** Machet euch auf / reyset fort und gehet über den Bach Arnon ! Siehe ich habe den Sihon / den König zu Heßbon / den Amoriter / in deine Hand gegeben mit seinem Lande : heb an erblich zu besitzen / und begib dich mit ihm in den Streit.
+**24.** Machet euch auf / reyset fort und gehet über den Bach Arnon! Siehe ich habe den Sihon / den König zu Heßbon / den Amoriter / in deine Hand gegeben mit seinem Lande: heb an erblich zu besitzen / und begib dich mit ihm in den Streit.
 
-**25.** An diesem Tage will ich anheben deinen Schrecken und deine Forcht zu legen über die Völcker unter dem gantzen Himmel : welche dein Gerücht hören werden / die werden zittern und wird ihnen angst werden vor deinem Angesicht.
+**25.** An diesem Tage will ich anheben deinen Schrecken und deine Forcht zu legen über die Völcker unter dem gantzen Himmel: welche dein Gerücht hören werden / die werden zittern und wird ihnen angst werden vor deinem Angesicht.
 
 **26.** Da sandte ich Boten aus der Wüste Kedemot zu Sihon / dem König zu Heßbon / mit friedlichen Worten / und sagte:
 
-**27.** Ich will durch dein Land ziehen ; ich will nur allein auf dem Weg gehen : ich will weder zur Rechten noch zur Linken ausweichen.
+**27.** Ich will durch dein Land ziehen; ich will nur allein auf dem Weg gehen: ich will weder zur Rechten noch zur Linken ausweichen.
 
-**28.** Speise sollst du mir um Gelt verkaufen / daß ich esse ; und Wasser sollst du mir ums Gelt geben / daß ich trincke. Ich will nur auf meinen Füssen herdurchziehen.
+**28.** Speise sollst du mir um Gelt verkaufen / daß ich esse; und Wasser sollst du mir ums Gelt geben / daß ich trincke. Ich will nur auf meinen Füssen herdurchziehen.
 
-**29.** Gleichwie mir die Kinder Esau gethan haben / die in Seir wohnen ; und die Moabiter / die in Ar wohnen : bis daß ich über den Jordan hinübergehe / ins Land das uns der HErr unser GOtt geben wird.
+**29.** Gleichwie mir die Kinder Esau gethan haben / die in Seir wohnen; und die Moabiter / die in Ar wohnen: bis daß ich über den Jordan hinübergehe / ins Land das uns der HErr unser GOtt geben wird.
 
-**30.** Aber Sihon / der König zu Heßbon / wollte uns nicht durch sich hin ziehen lassen : dann der HErr dein GOtt verhärtete seinen Geist / und verstockte sein Hertz ; aufdaß er ihn in deine Hand gebe / wie es an diesem Tage stehet.
+**30.** Aber Sihon / der König zu Heßbon / wollte uns nicht durch sich hin ziehen lassen: dann der HErr dein GOtt verhärtete seinen Geist / und verstockte sein Hertz; aufdaß er ihn in deine Hand gebe / wie es an diesem Tage stehet.
 
-**31.** Und der HERR sprach zu mir : Siehe ich habe angefangen vor dir her zu geben den Sihon nebst seinem Lande ; so fange an zu erben / sein Land erblich zu besitzen.
+**31.** Und der HERR sprach zu mir: Siehe ich habe angefangen vor dir her zu geben den Sihon nebst seinem Lande; so fange an zu erben / sein Land erblich zu besitzen.
 
 **32.** Und Sihon zog aus uns entgegen / er mit alle seinem Volck / zum Streit gen Jahza.
 
 **33.** Aber der HErr unser GOtt übergab ihn vor unserm Angesicht / daß wir ihn schlugen mit seinen Söhnen und seinem gantzen Volck.
 
-**34.** Und wir nahmen alle seine Städte ein zu derselben Zeit / und verbanneten alle Städte mit den Männern und den Weibern und den Kindern ; wir liessen niemand überbleiben.
+**34.** Und wir nahmen alle seine Städte ein zu derselben Zeit / und verbanneten alle Städte mit den Männern und den Weibern und den Kindern; wir liessen niemand überbleiben.
 
 **35.** Nur allein das Vieh erbeuteten wir für uns / und den Raub der Städte die wir einnahmen.
 
-**36.** Von Aroer an / die am Ufer des Bachs Arnon liegt / und der Stadt die am Bach liegt / und bis gen Gilead / da war keine Stadt die uns zu hoch gewesen wäre : der HErr unser GOtt gab sie alle vor uns.
+**36.** Von Aroer an / die am Ufer des Bachs Arnon liegt / und der Stadt die am Bach liegt / und bis gen Gilead / da war keine Stadt die uns zu hoch gewesen wäre: der HErr unser GOtt gab sie alle vor uns.
 
 **37.** Ohne zu dem Lande der Kinder Ammon nahetest du dich nicht / zu dem gantzen Strich am Bach Jabbok und den Städten auf dem Gebirge / noch zu allem das der HErr unser GOtt verboten hatte.
 
@@ -10592,29 +10592,29 @@
 
 **1.** Und wir wandten uns und zogen hinauf den Weg nach Basan / und Og / der König zu Basan / zog aus uns entgegen / er und alle sein Volck / zum Streit in Edrei.
 
-**2.** Aber der HErr sprach zu mir : Fürchte dich nicht für ihm ! Dann ich habe ihn und alle sein Volck mit seinem Lande in deine Hand gegeben / und du sollst ihm thun wie du dem Sihon / dem König der Amoriter / gethan hast / der zu Heßbon wohnete.
+**2.** Aber der HErr sprach zu mir: Fürchte dich nicht für ihm! Dann ich habe ihn und alle sein Volck mit seinem Lande in deine Hand gegeben / und du sollst ihm thun wie du dem Sihon / dem König der Amoriter / gethan hast / der zu Heßbon wohnete.
 
 **3.** Und der HErr unser GOtt gab auch den König Og zu Basan in unsere Hand mit alle seinem Volck / daß wir ihn schlugen / bis daß ihm gar niemand überblieb.
 
-**4.** Da nahmen wir zu der Zeit alle seine Städte ein ; es war keine Stadt die wir nicht von ihnen genommen hätten : sechzig Städte / der gantze Land⸗Strich von Argob / das Königreich Ogs in Basan.
+**4.** Da nahmen wir zu der Zeit alle seine Städte ein; es war keine Stadt die wir nicht von ihnen genommen hätten: sechzig Städte / der gantze Land⸗Strich von Argob / das Königreich Ogs in Basan.
 
 **5.** Alle diese Städte waren vest / mit hohen Mauren / Thoren und Riegeln / ohne die sehr viele Dorff⸗Flecken.
 
-**6.** Und wir verbanneten sie gleichwie wir dem Sihon / dem König zu Heßbon / gethan hatten : Wir verbanneten alle Städte mit den Männern / den Weibern und den Kindern.
+**6.** Und wir verbanneten sie gleichwie wir dem Sihon / dem König zu Heßbon / gethan hatten: Wir verbanneten alle Städte mit den Männern / den Weibern und den Kindern.
 
 **7.** Aber alles Vieh und Raub der Städte erbeuteten wir für uns.
 
 **8.** Also nahmen wir zu der Zeit das Land aus der Hand der zween Könige der Amoriter / das auf disseit des Jordans ist / von dem Bach Arnon an bis an den Berg Hermon.
 
-**9.** Die Zidonier hiessen den Hermon Sirion : aber die Amoriter hiessen ihn Senir.
+**9.** Die Zidonier hiessen den Hermon Sirion: aber die Amoriter hiessen ihn Senir.
 
 **10.** Alle Städte auf der Ebene und das gantze Gilead / und das gantze Basan / bis gen Salcha und Edrei / die Städte des Königreichs Ogs in Basan.
 
-**11.** Dann allein Og / der König zu Basan / war von den übrigen Riesen übergeblieben. Siehe seine Bettlade war eine eiserne Bettlade ! Ist nicht dieselbe zu Rabbath der Kinder Ammon ? Neun Ehlen ist ihre Länge / und vier Ehlen ihre Breite nach eines Mannes Ehlenbogen.
+**11.** Dann allein Og / der König zu Basan / war von den übrigen Riesen übergeblieben. Siehe seine Bettlade war eine eiserne Bettlade! Ist nicht dieselbe zu Rabbath der Kinder Ammon? Neun Ehlen ist ihre Länge / und vier Ehlen ihre Breite nach eines Mannes Ehlenbogen.
 
-**12.** Und wir nahmen diß Land zu derselbigen Zeit erblich ein / von Aroer an die am Bach Arnon ligt : und ich gab das halbe Gebirge Gilead mit seinen Städten den Rubenitern und den Gaditern.
+**12.** Und wir nahmen diß Land zu derselbigen Zeit erblich ein / von Aroer an die am Bach Arnon ligt: und ich gab das halbe Gebirge Gilead mit seinen Städten den Rubenitern und den Gaditern.
 
-**13.** Aber das übrige Gilead und das gantze Basan / das Königreich Ogs / gab ich dem halben Stamm Manasseh / den gantzen Land⸗Strich von Argob nebst dem gantzen Basan : dasselbe wurde der Riesen Land genannt.
+**13.** Aber das übrige Gilead und das gantze Basan / das Königreich Ogs / gab ich dem halben Stamm Manasseh / den gantzen Land⸗Strich von Argob nebst dem gantzen Basan: dasselbe wurde der Riesen Land genannt.
 
 **14.** Jair der Sohn Manasseh / bekam den gantzen Land⸗strich von Argob bis an die Grentze der Gesuriter und der Maachathiter / und hieß sie nach seinem Namen das Basan von den Dörffern Jairs bis auf diesen Tag.
 
@@ -10624,25 +10624,25 @@
 
 **17.** Darzu das flache Feld und den Jordan / der die Grentze ist / von Cinereth an und bis an das Meer des flachen Feldes / das Saltzmeer / unter den Klippen des Pißga gegen dem Aufgang.
 
-**18.** Und ich gebot euch zu derselbigen Zeit und sprach : Der HErr euer GOtt hat euch diß Land gegeben / es erblich zu besitzen ; so ziehet nun gerüstet vor euren Brüdern / den Kindern Israel / hinüber / alle streitbare Männer.
+**18.** Und ich gebot euch zu derselbigen Zeit und sprach: Der HErr euer GOtt hat euch diß Land gegeben / es erblich zu besitzen; so ziehet nun gerüstet vor euren Brüdern / den Kindern Israel / hinüber / alle streitbare Männer.
 
 **19.** Nur allein eure Weiber und eure Kinder und euer Vieh / da ich weiß daß ihr viel Vieh habt / die laßt in euren Städten bleiben / die ich euch gegeben habe.
 
-**20.** Bis daß der HErr eure Brüder zur Ruhe wird gebracht haben / wie euch / daß auch sie das Land erblich besitzen / das ihnen der HErr euer GOtt geben wird auf jenseit dem Jordan : so sollt ihr dann wiederkehren ein ieglicher zu seinem Erbe / das ich euch gegeben habe.
+**20.** Bis daß der HErr eure Brüder zur Ruhe wird gebracht haben / wie euch / daß auch sie das Land erblich besitzen / das ihnen der HErr euer GOtt geben wird auf jenseit dem Jordan: so sollt ihr dann wiederkehren ein ieglicher zu seinem Erbe / das ich euch gegeben habe.
 
-**21.** Und dem Josua gebot ich zur selben Zeit und sprach : Deine Augen haben gesehen alles was der HErr euer GOtt diesen zween Königen gethan hat ; also wird der HErr allen Königreichen thun woselbst du hindurchziehest.
+**21.** Und dem Josua gebot ich zur selben Zeit und sprach: Deine Augen haben gesehen alles was der HErr euer GOtt diesen zween Königen gethan hat; also wird der HErr allen Königreichen thun woselbst du hindurchziehest.
 
-**22.** Förchtet euch nicht für ihnen ! Dann der HErr euer GOtt derselbe streitet für euch.
+**22.** Förchtet euch nicht für ihnen! Dann der HErr euer GOtt derselbe streitet für euch.
 
 **23.** Und ich flehete zu dem HErrn zu derselbigen Zeit und sprach:
 
-**24.** HErr HErr / du hast angefangen deinem Knecht zu zeigen deine Majestät und deine starcke Hand ! Dann was für ein GOtt ist im Himmel und auf der Erden / der thun könte nach deinen Wercken und nach deiner grosen Macht ?
+**24.** HErr HErr / du hast angefangen deinem Knecht zu zeigen deine Majestät und deine starcke Hand! Dann was für ein GOtt ist im Himmel und auf der Erden / der thun könte nach deinen Wercken und nach deiner grosen Macht?
 
-**25.** Laß mich doch hinübergehen und sehen das gute Land das auf jenseit des Jordans ist / diß gute Gebirge und den Libanon !
+**25.** Laß mich doch hinübergehen und sehen das gute Land das auf jenseit des Jordans ist / diß gute Gebirge und den Libanon!
 
-**26.** Aber der HErr war sehr erzörnet worden über mich um euret willen / und erhörte mich nicht / sondern der HErr sprach zu mir : Laß dirs genug seyn / fahre nicht fort zu mir ferner zu reden von dieser Sache.
+**26.** Aber der HErr war sehr erzörnet worden über mich um euret willen / und erhörte mich nicht / sondern der HErr sprach zu mir: Laß dirs genug seyn / fahre nicht fort zu mir ferner zu reden von dieser Sache.
 
-**27.** Steig auf den Gipffel des Pisga / und heb deine Augen auf gegen Abend und gegen Mitternacht / und gegen Mittag und gegen Aufgang / und siehe es mit deinen Augen : Dann du wirst nicht über diesen Jordan gehen.
+**27.** Steig auf den Gipffel des Pisga / und heb deine Augen auf gegen Abend und gegen Mitternacht / und gegen Mittag und gegen Aufgang / und siehe es mit deinen Augen: Dann du wirst nicht über diesen Jordan gehen.
 
 **28.** Und gebeut dem Josua und stärcke ihn / und bevestige ihn. Dann er soll hinüberziehen vor diesem Volck her / und er soll ihnen das Land erblich austheilen / das du sehen wirst.
 
@@ -10654,39 +10654,39 @@
 
 **1.** Und nun Israel / höre auf die Einsetzungen und auf die Rechte die ich euch lehre / daß ihr sie thun sollt / aufdaß ihr lebet und hineinkommet und erblich einnehmet das Land / das euch der HErr / eurer Väter GOtt / gibt.
 
-**2.** Ihr sollt nichts hinzuthun zu dem Wort das ich euch gebiete / und sollt nichts davon thun : daß ihr bewahret die Gebote des HErrn eures GOttes / die ich euch gebiete.
+**2.** Ihr sollt nichts hinzuthun zu dem Wort das ich euch gebiete / und sollt nichts davon thun: daß ihr bewahret die Gebote des HErrn eures GOttes / die ich euch gebiete.
 
-**3.** Eure Augen haben gesehen was der HErr gethan hat wegen des BaalPeors : Dann iedermann der dem BaalPeor nachgefolget ist / denselben hat der HErr dein GOtt aus deinem Mittel vertilget.
+**3.** Eure Augen haben gesehen was der HErr gethan hat wegen des BaalPeors: Dann iedermann der dem BaalPeor nachgefolget ist / denselben hat der HErr dein GOtt aus deinem Mittel vertilget.
 
 **4.** Aber ihr / die ihr dem HErrn eurem GOtt anhienget / ihr lebet noch heute mit einander.
 
 **5.** Siehe ich habe euch gelehret Satzungen und Rechte / gleichwie mir der HErr mein GOtt geboten hat / daß ihr also thun sollt im Lande drinnen / woselbst ihr hin kommen werdet / es erblich zu besitzen.
 
-**6.** So bewahrets nun und thuts ! Dann das wird eure Weißheit und euer Verstand seyn vor den Augen der Völcker / welche alle diese Satzungen hören werden / und sprechen : Dieses grose Volck ist allein ein weises und verständiges Volck.
+**6.** So bewahrets nun und thuts! Dann das wird eure Weißheit und euer Verstand seyn vor den Augen der Völcker / welche alle diese Satzungen hören werden / und sprechen: Dieses grose Volck ist allein ein weises und verständiges Volck.
 
-**7.** Dann welches ist so ein groses Volck / welches Götter habe / die so nahe bey ihm sind / wie der HERR unser GOtt / soofft wir ihn anrufen ?
+**7.** Dann welches ist so ein groses Volck / welches Götter habe / die so nahe bey ihm sind / wie der HERR unser GOtt / soofft wir ihn anrufen?
 
-**8.** Und welches ist ein so groses Volck / das so gerechte Satzungen und Rechte habe / wie alle diß Gesetz / das ich heute vor euer Angesicht lege ?
+**8.** Und welches ist ein so groses Volck / das so gerechte Satzungen und Rechte habe / wie alle diß Gesetz / das ich heute vor euer Angesicht lege?
 
-**9.** Allein hüte dich und bewahre deine Seele wol / daß du nicht vergessest die Dinge die deine Augen gesehen haben / und daß sie nicht aus deinem Hertzen weichen alle die Tage deines Lebens : daß du sie kund thuest deinen Kindern und deinen Kindes⸗Kindern.
+**9.** Allein hüte dich und bewahre deine Seele wol / daß du nicht vergessest die Dinge die deine Augen gesehen haben / und daß sie nicht aus deinem Hertzen weichen alle die Tage deines Lebens: daß du sie kund thuest deinen Kindern und deinen Kindes⸗Kindern.
 
-**10.** Den Tag da du vor dem Angesicht des HErrn deines GOttes stundest an Horeb / da der HErr zu mir sagte : Versammle mir das Volck / daß ich sie meine Worte hören lasse / daß sie lernen mich förchten alle die Tage die sie leben auf der Erden / und sie ihre Kinder lehren mögen.
+**10.** Den Tag da du vor dem Angesicht des HErrn deines GOttes stundest an Horeb / da der HErr zu mir sagte: Versammle mir das Volck / daß ich sie meine Worte hören lasse / daß sie lernen mich förchten alle die Tage die sie leben auf der Erden / und sie ihre Kinder lehren mögen.
 
-**11.** Und ihr nahetet herzu und stundet unten am Berge : der Berg aber brannte im Feur bis mitten in Himmel ; da war Finsterniß / Wolcken und Tunkel.
+**11.** Und ihr nahetet herzu und stundet unten am Berge: der Berg aber brannte im Feur bis mitten in Himmel; da war Finsterniß / Wolcken und Tunkel.
 
-**12.** Und der HErr redete zu euch mitten aus dem Feur : Die Stimme der Worte hörtet ihr / aber keine Gestallt sahet ihr ausser der Stimme.
+**12.** Und der HErr redete zu euch mitten aus dem Feur: Die Stimme der Worte hörtet ihr / aber keine Gestallt sahet ihr ausser der Stimme.
 
 **13.** Und er verkündigte euch seinen Bund / den er euch gebot zu thun / nämlich die zehen Worte / und schrieb sie auf zwo steinerne Tafeln.
 
 **14.** Und der HErr gebot mir zur selbigen Zeit / daß ich euch lehren sollte Satzungen und Rechte / daß ihr darnach thätet in dem Lande woselbst ihr hinüberziehet / es erblich zu besitzen.
 
-**15.** So bewahret euch nun wol für eure Seelen ! Dann ihr habt im geringsten keine Gestallt gesehen an dem Tage da der HErr zu euch geredet hat auf Horeb mitten aus dem Feuer.
+**15.** So bewahret euch nun wol für eure Seelen! Dann ihr habt im geringsten keine Gestallt gesehen an dem Tage da der HErr zu euch geredet hat auf Horeb mitten aus dem Feuer.
 
 **16.** Daß ihr euch nicht etwa verderbet / und machet euch ein gehauen Bild / die Gestallt einiges Bildes / die Form eines Mannes oder Weibes.
 
-**17.** Die Form einiges Viehs / das auf der Erden ist : die Form einiges geflügelten Vogels / der durch den Himmel flügt.
+**17.** Die Form einiges Viehs / das auf der Erden ist: die Form einiges geflügelten Vogels / der durch den Himmel flügt.
 
-**18.** Die Form einiges Gewürms auf dem Lande : die Form einiges Fisches / der im Wasser unter der Erden ist.
+**18.** Die Form einiges Gewürms auf dem Lande: die Form einiges Fisches / der im Wasser unter der Erden ist.
 
 **19.** Daß du auch nicht etwa deine Augen aufhebest gen Himmel / und sehest die Sonne und den Mond und die Sterne / das gantze Heer des Himmels / und würdest angetrieben daß du sie anbätest und ihnen dienetest / welche der HErr dein GOtt allen Völckern unter dem gantzen Himmel ausgetheilet hat.
 
@@ -10694,7 +10694,7 @@
 
 **21.** Und der HErr erzörnte sich über mich um euret willen / daß er schwur / ich sollte nicht über den Jordan gehen / noch kommen in das gute Land / das dir der HErr dein GOtt zum Erbtheil geben wird.
 
-**22.** Sondern ich muß in diesem Lande sterben ; ich werde nicht über den Jordan hinübergehen : ihr aber werdet hinübergehen / daß ihr dieses gute Land erblich besitzet.
+**22.** Sondern ich muß in diesem Lande sterben; ich werde nicht über den Jordan hinübergehen: ihr aber werdet hinübergehen / daß ihr dieses gute Land erblich besitzet.
 
 **23.** So hütet euch nun / daß ihr nicht etwa des Bundes des HErrn eures GOttes vergesset / den er mit euch gemacht hat / noch euch ein gehauen Bild machet von einiger Gestallt / welches dir der HErr dein GOtt verboten hat.
 
@@ -10702,7 +10702,7 @@
 
 **25.** Wann du nun Kinder und Kinds⸗Kinder wirst gezeuget haben / und ihr im Lande werdet alt geworden seyn / und ihr euch verderben werdet / daß ihr ein gehauen Bild einigerley Gestallt machen werdet / und also thun werdet was bös ist in den Augen des HErrn deines GOttes / ihn zum Zorn zu reitzen;
 
-**26.** So rufe ich heute den Himmel und die Erde zu Zeugen gegen euch / daß ihr gewißlich eilends werdet umkommen von dem Lande / woselbst ihr über den Jordan hinübergehet / es erblich zu besitzen ! ihr werdet die Tage darinnen nicht verlängern / sondern werdet gäntzlich vertilget werden !
+**26.** So rufe ich heute den Himmel und die Erde zu Zeugen gegen euch / daß ihr gewißlich eilends werdet umkommen von dem Lande / woselbst ihr über den Jordan hinübergehet / es erblich zu besitzen! ihr werdet die Tage darinnen nicht verlängern / sondern werdet gäntzlich vertilget werden!
 
 **27.** Und der HErr wird euch zerstreuen unter die Völcker / und werdet ein geringer Haufe übrig bleiben unter den Heyden / woselbst euch der HErr hin führen wird.
 
@@ -10710,31 +10710,31 @@
 
 **29.** So werdet ihr von dannen suchen den HErrn deinen GOtt / und du wirst ihn finden / wenn du von deinem gantzen Hertzen und von deiner gantzen Seelen nach ihm fragen wirst.
 
-**30.** Wann du in Angst seyn wirst / und dich treffen werden alle diese Worte ; so wirst du in den letzten Tagen zu dem HErrn deinem GOtt wiederkehren / und seiner Stimme gehorchen.
+**30.** Wann du in Angst seyn wirst / und dich treffen werden alle diese Worte; so wirst du in den letzten Tagen zu dem HErrn deinem GOtt wiederkehren / und seiner Stimme gehorchen.
 
-**31.** Dann der HErr dein GOtt ist ein barmhertziger GOtt ; er wird dich nicht lassen noch dich verderben / und wird nicht vergessen des Bundes deiner Väter / den er ihnen geschworen hat.
+**31.** Dann der HErr dein GOtt ist ein barmhertziger GOtt; er wird dich nicht lassen noch dich verderben / und wird nicht vergessen des Bundes deiner Väter / den er ihnen geschworen hat.
 
-**32.** Dann frage doch nach den vorigen Tagen / die vor dir gewesen sind / von dem Tage an da GOtt den Menschen auf der Erden geschaffen hat / ja von einem Ende des Himmels und bis zum andern Ende des Himmels : ob etwas geschehen sey / wie dieses grose Ding ; oder ob deßgleichen gehöret sey ?
+**32.** Dann frage doch nach den vorigen Tagen / die vor dir gewesen sind / von dem Tage an da GOtt den Menschen auf der Erden geschaffen hat / ja von einem Ende des Himmels und bis zum andern Ende des Himmels: ob etwas geschehen sey / wie dieses grose Ding; oder ob deßgleichen gehöret sey?
 
-**33.** Ob ein Volck GOttes Stimme gehört habe reden mitten aus dem Feur / gleichwie du gehöret hast / und sey leben blieben !
+**33.** Ob ein Volck GOttes Stimme gehört habe reden mitten aus dem Feur / gleichwie du gehöret hast / und sey leben blieben!
 
-**34.** Oder ob GOtt versucht habe hinzugehen ihm ein Volck mitten aus einem Volck zu nehmen / durch Versuchungen / durch Zeichen und durch Wunder / und durch Streit und durch eine starcke Hand und durch einen ausgestreckten Arm und durch grose Schrecken / nach allem dem was der HErr euer GOtt für euch gethan hat in Egypten vor deinen Augen ?
+**34.** Oder ob GOtt versucht habe hinzugehen ihm ein Volck mitten aus einem Volck zu nehmen / durch Versuchungen / durch Zeichen und durch Wunder / und durch Streit und durch eine starcke Hand und durch einen ausgestreckten Arm und durch grose Schrecken / nach allem dem was der HErr euer GOtt für euch gethan hat in Egypten vor deinen Augen?
 
-**35.** Dir ist es gezeiget worden / zu erkennen daß der HErr derselbe GOtt ist : es ist keiner mehr ausser ihm.
+**35.** Dir ist es gezeiget worden / zu erkennen daß der HErr derselbe GOtt ist: es ist keiner mehr ausser ihm.
 
-**36.** Aus dem Himmel hat er dich seine Stimme hören lassen / daß er dich unterwiese ; und auf der Erden hat er dir gezeiget sein groses Feur / und seine Worte hast du mitten aus dem Feur gehört.
+**36.** Aus dem Himmel hat er dich seine Stimme hören lassen / daß er dich unterwiese; und auf der Erden hat er dir gezeiget sein groses Feur / und seine Worte hast du mitten aus dem Feur gehört.
 
-**37.** Und das darum daß er deine Väter geliebt / und dessen Samen nach ihm erwählet hat ; und hat dich ausgeführet mit seinem Angesicht / durch seine grose Krafft / aus Egypten :
+**37.** Und das darum daß er deine Väter geliebt / und dessen Samen nach ihm erwählet hat; und hat dich ausgeführet mit seinem Angesicht / durch seine grose Krafft / aus Egypten:
 
-**38.** Daß er vertriebe vor dir her grösere und stärckere Völcker dann du bist ; daß er dich hinein brächte / dir ihr Land zu geben zum Erbtheil / wie es diesen Tag stehet.
+**38.** Daß er vertriebe vor dir her grösere und stärckere Völcker dann du bist; daß er dich hinein brächte / dir ihr Land zu geben zum Erbtheil / wie es diesen Tag stehet.
 
-**39.** So sollst du dann heute es erkennen / und in dein Hertz kehren / daß der HErr derselbige GOtt ist in dem Himmel droben und auf der Erden hierunten : es ist keiner mehr.
+**39.** So sollst du dann heute es erkennen / und in dein Hertz kehren / daß der HErr derselbige GOtt ist in dem Himmel droben und auf der Erden hierunten: es ist keiner mehr.
 
-**40.** Und bewahre seine Einsetzungen und seine Gebote / die ich dir heute gebiete : daß es dir und deinen Kindern nach dir wolgehe / und aufdaß du die Tage verlängern mögest in dem Lande / das dir der HErr dein GOtt gibt alle die Tage.
+**40.** Und bewahre seine Einsetzungen und seine Gebote / die ich dir heute gebiete: daß es dir und deinen Kindern nach dir wolgehe / und aufdaß du die Tage verlängern mögest in dem Lande / das dir der HErr dein GOtt gibt alle die Tage.
 
 **41.** Dazumal sonderte Moseh drey Städte aus auf disseit dem Jordan / gegen der Sonnen Aufgang:
 
-**42.** Daß daselbst ein Todtschläger hinflöhe / der seinen Nähesten wird unwissend todtschlagen / also daß er ihn von gestern und vorgestern her nicht gehasset hat ; der soll in eine von diesen Städten fliehen / daß er lebendig bleibe.
+**42.** Daß daselbst ein Todtschläger hinflöhe / der seinen Nähesten wird unwissend todtschlagen / also daß er ihn von gestern und vorgestern her nicht gehasset hat; der soll in eine von diesen Städten fliehen / daß er lebendig bleibe.
 
 **43.** Bezer in der Wüsten im ebenen Lande von den Rubenitern / und Ramoth in Gilead von den Gaditern / und Golan in Basan von den Manassitern.
 
@@ -10754,15 +10754,15 @@
 
 *Wiederholung der zehen Gebote / und Verbindung dazu.*
 
-**1.** Und Moseh rief dem gantzen Israel / und sprach zu ihnen : Höre Israel die Einsetzungen und die Rechte / die ich heute für euren Ohren rede / und lernet sie / und bewahret sie / daß ihr darnach thut.
+**1.** Und Moseh rief dem gantzen Israel / und sprach zu ihnen: Höre Israel die Einsetzungen und die Rechte / die ich heute für euren Ohren rede / und lernet sie / und bewahret sie / daß ihr darnach thut.
 
 **2.** Der HErr unser GOtt hat einen Bund mit uns gemacht auf Horeb.
 
 **3.** Es hat der HErr nicht mit unsern Vätern diesen Bund gemacht / sondern mit uns / die wir hier heute mit einander im Leben sind.
 
-**4.** Von Angesicht zu Angesicht hat der HErr mit euch geredt : Auf dem Berge mitten aus dem Feur.
+**4.** Von Angesicht zu Angesicht hat der HErr mit euch geredt: Auf dem Berge mitten aus dem Feur.
 
-**5.** Ich stund zu derselben Zeit zwischen dem HErrn und zwischen euch / daß ich euch anzeigte das Wort des HErrn. Dann ihr forchtet euch vor dem Feur / und gienget nicht auf den Berg hinauf / und er sprach :
+**5.** Ich stund zu derselben Zeit zwischen dem HErrn und zwischen euch / daß ich euch anzeigte das Wort des HErrn. Dann ihr forchtet euch vor dem Feur / und gienget nicht auf den Berg hinauf / und er sprach:
 
 **6.** Ich bin der HErr dein GOtt / der ich dich aus Egyptenland / aus dem Dienst⸗Hause / herausgeführet habe.
 
@@ -10770,17 +10770,17 @@
 
 **8.** Du sollst dir kein geschnitztes Bild von einiger Gestallt machen / von dem das oben im Himmel / oder von dem das unten auf der Erden / oder von dem das im Wasser unter der Erden ist.
 
-**9.** Du sollst dich nicht vor ihnen bücken / noch ihnen dienen. Dann ich der HErr dein GOtt bin ein eiferiger GOtt / der ich die Missethat der Väter heimsuche an den Kindern / und an dem dritten und an dem vierten Glied deren die mich hassen :
+**9.** Du sollst dich nicht vor ihnen bücken / noch ihnen dienen. Dann ich der HErr dein GOtt bin ein eiferiger GOtt / der ich die Missethat der Väter heimsuche an den Kindern / und an dem dritten und an dem vierten Glied deren die mich hassen:
 
-**10.** Und thue Barmhertzigkeit viel tausenden ; nämlich denen die mich lieben und meine Gebote bewahren.
+**10.** Und thue Barmhertzigkeit viel tausenden; nämlich denen die mich lieben und meine Gebote bewahren.
 
-**11.** Du sollst den Namen des HErrn deines GOttes nicht vergeblich führen ! Dann der HErr wird den nicht ungestraft lassen / der seinen Namen wird vergeblich führen.
+**11.** Du sollst den Namen des HErrn deines GOttes nicht vergeblich führen! Dann der HErr wird den nicht ungestraft lassen / der seinen Namen wird vergeblich führen.
 
-**12.** Nimm wahr des Sabbathtags / daß du ihn heiligest ; wie dir der HErr dein GOtt geboten hat.
+**12.** Nimm wahr des Sabbathtags / daß du ihn heiligest; wie dir der HErr dein GOtt geboten hat.
 
-**13.** Sechs Tage sollst du arbeiten und alle deine Wercke thun :
+**13.** Sechs Tage sollst du arbeiten und alle deine Wercke thun:
 
-**14.** Aber der siebende Tag ist ein Sabbath dem HErrn deinem GOtt ; da sollst du kein Werck thun / weder du / noch dein Sohn / noch deine Tochter / noch dein Knecht noch deine Magd / noch dein Ochs noch dein Esel noch alle dein Vieh / noch dein Fremdling der in deinen Thoren ist : aufdaß dein Knecht und deine Magd ruhe gleichwie du.
+**14.** Aber der siebende Tag ist ein Sabbath dem HErrn deinem GOtt; da sollst du kein Werck thun / weder du / noch dein Sohn / noch deine Tochter / noch dein Knecht noch deine Magd / noch dein Ochs noch dein Esel noch alle dein Vieh / noch dein Fremdling der in deinen Thoren ist: aufdaß dein Knecht und deine Magd ruhe gleichwie du.
 
 **15.** Dann du sollst gedencken / daß du ein Knecht in Egyptenland gewesen bist / und der HErr dein GOtt dich von dannen herausgeführet hat mit einer starcken Hand und mit einem ausgestreckten Arm. Darum hat dir der HErr dein GOtt geboten / daß du den Sabbathtag halten sollst.
 
@@ -10798,27 +10798,27 @@
 
 **22.** Diese Worte hat der HErr geredet zu eurer gantzen Versammlung auf dem Berge / mitten aus dem Feur der Wolcken und dem Tunckel / mit groser Stimme / und thät nichts darzu / und schrieb sie auf zwo steinerne Tafeln / und gab sie an mich.
 
-**23.** Und es geschah / als ihr die Stimme mitten aus der Finsterniß höretet / und der Berg in dem Feur brannte ; da nahetet ihr zu mir / alle Häupter eurer Stämme und eure Eltesten ;
+**23.** Und es geschah / als ihr die Stimme mitten aus der Finsterniß höretet / und der Berg in dem Feur brannte; da nahetet ihr zu mir / alle Häupter eurer Stämme und eure Eltesten;
 
-**24.** Und ihr sprachet : Siehe der HErr unser GOtt hat uns lassen sehen seine Herrlichkeit und seine Majestät / und wir haben seine Stimme mitten aus dem Feur gehöret ! Diesen Tag haben wir gesehen / daß GOtt mit dem Menschen redet / und er lebendig bleibet.
+**24.** Und ihr sprachet: Siehe der HErr unser GOtt hat uns lassen sehen seine Herrlichkeit und seine Majestät / und wir haben seine Stimme mitten aus dem Feur gehöret! Diesen Tag haben wir gesehen / daß GOtt mit dem Menschen redet / und er lebendig bleibet.
 
-**25.** Und nun warum sollen wir sterben / daß uns dieses grose Feur verzehre ? Wann wir fortfahren des HErrn unsers GOttes Stimme weiter zu hören / so werden wir sterben müssen !
+**25.** Und nun warum sollen wir sterben / daß uns dieses grose Feur verzehre? Wann wir fortfahren des HErrn unsers GOttes Stimme weiter zu hören / so werden wir sterben müssen!
 
-**26.** Dann was ist alles Fleisch / daß es möge die Stimme des lebendigen GOttes hören mitten aus dem Feur reden / wie wir / und lebendig bleiben ?
+**26.** Dann was ist alles Fleisch / daß es möge die Stimme des lebendigen GOttes hören mitten aus dem Feur reden / wie wir / und lebendig bleiben?
 
-**27.** Nahe du hinzu / und höre alles was der HErr unser GOtt sagen wird / und rede du zu uns alles was der HErr unser GOtt zu dir reden wird : so wollen wir hören und es thun.
+**27.** Nahe du hinzu / und höre alles was der HErr unser GOtt sagen wird / und rede du zu uns alles was der HErr unser GOtt zu dir reden wird: so wollen wir hören und es thun.
 
-**28.** Da aber der HErr die Stimme eurer Worte hörete / als ihr zu mir redetet ; so sprach der HErr zu mir : Ich habe gehöret die Stimme der Worte dieses Volcks / die sie zu dir geredt haben : Sie haben wol gethan in allem was sie geredt haben.
+**28.** Da aber der HErr die Stimme eurer Worte hörete / als ihr zu mir redetet; so sprach der HErr zu mir: Ich habe gehöret die Stimme der Worte dieses Volcks / die sie zu dir geredt haben: Sie haben wol gethan in allem was sie geredt haben.
 
-**29.** Ach daß sie ein solch Hertz hätten mich zu förchten / und alle meine Gebote zu bewahren alle die Tage ; aufdaß es ihnen und ihren Kindern wol gienge in Ewigkeit !
+**29.** Ach daß sie ein solch Hertz hätten mich zu förchten / und alle meine Gebote zu bewahren alle die Tage; aufdaß es ihnen und ihren Kindern wol gienge in Ewigkeit!
 
-**30.** Gehe hin und sage ihnen : Kehret wieder nach euren Hütten.
+**30.** Gehe hin und sage ihnen: Kehret wieder nach euren Hütten.
 
-**31.** Du aber stehe hier bey mir / so will ich zu dir reden alle die Gebote und die Einsetzungen und die Rechte die du sie lehren sollst ; daß sie die halten in dem Lande / das ich ihnen gebe / es erblich zu besitzen.
+**31.** Du aber stehe hier bey mir / so will ich zu dir reden alle die Gebote und die Einsetzungen und die Rechte die du sie lehren sollst; daß sie die halten in dem Lande / das ich ihnen gebe / es erblich zu besitzen.
 
-**32.** So bewahrets nun / daß ihr thut gleichwie der HErr euer GOtt euch geboten hat : Ihr sollt weder zur Rechten noch zur Lincken weichen.
+**32.** So bewahrets nun / daß ihr thut gleichwie der HErr euer GOtt euch geboten hat: Ihr sollt weder zur Rechten noch zur Lincken weichen.
 
-**33.** Ihr sollt in allem dem Wege / den euch der HErr euer GOtt geboten hat / einhergehen : aufdaß ihr leben möget / und es euch wolgehe / und ihr die Tage verlängern möget in dem Lande das ihr erblich besitzen werdet.
+**33.** Ihr sollt in allem dem Wege / den euch der HErr euer GOtt geboten hat / einhergehen: aufdaß ihr leben möget / und es euch wolgehe / und ihr die Tage verlängern möget in dem Lande das ihr erblich besitzen werdet.
 
 ### Das VI. Capitel
 
@@ -10834,43 +10834,43 @@
 
 **5.** Und du sollst lieben den HErrn deinen GOtt von deinem gantzen Herzen und von deiner gantzen Seelen und von allem deinem Vermögen.
 
-**6.** Und diese Worte / die ich dir heute gebiete / sollen in deinem Hertzen seyn :
+**6.** Und diese Worte / die ich dir heute gebiete / sollen in deinem Hertzen seyn:
 
-**7.** Und du sollst sie deinen Kindern einschärffen und darvon reden / wann du in deinem Hause sitzest und wann du auf dem Wege gehest / und wann du dich niederlegest und wann du aufstehest :
+**7.** Und du sollst sie deinen Kindern einschärffen und darvon reden / wann du in deinem Hause sitzest und wann du auf dem Wege gehest / und wann du dich niederlegest und wann du aufstehest:
 
-**8.** Und du sollst sie binden zum Zeichen auf deine Hand / und sie sollen zum Stirn⸗Geschmeide seyn zwischen deinen Augen :
+**8.** Und du sollst sie binden zum Zeichen auf deine Hand / und sie sollen zum Stirn⸗Geschmeide seyn zwischen deinen Augen:
 
 **9.** Und du sollst sie auf deines Hauses Pfosten schreiben / und an deine Thore.
 
-**10.** Und es soll geschehen / wann dich der HErr dein GOtt wird in das Land gebracht haben / das er deinen Vätern / dem Abraham / dem Isaac und dem Jacob / geschworen hat dir zu geben : grose und feine Städte / die du nicht gebauet hast ;
+**10.** Und es soll geschehen / wann dich der HErr dein GOtt wird in das Land gebracht haben / das er deinen Vätern / dem Abraham / dem Isaac und dem Jacob / geschworen hat dir zu geben: grose und feine Städte / die du nicht gebauet hast;
 
-**11.** Und Häuser voll alles Guts die du nicht gefüllet hast / und ausgehauene Brunnen die du nicht ausgehauen hast / Weinberge und Oelbäume die du nicht gepflantzet hast ; daß du wirst essen und satt werden :
+**11.** Und Häuser voll alles Guts die du nicht gefüllet hast / und ausgehauene Brunnen die du nicht ausgehauen hast / Weinberge und Oelbäume die du nicht gepflantzet hast; daß du wirst essen und satt werden:
 
 **12.** So hüte dich / daß du nicht etwa des HErrn vergessest / der dich aus Egyptenland aus dem Diensthaus / herausgeführet hat.
 
 **13.** Du sollst den HErrn deinen GOtt förchten / und ihm dienen / und bey seinem Namen schwören.
 
-**14.** Ihr sollt nicht andern Göttern nachfolgen / von den Göttern der Völker die um euch her sind ;
+**14.** Ihr sollt nicht andern Göttern nachfolgen / von den Göttern der Völker die um euch her sind;
 
-**15.** Dann der HErr dein GOtt ist ein eiferiger GOtt unter dir : daß nicht der Zorn des HErrn deines GOttes wider dich entbrenne und dich vertilge von der Erden.
+**15.** Dann der HErr dein GOtt ist ein eiferiger GOtt unter dir: daß nicht der Zorn des HErrn deines GOttes wider dich entbrenne und dich vertilge von der Erden.
 
 **16.** Ihr sollt den HErrn euren GOtt nicht versuchen / gleichwie ihr ihn versuchet habt zu Massa.
 
 **17.** Ihr sollt mit allem Fleiß bewahren die Gebote des HErrn eures GOttes / und seine Zeugnisse und seine Einsetzungen / die er dir geboten hat.
 
-**18.** Daß du thust was recht und gut ist in den Augen des HErrn ; aufdaß dirs wolgehe / und du eingehest und erblich besitzest das gute Land das der HErr deinen Vätern geschworen hat :
+**18.** Daß du thust was recht und gut ist in den Augen des HErrn; aufdaß dirs wolgehe / und du eingehest und erblich besitzest das gute Land das der HErr deinen Vätern geschworen hat:
 
 **19.** Daß er alle deine Feinde vor deinem Angesicht verstosse / gleichwie der HErr geredt hat.
 
-**20.** Wann dich nun dein Sohn morgen fragen wird und sagen : Was sind das für Zeugnisse und für Einsetzungen und für Rechte / die euch der HErr unser GOtt geboten hat ?
+**20.** Wann dich nun dein Sohn morgen fragen wird und sagen: Was sind das für Zeugnisse und für Einsetzungen und für Rechte / die euch der HErr unser GOtt geboten hat?
 
-**21.** So sollst du deinem Sohn sagen : Wir waren Knechte des Pharao in Egypten / und der HErr führete uns aus Egypten heraus mit starcker Hand ;
+**21.** So sollst du deinem Sohn sagen: Wir waren Knechte des Pharao in Egypten / und der HErr führete uns aus Egypten heraus mit starcker Hand;
 
-**22.** Und der HErr thät grose und böse Zeichen und Wunder in Egypten / an Pharao und an seinem gantzen Hause vor unsern Augen :
+**22.** Und der HErr thät grose und böse Zeichen und Wunder in Egypten / an Pharao und an seinem gantzen Hause vor unsern Augen:
 
 **23.** Und er führete uns von dannen heraus / aufdaß er uns hineinbrächte uns zu geben das Land das er unsern Vätern geschworen hatte.
 
-**24.** Und der HErr hat uns geboten zu thun alle diese Einsetzungen / daß wir den HErrn unsern GOtt förchten ; daß uns wol sey alle die Tage / uns beym Leben zu erhalten / wie es diesen Tag gehet.
+**24.** Und der HErr hat uns geboten zu thun alle diese Einsetzungen / daß wir den HErrn unsern GOtt förchten; daß uns wol sey alle die Tage / uns beym Leben zu erhalten / wie es diesen Tag gehet.
 
 **25.** Und es wird uns zur Gerechtigkeit seyn / wann wir werden bewahret haben zu thun dieses gantze Gebot vor dem Angesicht des HErrn unsers GOttes / gleichwie er uns geboten hat.
 
@@ -11046,7 +11046,7 @@
 
 **3.** Also machte ich eine Lade von Sittim⸗Holtz / und hieb zwo steinerne Tafeln wie die ersten waren / und stieg hinauf auf den Berg / und hatte die zwo Tafeln in meiner Hand.
 
-**4.** Da schrieb er auf die Tafeln nach der ersten Schrifft / die zehen Worte die der HErr zu euch geredet hatte auf dem Berge mitten aus dem Feur am Tage der Versamlung: und der HErr gab sie mir.
+**4.** Da schrieb er auf die Tafeln nach der ersten Schrifft / die zehen Worte die der HErr zu euch geredet hatte auf dem Berge mitten aus dem Feur am Tage der Versammlung: und der HErr gab sie mir.
 
 **5.** Und ich wandte mich und stieg von dem Berge herab / und legte die Tafeln in die Lade die ich gemacht hatte / daß sie daselbst wären / gleichwie mir der HErr geboten hatte.
 
@@ -11362,7 +11362,7 @@
 
 **18.** Laß es nicht hart seyn in deinen Augen / wann du ihn frey von dir gehen lässest; dann er hat dir für einen doppelten Lohn eines Taglöhners sechs Jahre gedienet: So wird der HErr dein GOtt dich segnen in allem was du thun wirst.
 
-**19.** Alle erste Gebuhrt die von deinen Rindern und von deinen Schaafen gebohren wird / das ein Männlein ist / sollst du dem HErrn deinem GOtt heiligen. Du sollst nicht arbeiten mit dem Erstling deines Ochsen / und nicht beschären die Erstlinge deiner Schafe.
+**19.** Alle erste Gebuhrt die von deinen Rindern und von deinen Schafen gebohren wird / das ein Männlein ist / sollst du dem HErrn deinem GOtt heiligen. Du sollst nicht arbeiten mit dem Erstling deines Ochsen / und nicht beschären die Erstlinge deiner Schafe.
 
 **20.** Vor dem Angesicht des HErrn deines GOttes sollst du sie von Jahr zu Jahr essen an der Stätte die der HErr wird erwählet haben / du und dein Haus.
 
@@ -11508,7 +11508,7 @@
 
 **20.** Doch der Prophet der vermessen seyn wird ein Wort zu reden in meinem Namen / das ich ihm nicht geboten habe zu reden / und welcher reden wird in dem Namen anderer Götter / derselbe Prophet soll sterben.
 
-**21.** Wann du dann in deinem Hertzen sagen wirst: wie sollen wir das Wort erkennen welches der HErr nicht geredt hat?
+**21.** Wann du dann in deinem Herzen sagen wirst: wie sollen wir das Wort erkennen welches der HErr nicht geredt hat?
 
 **22.** Welcher Prophet wird geredet haben in dem Namen des HErrn / und das Wort ist nicht geschehen und ist nicht gekommen: das ist das Wort das der HErr nicht geredt hat; der Prophet hat es aus Vermessenheit geredt: du sollst dich vor ihm nicht fürchten.
 
@@ -12112,7 +12112,7 @@
 
 **5.** Und ich habe euch vierzig Jahre in der Wüsten geführet: eure Kleider sind an euch nicht veraltet / und dein Schuh ist nicht veraltet von deinem Fuß.
 
-**6.** Ihr habt kein Brod gessen / und keinen Wein noch starck Getränke getruncken: damit ihr erkennen mögtet / daß ich der HErr euer GOtt bin.
+**6.** Ihr habt kein Brod gessen / und keinen Wein noch starck Geträncke getruncken: damit ihr erkennen mögtet / daß ich der HErr euer GOtt bin.
 
 **7.** Und da ihr kamet an diesen Ort / so zog aus Sihon der König zu Heßbon / und Og der König zu Basan / uns entgegen zum Streit / und wir schlugen sie.
 
@@ -12346,7 +12346,7 @@
 
 **37.** Dann wird er sagen: Wo sind ihre Götter / der Fels zu dem sie ihre Zuflucht nahmen?
 
-**38.** Die das Fett ihrer Schlachtopffer assen / und den Wein ihres Tranckopffers trunken: Laßt sie sich aufmachen / daß sie euch helffen / daß ein Schirm über euch sey!
+**38.** Die das Fett ihrer Schlachtopffer assen / und den Wein ihres Tranckopffers truncken: Laßt sie sich aufmachen / daß sie euch helffen / daß ein Schirm über euch sey!
 
 **39.** Sehet ietzt / daß ich / ja ich / derselbe bin / und ist kein GOtt neben mir! Ich tödte und ich mache lebendig; Ich schlage darnieder und ich heyle: und es ist niemand der aus meiner Hand errette.
 

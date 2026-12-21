@@ -108,7 +108,7 @@
 
 **22.** Als er aber hörete / daß Archelaus über Judäa regirte an statt seines Vaters Herodis / fürchte er sich dahin zu kommen: auf eine im Traum erhaltene Offenbahrung aber begab er sich in die Gegend des Galiläischen Landes /
 
-**23.** Und kam und wohnete in der Stadt die da heisset Nazareth; auffdaß erfüllet würde was gesagt ist durch die Profeten / daß er solte ein Nazaräer genennet werden.
+**23.** Und kam und wohnete in der Stadt die da heisset Nazareth; auffdaß erfüllet würde was gesagt ist durch die Profeten / daß er sollte ein Nazaräer genennet werden.
 
 ### Das III. Capitel
 
@@ -138,11 +138,11 @@
 
 **12.** Dessen Wurffschauffel in seiner Hand ist / und er wird seine Tenne durchreinigen / und seinen Weitzen in die Scheure sammlen; die Spreu aber wird er mit unauslöschlichem Feur verbrennen.
 
-**13.** Dazumal kam JEsus herzu aus Galiläa an den Jordan zu Johanne / daß er von ihm getauffet würde.
+**13.** Dazumal kam JEsus herzu aus Galiläa an den Jordan zu Johanne / daß er von ihm getaufet würde.
 
 **14.** Johannes aber wehrete ihm / und sprach: Ich habe nöthig von dir getaufft zu werden / und du kommst zu mir!
 
-**15.** Aber JEsus antwortete und sprach zu ihm: Laß es jetzund geschehen! dann also gebühret uns alle Gerechtigkeit zu erfüller. Da ließ er von ihm ab.
+**15.** Aber JEsus antwortete und sprach zu ihm: Laß es ietzund geschehen! dann also gebühret uns alle Gerechtigkeit zu erfüller. Da ließ er von ihm ab.
 
 **16.** Und da JEsus getaufft war / stieg er alsbald aus dem Wasser herauf: und siehe die Himmel thaten sich ihm auf / und er sahe den Geist Gottes herabsteigen wie eine Daube / und über ihn kommen.
 
@@ -160,7 +160,7 @@
 
 **4.** Er aber antwortete und sprach: Es stehet geschrieben; der Mensch wird vom Brod allein nicht leben / sondern von einem ieden Wort das durch den Mund Gottes ausgehet.
 
-**5.** Darauff nahm ihn der Teuffel mit sich in die heilige Stadt / und stellte ihn auf die Zinne des Tempels /
+**5.** Darauff nahm ihn der Teuffel mit sich in die heilige Stadt / und stellte ihn auff die Zinne des Tempels /
 
 **6.** Und sprach zu ihm: Wenn du Gottes Sohn bist / so stürtze dich selbst hinunter. Dann es stehet geschrieben: daß er seinen Engeln deinetwegen befehlen wird / und sie dich auf den Händen tragen werden / damit du nicht etwa deinen Fuß an einen Stein mögest anstossen.
 
@@ -176,17 +176,17 @@
 
 **12.** Da aber JEsus hörete / daß Johannes übergeben war / entwiech er in Galiläa.
 
-**13.** Und nachdem er Nazaret verlassen / kam er und wohnete in Capernaum / die an dem Meer ligt / an den Grentzen Zabulons und Nefthalim.
+**13.** Und nachdem er Nazaret verlassen / kam er und wohnte in Capernaum / die an dem Meer ligt / an den Grentzen Zabulons und Nefthalim.
 
 **14.** Auffdaß erfüllet würde was gesagt ist durch Esaja den Profeten / der da spricht:
 
 **15.** Das Land Zabulon und das Land Nefthalim / am Weg des Meers / jenseit des Jordans / der Heyden Galiläa;
 
-**16.** Das Volck das in der Finsterniß saß hat ein grosses Licht gesehen und die da sassen im Land und Schatten des Todes / denen ist ein Licht auffgegangen.
+**16.** Das Volck das in der Finsterniß saß hat ein groses Licht gesehen und die da sassen im Land und Schatten des Todes / denen ist ein Licht auffgegangen.
 
 **17.** Von der Zeit an fieng JEsus an auszurufen und zu sagen: Aendert euren Sinn; dann das Reich der Himmel hat sich herbeygenahet!
 
-**18.** Als aber JEsus an dem Galiläischen Meer gieng / sahe er zwey Brüder / Simon den man Petrus hieß / und Andream seinen Bruder / die das Netz ins Meer warffen: (dann sie waren Fischer.)
+**18.** Als aber JEsus an dem Galiläischen Meer gieng / sahe er zween Brüder / Simon den man Petrus hieß / und Andream seinen Bruder / die das Netz ins Meer warffen: (dann sie waren Fischer.)
 
 **19.** Und er sprach zu ihnen: Kommt mir nach / so will ich euch zu Menschen⸗Fischern machen.
 
@@ -314,7 +314,7 @@
 
 **4.** Damit dein Almosen im Verborgenen sey: und dein Vater / der im Verborgenen siehet / derselbe wird dirs wieder erstatten offentlich.
 
-**5.** Und wann du behtest / sollt du nicht seyn wie die Heuchler / die da gern in den Versammlungen und an den Ecken der Straffen stehen und behten / damit sie vor den Menschen scheinen. Wahrlich ich sage euch / sie nehmen ihren Lohn dahin.
+**5.** Und wann du behtest / sollt du nicht seyn wie die Heuchler / die da gern in den Versammlungen und an den Ecken der Strassen stehen und behten / damit sie vor den Menschen scheinen. Wahrlich ich sage euch / sie nehmen ihren Lohn dahin.
 
 **6.** Du aber / wann du behtest / so gehe hinein in dein Kämmerlein / und schleuß deine Thür zu / und behte zu deinem Vater der im Verborgenen ist: und dein Vater / der in dem Verborgenen siehet / wird dirs vergelten offentlich.
 
@@ -432,7 +432,7 @@
 
 **27.** Und es fiel ein Platzregen / und kamen Wasserströme / und die Winde bliesen / und stiessen an dasselbe Haus; und es fiel / und sein Fall war gros.
 
-**28.** Und es geschah / als IEsus diese Reden vollendet hatte / entsetzte sich das Volck über seiner Lehre.
+**28.** Und es geschah / als JEsus diese Reden vollendet hatte / entsetzte sich das Volck über seiner Lehre.
 
 **29.** Dann er lehrete sie als einer der Gewalt hatte / und nicht wie die Schrifftgelehrten.
 
@@ -472,7 +472,7 @@
 
 **16.** Da es aber Abend worden war, brachten sie viele von Geistern Besessene zu ihm, und er trieb die Geister aus durch das Wort, und heylete alle die sich übel befanden.
 
-**17.** Aufdaß erfüllet würde, was gesagt ist durch den Profeten Jesaja, der da spricht: Er hat unsere Schwachheiten weggenommen, und die Krancktheiten getragen.
+**17.** Aufdaß erfüllet würde, was gesagt ist durch den Profeten Jesaja, der da spricht: Er hat unsere Schwachheiten weggenommen, und die Kranckheiten getragen.
 
 **18.** Als er aber viel Volcks um sich sahe, hieß er weggehen auf jenseit.
 
@@ -502,7 +502,7 @@
 
 **31.** Die Geister aber baten ihn und sprachen: Wann du uns austreibest, so erlaube uns in die Heerd Säue hinzugehen.
 
-**32.** Und er sprach zu ihnen: Gehet hin. Sie aber giengen aus und hin in die Heerd Säue: und siehe die gantze Heerd Säue stürzte sich von der Höhe herab ins Meer, und kamen um in den Wassern.
+**32.** Und er sprach zu ihnen: Gehet hin. Sie aber giengen aus und hin in die Heerd Säue: und siehe die gantze Heerd Säue stürtzte sich von der Höhe herab ins Meer, und kamen um in den Wassern.
 
 **33.** Die aber weydeten flohen, und giengen hin in die Stadt, und verkündigten alles, auch was mit den Besessenen passirt war.
 
@@ -514,7 +514,7 @@
 
 **1.** Und er stieg in das Schiff, fuhr hinüber, und kam in seine eigene Stadt.
 
-**2.** Und siehe sie brachten einen zu ihm der vom Schlag gerühret war, der lag auff einem Bette. Und als IEsus ihren Glauben sahe, sprach er zu dem Contracten: Hab guten Muth Kind, deine Sünden sind dir erlassen!
+**2.** Und siehe sie brachten einen zu ihm der vom Schlag gerühret war, der lag auff einem Bette. Und als JEsus ihren Glauben sahe, sprach er zu dem Contracten: Hab guten Muth Kind, deine Sünden sind dir erlassen!
 
 **3.** Und siehe etliche der Schrifftgelehrten sprachen bey sich selbst: Dieser lästert.
 
@@ -528,7 +528,7 @@
 
 **8.** Als die Leute dieses sahen, verwunderten sie sich, und preiseten GOtt, der den Menschen solche Macht gegeben hat.
 
-**9.** Und da IEsus von dannen vorbeygieng, sahe er einen Menschen am Zoll sitzen, der Matthäus hieß; und er sprach zu ihm: Folge mir. Und er stund auf und folgete ihm.
+**9.** Und da IEsus von dannen vorbeygieng, sahe er einen Menschen am Zoll sitzen, der Matthäus hieß; und er sprach zu ihm: Folge mir. Und er stund auff und folgete ihm.
 
 **10.** Und es geschah, da er zu Tische lag im Hause, siehe da kamen viel Zöllner und Sünder, und lagen mit IEsu und seinen Jüngern zu Tische.
 
@@ -556,7 +556,7 @@
 
 **22.** IEsus aber wandte sich um, und als er sie sahe, sprach er: Hab guten Muth Tochter, dein Glaube hat dir geholffen! Und dem Weib ward geholffen von derselbigen Stund an.
 
-**23.** Und als IEsus in das Haus des Obersten kam, und sahe die Pfeiffer und das Volck das ein Getümmel machte;
+**23.** Und als JEsus in das Haus des Obersten kam, und sahe die Pfeiffer und das Volck das ein Getümmel machte;
 
 **24.** Sprach er zu ihnen: Gehet weg; dann das Mägdlein ist nicht gestorben, sondern es schläft. Und sie verlachten ihn.
 
@@ -626,7 +626,7 @@
 
 **17.** Nehmt euch aber in Acht vor den Menschen! Dann sie werden euch überliefern an die Raths⸗Versammlungen, und in ihren Synagogen werden sie euch geisseln.
 
-**18.** Ihr werdet aber auch für Fürsten und Könige geführt werden um meinet willen, zum Zeugniß ihnen und den Heyden.
+**18.** Ihr werdet aber auch für Fürsten und Könige geführet werden um meinet willen, zum Zeugniß ihnen und den Heyden.
 
 **19.** Wenn sie euch aber überliefern, so sollt ihr nicht sorgen, wie oder was ihr reden sollet: dann es wird euch in derselbigen Stunde gegeben werden, was ihr reden sollt.
 
@@ -934,7 +934,7 @@
 
 **43.** Alsdann werden die Gerechten hervorleuchten wie die Sonne in ihres Vaters Reich. Wer Ohren hat zu hören, der höre!
 
-**44.** Wiederum ist das Reich der Himmel gleich einem verborgenen Schatz im Acker, welchen ein Mensch fand und verbarg, und vor der Freude desselben hingehet, und alles was er hat verkauffet, und denselbigen Acker kauffet.
+**44.** Wiederum ist das Reich der Himmel gleich einem verborgenen Schatz im Acker, welchen ein Mensch fand und verbarg, und vor der Freude desselben hingehet, und alles was er hat verkaufet, und denselbigen Acker kauffet.
 
 **45.** Wiederum ist das Königreich der Himmeln gleich einem Handelsmann, der gute Perlen suchte:
 
@@ -950,7 +950,7 @@
 
 **51.** JEsus sprach zu ihnen: Habt ihr dieses alles verstanden? Sie sprachen zu ihm: Ja HErr.
 
-**52.** Er aber sprach zu ihnen: Umdeßwillen ist ein ieder ins Reich der Himmeln unterrichteter Schriftgelehrte gleich einem Menschen der ein Hausherr ist, welcher aus seinem Schatz neue und alte Dinge herauslanget.
+**52.** Er aber sprach zu ihnen: Umdeßwillen ist ein ieder ins Reich der Himmeln unterrichteter Schrifftgelehrte gleich einem Menschen der ein Hausherr ist, welcher aus seinem Schatz neue und alte Dinge herauslanget.
 
 **53.** Und es geschah, da JEsus diese Gleichnisse geendigt hatte, erhub er sich von dannen.
 
@@ -1028,7 +1028,7 @@
 
 **30.** Als er aber den starcken Wind sahe, förchtete er sich; und da er anfieng unterzusincken, schrye er, und sprach: HErr erhalte mich!
 
-**31.** JEsus aber streckte alsobald die Hand aus, und ergriff ihn, und sprach zu ihm: Du Kleinglaubiger, warum hast du gezweifelt?
+**31.** JEsus aber streckte alsobald die Hand aus, und ergrieff ihn, und sprach zu ihm: Du Kleinglaubiger, warum hast du gezweifelt?
 
 **32.** Und nachdem sie in das Schiff gestiegen waren, legte sich der Wind.
 
@@ -1114,7 +1114,7 @@
 
 **35.** Und er hieß das Volck sich auf die Erde niederlegen.
 
-**36.** Und er nahm die sieben Brode und die Fische, dancktete und brach und gab sie seinen Jüngern; die Jünger aber dem Volck.
+**36.** Und er nahm die sieben Brode und die Fische, danckete und brach und gab sie seinen Jüngern; die Jünger aber dem Volck.
 
 **37.** Und sie assen alle, und wurden gesättiget; und huben auf was übrig war von Stücken, sieben Körbe voll.
 
@@ -1170,7 +1170,7 @@
 
 **22.** Und Petrus nahm ihn zu sich, und fieng an ihm zuzureden, und sprach: Sey barmhertzig gegen dich HErr; diß müsse dir mitnichten begegnen!
 
-**23.** Er aber kehrete sich um, und sprach zu Petro: Packe dich hinter mich Satan! du bist mein Aergerniß! denn dein Sinn gehet nicht auf das was Gottes ist, sondern auf das was der Menschen ist.
+**23.** Er aber kehrte sich um, und sprach zu Petro: Packe dich hinter mich Satan! du bist mein Aergerniß! denn dein Sinn gehet nicht auf das was Gottes ist, sondern auf das was der Menschen ist.
 
 **24.** Da sprach JEsus zu seinen Jüngern: Wann iemand mir will nachkommen, der verläugne sich selbst, und hebe sein Creutz auf, und folge mir.
 
@@ -1234,7 +1234,7 @@
 
 **24.** Als sie aber in Capernaum kamen, da kamen herbey zu Petro die die halben Seckel einnahmen, und sprachen: Zahlet euer Lehrmeister die halben Seckel nicht?
 
-**25.** Er sprach: Ja. Und als er nach Haus gekommen war, kam ihm JEsus zuvor und sprach: Was dünckt dich Simon? Von welchen nehmen die Könige der Erden Zoll, oder Schatzung? von ihren Söhnen, oder von den Fremden?
+**25.** Er sprach: Ja. Und als er nach Haus gekommen war, kam ihm JEsus zuvor und sprach: Was düncket dich Simon? Von welchen nehmen die Könige der Erden Zoll, oder Schatzung? von ihren Söhnen, oder von den Fremden?
 
 **26.** Petrus sprach zu ihm: Von den Fremden. JEsus sprach zu ihm: So sind dann die Söhne frey.
 
@@ -1266,7 +1266,7 @@
 
 **11.** Denn des Menschen Sohn ist gekommen zu erhalten das Verlohrne.
 
-**12.** Was dünckt euch? Wann irgend ein Mensch hundert Schafe hätte, und eines aus denselben sich verirret hätte; läßt er nicht die neun und neunzig, gehet hin auf die Berge, und suchet das Verirrete?
+**12.** Was düncket euch? Wann irgend ein Mensch hundert Schafe hätte, und eines aus denselben sich verirret hätte; läßt er nicht die neun und neunzig, gehet hin auf die Berge, und suchet das Verirrete?
 
 **13.** Und wann es geschicht, daß er es findet; wahrlich ich sage euch, er freuet sich über demselben mehr als über den neun und neunzigen, die nicht verirret sind.
 
@@ -1360,7 +1360,7 @@
 
 **21.** JEsus sprach zu ihm: Wann du willst vollkommen seyn, so gehe hin, verkauffe deine Güter, und gibs den Armen, so wirst du einen Schatz im Himmel haben: und komm folge mir.
 
-**22.** Als aber der Jüngling das Wort hörete, ward er betrübt, und gieng davon: dann er hatte viel Güter.
+**22.** Als aber der Jüngling das Wort hörete, ward er betrübt, und gieng darvon: dann er hatte viel Güter.
 
 **23.** JEsus aber sprach zu seinen Jüngern: Wahrlich ich sage euch, daß ein Reicher schwerlich in das Reich der Himmeln einkommen wird.
 
@@ -1446,7 +1446,7 @@
 
 **32.** Und JEsus stund still und rief ihnen, und sprach: Was wollt ihr daß ich euch thun soll?
 
-**33.** Sie sprachen zu ihm: HErr, daß unsere Augen mögen geöffnet werden!
+**33.** Sie sprechen zu ihm: HErr, daß unsere Augen mögen geöffnet werden!
 
 **34.** JEsus aber wurde zu innigem Mitleiden beweget, und rührete ihre Augen an: und alsobald sahen ihre Augen wieder, und sie folgeten ihm.
 
@@ -1752,7 +1752,7 @@
 
 **12.** Und weil die Ungerechtigkeit sich wird vermehret haben, so wird die Liebe vieler erkalten.
 
-**13.** Wer aber geduldig ausharret bis ans Ende, der wird erhalten werden.
+**13.** Wer aber gedultig ausharret bis ans Ende, der wird erhalten werden.
 
 **14.** Und dieses Evangelium des Königreichs wird in der gantzen bewohnten Welt ausgerufen werden, zu einem Zeugniß allen den Völckern: und alsdann wird das Ende kommen.
 
@@ -1802,7 +1802,7 @@
 
 **37.** Gleichwie aber die Tage Noä waren, also wird auch seyn die Zukunfft des Menschen⸗Sohns.
 
-**38.** Dann wie sie waren in den Tagen vor der Sündfluth, da sie assen und truncken, heuratheten und zur Ehe ausstatteten, bis auf den Tag da Noa in den Kasten gieng:
+**38.** Dann wie sie waren in den Tagen vor der Sündfluht, da sie assen und truncken, heuratheten und zur Ehe ausstatteten, bis auf den Tag da Noa in den Kasten gieng:
 
 **39.** Und sie erkanntens nicht, bis die Sündfluht kam, und sie alle wegnahm: also wird auch seyn die Zukunfft des Menschen⸗Sohns.
 
@@ -1818,7 +1818,7 @@
 
 **45.** Wer ist nun der treue und kluge Knecht, den sein Herr über sein Gesind bestellet hat, daß er ihnen zu rechter Zeit die Speise gäbe?
 
-**46.** Selig ist derselbe Knecht, den sein Herr, wenn er gekommen, wird finden haben also thun!
+**46.** Selig ist derselbe Knecht, den sein Herr, wenn er gekommen, wird gefunden haben also thun!
 
 **47.** Wahrlich ich sage euch; er wird denselben über alle seine Güter setzen!
 
@@ -1840,7 +1840,7 @@
 
 **3.** Welche töhricht waren, die nahmen ihre Lampen, nahmen aber nicht Oel mit sich.
 
-**4.** Die klugen aber nahmen Oel in ihren Gefäßen mit ihren Lampen.
+**4.** Die klugen aber nahmen Oel in ihren Gefässen mit ihren Lampen.
 
 **5.** Als aber der Bräutigam verweilte, wurden sie alle schläferig und schliefen ein.
 
@@ -1850,7 +1850,7 @@
 
 **8.** Die töhrichten aber sprachen zu den klugen: Gebt uns von eurem Oel, weil unsere Lampen verlöschen.
 
-**9.** Die klugen aber antworteten und sprachen: Damit nicht etwa wir und ihr nicht genug haben mögten; gehet aber vielmehr hin zu denen die verkauffen, und kaufet euch selbsten.
+**9.** Die klugen aber antworteten und sprachen: Damit nicht etwa wir und ihr nicht genug haben mögten; gehet aber vielmehr hin zu denen die verkaufen, und kaufet euch selbsten.
 
 **10.** Als sie aber hingiengen zu kaufen, kam der Bräutigam, und die bereit waren giengen mit ihm hinein zur Hochzeit, und die Thür wurde geschlossen.
 
@@ -1998,7 +1998,7 @@
 
 **34.** JEsus sprach zu ihm: Wahrlich ich sage dir, daß du in dieser Nacht, ehe der Hahn wird gekrähet haben, mich dreymal verläugnen wirst!
 
-**35.** Petrus sprach zu ihm: Und wann ich auch mit dir sterben müßte, so will ich dich doch keinesweges verläugnen. Deßgleichen sagten auch alle die Jünger.
+**35.** Petrus sprach zu ihm: Und wann ich auch mit dir sterben müßte, so will ich dich doch keineswegs verläugnen. Deßgleichen sagten auch alle die Jünger.
 
 **36.** Da kam JEsus mit ihnen zu einem Landgut, Gethsemane genannt, und sprach zu seinen Jüngern: Sitzet hier nieder, bis ich hingegangen und daselbst gebehtet haben werde.
 
@@ -2012,7 +2012,7 @@
 
 **41.** Wachet und behtet, daß ihr nicht in Versuchung hineinkommet! Der Geist ist zwar willfertig, aber das Fleisch ist schwach.
 
-**42.** Wiederum gieng er zum andern mal hin, behtete und sprach: Mein Vater, wann dieser Becher nicht kan von mir vorbeygehen, es sey dann daß ich denselben ausgetrunken, so geschehe dein Wille.
+**42.** Wiederum gieng er zum andern mal hin, behtete und sprach: Mein Vater, wann dieser Becher nicht kan von mir vorbeygehen, es sey dann daß ich denselben ausgetruncken, so geschehe dein Wille.
 
 **43.** Und er kam und fand sie wiederum schlafend: dann ihre Augen waren beschweret.
 
@@ -2134,7 +2134,7 @@
 
 **25.** Und alles Volck antwortete und sprach: Sein Blut sey auf uns und auf unseren Kindern!
 
-**26.** Da ließ er ihnen den Barrabam los; JEsum aber übergab er, nachdem man ihn gegeißelt, daß er gecreutziget würde.
+**26.** Da ließ er ihnen den Barrabam los; JEsum aber übergab er, nachdem man ihn gegeisselt, daß er gecreutziget würde.
 
 **27.** Da nahmen die Soldaten des Statthalters JEsum zu sich in die Hauptwacht, und versammleten die gantze Compagnie über ihn:
 
@@ -2144,7 +2144,7 @@
 
 **30.** Und sie speyeten ihn an, nahmen den Rohrstab, und schlugen auf sein Haupt.
 
-**31.** Und da sie ihn verspottet hatten, zogen sie ihm den Mantel aus, und zogen ihn seine Kleider an, und führeten ihn hin, daß sie ihn creutzigten.
+**31.** Und da sie ihn verspottet hatten, zogen sie ihm den Mantel aus, und zogen ihm seine Kleider an, und führeten ihn hin, daß sie ihn creutzigten.
 
 **32.** Als sie aber hinausgiengen, fanden sie einen Menschen von Cyrene, mit Namen Simon: Diesen nöthigten sie zum Frondienst, daß er dessen Creutz trüge.
 
@@ -2158,7 +2158,7 @@
 
 **37.** Und sie setzten oben über sein Haupt die Beschuldigung geschrieben: Dieser ist JEsus, der König der Juden.
 
-**38.** Da wurden zwey Mörder mit ihm gecreutziget, einer zur Rechten, und der ander zur Lincken.
+**38.** Da wurden zween Mörder mit ihm gecreutziget, einer zur Rechten, und der ander zur Lincken.
 
 **39.** Die aber vorübergiengen, lästerten ihn, und schüttelten ihre Köpfe,
 
@@ -2190,9 +2190,9 @@
 
 **53.** Und sie giengen aus den Gräbern nach seiner Auferstehung, und kamen in die heilige Stadt, und erschienen vielen.
 
-**54.** Der Hauptmann aber und die bey ihm waren, und JEsum bewachten, als sie das Erdeben sahen und was da geschah, furchten sich sehr, und sprachen: Dieser ist wahrhafftig Gottes Sohn gewesen!
+**54.** Der Hauptmann aber und die bey ihm waren, und JEsum bewachten, als sie das Erdbeben sahen und was da geschah, furchten sich sehr, und sprachen: Dieser ist wahrhafftig Gottes Sohn gewesen!
 
-**55.** Es waren aber daselbst viele Weiber, die von ferne zuschauten, welche von Galiläa her JEsu gefolgt waren, und ihm gedienet hatten.
+**55.** Es waren aber daselbst viele Weiber, die von ferne zuschaueten, welche von Galiläa her JEsu gefolget waren, und ihm gedienet hatten.
 
 **56.** Unter welchen war Maria Magdalena, und Maria die Mutter Jacobi und Jose, und die Mutter der Söhne Zebedäi.
 
@@ -2236,7 +2236,7 @@
 
 **8.** Und sie giengen geschwind heraus von der Grabstätte, mit Furcht und groser Freude, und liefen es seinen Jüngern zu verkündigen.
 
-**9.** Wie sie aber hingiengen es seinen Jüngern zu verkündigen, siehe da begegnete ihnen JEsus, und sprach: Seyt gegrüsset! Sie aber kamen herbey, ergriessen seine Füsse, und beteten ihn an.
+**9.** Wie sie aber hingiengen es seinen Jüngern zu verkündigen, siehe da begegnete ihnen JEsus, und sprach: Seyt gegrüsset! Sie aber kamen herbey, ergrieffen seine Füsse, und beteten ihn an.
 
 **10.** Da sprach JEsus zu ihnen: Förchtet euch nicht! gehet hin, verkündiget meinen Brüdern, daß sie hingehen in Galiläa, und daselbst werden sie mich sehen.
 
@@ -2272,7 +2272,7 @@
 
 **3.** Eine Stimme eines Rufenden in der Wüsten: Bereitet den Weg des HErrn, machet seine Pfade richtig!
 
-**4.** Johannes war in der Wüsten, tauffete, und verkündigte die Taufe der Sinnes⸗Aenderung zur Vergebung der Sünden.
+**4.** Johannes war in der Wüsten, taufete, und verkündigte die Taufe der Sinnes⸗Aenderung zur Vergebung der Sünden.
 
 **5.** Und es gieng zu ihm hinaus das gantze Jüdische Land, und die von Jerusalem, und wurden alle von ihm getaufft in dem Fluß des Jordans, als sie ihre Sünden bekannten.
 
@@ -2576,7 +2576,7 @@
 
 ### Das V. Capitel
 
-*Die von Christo ausgetriebene Legion Teufel, und dadurch der Gergesenern verursachter Säu⸗Schaden: Heyl an dem blutflüßigen Weib und Jairi Töchterlein.*
+*Die von Christo ausgetriebene Legion Teufel, und dadurch der Gergesenern verursachter Säu⸗Schaden: Heyl an dem blutflüssigen Weib und Jairi Töchterlein.*
 
 **1.** Und sie kamen auf die andere Seite des Meers in das Land der Gadarener.
 
@@ -2694,7 +2694,7 @@
 
 **13.** Und sie trieben viel Geister aus, und salbeten viel Krancke mit Oel, und heyleten sie.
 
-**14.** Und der König Herodes hörete es, dann sein Name war offenbar worden, ) und sprach: Johannes der Täufer ist von den Todten auferstanden, und deßwegen wircken die Kräfften in ihm.
+**14.** Und der König Herodes hörete es, (dann sein Name war offenbar worden, ) und sprach: Johannes der Täufer ist von den Todten auferstanden, und deßwegen wircken die Kräfften in ihm.
 
 **15.** Etliche sprachen; Es ist Elias: Andere aber sprachen; Es ist ein Profet, oder wie der Profeten einer.
 
@@ -2704,13 +2704,13 @@
 
 **18.** Dann Johannes sprach zu Herodes: Es ist dir nicht erlaubt, deines Bruders Weib zu haben.
 
-**19.** Herodias aber stellete ihm nach, und wollte denselben tödten, und konte nicht.
+**19.** Herodias aber stellte ihm nach, und wollte denselben tödten, und konte nicht.
 
 **20.** Dann Herodes förchtete den Johannem, und wußte, daß er ein gerechter und heiliger Mann war, und hielt ihn in Acht: und wann er ihn hörete, that er vieles, und hörete ihn gern.
 
 **21.** Da nun ein gelegener Tag kam, als Herodes an seinem Geburts⸗Tag seinen Grosen und Obersten und den Vornehmsten in Galiläa ein Abendmahl machte;
 
-**22.** Und ihre (der Herodias) Tochter hinein kam, und tanzete, und es dem Herodes gefiel, und denen die mit zu Tische lagen; so sprach der König zu dem Mägdlein: Bitte von mir was du willst, so will ich dirs geben!
+**22.** Und ihre (der Herodias) Tochter hinein kam, und tantzete, und es dem Herodes gefiel, und denen die mit zu Tische lagen; so sprach der König zu dem Mägdlein: Bitte von mir was du willst, so will ich dirs geben!
 
 **23.** Und er schwur ihr: Was du auch von mir bitten wirst will ich dir geben, bis an die Hälffte meines Königreichs!
 
@@ -2790,13 +2790,13 @@
 
 **3.** Dann die Pharisäer und alle Juden essen nicht, sie haben dann die Hände bis an Ehlenbogen gewaschen, und halten die Satzung der Aeltesten.
 
-**4.** Und vom Marckt essen sie nicht, es sey dann daß sie sich getaufft. Und viel andere Dinge sind, die sie zu halten angenommen haben; nämlich die Eintauchungen der Trinckbecher und Krüge und kupfferne Gefässe und der Betten.
+**4.** Und vom Marckt essen sie nicht, es sey dann daß sie sich getaufft. Und viel andere Dinge sind, die sie zu halten angenommen haben; nämlich die Eintauchungen der Trinckbecher und Krüge und kupffernen Gefässe und der Betten.
 
 **5.** Darnach fragten ihn die Pharisäer und die Schrifftgelehrten: Warum wandeln deine Jünger nicht nach der Satzung der Aeltesten, sondern essen das Brod mit ungewaschenen Händen?
 
 **6.** Er aber antwortete und sprach zu ihnen: Wol recht hat Esajas von euch Heuchlern geweissaget, wie geschrieben stehet: Dieses Volck ehret mich mit den Lippen, aber ihr Hertz enthält sich ferne von mir.
 
-**7.** Aber sie verehren mich eiteler weise mit ihrem Gottesdienste, indem sie Lehren lehren die Gebote der Menschen sind.
+**7.** Aber sie verehren mich eiteler weise mit ihrem Gottesdienst, indem sie Lehren lehren die Gebote der Menschen sind.
 
 **8.** Dann ihr lasset Gottes Gebot fahren, und haltet die Satzung der Menschen; die Eintauchungen der Krüge und Becher: und andere dergleichen Dinge viel thut ihr.
 
@@ -2884,7 +2884,7 @@
 
 **11.** Und die Pharisäer giengen heraus, und fiengen an mit ihm zu disputiren, und suchten von ihm ein Zeichen vom Himmel, und versuchten ihn.
 
-**12.** Und er seufzete tief in seinem Geist, und sprach: Was verlangt dieses Geschlecht ein Zeichen? Wahrlich ich sage euch, es wird diesem Geschlecht kein Zeichen gegeben werden!
+**12.** Und er seuffzete tief in seinem Geist, und sprach: Was verlangt dieses Geschlecht ein Zeichen? Wahrlich ich sage euch, es wird diesem Geschlecht kein Zeichen gegeben werden!
 
 **13.** Und er ließ sie, und stieg wieder in das Schiff, und gieng auf jene Seite hin.
 
@@ -2946,7 +2946,7 @@
 
 **2.** Und nach sechs Tagen nahm JEsus zu sich Petrum und Jacobum und Johannem, und führte sie auf einen hohen Berg besonders alleine, und seine Gestalt ward verändert vor ihnen.
 
-**3.** Und seine Kleider wurden glänzend, sehr weiß wie Schnee, dergleichen kein Walcker auf der Erden weiß machen kan.
+**3.** Und seine Kleider wurden gläntzend, sehr weiß wie Schnee, dergleichen kein Walcker auf der Erden weiß machen kan.
 
 **4.** Und es erschien ihnen Elias mit Mose, und hielten eine Unterredung mit JEsu.
 
@@ -3082,7 +3082,7 @@
 
 **18.** JEsus aber sprach zu ihm: Warum heissest du mich gut? Niemand ist gut, als nur ein einiger, GOtt.
 
-**19.** Die Gebote weisst du: Du sollt nicht ehebrechen, du sollt nicht morden, du sollt nicht stelen, du sollt nicht falsch zeugen, du sollt nicht zu kurtz thun; Ehre deinen Vater und Mutter.
+**19.** Die Gebote weißst du: Du sollt nicht ehebrechen, du sollt nicht morden, du sollt nicht stelen, du sollt nicht falsch zeugen, du sollt nicht zu kurtz thun; Ehre deinen Vater und Mutter.
 
 **20.** Er aber antwortete und sprach zu ihm: Lehrmeister, dieses alles hab ich inachtgenommen von meiner Jugend an.
 
@@ -3104,7 +3104,7 @@
 
 **29.** JEsus aber antwortete und sprach: Wahrlich ich sage euch; Es ist niemand, der ein Haus, oder Brüder, oder Schwestern, oder Vater, oder Mutter, oder Weib, oder Kinder, oder Aecker, verlassen hat, um meinetwillen und um des Evangelii willen:
 
-**30.** Der nicht sollte hundertfältig empfangen, jetzt in dieser Zeit, Häuser und Brüder und Schwestern und Mütter und Kinder und Aecker, mit Verfolgungen; und in der künfftigen Ewigkeit ewiges Leben.
+**30.** Der nicht sollte hundertfältig empfangen, ietzt in dieser Zeit, Häuser und Brüder und Schwestern und Mütter und Kinder und Aecker, mit Verfolgungen; und in der künfftigen Ewigkeit ewiges Leben.
 
 **31.** Viele aber werden die Ersten seyn, die die Letzten sind, und die Letzten die die Ersten sind.
 
@@ -3222,7 +3222,7 @@
 
 ### Das XII. Capitel
 
-*Von den mörderischen Weingärtnern, Christi Versuchung bey dem Zins⸗Groschen, Bedeutung der Sadducäer in dem Punct von der Auferstehung, dem größten Gebot und der Person Christi, den Pharisäischen Schrifftgelehrten und der armen Wittwe.*
+*Von den mörderischen Weingärtnern, Christi Versuchung bey dem Zins⸗Groschen, Bedeutung der Sadducäer in dem Punct von der Auferstehung, dem grösten Gebot und der Person Christi, den Pharisäischen Schrifftgelehrten und der armen Wittwe.*
 
 **1.** Und er fieng an zu ihnen in Gleichnissen zu reden. Ein Mensch pflantzte einen Weinberg, und setzte einen Zaun drum, und grub eine Kelter, und bauete einen Thurn, und that ihn den Land⸗Leuten aus, und verreysete.
 
@@ -3278,7 +3278,7 @@
 
 **27.** Er ist nicht ein GOtt der Todten, sondern der Lebenden. Ihr irret also sehr.
 
-**28.** Und es kam herbey einer von den Schrifftgelehrten, der gehöret hatte wie sie sich mit einander befragten, als er sähe, daß er ihnen wol geantwortet, und fragte ihn: Welches ist das erste Gebot unter allen?
+**28.** Und es kam herbey einer von den Schrifftgelehrten, der gehöret hatte wie sie sich mit einander befragten, als er sahe, daß er ihnen wol geantwortet, und fragte ihn: Welches ist das erste Gebot unter allen?
 
 **29.** JEsus aber antwortete ihm: Das gröste unter allen Geboten ist; Höre Israel, der HErr unser GOtt ist ein einiger HErr!
 
@@ -3316,7 +3316,7 @@
 
 *Verkündigung der Zeichen vor der Zerstörung Jerusalems und dem Ende der Welt.*
 
-**1.** Und da er aus dem Tempel herausgieng, sprach einer von seinen Jüngern zu ihm: Lehrmeister, siehe was vor Steine, und welche Gebäude diß sind!
+**1.** Und da er aus dem Tempel herausgieng, sprach einer von seinen Jüngern zu ihm: Lehrmeister, siehe was vor Steine, und welche Gebäue diß sind!
 
 **2.** Und JEsus antwortete und sprach zu ihm: Siehest du diese grose Gebäude? Nicht ein Stein wird auf dem andern gelassen werden, der nicht abgebrochen werde!
 
@@ -3364,7 +3364,7 @@
 
 **24.** In denselbigen Tagen aber, nach derselbigen Drangsal, wird die Sonne verfinstert werden, und der Mond wird seinen Schein nicht geben.
 
-**25.** Und die Sterne des Himmels werden ausfallen, und die Kräfte die in den Himmeln sind werden hin und her bewegt werden.
+**25.** Und die Sterne des Himmels werden ausfallen, und die Kräffte die in den Himmeln sind werden hin und her bewegt werden.
 
 **26.** Und alsdann werden sie sehen den Sohn des Menschen kommen in den Wolcken, mit vieler Krafft und Herrlichkeit.
 
@@ -3394,7 +3394,7 @@
 
 *Christi Salbung, letztes Valet⸗Mahl mit seinen Jüngern, Kampff im Garten, Gefangennehmung, Verhör und Verurtheilung vor dem Hohenpriester, und Petri Verläugnung.*
 
-**1.** Es war aber nach zween Tagen die Ostern und das Fest der ungesäurten Brode, und die Ober⸗Priester und die Schrifftgelehrten suchten, wie sie ihn mit List greiffen und tödten mögten,
+**1.** Es war aber nach zweyen Tagen die Ostern und das Fest der ungesäurten Brode, und die Ober⸗Priester und die Schrifftgelehrten suchten, wie sie ihn mit List greiffen und tödten mögten,
 
 **2.** Sie sprachen aber: Nicht am Fest, daß nicht eine Aufruhr unter dem Volck entstehe.
 
@@ -3446,7 +3446,7 @@
 
 **26.** Und als sie die Lob⸗Psalmen gesungen hatten, giengen sie hinaus an den Oliven⸗Berg.
 
-**27.** Und JEsus sprach zu ihnen: In dieser Nacht werdet ihr euch alle an mir ärgern! weil geschrieben ist: Ich werde den Hirten schlagen, und die Schafe werden zerstreut werden.
+**27.** Und JEsus sprach zu ihnen: In dieser Nacht werdet ihr euch alle an mir ärgern! weil geschrieben ist: Ich werde den Hirten schlagen, und die Schafe werden zerstreuet werden.
 
 **28.** Aber nachdem ich werde auferstanden seyn, will ich vor euch hingehen in Galiläam.
 
@@ -3474,7 +3474,7 @@
 
 **40.** Und als er zurückkehrete, fand er sie wieder schlafend; dann ihre Augen waren beschwert: und sie wußten nicht, was sie ihm antworten sollten.
 
-**41.** Und er kam zum dritten mal, und sprach zu ihnen: Schlaft und ruhet nur immerhin! Es ist genug: die Stunde ist gekommen. Siehe des Menschen Sohn wird überliefert in die Hände der Sünder!
+**41.** Und er kam zum dritten mal, und sprach zu ihnen: Schlafet und ruhet nur immerhin! Es ist genug: die Stunde ist gekommen. Siehe des Menschen Sohn wird überliefert in die Hände der Sünder!
 
 **42.** Stehet auf, laßt uns gehen: siehe der mich überliefert hat sich genahet!
 
@@ -3666,7 +3666,7 @@
 
 **13.** Und dieselben giengen hin und verkündigtens den übrigen: auch denselben glaubten sie nicht.
 
-**14.** Darnach offenbahrte er sich den Eilffen, als sie zu Tische lagen, und schalt ihren Unglauben und Hertzens⸗Härtigkeit, daß sie denen die ihn gesehen, nachdem er auferstanden war, nicht geglaubt hatten.
+**14.** Darnach offenbahrte er sich den Eilffen, als sie zu Tische lagen, und schalt ihren Unglauben und Hertzens⸗Härtigkeit, daß sie denen die ihn gesehen, nachdem er auferstanden war, nicht geglaubet hatten.
 
 **15.** Und er sprach zu ihnen: Gehet hin in alle Welt, und verkündiget das Evangelium aller Creatur.
 
@@ -3686,7 +3686,7 @@
 
 *Johannis des Täufers Anfang, Mariä Verkündigung und Heimsuchung, und Zachariä Lobgesang.*
 
-**1.** Sintemal ihrer viel vor die Hand genommen haben, den Verlauf von den Dingen in Ordnung zu bringen, die in uns völlige Gewißheit haben;
+**1.** Sintemal ihrer viel vor die Hand genommen haben, den Verlauff von den Dingen in Ordnung zu bringen, die in uns völlige Gewißheit haben;
 
 **2.** Wie uns die, so von Anfang selbst Anschauer und Diener des Worts gewesen, übergeben haben:
 
@@ -3714,7 +3714,7 @@
 
 **14.** Und er wird dir eine Freude und Wonne seyn, und viele werden sich über seiner Geburt freuen.
 
-**15.** Dann er wird gros seyn vor dem HErrn, und wird Wein und starck Getränck gar nicht trincken, und noch von seiner Mutter Leib an mit dem H. Geist erfüllet werden.
+**15.** Dann er wird gros seyn vor dem HErrn, und wird Wein und starck Geträncke gar nicht trincken, und noch von seiner Mutter Leib an mit dem H. Geist erfüllt werden.
 
 **16.** Und er wird viel der Kinder Israel bekehren zu dem HErrn ihrem GOtt.
 
@@ -3802,7 +3802,7 @@
 
 **58.** Und ihre Nachbaren und Verwandten hörten es, daß der HErr seine Barmhertzigkeit an ihr gros gemacht hatte, und freueten sich mit ihr.
 
-**59.** Und es geschah am achten Tag, kamen sie das Kind zu beschneiden, und nenneten es nach dem Namen seines Vaters Zacharias.
+**59.** Und es geschah am achten Tag, kamen sie das Kind zu beschneiden, und nennten es nach dem Namen seines Vaters Zacharias.
 
 **60.** Und seine Mutter antwortete und sprach: Mit nichten, sondern er soll Johannes heissen.
 
@@ -4134,11 +4134,11 @@
 
 **2.** Und er sahe zwey Schiffe an dem See stehen; die Fischer aber waren davon ausgestiegen, und wuschen ihre Netze ab:
 
-**3.** Da stieg er in der Schiffen eines, welches Simonis war, und bat ihn, daß ers ein wenig vom Lande abführete: und er setzte sich, und lehrete das Volck aus dem Schiff.
+**3.** Da stieg er in der Schiffen eines, welches Simonis war, und bat ihn, daß ers ein wenig vom Lande abführete: und er setzte sich, und lehrte das Volck aus dem Schiff.
 
 **4.** Als er aber hatte aufgehöret zu reden, sprach er zu Simoni: Fahre in die Tiefe, und lasset eure Netze nieder zu einem Fang.
 
-**5.** Und Simon antwortete und sprach zu ihm: Meister, wir haben die ganze Nacht gearbeitet, und nichts bekommen; aber auf dein Wort will ich das Netz niederlassen!
+**5.** Und Simon antwortete und sprach zu ihm: Meister, wir haben die gantze Nacht gearbeitet, und nichts bekommen; aber auf dein Wort will ich das Netz niederlassen!
 
 **6.** Und als sie das gethan, beschlossen sie eine grose Menge Fische, ihr Netz aber zerrieß.
 
@@ -4206,7 +4206,7 @@
 
 **38.** Sondern neuen Wein soll man in neue Schläuche thun, so werden beyde mit einander erhalten.
 
-**39.** Und niemand, der alten getrunken, will sobald neuen. Dann er spricht: Der alte ist milder.
+**39.** Und niemand, der alten getruncken, will sobald neuen. Dann er spricht: Der alte ist milder.
 
 ### Das VI. Capitel
 
@@ -4240,7 +4240,7 @@
 
 **14.** Simon, welchen er auch Petrum nennete, und Andream seinen Bruder, Jacobum und Johannem, Philippum und Bartholomäum;
 
-**15.** Matthäum und Thomam, Jacobum den Sohn Altäi, und Simon, den man den Eiferer hieß:
+**15.** Matthäum und Thomam, Jacobum den Sohn Alfäi, und Simon, den man den Eiferer hieß:
 
 **16.** Judam Jacobi Sohn, und Judam Iskariot, der auch zum Verräther worden.
 
@@ -4332,7 +4332,7 @@
 
 **9.** Als aber JEsus dieses hörete, verwunderte er sich über ihn, und kehrete sich um, und sprach zu dem Volck das ihm nachfolgete: Ich sage euch, auch in Israel hab ich dergleichen Glauben nicht gefunden!
 
-**10.** Und als die welche gesandt waren wieder ins Haus umgekehrt, fanden sie den kranken Knecht gesund.
+**10.** Und als die welche gesandt waren wieder ins Haus umgekehrt, fanden sie den krancken Knecht gesund.
 
 **11.** Und es geschahe an dem folgenden Tag, daß er in eine Stadt mit Namen Nain gieng, und viel seiner Jünger giengen mit ihm, und viel Volck.
 
@@ -4490,7 +4490,7 @@
 
 **36.** Es verkündigten ihnen aber auch die es gesehen hatten, wie dem Besessenen wäre geholffen worden.
 
-**37.** Und die gantze Menge der umliegenden Gegend der Gadarener bat ihn, von ihnen wegzugehen, dieweil sie mit einer grosen Furcht beklemmet waren. Er aber stieg ins Schiff hinein, und kehrete wieder um.
+**37.** Und die gantze Menge der umliegenden Gegend der Gadarener bat ihn, von ihnen wegzugehen, dieweil sie mit einer grosen Furcht beklemmet waren. Er aber stieg ins Schiff hinein, und kehrte wieder um.
 
 **38.** Der Mann aber, von welchem die Geister ausgegangen waren, bat ihn, daß er bey ihm seyn mögte; JEsus aber ließ ihn von sich und sprach:
 
@@ -4546,7 +4546,7 @@
 
 **6.** Sie aber giengen aus, und durchwanderten einen Marcktflecken nach dem andern, verkündigten das Evangelium, und heyleten allenthalben.
 
-**7.** Herodes aber der Vierfürst hörete alles was von ihm geschah, und wurde stutzig, weil von einigen gesaget wurde, daß Johannes aus den Todten auferweckt wäre.
+**7.** Herodes aber der Vierfürst hörete alles was von ihm geschah, und wurde stutzig, weil von einigen gesaget wurde, daß Johannes aus den Todten auferwecket wäre.
 
 **8.** Von einigen aber, daß Elias erschienen: von anderen aber, daß ein Profet, einer von den alten, auferstanden.
 
@@ -4660,7 +4660,7 @@
 
 ### Das X. Capitel
 
-*Aussendung und Wiederkunfft der 70 Jünger, von der Liebe des Nächsten und dem barmhertzigen Samaritter, Maria und Martha.*
+*Aussendung und Wiederkunfft der 70 Jünger, von der Liebe des Nächsten und dem barmhertzigen Samariter, Maria und Martha.*
 
 **1.** Nach diesem aber zeigte der HErr auch andere siebenzig an, und sandte sie ie zween zusammen vor seinem Angesicht her, in iede Stadt und Ort dahin er selbst kommen wollte.
 
@@ -4748,7 +4748,7 @@
 
 ### Das XI. Capitel
 
-*Eine Vorschrifft, Unterricht und Aufmunterung zum Gebet; Austreibung eines Teufels, und Christi Schutzrede gegen die daher entstandene Lästerungen, auch dabey weiter veranlaßte scharffe Bestrafung der Pharisäer.*
+*Eine Vorschrifft, Unterricht und Aufmunterung zum Gebeht; Austreibung eines Teufels, und Christi Schutzrede gegen die daher entstandene Lästerungen, auch dabey weiter veranlaßte scharffe Bestrafung der Pharisäer.*
 
 **1.** Und es geschahe als er an einem gewissen Ort war und behtete, da er aufhörete, sprach einer seiner Jünger zu ihm: HErr lehre uns behten, wie auch Johannes seine Jünger gelehret hat.
 
@@ -4790,9 +4790,9 @@
 
 **20.** Wenn ich aber durch GOttes Finger die Geister austreibe, so ist ie das Königreich GOttes zu euch gekommen.
 
-**21.** Wann der Starcke Gewaffnete seinen Hoff bewahrt, so bleibt seine Haabe im Frieden.
+**21.** Wann der Starcke Gewaffnete seinen Hoff bewahret, so bleibet seine Haabe im Frieden.
 
-**22.** Wann aber der Stärckere über ihn kommt und ihn überwindet, so nimmt er ihm seine ganze Waffenrüstung weg, worauf er sich verlassen hatte, und theilet dessen Raub aus.
+**22.** Wann aber der Stärckere über ihn kommt und ihn überwindet, so nimmt er ihm seine gantze Waffenrüstung weg, worauf er sich verlassen hatte, und theilet dessen Raub aus.
 
 **23.** Wer nicht mit mir ist, der ist wider mich: und wer nicht mit mir sammlet, der zerstreuet.
 
@@ -4810,7 +4810,7 @@
 
 **30.** Dann gleichwie Jonas ein Zeichen war den Niniviten, also wird auch des Menschen Sohn diesem Geschlecht seyn.
 
-**31.** Die Königin von Mittag wird auferwecket werden in dem Gericht mit den Männern dieses Geschlechts, und wird sie verurtheilen: weil sie von den Enden der Erde gekommen ist, zu hören die Weisheit Salomonis; und siehe hier ist mehr dann Salomon.
+**31.** Die Königin von Mittag wird auferwecket werden in dem Gericht mit den Männern dieses Geschlechts, und wird sie verurtheilen: weil sie von den Enden der Erde gekommen ist, zu hören die Weißheit Salomonis; und siehe hier ist mehr dann Salomon.
 
 **32.** Die Männer von Ninive werden auferstehen im Gericht mit diesem Geschlecht, und werden dasselbe verurtheilen: weil sie auf die Verkündigung Jonä ihren Sinn geändert haben; und siehe hier ist mehr dann Jonas.
 
@@ -5112,7 +5112,7 @@
 
 **27.** Und wer nicht sein Creutz trägt, und mir nachkommt; der kan nicht mein Jünger seyn.
 
-**28.** Dann welcher unter euch, wann er einen Thurn bauen will, sitzt nicht zuerst nieder, und überrechnet den Kosten, ob er auch habe, was zur Verfertigung gehöret?
+**28.** Dann welcher unter euch, wann er einen Thurn bauen will, sitzet nicht zuerst nieder, und überrechnet den Kosten, ob er auch habe, was zur Verfertigung gehöret?
 
 **29.** Damit nicht etwa, wann er den Grund geleget hat, und es nicht vermag zu vollführen, alle die es sehen anfangen seiner zu spotten,
 
@@ -5532,7 +5532,7 @@
 
 ### Das XX. Capitel
 
-*Zuredsetzung Christi über seinen Amts⸗wercken; Parabel von den bösen Weingärtnern; Antwort Christi von des Käisers Schatzung, und auf die Sadducäische Frage von der Auferstehung: aber auch eine Frage von der Person Christi, und eine Warnung vor den Schriftgelehrten und Pharisäern.*
+*Zuredsetzung Christi über seinen Amts⸗wercken; Parabel von den bösen Weingärtnern; Antwort Christi von des Käisers Schatzung, und auf die Sadducäische Frage von der Auferstehung: aber auch eine Frage von der Person Christi, und eine Warnung vor den Schrifftgelehrten und Pharisäern.*
 
 **1.** Und es geschahe an einem derselbigen Tage, da er das Volck im Tempel lehrete, und das Evangelium verkündigte; da traten herbey die Ober⸗Priester und die Schrifftgelehrten samt den Aeltesten,
 
@@ -5832,7 +5832,7 @@
 
 **60.** Petrus aber sprach: Mensch, ich weiß nicht, was du sagest! Und alsobald, da er noch redete, krähete der Hahn.
 
-**61.** Und der HErr kehrete sich um, und sahe Petrum an: und Petrus erinnerte sich des Worts des HErrn, als er zu ihm gesagt: Ehe der Hahn wird gekräht haben, wirst du mich dreymal verläugnen.
+**61.** Und der HErr kehrte sich um, und sahe Petrum an: und Petrus erinnerte sich des Worts des HErrn, als er zu ihm gesagt: Ehe der Hahn wird gekrähet haben, wirst du mich dreymal verläugnen.
 
 **62.** Und Petrus gieng hinaus, und weynete bitterlich.
 
@@ -6212,9 +6212,9 @@
 
 **9.** Als aber der Oberste des Tisches das Wasser geschmäckt, das zu Wein worden war, und nicht wußte woher er kam, (die Diener aber wußtens, die das Wasser geschöpfet hatten,) rief der Oberste des Tisches dem Bräutigam,
 
-**10.** Und sprach zu ihm: Jedermann setzt zuerst den guten Wein vor, und wenn man wol getrunken hat, alsdann den geringern; du hast den guten Wein bisher behalten.
+**10.** Und sprach zu ihm: Jedermann setzt zuerst den guten Wein vor, und wenn man wol getruncken hat, alsdann den geringern; du hast den guten Wein bisher behalten.
 
-**11.** Diesen Anfang der Zeichen machte JEsus in Cana Galilää, und offenbarte seine Herrlichkeit; und seine Jünger glaubten an ihn.
+**11.** Diesen Anfang der Zeichen machte JEsus in Cana Galilää, und offenbahrte seine Herrlichkeit; und seine Jünger glaubten an ihn.
 
 **12.** Nach diesem gieng er hinab gen Capernaum, er und seine Mutter und seine Brüder und seine Jünger; und sie blieben alda nicht viele Tage.
 
@@ -6274,7 +6274,7 @@
 
 **13.** Und niemand ist in den Himmel aufgestiegen, als nur der aus dem Himmel herabgestiegen, der Sohn des Menschen, der im Himmel ist.
 
-**14.** Und gleichwie Moses in der Wüsten eine Schlange erhöbet hat, also muß des Menschen Sohn erhöbet werden.
+**14.** Und gleichwie Moses in der Wüsten eine Schlange erhöbet hat, also muß des Menschen Sohn erhöhet werden.
 
 **15.** Aufdaß ein ieder der an ihn glaubet nicht verlohren gehe, sondern ewiges Leben habe.
 
@@ -6368,7 +6368,7 @@
 
 **22.** Ihr betet an was ihr nicht wisset: wir beten an was wir wissen; dann das Heyl ist aus den Juden.
 
-**23.** Allein es kommt eine Stunde, und ist jetzt, da die wahren Anbeter den Vater im Geist und Wahrheit werden anbeten. Dann der Vater suchet auch solche die ihn anbeten.
+**23.** Allein es kommt eine Stunde, und ist ietzt, da die wahren Anbeter den Vater im Geist und Wahrheit werden anbeten. Dann der Vater suchet auch solche die ihn anbeten.
 
 **24.** GOTT ist ein Geist, und die ihn anbeten, müssen ihn im Geist und in der Wahrheit anbeten.
 
@@ -6542,7 +6542,7 @@
 
 **4.** Es war aber nahe die Ostern, das Fest der Juden.
 
-**5.** Als nun JEsus die Augen aufhub, und sahe, daß viel Volck zu ihm kam, sprach er zu Philippo: Woher werden wir Brode kauffen, daß diese essen mögen?
+**5.** Als nun JEsus die Augen aufhub, und sahe, daß viel Volck zu ihm kam, sprach er zu Philippo: Woher werden wir Brode kaufen, daß diese essen mögen?
 
 **6.** Dieses aber sagte er denselben zu versuchen: dann er wußte selbst, was er thun wollte.
 
@@ -6558,7 +6558,7 @@
 
 **12.** Als sie aber gesättiget waren, sprach er zu seinen Jüngern: Sammlet die übergebliebene Stücke, daß nichts verderbe.
 
-**13.** Also sammleten sie, und füllten zwölff Körbe mit Stücken von den fünff Gersten⸗Broden, welche denen die gegessen hatten übergeblieben waren.
+**13.** Also sammleten sie, und fülleten zwölff Körbe mit Stücken von den fünff Gersten⸗Broden, welche denen die gegessen hatten übergeblieben waren.
 
 **14.** Als nun die Menschen das Zeichen sahen, das JEsus gethan hatte, sprachen sie: Dieser ist wahrhafftig der Profet der in die Welt kommen soll.
 
@@ -6806,7 +6806,7 @@
 
 **8.** Und er bückte sich wieder nieder, und schrieb auf die Erde.
 
-**9.** Als sie aber das höreten, und von dem Gewissen überzeugt wurden, giengen sie hinaus einer nach dem andern, und fiengen an von den Aeltesten bis zu den Letzten. Und JEsus ward allein gelassen, und das Weib in der Mitten stehend.
+**9.** Als sie aber das höreten, und von dem Gewissen überzeuget wurden, giengen sie hinaus einer nach dem andern, und fiengen an von den Aeltesten bis zu den Letzten. Und JEsus ward allein gelassen, und das Weib in der Mitten stehend.
 
 **10.** Als aber JEsus sich wieder aufgerichtet, und niemand sahe, als nur das Weib, sprach er zu ihr: Weib, wo sind jene, deine Ankläger? Hat dich niemand verurtheilet?
 
@@ -6954,7 +6954,7 @@
 
 **21.** Wie er aber nun sehend ist, wissen wir nicht; oder wer seine Augen geöffnet habe, wissen wir nicht: er ist alt und gros genug, fraget ihn selber; er wird selbst von sich reden.
 
-**22.** Dieses sagten seine Eltern, weil sie sich vor den Juden fürchteten: dann die Juden hatten schon mit einander beschlossen, daß, wann iemand ihn für Christum bekennen würde, er aus der Versammlung sollte ausgeschlossen werden.
+**22.** Dieses sagten seine Eltern, weil sie sich vor den Juden förchteten: dann die Juden hatten schon mit einander beschlossen, daß, wann iemand ihn für Christum bekennen würde, er aus der Versammlung sollte ausgeschlossen werden.
 
 **23.** Darum sagten seine Eltern: Er ist gros genug; fraget ihn selber.
 
@@ -7188,7 +7188,7 @@
 
 **51.** Dieses aber sprach er nicht von sich selbst, sondern, weil er desselben Jahrs oberster Priester war, weissagte er, daß JEsus sterben würde für das Volck:
 
-**52.** Und nicht für das Volck allein, sondern daß er auch die zerstreute Kinder GOttes in Eins versammlen mögte.
+**52.** Und nicht für das Volck allein, sondern daß er auch die zerstreuete Kinder GOttes in Eins versammlen mögte.
 
 **53.** Derohalben rathschlagten sie von demselben Tage an mit einander, daß sie ihn tödten mögten.
 
@@ -7236,7 +7236,7 @@
 
 **16.** Dieses aber erkannten seine Jünger zuerst nicht, sondern da JEsus verkläret ward, da gedachten sie dran, daß dieses von ihm geschrieben wäre, und sie ihm dieses gethan hätten.
 
-**17.** Da bezeugete nun das Volck das mit ihm war, daß er Lazarum aus dem Grabe gerufen, und ihn aus den Todten auferwecket hätte.
+**17.** Da bezeugte nun das Volck das mit ihm war, daß er Lazarum aus dem Grabe gerufen, und ihn aus den Todten auferwecket hätte.
 
 **18.** Darum gieng ihm auch das Volck entgegen, weil es gehöret hatte, daß er dieses Zeichen gethan hätte.
 
@@ -7250,7 +7250,7 @@
 
 **23.** JESUS aber antwortete ihnen und sprach: Die Stunde ist gekommen, daß des Menschen Sohn verherrlichet werde.
 
-**24.** Wahrlich wahrlich ich sage euch: Es sey dann daß das Weitzenkorn in die Erde falle und sterbe, so bleibet dasselbe allein, Wann es aber stirbt, so bringts viele Frucht.
+**24.** Wahrlich wahrlich ich sage euch: Es sey dann daß das Weitzenkorn in die Erde falle und sterbe, so bleibet dasselbe allein, Wann es aber stirbet, so bringts viele Frucht.
 
 **25.** Wer seine Seele liebet, der wird sie verliehren: und wer seine Seele in dieser Welt hasset, der wird sie bewahren ins ewige Leben.
 
@@ -7320,7 +7320,7 @@
 
 **6.** Da kommt er nun zu Simon Petro; und derselbe sprach zu ihm: HErr solltest du meine Füsse waschen?
 
-**7.** JEsus antwortete und sprach zu ihm: Was ich thue, das weisst du ietzt nicht; du wirsts aber nach diesem erkennen.
+**7.** JEsus antwortete und sprach zu ihm: Was ich thue, das weißst du ietzt nicht; du wirsts aber nach diesem erkennen.
 
 **8.** Petrus spricht zu ihm: In Ewigkeit nicht sollt du meine Füsse waschen! JEsus antwortete ihm: Wann ich dich nicht waschen werde, so hast du kein Theil mit mir!
 
@@ -7350,7 +7350,7 @@
 
 **21.** Als JEsus dieses gesagt hatte, ward er erschüttert im Geist, und bezeugete und sprach: Wahrlich wahrlich ich sage euch; einer aus euch wird mich überliefern!
 
-**22.** Die Jünger sahen dann einander an, die zweiffelhafft waren, von wem er redete.
+**22.** Die Jünger sahen dann einander an, die zweifelhafft waren, von wem er redete.
 
 **23.** Es lag aber einer von seinen Jüngern zu Tisch in dem Schoos JEsu, welchen JEsus lieb hatte:
 
@@ -7484,13 +7484,13 @@
 
 **15.** Ich nenne euch forthin nicht mehr Knechte; weil der Knecht nicht weiß was sein Herr thut: sondern ich habe euch Freunde genennet, weil ich euch alles kund gethan, was ich von meinem Vater gehöret habe.
 
-**16.** Ihr habt mich nicht auserwählet, sondern ich habe euch auserwählet, und habe euch gesetzet, daß ihr hingehet und Frucht traget, und eure Frucht bleibe: aufdaß, was ihr nur den Vater bitten werdet in meinem Namen, er euch geben möge.
+**16.** Ihr habt mich nicht auserwählet, sondern ich habe euch auserwählt, und habe euch gesetzet, daß ihr hingehet und Frucht traget, und eure Frucht bleibe: aufdaß, was ihr nur den Vater bitten werdet in meinem Namen, er euch geben möge.
 
 **17.** Diß gebiete ich euch, daß ihr einander liebet.
 
 **18.** Wann euch die Welt hasset, so wisset, daß sie mich vor euch gehasset hat.
 
-**19.** Wann ihr aus der Welt wäret, so würde die Welt ihr Eigenes lieben. Weil ihr aber nicht aus der Welt seyt, sondern ich euch aus der Welt auserwählet habe, deswegen hasset euch die Welt.
+**19.** Wann ihr aus der Welt wäret, so würde die Welt ihr Eigenes lieben. Weil ihr aber nicht aus der Welt seyt, sondern ich euch aus der Welt auserwählet habe, deßwegen hasset euch die Welt.
 
 **20.** Gedencket an das Wort, das ich euch gesagt habe: Ein Knecht ist nicht gröser dann sein Herr. Wann sie mich verfolget, so werden sie euch auch verfolgen: Wann sie mein Wort gehalten haben, so werden sie auch eures halten.
 
@@ -7500,7 +7500,7 @@
 
 **23.** Wer mich hasset, der hasset auch meinen Vater.
 
-**24.** Wann ich die Wercke nicht unter ihnen gethan hätte, die kein anderer gethan hat; so hätten sie nicht Sünde. Nun aber haben sie sie auch gesehen, und hassen doch beydes mich und meinen Vater.
+**24.** Wann ich die Wercke nicht unter ihnen gethan hätte, die kein anderer gethan hat; so hatten sie nicht Sünde. Nun aber haben sie sie auch gesehen, und hassen doch beydes mich und meinen Vater.
 
 **25.** Aber aufdaß das Wort, das in ihrem Gesetz geschrieben ist, erfüllet würde: nämlich; Sie haben mich ohne Ursach gehasset.
 
@@ -7536,7 +7536,7 @@
 
 **12.** Ich habe euch noch viel zu sagen, aber ihr könnets ietzt nicht tragen.
 
-**13.** Wann aber jener kommen wird, der Geist der Wahrheit, der wird euch den Weg in alle Wahrheit führen. Dann er wird nicht von ihm selber reden, sondern was er wird gehöret haben wird er reden, und die künftige Dinge wird er euch verkündigen.
+**13.** Wann aber jener kommen wird, der Geist der Wahrheit, der wird euch den Weg in alle Wahrheit führen. Dann er wird nicht von ihm selber reden, sondern was er wird gehöret haben wird er reden, und die künfftige Dinge wird er euch verkündigen.
 
 **14.** Derselbige wird mich verherrlichen, weil ers aus dem Meinigen nehmen und euch verkündigen wird.
 
@@ -7580,7 +7580,7 @@
 
 ### Das XVII. Capitel
 
-*Hohepriesterliches Gebet JEsu Christi.*
+*Hohepriesterliches Gebeht JEsu Christi.*
 
 **1.** Dieses redete JEsus, und hub seine Augen gen Himmel, und sprach: Vater, die Stunde ist gekommen; verherrliche deinen Sohn! daß dich dein Sohn auch verherrlichen möge.
 
@@ -7692,7 +7692,7 @@
 
 **27.** Petrus läugnete dann wiederum; und alsobald krähete ein Hahn.
 
-**28.** Da führten sie nun JEsum von Kajafa in den Kaisershoff; es war aber morgens früh: und sie selbst giengen nicht in den Kaisershoff hinein, damit sie nicht verunreiniget würden, sondern daß sie das Oster⸗Opffer essen mögten.
+**28.** Da führten sie nun JEsum von Kajafa in den Kaisershoff; es war aber morgens früh: und sie selbst giengen nicht in den Kaisershoff hinein, damit sie nicht verunreinigt würden, sondern daß sie das Oster⸗Opffer essen mögten.
 
 **29.** Pilatus gieng dann zu ihnen heraus, und sprach: Was für eine Anklage bringet ihr wider diesen Menschen?
 
@@ -7768,7 +7768,7 @@
 
 **23.** Die Soldaten nun, als sie JEsum gecreutzigt hatten, nahmen seine Kleider (und machten vier Theile, einem ieden Soldaten ein Theil,) und den Rock. Der Rock aber war ungenähet, von oben an gewebet gantz durchhin.
 
-**24.** Sie sprachen dann zu einander: Laßt uns den nicht zerschneiden, sondern darum loosen, wessen er seyn soll; daß die Schrifft erfüllet würde, die da sagt: Sie haben meine Kleider unter sich getheilet, und über mein Gewand das Loos geworfen. Dieses nun thaten die Soldaten.
+**24.** Sie sprachen dann zu einander: Laßt uns den nicht zerschneiden, sondern darum loosen, wessen er seyn soll; daß die Schrifft erfüllet würde, die da sagt: Sie haben meine Kleider unter sich getheilet, und über mein Gewand das Loos geworffen. Dieses nun thaten die Soldaten.
 
 **25.** Es stunden aber bey dem Creutz JEsu seine Mutter und seiner Mutter Schwester Maria des Clopas, und Maria Magdalena.
 
@@ -7860,7 +7860,7 @@
 
 **25.** Da sprachen nun die andern Jünger zu ihm: Wir haben den HErrn gesehen! Er aber sprach zu ihnen: Wofern ich nicht das Maalzeichen der Nägeln in seinen Händen sehe, und meinen Finger in das Maalzeichen der Nägeln lege, und meine Hand in seine Seite lege, werde ichs keineswegs glauben.
 
-**26.** Und nach acht Tagen waren seine Jünger wieder drinnen, und Thomas mit ihnen; da kommt JEsus, als die Thüren verschlossen waren, und stellete sich in die Mitte, und sprach: Friede sey mit euch!
+**26.** Und nach acht Tagen waren seine Jünger wieder drinnen, und Thomas mit ihnen; da kommt JEsus, als die Thüren verschlossen waren, und stellte sich in die Mitte, und sprach: Friede sey mit euch!
 
 **27.** Darnach sprach er zu Thoma: Bringe deinen Finger hieher, und siehe meine Hände, und bringe deine Hand her, und lege sie in meine Seite; und sey nicht unglaubig, sondern glaubig.
 
@@ -7914,7 +7914,7 @@
 
 **19.** Diß aber sagte er, anzudeuten, mit was für einem Tode er GOtt verherrlichen würde. Und als er dieses gesagt hatte, sprach er zu ihm: Folge mir nach.
 
-**20.** Petrus aber kehrete sich um, und sahe den Jünger folgen welchen JEsus liebte, welcher auch bey dem Abend⸗Essen sich auf seine Brust hinauf geleget, und gesagt hatte: HErr, wer ist derjenige der dich überliefert?
+**20.** Petrus aber kehrte sich um, und sahe den Jünger folgen welchen JEsus liebte, welcher auch bey dem Abend⸗Essen sich auf seine Brust hinauf geleget, und gesagt hatte: HErr, wer ist derjenige der dich überliefert?
 
 **21.** Als Petrus diesen sahe, sprach er zu JEsu: HErr was soll aber dieser?
 

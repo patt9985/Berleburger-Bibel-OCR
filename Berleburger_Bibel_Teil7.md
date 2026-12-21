@@ -794,7 +794,7 @@
 
 **5.** Also auch die Zunge ist ein klein Glied, und rühmt sich groser Dingen. Siehe ein klein Feur was für einen grosen Wald zündets an!
 
-**6.** Ja die Zunge ist auch ein Feur, die Welt der Ungerechtigkeit. Also ist die Zunge unter unsern Gliedern bestellt, die den gantzen Leib befleckt, und das Rad der Geburt in eine Flamme bringt, und von dem tiefen Höllen⸗Ort angeflammet wird.
+**6.** Ja die Zunge ist auch ein Feur, die Welt der Ungerechtigkeit. Also ist die Zunge unter unsern Gliedern bestellt, die den gantzen Leib beflecket, und das Rad der Geburt in eine Flamme bringt, und von dem tiefen Höllen⸗Ort angeflammet wird.
 
 **7.** Dann alle Natur beydes der wilden Thiere und der Vögel, beydes der kriechenden und der Meer⸗Thiere, wird gezähmet und ist gezähmet durch die menschliche Natur.
 
@@ -2088,7 +2088,7 @@
 
 **12.** Darum seyt frölich ihr Himmele, und die ihr darinnen Hütten habt! Weh denen die die Erde und das Meer bewohnen; dieweil der Teufel zu euch hinabgestiegen, und grosen Grimm hat, indem er weiß, daß er wenig Zeit hat!
 
-**13.** Und da der Drach sahe, daß er auf die Erde geworffen wäre; verfolgete er das Weib, die das männliche Bild gebohren hatte.
+**13.** Und da der Drach sahe, daß er auf die Erde geworffen wäre; verfolgte er das Weib, die das männliche Bild gebohren hatte.
 
 **14.** Und dem Weib wurden zween Flügel des grosen Adlers gegeben, daß sie in die Wüsten flöge, an ihren Ort, allwo sie ernähret wird eine Zeit, und Zeiten, und eine halbe Zeit, von dem Angesicht der Schlangen.
 
@@ -4250,7 +4250,7 @@
 
 ### Das XIII. Capitel
 
-*Gemeinschafft was mit sich bringe, und wo nichts zu suchen. Ungleichheit der Armen und Reichen.*
+*Gemeinschafft was mit sich bringe, und wo nicht zu suchen. Ungleichheit der Armen und Reichen.*
 
 **1.** Wer Pech angreifft, der wird mit demselben besudelt werden: und wer mit einem Hochmüthigen Gemeinschafft hat, wird ihm gleich werden.
 

@@ -1000,7 +1000,7 @@
 
 **8.** Die Frölichkeit der Paucken feyret: der Lustigen Getümmel hat nachgelassen: der Harfen Frölichkeit hat aufgehört.
 
-**9.** Man trincket keinen Wein beym Gesang: Starck Getränke wird bitter seyn denen so es trincken.
+**9.** Man trincket keinen Wein beym Gesang: Starck Geträncke wird bitter seyn denen so es trincken.
 
 **10.** Die läre Stadt ist zerbrochen: alle Häuser sind zugeschlossen / daß niemand hinein gehet.
 
@@ -1568,7 +1568,7 @@
 
 **9.** Auch hörte er von Thirhaka der Moren König / daß man sprach: Er ist ausgezogen mit dir zu streiten! Da er nun solches hörete / sandte er Boten zu Hiskia und ließ sagen:
 
-**10.** Also sollt ihr sprechen zu Hiskia dem Könige Juda und sagen: Laß dich deinen GOtt nicht betrügen / auf den du dich verläßest und sprichst: Jerusalem wird nicht in die Hand des Königs in Assyrien gegeben werden.
+**10.** Also sollt ihr sprechen zu Hiskia dem Könige Juda und sagen: Laß dich deinen GOtt nicht betrügen / auf den du dich verlässest und sprichst: Jerusalem wird nicht in die Hand des Königs in Assyrien gegeben werden.
 
 **11.** Siehe du hast gehört was die Könige in Assyrien gethan haben allen den Ländern / daß sie dieselben verbannet haben; und du solltest errettet werden!
 
@@ -2234,7 +2234,7 @@
 
 **6.** Ich habe meinen Rücken hingegeben denen die mich schlugen / und meine Wangen denen die mich raufften: mein Angesicht habe ich nicht verborgen für vieler Schand und Speichel.
 
-**7.** Und der HERR HERR hat mir geholffen / darum bin ich nicht schamroth worden. Darum habe ich mein Angesicht gemacht wie einen Kieselstein / und ich weiß / daß ich nicht werde beschämt werden.
+**7.** Und der HErr HErr hat mir geholffen / darum bin ich nicht schamroth worden. Darum habe ich mein Angesicht gemacht wie einen Kieselstein / und ich weiß / daß ich nicht werde beschämt werden.
 
 **8.** Er ist nahe / der mir Recht spricht: wer will mit mir hadern? Lasset uns zugleich dartreten / wer ist der mit mir zu rechten hat? der komme her zu mir.
 
@@ -2450,7 +2450,7 @@
 
 **11.** Und diese Hunde sind starck von Begierde / die nicht wissen wann sie satt sind. Ja dieses sind Hirten die nicht verstehen zu unterweisen: sie wenden sich allesamt auf ihren Weg; ein ieglicher ist auf seinen Gewinnst von ihren Fürnehmsten an.
 
-**12.** Kommet her / ich will Wein holen / und laßt uns starck Getränke sauffen! und der morgende Tag soll seyn wie dieser / ja gröser und viel trefflicher.
+**12.** Kommet her / ich will Wein holen / und laßt uns starck Geträncke sauffen! und der morgende Tag soll seyn wie dieser / ja gröser und viel trefflicher.
 
 ### Das LVII. Capitel
 
@@ -3266,7 +3266,7 @@
 
 **19.** Thun sie mir damit Verdruß? spricht der HErr: Thun sie es nicht ihnen selbst / daß ihre Angesichter zu schanden werden?
 
-**20.** Darum so spricht der HERR HErr also: Siehe mein Zorn und mein Grimm ist ausgeschüttet an diesem Ort / über die Menschen und über das Vieh / und über die Bäume auf dem Felde und über die Früchte des Landes / und der soll anbrennen und nicht gelöschet werden.
+**20.** Darum so spricht der HERR HErr also: Siehe mein Zorn und mein Grimm ist ausgeschüttet an diesem Ort / über die Menschen und über das Vieh / und über die Bäume auf dem Felde und über die Früchte des Landes / und der soll anbrennen und nicht gelöscht werden.
 
 **21.** So spricht der HErr der Heerschaaren / der Gott Israel: Nehmet eure Brandopffer nebst euren Schlachtopffern hinweg / und esset das Fleisch.
 
@@ -4578,7 +4578,7 @@
 
 **13.** Und ich befahl dem Baruch vor ihren Augen und sprach:
 
-**14.** So spricht der HErr der Heerschaaren / der GOtt Israel: Nim hin diese Briefe / nämlich diesen Kaufbrief / sowol den versigelten als diesen offenen Brief / und lege sie in ein irden Gefäß / daß sie bleiben mögen auf viele Tage.
+**14.** So spricht der HErr der Heerschaaren / der GOtt Israel: Nimm hin diese Briefe / nämlich diesen Kaufbrief / sowol den versigelten als diesen offenen Brief / und lege sie in ein irden Gefäß / daß sie bleiben mögen auf viele Tage.
 
 **15.** Dann so spricht der HErr der Heerschaaren / der GOtt Israels: Es sollen noch Häuser / und Aecker und Weinberge / in diesem Lande gekaufft werden.
 
@@ -5144,7 +5144,7 @@
 
 **8.** Und des HErrn Wort geschah zu Jeremia zu Thahpanhes und sprach:
 
-**9.** Nim grose Steine in deine Hand / und verscharre sie in den Lietleymen im Ziegel⸗ofen / der vor der Thür am Hause Pharao ist zu Thahpanhes / vor den Augen der Jüdischen Männer:
+**9.** Nimm grose Steine in deine Hand / und verscharre sie in den Lietleymen im Ziegel⸗ofen / der vor der Thür am Hause Pharao ist zu Thahpanhes / vor den Augen der Jüdischen Männer:
 
 **10.** Und sprich zu ihnen; So spricht der HErr der Heerschaaren / der Gott Israel: Siehe ich will hinsenden und meinen Knecht Nebucadnezar den König zu Babel holen lassen / und will seinen Stul oben auf diese Steine setzen / die ich verscharret habe; und er soll sein schön Gezelt darüber auffschlagen.
 
@@ -5200,7 +5200,7 @@
 
 **21.** Hat er nicht an das Räuchern / da ihr geräuchert habt in den Städten Juda und auf den Gassen Jerusalems / ihr und euere Väter / eure Könige und eure Fürsten / und das Volck des Landes; ja hat nicht der HERR an diese Dinge gedacht / und es ist in seinem Hertzen aufgestiegen?
 
-**22.** Daß der HErr es weiter zu ertragen nicht vermogte vonwegen eurer bösen Thaten und vonwegen der Gräuel die ihr thätet. Daher auch euer Land zur Wüsten und zur Entsetzung und zum Fluch worden ist / daß niemand da wohnet / wie es heutiges tags stehet.
+**22.** Daß der HErr es weiter zu ertragen nicht vermogte vonwegen eurer bösen Thaten und vonwegen der Gräuel die ihr thätet. Daher auch euer Land zur Wüsten und zur Entsetzung und zum Fluch worden ist / daß niemand da wohnet / wie es heutiges tages stehet.
 
 **23.** Von deßwegen daß ihr geräuchert und daß ihr wider den HErrn gesündiget habt / und der Stimme des HErrn nicht gehorchet / und in seinem Gesetz und in seinen Einsetzungen und in seinen Zeugnissen nicht einhergegangen seyt: darum ist euch diß Unglück begegnet / wie es heutiges tags stehet.
 
@@ -5254,7 +5254,7 @@
 
 **9.** Kommt herauf / ihr Rosse / und raset ihr Wagen / und ziehet aus ihr Helden: ihr Moren und aus Put / die ihr Schilde führet; und ihr Lydier / die ihr Bogen führet und spannet!
 
-**10.** Dann dieser Tag ist dem HErrn / dem HErrn der Heerschaaren / ein Tag der Rache / daß er sich an seinen Feinden räche / da das Schwerdt fressen und satt werden soll / ja es soll von ihrem Blut trunken werden! Dann der HErr / der HErr der Heerschaaren / hat ein Schlachtopffer im Lande gegen Mitternacht am Fluß Phrat.
+**10.** Dann dieser Tag ist dem HErrn / dem HErrn der Heerschaaren / ein Tag der Rache / daß er sich an seinen Feinden räche / da das Schwerdt fressen und satt werden soll / ja es soll von ihrem Blut truncken werden! Dann der HErr / der HErr der Heerschaaren / hat ein Schlachtopffer im Lande gegen Mitternacht am Fluß Phrat.
 
 **11.** Gehe hinauf gen Gilead / und hole Balsam / du Jungfrau Tochter Egyptens! Du machst der Artzeneyen viel vergeblich: es ist kein Pflaster für dich da.
 
@@ -5290,7 +5290,7 @@
 
 **27.** Aber du mein Knecht Jacob förchte dich nicht / und Israel entsetze dich nicht! Dann siehe ich will dich erlösen aus fernem Lande / und deinen Samen aus dem Lande ihrer Gefangenschafft / daß Jacob soll wiederkehren und soll ruhig und stille seyn / und niemand soll seyn der da schröcke.
 
-**28.** Du dann / mein Knecht Jacob / förchte dich nicht / spricht der HERR / dann ich bin mit dir: ja mit allen den Heyden / dahin ich dich verstosen habe / will ichs garaus machen; aber mit dir will ichs nicht gar ausmachen / sondern ich will dich züchtigen nach dem Recht / und dich nicht gäntzlich ungestraft lassen.
+**28.** Du dann / mein Knecht Jacob / förchte dich nicht / spricht der HERR / dann ich bin mit dir: ja mit allen den Heyden / dahin ich dich verstossen habe / will ichs garaus machen; aber mit dir will ichs nicht gar ausmachen / sondern ich will dich züchtigen nach dem Recht / und dich nicht gäntzlich ungestraft lassen.
 
 ### Das XLVII. Capitel
 
@@ -5818,7 +5818,7 @@
 
 **11.** All ihr Volck seuffzet und suchet Brod: sie geben ihr Köstliches um Speise / die Seele zu erquicken. Siehe HErr und schaue es an / daß ich bin so unwerth geworden!
 
-**12.** Gehet euch diß nicht an / alle die ihr des Wegs fürübergehet? Schauet und sehet / ob ein Schmertz sey wie mein Schmertz / der mir angethan ist / womit der HErr mich betrübet hat am Tage seines grimigen Zorns!
+**12.** Gehet euch diß nicht an / alle die ihr des Wegs fürübergehet? Schauet und sehet / ob ein Schmertz sey wie mein Schmertz / der mir angethan ist / womit der HErr mich betrübet hat am Tage seines grimmigen Zorns!
 
 **13.** Er hat ein Feur aus der Höhe in meine Beine gesandt / und dasselbe drüber herrschen lassen: Er hat meinen Füssen ein Netz ausgebreitet / und mich zurück lassen kehren: Er hat mich wüste gemacht und kräncklich den gantzen Tag.
 
@@ -5988,7 +5988,7 @@
 
 **48.** Mein Auge fliesset mit Wasserbächen herab über dem Schaden der Tochter meines Volcks.
 
-**49.** Mein Auge zerfliesset / und stehet nicht still, also daß kein Aufhören da ist.
+**49.** Mein Auge zerfliesset / und steht nicht still, also daß kein Aufhören da ist.
 
 **50.** Bis daß der HErr wird vom Himmel herab schauen und es sehen.
 
@@ -6860,7 +6860,7 @@
 
 **39.** Und ich will dich in ihre Hand geben / daß sie deine Gewölbe sollen niederreissen / und deine Höhen abbrechen; und dir deine Kleider ausziehen / dein zierlich Geräthe dir nehmen / und dich nacket und blos liegen lassen.
 
-**40.** Und sie sollen einen versamleten Haufen über dich heraufbringen / die dich steinigen werden; und sollen dich mit ihren Schwerdtern durchstechen.
+**40.** Und sie sollen einen versammleten Haufen über dich heraufbringen / die dich steinigen werden; und sollen dich mit ihren Schwerdtern durchstechen.
 
 **41.** Und sie sollen deine Häuser mit Feur verbrennen / und an dir Gerichte ausüben vor den Augen vieler Weiber. Also will ich machen daß du aufhören sollst eine Hure zu seyn / daß du auch nicht mehr sollt Huren⸗Lohn geben.
 
@@ -8102,7 +8102,7 @@
 
 **23.** Dann ich will meinen grosen Namen der unter den Heyden entheiliget ist / den ihr unter denselben entheiliget habt / heilig machen: und die Heyden sollen erfahren daß ich der HErr sey / (spricht der HErr HErr / ) wann ich unter euch werde geheiliget werden für euren Augen.
 
-**24.** Und ich will euch aus den Heyden holen / und euch aus allen Landen versamlen / und will euch in euer Land hineinbringen.
+**24.** Und ich will euch aus den Heyden holen / und euch aus allen Landen versammlen / und will euch in euer Land hineinbringen.
 
 **25.** Und will rein Wasser über euch sprengen / daß ihr rein werdet: Von allen euren Unreinigkeiten und von allen euren Dreckgöttern will ich euch reinigen.
 
@@ -8210,7 +8210,7 @@
 
 **7.** Schicke dich und halte dich bereit / du und all dein versammleter Haufe / die sich zu dir versammlet haben / die du beobachten wirst.
 
-**8.** Nach vielen Tagen sollt du heimgesucht werden. Am letzten der Jahre wirst du komen in ein Land das von dem Schwerdt wiedergebracht und aus vielen Völckern versamlet ist / auf die Berge Israel / welche stäts zu einem wüsten Ort worden sind; und das ausgeführet ist aus den Völckern / und die alle sicher wohnen.
+**8.** Nach vielen Tagen sollt du heimgesucht werden. Am letzten der Jahre wirst du komen in ein Land das von dem Schwerdt wiedergebracht und aus vielen Völckern versammlet ist / auf die Berge Israel / welche stäts zu einem wüsten Ort worden sind; und das ausgeführet ist aus den Völckern / und die alle sicher wohnen.
 
 **9.** Du wirst heraufziehen und wie ein Sturm daherkommen: Du wirst seyn wie eine Wolcke das Land zu bedecken / du und alle deine Heers⸗flügel / und grose Völcker mit dir.
 
@@ -8634,7 +8634,7 @@
 
 *Austheilung des Landes, und einige besondere Rechte.*
 
-**1.** Wann ihr nun das Land durchs Loos zum Erbtheil austheilet / so sollt ihr eine Hebe vom Lande absondern / das dem HErrn heilig seyn soll. Die Länge soll seyn fünff und zwantzig tausend Ruthen lang und zehen⸗tausend breit: das soll heilig seyn in seiner gantzen Grentze rings⸗umher.
+**1.** Wann ihr nun das Land durchs Loos zum Erbtheil austheilet / so sollt ihr eine Hebe vom Lande absondern / das dem HErrn heilig seyn soll. Die Länge soll seyn fünf und zwantzig tausend Ruthen lang und zehen⸗tausend breit: das soll heilig seyn in seiner gantzen Grentze rings⸗umher.
 
 **2.** Hiervon soll zum Heiligthum kommen fünffhundert mit fünffhundert viereckig rings⸗umher: Darzu soll es haben einen Vorplatz rings⸗umher von fünffzig Ehlen.
 
@@ -8784,7 +8784,7 @@
 
 **22.** Und es soll geschehen wann ihr es zum Erbtheil verloosset / so soll es vor euch und vor die Fremdlinge die sich unter euch aufhalten / welche Kinder unter euch zeugen / seyn: und sie sollen bey euch seyn wie ein Einheimischer unter den Kindern Israel / sie sollen mit euch ein Erbtheil durchs Loos bekommen unter den Stämmen Israels.
 
-**23.** Und es soll geschehen in dem Stam / bey welchem sich der Fremdling aufhält / daselbst sollt ihr ihm ein Erbtheil geben / spricht der HErr HErr.
+**23.** Und es soll geschehen in dem Stamm / bey welchem sich der Fremdling aufhält / daselbst sollt ihr ihm ein Erbtheil geben / spricht der HErr HErr.
 
 ### Das XLVIII. Capitel
 
@@ -8806,7 +8806,7 @@
 
 **8.** Und an der Grentze Juda / von der Morgen⸗Seite bis zur Abend⸗Seite / da soll die Hebe seyn die ihr abnehmen sollt / fünff und zwantzig tausend Ruthen breit / und lang wie der Theilen eines von der Morgen⸗Seite bis zur Abend⸗Seite / und in dessen Mitte soll das Heiligthum seyn.
 
-**9.** Die Hebe nämlich / die ihr dem HErrn abheben sollt: fünff und zwantzig tausend Ruthen lang und zehen tausend breit.
+**9.** Die Hebe nämlich / die ihr dem HErrn abheben sollt: fünf und zwantzig tausend Ruthen lang und zehen tausend breit.
 
 **10.** Darinnen nun soll die heilige Hebe seyn für die Priester; gegen Mitternacht fünff und zwantzig tausend Ruthen und gegen Abend zehen tausend breit / und gegen Morgen zehen tausend breit / und gegen Mittag fünff und zwantzig tausend lang: und das Heiligthum des HErrn soll mitten darinnen seyn.
 
@@ -9026,7 +9026,7 @@
 
 **6.** Wer aber nicht niederfället und anbetet / der soll zu der Stunde mitten in den brennenden Feur⸗Ofen geworffen werden.
 
-**7.** Darum zu derselben Zeit da alle Völcker höreten den Schall der Hörner / Pfeiffen / Harffen / Geigen / Psalter und allerley Saytenspiel / da fielen nieder alle Völcker / Geschlechte und Zungen / und beteten an das güldene Bild das der König Nebucadnezar hatte aufrichten lassen.
+**7.** Darum zu derselben Zeit da alle Völcker höreten den Schall der Hörner / Pfeiffen / Harfen / Geigen / Psalter und allerley Saytenspiel / da fielen nieder alle Völcker / Geschlechte und Zungen / und beteten an das güldene Bild das der König Nebucadnezar hatte aufrichten lassen.
 
 **8.** Derowegen so traten von der Stund an hinzu etliche Chaldäische Männer / und verklagten die Juden:
 
@@ -9416,7 +9416,7 @@
 
 **8.** HErr / bey uns ist die Scham des Angesichts / bey unseren Königen / bey unseren Fürsten und bey unseren Vätern; daß wir an dir gesündiget haben.
 
-**9.** Bey dem HErrn unserem GOtt ist die grose Barmhertzigkeit und die grose Vergebung / ob wir gleich von ihm sind abtrünnig worden
+**9.** Bey dem HErrn unserm GOtt ist die grose Barmhertzigkeit und die grose Vergebung / ob wir gleich von ihm sind abtrünnig worden
 
 **10.** Und haben nicht gehorchet der Stimme des HErrn unsers Gottes; daß wir einhergegangen wären in seinen Gesetzen / welche er uns vorgelegt hat durch den Dienst seiner Knechte der Profeten:
 
@@ -11192,7 +11192,7 @@
 
 **15.** Du tratest in dem Meer mit deinen Pferden / durch einen Schlam groser Wasser.
 
-**16.** Ich hörte es / und mein Bauch zitterte; meine Lippen klungen auf die Stime; Fäulung kam in meine Gebeine / und ich zitterte auf meinem Platz: der ich ruhen werde auf den Tag der Angst / da er herauf ziehen wird wider das Volck / daß er es mit Truppen anfalle.
+**16.** Ich hörte es / und mein Bauch zitterte; meine Lippen klungen auf die Stimme; Fäulung kam in meine Gebeine / und ich zitterte auf meinem Platz: der ich ruhen werde auf den Tag der Angst / da er herauf ziehen wird wider das Volck / daß er es mit Truppen anfalle.
 
 **17.** Dann der Feigenbaum wird nicht blühen / und wird kein Gewächs seyn an den Weinstöcken: die Arbeit am Oelbaum wird fehlen / und das Ackerfeld wird keine Nahrung bringen: Man wird die Schafe aus dem Pferch wegreissen / und wird kein Rind in den Ställen seyn.
 
