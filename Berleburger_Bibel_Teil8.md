@@ -4458,7 +4458,7 @@ Abschrifft (oder Copie) des Briefs, den Jeremias an die gesandt hat welche nach 
 
 **56.** Und darnach wirst du hören, soviel das Gehör deiner Ohren zu hören fassen kan.
 
-**57.** Dann du bist vor vielen (andern glück-) und bey (oder von) dem Allerhöchsten berufen, welchergestalt wenig berufen sind.
+**57.** Dann du bist vor vielen (andern glück-)selig, und bey (oder von) dem Allerhöchsten berufen, welchergestalt wenig berufen sind.
 
 **58.** Die Nacht nun, die morgen seyn wird, sollt du hier bleiben:
 
