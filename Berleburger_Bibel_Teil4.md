@@ -11252,7 +11252,7 @@
 
 **3.** Suchet den HErrn alle ihr Sanfftmüthigen des Landes / die sein Recht wircken! suchet Gerechtigkeit / suchet Sanfftmuth: vielleicht mögtet ihr am Tage des HErrnZorns verborgen werden.
 
-**4.** Dann Gasa wird verlassen / und Ascalon zur Wüstenen werden: Asdod die werden sie in dem Mittag vertreiben / und Ekron wird ausgewurtzelt werden.
+**4.** Dann Gasa wird verlassen / und Ascalon zur Wüsteney werden: Asdod die werden sie in dem Mittag vertreiben / und Ekron wird ausgewurtzelt werden.
 
 **5.** Wehe denen so den Land-Strich am Meer bewohnen / dem Volck der Creter! des HErrn Wort ist wider euch du Canaan der Philister Land / und ich will dich umbringen / daß niemand da wohne.
 

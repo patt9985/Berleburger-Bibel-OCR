@@ -12450,7 +12450,7 @@
 
 **2.** Und sie zogen umher in Juda / und versammleten die Leviten aus allen Städten Juda / und die Häupter der Väter in Israel / daß sie kämen gen Jerusalem.
 
-**3.** Und die gantze Versammlung machte einen Bund im Hause GOttes mit dem König; und er sprach zu ihnen: Siehe des Könige Sohn soll König seyn / gleichwie der HErr geredt hat über die Söhne Davids.
+**3.** Und die gantze Versammlung machte einen Bund im Hause GOttes mit dem König; und er sprach zu ihnen: Siehe des Königs Sohn soll König seyn / gleichwie der HErr geredt hat über die Söhne Davids.
 
 **4.** Diß ist aber die Sache / die ihr thun sollt: Der dritte Theil von euch die ihr des Sabbaths hineingehet / von den Priestern und von den Leviten / die sollen Thorhüter seyn an den Schwellen.
 
@@ -13212,7 +13212,7 @@
 
 **20.** Und er führete weg gen Babel wer vom Schwerdt überblieben war / und sie wurden seine und seiner Söhne Knechte / bis das Königreich der Persen regirte.
 
-**21.** Daß erfüllet würde das Wort des HErrn durch den Mund Jeremia / bis das Land ihm seine Sabbathen hat gefallen lassen. Alle die Tage da es verstöret war rubete es / bis daß siebenzig Jahr voll waren.
+**21.** Daß erfüllet würde das Wort des HErrn durch den Mund Jeremia / bis das Land ihm seine Sabbathen hat gefallen lassen. Alle die Tage da es verstöret war ruhete es / bis daß siebenzig Jahr voll waren.
 
 **22.** Aber im ersten Jahr Cores des Königs in Persien / daß das Wort des HErrn durch den Mund Jeremia vollbracht würde / erweckte der HErr den Geist Cores des Königs in Persen / daß er durchaus verkündigen ließ in seinem gantzen Königreich / und das auch durch Schrifft / die so lautete:
 

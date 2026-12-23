@@ -1026,7 +1026,7 @@
 
 **13.** Wird er ihr schonen / und sie nicht auslassen / und sie mitten in seinem Gaumen einhalten;
 
-**14.** So wird sich seine Speise doch in seinem Eingewende verwandeln: Ottern-Gall wird in seinem Inwendigen seyn!
+**14.** So wird sich seine Speise doch in seinem Eingeweyde verwandeln: Ottern-Gall wird in seinem Inwendigen seyn!
 
 **15.** Die Güter / die er verschlungen hat / muß er wieder ausspeyen: GOtt wird sie aus seinem Bauche vertreiben!
 
