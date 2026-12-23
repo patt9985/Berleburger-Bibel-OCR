@@ -12586,7 +12586,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 **4.** Die aber von uns abgesandt sind, Claudium, Efebum und Valerium, Biton mit Fortunato, schicket in Friede mit Freuden in kurtzem wieder zu uns;
 
-**5.** Daß sie uns desto ehet den verlangten (und erwünschten) Frieden und Einigkeit verkündigen, auch wir uns desto eher über euren guten Zustand erfreuen mögen.
+**5.** Daß sie uns desto eher den verlangten (und erwünschten) Frieden und Einigkeit verkündigen, auch wir uns desto eher über euren guten Zustand erfreuen mögen.
 
 **6.** Die Gnade unsers HErrn JEsu Christi sey mit euch und mit allen, die überall von GOtt und durch ihn berufen sind!
 
@@ -14446,7 +14446,7 @@ Nach diesem gieng Pilatus in den Tempel der Juden, und versammlete alle Obersten
 
 #### Das II. Capitel
 
-*Gute Ordnung der Trallier / und Berichts von den Kirchen-Dienern.*
+*Gute Ordnung der Trallier / und Bericht von den Kirchen-Dienern.*
 
 **1.** Denn weil ihr dem Aufseher euch unterwerffet, gleichwie JEsu Christo;
 
