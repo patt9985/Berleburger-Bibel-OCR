@@ -2,7 +2,7 @@
 
 *Der Heiligen Schrifft, und zwar Alten Testaments, Dritter Theil: Nämlich die Bücher Hiob, die Psalmen Davids und anderer geistreicher Männer, und drey Bücher Salomons: die Sprüche, der Prediger, das Hohelied; nach dem Grund-Text aufs neue übersehen … Gedruckt zu Berlenburg 1730.*
 
-> **Hinweis zur Textgrundlage:** Diese Datei enthält nur den Bibeltext (Bücher, Kapitel bzw. Psalmen mit Inhaltsangabe, Verse) ohne die Vorreden, Erklärungen und Anmerkungen der Herausgeber. Die Versnummer 1 fehlt im Druck oft (Kapitelanfang mit Initiale) und wurde ergänzt. Bei den Psalmen zählt der Druck die Überschrift als Vers 1. Grundlage ist das Digitalisat der Universitäts- und Landesbibliothek Sachsen-Anhalt. Ein erster Text wurde per Texterkennung (Tesseract 5) erzeugt, dann wurden alle Bücher Vers für Vers anhand der Seitenbilder abgeschrieben und korrigiert; Druckfehler der Vorlage sind stehen gelassen. Die Verszählung folgt dem Druck. Die Kapitel- und Psalmzahlen sind in üblicher Form geschrieben (der Druck schreibt z. B. IIX für VIII). Die Schreibweise folgt der Vorlage; abweichend davon ist das lange ſ als rundes s und das übergeschriebene e als Umlaut (ä, ö, ü) wiedergegeben.
+> **Hinweis zur Textgrundlage:** Diese Datei enthält nur den Bibeltext (Bücher, Kapitel bzw. Psalmen mit Inhaltsangabe, Verse) ohne die Vorreden, Erklärungen und Anmerkungen der Herausgeber. Die Versnummer 1 fehlt im Druck oft (Kapitelanfang mit Initiale) und wurde ergänzt. Bei den Psalmen zählt der Druck die Überschrift als Vers 1. Grundlage ist das Digitalisat der Universitäts- und Landesbibliothek Sachsen-Anhalt. Ein erster Text wurde per Texterkennung (Tesseract 5) erzeugt, dann wurden alle Bücher Vers für Vers anhand der Seitenbilder abgeschrieben und korrigiert. Zuletzt wurde in einer Gesamtprüfung der ganze Text noch einmal Wort für Wort mit den Seitenbildern verglichen und berichtigt; einzelne Lesefehler können trotzdem verblieben sein. Druckfehler der Vorlage sind stehen gelassen. Die Verszählung folgt dem Druck. Die Kapitel- und Psalmzahlen sind in üblicher Form geschrieben (der Druck schreibt z. B. IIX für VIII). Die Schreibweise folgt der Vorlage; abweichend davon sind das lange ſ als rundes s, das übergeschriebene e als Umlaut (ä, ö, ü) und der Doppelbindestrich des Drucks als einfacher Bindestrich wiedergegeben.
 
 ## Das Buch Hiob
 
@@ -82,7 +82,7 @@
 
 **12.** Und da sie ihre Augen aufhuben von ferne / kenneten sie ihn nicht: und sie erhuben ihre Stimme / und weyneten / und ein ieglicher zerrieß sein Ober-Kleid / und sprengeten Staub auf ihre Häupter gen Himmel.
 
-**13.** Und sie sassen mit ihm auf der Erden sieben Tage und sieben Nächte / und keiner redete ein Wort zu ihm: Dann sie sahen / daß der Schmertz ehr gros war.
+**13.** Und sie sassen mit ihm auf der Erden sieben Tage und sieben Nächte / und keiner redete ein Wort zu ihm: Dann sie sahen / daß der Schmertz sehr gros war.
 
 ### Das III. Capitel
 
@@ -182,7 +182,7 @@
 
 **19.** Wievielmehr die in Leymen-Häusern wohnen / welche auf dem Staub gegründet sind / die noch vor den Würmen zerknirschet werden.
 
-**20.** Es ist vom Morgen bis an den Abend / so werden sie zerschlagen seyn: ohne daß man es wahr nimmt / werden sie umgekommen seyn auf immerdar.
+**20.** Es ist vom Morgen bis an den Abend / so werden sie zerschlagen seyn: ohne daß man es wahrnimmt / werden sie umgekommen seyn auf immerdar.
 
 **21.** Gehet nicht ihr Fürtrefflichstes mit ihnen fort? Sie sterben / aber nicht in der Weißheit.
 
@@ -428,7 +428,7 @@
 
 **11.** Siehe er wird bey mir fürübergehen / und ich werde es nicht sehen: und er wird vorbeygehen / und ich werde ihn nicht mercken!
 
-**12.** Siehe / wann er etwas mit Gewalt nimmt / wer will machen daß ers wieder ergebe? Wer will zu ihm sagen: Was machst du?
+**12.** Siehe / wann er etwas mit Gewalt nimmt / wer will machen daß ers wiedergebe? Wer will zu ihm sagen: Was machst du?
 
 **13.** GOtt wendet seinen Zorn nicht ab: es müssen sich unter ihn beugen die stoltzen Helffer.
 
@@ -442,7 +442,7 @@
 
 **18.** Er würde mir nicht zulassen / daß sich mein Geist erhole; sondern er würde mich mit Bitterkeiten sättigen.
 
-**19.** Komts aufs Vermögen an / siehe so ist er der Mächtige! Oder komts aufs Recht an / wer wird mich vorbringen?
+**19.** Kommts aufs Vermögen an / siehe so ist er der Mächtige! Oder kommts aufs Recht an / wer wird mich vorbringen?
 
 **20.** Wollte ich mich rechtfertigen / so würde mich doch mein Mund verdammen. Wollte ich einfältig seyn / so würde er mich doch verkehrt erweisen.
 
@@ -522,7 +522,7 @@
 
 **21.** Ehe dann ich hingehe / und komme nicht wieder: Nämlich ins Land der Finsterniß und des Todes Schatten;
 
-**22.** Ins Land da es stockfinster ist wie eine Dunckelheit / da Todes-Schatten und keine Ordnungen sind; und so es leuchtet / ists wie eine Dunckelheit.
+**22.** Ins Land da es stockfinster ist wie eine Dunckelheit / da Todes-Schatten und keine Ordnungen sind; und so es leuchtet / ists wie eine Dunkelheit.
 
 ### Das XI. Capitel
 
@@ -578,7 +578,7 @@
 
 **3.** Ich hab auch ein Hertz wie ihr / ich weiche nicht vor euch / und bey wem sind nicht dergleichen Dinge?
 
-**4.** Der ein Gelächter ist seines Nächsten bin ich geworden: der GOtt anrufet / und er wird ihn erhören. Der vollkommene Gerechte ist ein Gelächter.
+**4.** Der ein Gelächter ist seines Nächsten / bin ich geworden: der GOtt anrufet / und er wird ihn erhören. Der vollkommene Gerechte ist ein Gelächter.
 
 **5.** Er ist eine verachtete Fackel in den hohen Gedancken des Stoltzen / der gestellet ist vor die so mit dem Fusse gleiten.
 
@@ -774,7 +774,7 @@
 
 **20.** Alle die Tage des Gottlosen zerplaget er sich / und dem Wüterich sind wenige Jahre verwahret.
 
-**21.** Es ist ein Schall von lauter Schrecken in seinen Ohren: Im Friede wird der Verstörer über ihn komen.
+**21.** Es ist ein Schall von lauter Schrecken in seinen Ohren: Im Friede wird der Verstörer über ihn kommen.
 
 **22.** Er glaubet nicht / daß er werde wiederkehren aus der Finsterniß: Dann man gibt Achtung auf ihn zum Schwerdt.
 
@@ -782,7 +782,7 @@
 
 **24.** Angst und Noth erschröcken ihn: sie überwältiget ihn wie ein König / der bereit ist zur Schlacht.
 
-**25.** Dann er hat seine Hand wider Gott ausgestreckt / und wider den Allmächtigen sich gewaltig angestellt.
+**25.** Dann er hat seine Hand wider GOtt ausgestreckt / und wider den Allmächtigen sich gewaltig angestellt.
 
 **26.** Er laufft halsstarrig auf ihn los mit seinen dicken hoch-erhabenen Schilden.
 
@@ -846,7 +846,7 @@
 
 **19.** Auch nun siehe da / mein Zeuge ist im Himmel / und der es mit mir weiß ist in der Höhe!
 
-**20.** Meine Freunde sind meine Spotter; so thränet mein Auge zu GOtt /
+**20.** Meine Freunde sind meine Spötter; so thränet mein Auge zu GOtt /
 
 **21.** Daß er für einen Mann rechte mit GOtt / wie ein Menschenkind für seinen Freund.
 
@@ -1010,13 +1010,13 @@
 
 **5.** Daß der Gottlosen Jauchzen von nahem her ist / und eines Heuchlers Freude auf einen Augenblick ist?
 
-**6.** Wann gleich seine Hoheit an den Himmel hinauflangte und sein Haupt an die Wolcken rührte;
+**6.** Wann gleich seine Hoheit an den Himmel hinauflangte / und sein Haupt an die Wolcken rührte;
 
 **7.** So wird er doch wie sein Dreck umkommen auf immerdar. Die ihn gesehen / werden sagen: Wo ist er?
 
 **8.** Wie ein Traum wird er wegflügen / und sie werden ihn nicht finden; und wie ein Nacht-Gesichte wird er weggetrieben werden.
 
-**9.** Welch Auge ihn gesehen hat wird ihn nicht mehr sehen; und seine Stätte wird ihn nicht mehr schauen.
+**9.** Welch Auge ihn gesehen hat / wird ihn nicht mehr sehen; und seine Stätte wird ihn nicht mehr schauen.
 
 **10.** Seine Kinder werden der Geringen Gunst suchen / und seine Hände müssen sein Vermögen wieder erstatten.
 
@@ -1048,7 +1048,7 @@
 
 **24.** Sollte er dem eisernen Harnisch entfliehen / so wird ihn ein eherner Boge durchdringen.
 
-**25.** Sollte ers herausziehen / daß es aus dem Leibe herauskäme; so wirdes aus seiner Galle herausblitzen: es wird ihn Grauen übergehen.
+**25.** Sollte ers herausziehen / daß es aus dem Leibe herauskäme; so wird es aus seiner Galle herausblitzen: es wird ihn Grauen übergehen.
 
 **26.** Alle Finsterniß ist verborgen zu seinen Schätzen. Es wird ihn ein Feur fressen / das nicht aufgeblasen ist! Es wird abweyden das übrige in seiner Hütten.
 
@@ -1072,7 +1072,7 @@
 
 **5.** Wendet euch her zu mir und erstaunet / und legt die Hand auf den Mund!
 
-**6.** Und wann ich daran gedencke / so erschrecke ich plötzlich / und Zittern komt mein Fleisch an.
+**6.** Und wann ich daran gedencke / so erschrecke ich plötzlich / und Zittern kommt mein Fleisch an.
 
 **7.** Warum bleiben Gottlose leben? Sie werden alt: auch nehmen sie zu an Gütern.
 
@@ -1174,9 +1174,9 @@
 
 **20.** Da unser Wesen nicht vertilget ist / so hat das Feur ihr Bestes verzehret!
 
-**21.** Versuch es doch mit ihm / und sey ruhig! Dadurch wird dir Gutes komen.
+**21.** Versuch es doch mit ihm / und sey ruhig! Dadurch wird dir Gutes kommen.
 
-**22.** Nim doch an das Gesetz aus seinem Munde / und lege seine Reden in dein Hertz.
+**22.** Nimm doch an das Gesetz aus seinem Munde / und lege seine Reden in dein Hertz.
 
 **23.** Wirst du dich bekehren zu dem Allmächtigen / so wirst du gebauet werden. Wirst du das Unrecht ferne von deiner Hütten thun;
 
@@ -1390,7 +1390,7 @@
 
 **1.** Es hat gewißlich das Silber einen Ausgang / und es ist ein Ort vor das Gold / da mans schmältzet.
 
-**2.** Eisen wird genommen aus dem Staub / und aus den Steinen schmältzet man Ertz.
+**2.** Eisen wird genommen aus dem Staub / und aus den Steinen schmälzet man Ertz.
 
 **3.** Das Ende das der Finsterniß gesetzet ist / ja alles das Aeusserste / durchsuchet derselbe: die Steine so im Tunkeln und Todes-Schatten liegen.
 
@@ -1518,13 +1518,13 @@
 
 **8.** Es waren Kinder der Narren / auch Kinder von solchen die keinen Namen hatten / die aus dem Land gepeitschet waren.
 
-**9.** Nun bin ich ihr Saytenspiel worden / und muß ihr Mährlein seyn.
+**9.** Nun aber bin ich ihr Saytenspiel worden / und muß ihr Mährlein seyn.
 
 **10.** Sie haben einen Gräuel an mir / und machen sich ferne von mir / und halten den Speichel von meinem Angesicht nicht zurück.
 
 **11.** Weil er meine Senne aufgelöset und mich gedemüthiget / so haben sie den Zaum vor meinem Angesicht weggeworffen.
 
-**12.** Zur Rechten haben sich die Jünglinge aufgemacht: sie haben meine Füse weggestossen / und wider mich gebahnet die Wege ihres Verderbens.
+**12.** Zur Rechten haben sich die Jünglinge aufgemacht: sie haben meine Füsse weggestossen / und wider mich gebahnet die Wege ihres Verderbens.
 
 **13.** Sie haben meinen Steig abgebrochen: sie haben meinen Schaden befördert / ohne daß sie einen Helffer gehabt hätten.
 
@@ -1546,7 +1546,7 @@
 
 **22.** Du hebest mich mit einem Wind auf / und lässest mich dahinfahren / und lässest das wahrhafftige Wesen bey mir zerschmältzen.
 
-**23.** Dann ich weiß / du wirst mich zum Tode bringen / und zum bestimten Haus vor alle Lebendigen.
+**23.** Dann ich weiß / du wirst mich zum Tode bringen / und zum bestimmten Haus vor alle Lebendigen.
 
 **24.** Er wolle nur die Hand nicht ausstrecken an den Erdhaufen / wann in iemands Unglück ein Frohlocken hierüber gewesen.
 
@@ -1582,7 +1582,7 @@
 
 **7.** Hat mein Gang gewichen aus dem Weg / und mein Hertz meinen Augen nachgegangen / und ein Fehl an meinen Händen geklebet:
 
-**8.** So müsse ich säen / und ein anderes verzehren / und meine Nachkommen müssen ausgewurtzelt werden!
+**8.** So müsse ich säen / und ein ander es verzehren / und meine Nachkommen müssen ausgewurtzelt werden!
 
 **9.** Hat mein Hertz sich locken lassen von einem Weibe / daß ich an meines Nächsten Thür gelauret hätte:
 
@@ -1608,7 +1608,7 @@
 
 **20.** Haben mich nicht gesegnet seine Lenden / da er von der Schur meiner Lämmer sich gewärmet hat?
 
-**21.** Hab ich meine-Hand wider einen Waysen beweget / weil ich im Thor meine Hülffe sahe:
+**21.** Hab ich meine Hand wider einen Waysen beweget / weil ich im Thor meine Hülffe sahe:
 
 **22.** So müsse meine Schulter aus dem Schulterblat fallen / und mein Arm in der Röhre zerbrochen werden.
 
@@ -1634,7 +1634,7 @@
 
 **33.** Hab ich meine Uebertretungen wie Adam bedeckt / meine Missethat in meinem Schoos zu verbergen?
 
-**34.** Daß mir für der grosen Menggegrauet / und die Verachtung der Freundschafften mich abgeschröckt hätte: daß ich geschwiegen / und nicht zur Thür herausgegangen wäre.
+**34.** Daß mir für der grosen Menge gegrauet / und die Verachtung der Freundschafften mich abgeschröckt hätte: daß ich geschwiegen / und nicht zur Thür herausgegangen wäre.
 
 **35.** O daß ich einen hätte der mich verhörte! Siehe das ist meine Absicht / daß der Allmächtige mir antworten mögte: daß ein Buch schriebe der Mann so mit mir rechtet.
 
@@ -1704,11 +1704,11 @@
 
 **2.** Siehe doch / ich habe meinen Mund aufgethan / und meine Zunge redet durch meinen Gaumen.
 
-**3.** Meine Reden sollen aus der Aufrichtigkeit meines Hertzens seyn: und meine Lippen sollen die Erkenntniß rein aussprechen.
+**3.** Meine Reden sollen aus der Aufrichtigkeit meines Herzens seyn: und meine Lippen sollen die Erkenntniß rein aussprechen.
 
 **4.** Der Geist GOttes hat mich gemacht / und der Odem des Allmächtigen hat mir das Leben gegeben.
 
-**5.** Wann du es vermagst so antworte mir; schicke dich gegen mich / und stelle dich dar.
+**5.** Wann du es vermagst / so antworte mir; schicke dich gegen mich / und stelle dich dar.
 
 **6.** Siehe ich bin GOttes eben so wie du / so bin auch ich aus Leymen in die Bewegung gebracht worden.
 
@@ -1744,7 +1744,7 @@
 
 **22.** Daß seine Seele nahet zum Verderben / und sein Leben zu den Mördern.
 
-**23.** Wann dann der Engel der Fürsprecher ist / der eine aus tausend / ihm beystehet; daß er dem Menschen anzeige / wie er solle aufrichtig seyn:
+**23.** Wann dann der Engel der der Fürsprecher ist / der eine aus tausend / ihm beystehet; daß er dem Menschen anzeige / wie er solle aufrichtig seyn:
 
 **24.** Und er ihm gnädig seyn wird und sagen: Laß ihn los / daß er nicht hinunterfahre ins Verderben; ich habe ein Söhnopffer gefunden:
 
@@ -1756,7 +1756,7 @@
 
 **28.** Er hat meine Seele erlöset / daß sie nicht führe ins Verderben; und hat mein Leben das Licht anschauen lassen.
 
-**29.** Siehe diß alles wircket GOt zwey- oder dreymal bey einem Manne:
+**29.** Siehe diß alles wircket GOtt zwey- oder dreymal bey einem Manne:
 
 **30.** Daß er seine Seele zurückbringe aus dem Verderben / daß er erleuchtet werde mit dem Licht der Lebendigen.
 
@@ -1780,7 +1780,7 @@
 
 **5.** Dann Hiob hat gesagt: Ich bin gerecht / GOtt aber hat mein Recht weggethan.
 
-**6.** Solte ich zu meinem Recht lügen? Mein Pfeil ist unheylbar / da keine Uebertretung da ist.
+**6.** Sollte ich zu meinem Recht lügen? Mein Pfeil ist unheylbar / da keine Uebertretung da ist.
 
 **7.** Welcher Mann ist wie Hiob / der Spötterey trincket wie das Wasser!
 
@@ -1792,7 +1792,7 @@
 
 **11.** Sondern / wie eines Menschen Werck ist / so vergilt er ihm: und wie eines Mannes Gang ist / so lässet ers ihn finden.
 
-**12.** Ja gewißlich GOtt wird nicht verdammen und der Allmächtige wird das Recht nicht verkehren.
+**12.** Ja gewißlich GOtt wird nicht verdammen / und der Allmächtige wird das Recht nicht verkehren.
 
 **13.** Wer hat ihm die Erde anbefohlen? und wer hat den gantzen Erdboden bestellt?
 
@@ -1918,7 +1918,7 @@
 
 **17.** Aber du hast das Recht eines Gottlosen erfüllet / so werden dich Recht und Gericht vesthalten.
 
-**18.** Dann es ist ein Grimm / daß er dich nicht etwa durch einen Schlag wegnehme / da die Grose des Lösegelds dich nicht entziehen wird.
+**18.** Dann es ist ein Grimm / daß er dich nicht etwa durch einen Schlag wegnehme / da die Gröse des Lösegelds dich nicht entziehen wird.
 
 **19.** Wird er sich dein Schreyen vorstellen / da man nicht in der Angst ist / und überall eine starcke Krafft ist?
 
@@ -1942,13 +1942,13 @@
 
 **29.** Auch wann man betrachtet die Ausbreitungen der Wolcken / das Geräusch seines Gezelts;
 
-**30.** Siehe so er sein Licht über dasselbe ausbreitet / und die Gründe des Meers bedeckt:
+**30.** Siehe so er sein Licht über dasselbe ausbreitet / und die Gründe des Meers bedecket:
 
 **31.** Sintemal er damit die Völcker richtet / und Speise gibt dem der ihn gros machet:
 
-**32.** So bedecket er das Licht mit Händen / und gebeut über denselben umdeß willen der da bittet.
+**32.** So bedecket er das Licht mit Händen / und gebeut über denselben um deß willen der da bittet.
 
-**33.** Er zeiget damit seine Kunst an / über das Vieh sowol als über das Gewächse.
+**33.** Er zeiget damit seine Gunst an / über das Vieh sowol als über das Gewächse.
 
 ### Das XXXVII. Capitel
 
@@ -1974,13 +1974,13 @@
 
 **10.** Vom Odem Gottes gibts Frost / daß die breiten Wasser zusammenfrieren.
 
-**11.** Auch beschweret er das Gewölcke mit Feuchtigkeit / da er seine lichte Wolcken zerstreuet.
+**11.** Auch beschweret er das Gewölcke mit Feuchtigkeit / da er seine lichte Wolken zerstreuet.
 
 **12.** Und in den Umkreysen wendet er sich hin und her mit seinen Rathschlägen um sie auszuführen / in allem was er ihnen gebeut auf dem Erdboden und auf der Erden.
 
 **13.** Es sey zur Ruthen entweder wegen seines Landes / oder es sey zur Wolthat; so wird ers ihn finden lassen.
 
-**14.** Nimm dieses zu Ohren o Hiob / bleibe stehen und betrachte die Wunder GOttes.
+**14.** Nimm dieses zu Ohren o Hiob! bleibe stehen und betrachte die Wunder GOttes.
 
 **15.** Weißst du es / wann sich GOtt an diese Dinge machet / und das Licht seiner Wolcken läßt hervorscheinen?
 
@@ -2036,7 +2036,7 @@
 
 **15.** Da der Gottlosen ihrem Licht gewehret wird / und der hohe Arm zerbrochen wird.
 
-**16.** Bist du bis zu den Aus-flüssen des Meers gekommen / und die Erforschung des Abgrunds durchgewandelt?
+**16.** Bist du bis zu den Ausflüssen des Meers gekommen / und die Erforschung des Abgrunds durchgewandelt?
 
 **17.** Haben sich dir des Todes Thore entdecket / daß du die Thore des Todes-Schattens gesehen hast?
 
@@ -2066,7 +2066,7 @@
 
 **30.** Daß sich das Wasser verberge / wie mit Steinen / und die Fläche des Abgrunds sich zusammenhalte.
 
-**31.** Kanst du die Anmuthigkeiten des Siebengestirns zusammenbinden? oder kanst du die Bande des Scorpions auflösen?
+**31.** Kanst du die Anmuthigkeiten des Siebengestirns zusammenbinden? oder kanst du die Bande des Scorpions aufflösen?
 
 **32.** Kanst du die Planeten hervorbringen zu seiner Zeit? Oder kanst du sie / den Wagen am Himmel mit seinen Kindern / leiten?
 
@@ -2112,11 +2112,11 @@
 
 **13.** Kanst du das Einhorn an die Furchen mit seinem Strick binden? Wird es hinter dir die Thäler egen?
 
-**14.** Magst du dich aufes verlassen / daß seine Krafft gros ist? und wirst du ihm deine Arbeit überlassen?
+**14.** Magst du dich auf es verlassen / daß seine Krafft gros ist? und wirst du ihm deine Arbeit überlassen?
 
 **15.** Magst du ihm trauen / daß es deinen Samen wiederbringe / und in deine Scheure sammle?
 
-**16.** Die Flügel der Gesang-Vögel sind gantz munter. Sollten es wol Federn eines Storchs oder Straussen seyn?
+**16.** Die Flügel der Gesang-Vögel sind gantz munter. Sollten es wol Federn eines Storchs oder Strausses seyn?
 
 **17.** Wann er seine Eyer auf der Erden lässet / und sie im Staub lässet warm werden.
 
@@ -2296,7 +2296,7 @@
 
 **8.** So nehmet nun zu euch sieben Farren und sieben Widder / und gehet hin zu meinem Knecht Hiob / und opffert Brandopffer für euch / daß mein Knecht Hiob für euch bitte. Dann ich will sein Angesicht ansehen / daß ich nicht mit euch nach der Tohrheit verfahre. Dann ihr habt nicht von mir geredt was recht ist / wie mein Knecht Hiob.
 
-**9.** Da giengen hin Eliphas der Themanit und Bildad der Subit / Zophar der Nahematit / und thäten wie der HErr zu ihnen geredet hatte: Und der HErr sahe das Angesicht Hiobs an.
+**9.** Da giengen hin Eliphas der Themanit und Bildad der Suhit / Zophar der Nahematit / und thäten wie der HErr zu ihnen geredet hatte: Und der HErr sahe das Angesicht Hiobs an.
 
 **10.** Und der HErr wendete das Gefängniß Hiobs / da er für seine Freunde gebehtet hatte: und der HErr vermehrte alles was Hiob gehabt hatte doppelt so viel.
 
@@ -2366,7 +2366,7 @@
 
 **1.** Ein Psalm Davids / da er flohe vor dem Angesicht seines Sohns Absalom.
 
-**2.** HErr / wie ist meiner Widersacher so viel! Viele setzen sich wider mich!
+**2.** O HErr / wie ist meiner Widersacher so viel! Viele setzen sich wider mich!
 
 **3.** Viele sagen von meiner Seele: Er hat kein Heyl bey GOtt. Sela.
 
@@ -2410,7 +2410,7 @@
 
 **1.** Dem Vorsänger bey den Flöten / ein Psalm Davids.
 
-**2.** HErr nimm zu Ohren meine Worte / vernimm mein Seuffzen!
+**2.** O HErr nimm zu Ohren meine Worte / vernimm mein Seuffzen!
 
 **3.** Merck auf die Stimme meines Schreyens / mein König und mein GOtt! dann ich will zu dir beten.
 
@@ -2506,7 +2506,7 @@
 
 **1.** Dem Fürsänger bey dem Kelter-Lied; ein Psalm Davids.
 
-**2.** HErr unser Herrscher / wie herrlich ist dein Name auf der gantzen Erde! darum daß du deine Majestät gesetzet hast über die Himmeln
+**2.** HErr unser Herrscher / wie herrlich ist dein Name auf der ganzen Erde! darum daß du deine Majestät gesetzet hast über die Himmeln
 
 **3.** Aus dem Munde der jungen Kinder und Säuglingen hast du eine Stärcke gegründet / um deiner Widerwärtigen willen / zu vertilgen den Feind und den der sich selbst rächet.
 
@@ -2584,7 +2584,7 @@
 
 **5.** Seine Wege bringen Schmerzen zu aller Zeit: Deine Gerichte sind eine Höhe so ferne von ihm ab ist: Alle seine Widerwärtige die schnaubet er an.
 
-**6.** Er spricht in seinem Hertzen: Ich werde nimmer wancken! dann ich werde von Geschlecht zu Geschlecht in keinem Unglück seyn!
+**6.** Er spricht in seinem Herzen: Ich werde nimmer wancken! dann ich werde von Geschlecht zu Geschlecht in keinem Unglück seyn!
 
 **7.** Sein Mund ist voll Fluchens / Betrügereyen und List: Unter seiner Zunge ist Mühseligkeit und Eitelkeit.
 
@@ -2648,7 +2648,7 @@
 
 **8.** Du HErr wollest sie bewahren! du wollest es behüten vor diesem Geschlecht in Ewigkeit!
 
-**9.** Es werden überall Gottlose herumwandeln / wenn man die Nichtswürdigen so erhebt unter den Menschenkindern.
+**9.** Es werden überall Gottlose herum wandeln / wenn man die Nichtswürdigen so erhebt unter den Menschenkindern.
 
 ### Der XIII. Psalm
 
@@ -2912,7 +2912,7 @@
 
 **5.** Er wolle dir geben wie es in deinem Hertzen ist / und allen deinen Rath erfüllen!
 
-**6.** Wir wollen frohlocken in deinem Heyl / und im Namen unsers GOttes wollen wir Panier auswerffen! Der HErr wolle alle deine Bitten erfüllen!
+**6.** Wir wollen frohlocken in deinem Heyl / und im Namen unsers GOttes wollen wir Panier aufwerffen! Der HErr wolle alle deine Bitten erfüllen!
 
 **7.** Nun erkenne ich / daß der HErr seinen Gesalbten erlöset! Er wird ihn erhören aus seinem heiligen Himmel: Das Heyl seiner Rechten wird mit aller Gewalt seyn!
 
@@ -3026,7 +3026,7 @@
 
 *Die Hirten-Treue Christi.*
 
-**1.** Ein Psalm Davide. Der HErr ist mein Hirt / mir wird nichts mangeln.
+**1.** Ein Psalm Davids. Der HErr ist mein Hirt / mir wird nichts mangeln.
 
 **2.** Er lässet mich niederliegen auf grasichten Auen: er führet mich zu sanfften Wassern.
 
@@ -3142,7 +3142,7 @@
 
 *Glaubiges Gebeht und freudige Hoffnung eines Bürgers von Jerusalem.*
 
-**1.** Von David Der HERR ist mein Licht und mein Heyl / für wem sollt ich mich förchten? Der HERR ist meines Lebens Stärcke / für wem sollt ich erschrecken?
+**1.** Von David Der HERR ist mein Licht und mein Heyl / für wem sollt ich mich förchten? Der HErr ist meines Lebens Stärcke / für wem sollt ich erschrecken?
 
 **2.** Da die Boshafftigen wider mich herzunaheten / mein Fleisch zu fressen / eben meine Widerwärtigen und meine Feinde; sind sie angelaufen und gefallen.
 
@@ -3380,7 +3380,7 @@
 
 *Von göttlichem Schutz und Rettung der Seinigen / zur Erweckung des Vertrauens / ein Lehr- und Danck-Psalm.*
 
-**1.** Von David / da er seine Gebährde verändert vor Abimelech / da er ihn verstieß / und er weggieng.
+**1.** Von David / da er seine Gebährde veränderte vor Abimelech / da er ihn verstieß / und er weggieng.
 
 **2.** Ich will den HErrn preisen zu al-Zeit: sein Lob soll stäts in meinem Munde seyn!
 
@@ -3444,7 +3444,7 @@
 
 **7.** Dann sie haben mir ohne Ursach die Grube ihres Netzes verborgen; sie haben ohn Ursach meiner Seelen Gruben zugerichtet.
 
-**8.** Ein Ungestüm müsse über ihn kommen / daß ers nicht mercket: und sein Netz / das er verborgen hat / müsse ihn fahen; er müsse mit Ungestüm hineinfallen!
+**8.** Ein Ungestümm müsse über ihn kommen / daß ers nicht mercket: und sein Netz / das er verborgen hat / müsse ihn fahen; er müsse mit Ungestümm hineinfallen!
 
 **9.** Meine Seele aber wird frölich seyn in dem HErrn; sie wird sich freuen in seinem Heyl!
 
@@ -3520,7 +3520,7 @@
 
 *Vorzug der Gottseligkeit vor der Gottlosen Glückseligkeit.*
 
-**1.** Von David. Erzörne dich nicht über die Boshafftigen: Ereisere dich nicht über die so unrecht thun.
+**1.** Von David. Erzörne dich nicht über die Boshafftigen: Ereifere dich nicht über die so unrecht thun.
 
 **2.** Dann wie das Gras werden sie bald abgehauen / und wie das grüne Kraut werden sie verwelcken.
 
@@ -3564,13 +3564,13 @@
 
 **22.** Dann seine Gesegneten werden das Land erblich besitzen; aber seine Verfluchten werden ausgerottet werden.
 
-**23.** Von dem HErrn werden eines Mannes Tritte bevestiget / und er hat Lüst an seinem Wege.
+**23.** Von dem HErrn werden eines Mannes Tritte bevestiget / und er hat Lust an seinem Wege.
 
 **24.** Wann er fallen sollte / wird er nicht niedergeworffen: dann der HErr unterstützet seine Hand.
 
 **25.** Ich bin jung gewesen / bin auch alt worden / hab aber nie gesehen den Gerechten verlassen / oder seinen Samen nach Brod gehen.
 
-**26.** Er ist allen Tag barmhertzig und leihet; und sein Same wird zum Segen seyn.
+**26.** Er ist allen Tag barmhertzig / und leihet; und sein Same wird zum Segen seyn.
 
 **27.** Weich vom Bösen / und thue Gutes: so wirst du in Ewigkeit wohnend bleiben.
 
@@ -3676,7 +3676,7 @@
 
 **11.** Wende deine Plage von mir! Ich bin verschmachtet von der Bestreitung deiner Hand.
 
-**12.** Wenn du einen züchtigest mit Bestrafungen über der Verkehrtheit / so läsest du seine Anmuthigkeit zerschmältzen wie von Motten. Alle Menschen sind nur Eitelkeit. Sela.
+**12.** Wenn du einen züchtigest mit Bestrafungen über der Verkehrtheit / so lässest du seine Anmuthigkeit zerschmältzen wie von Motten. Alle Menschen sind nur Eitelkeit. Sela.
 
 **13.** Höre mein Gebeht HErr / und vernimm mein Schreyen: schweige nicht zu meinen Thränen! Dann ich bin ein Fremdling bey dir / ein Beysaß / wie alle meine Väter.
 
@@ -3786,7 +3786,7 @@
 
 *Ein Davidisches Seelen-Gespräch gleiches Inhalts mit dem vorigen.*
 
-**1.** Richte mich Gott / und führe meine Streitsache aus mit dem unheiligen Volck / und errette mich von dem betrüglichen und ungerechten Mann.
+**1.** Richte mich GOtt / und führe meine Streitsache aus mit dem unheiligen Volck / und errette mich von dem betrüglichen und ungerechten Mann.
 
 **2.** Dann du bist der GOtt meiner Stärcke: warum hast du mich verstossen? warum muß ich stäts traurig einhergehen / wann der Feind dränget?
 
@@ -3818,7 +3818,7 @@
 
 **9.** Wir wollen den gantzen Tag rühmen von GOtt / und deinem Namen dancken in Ewigkeit! Sela.
 
-**10.** Dennoch hast du verstossen und uns beschämt gemacht / und bist nicht ausgezogen mit unsern Heeren.
+**10.** Dennoch hast du verstossen / und uns beschämt gemacht / und bist nicht ausgezogen mit unsern Heeren.
 
 **11.** Du hast uns lassen zurückkehren für den Widerwärtigen / und die uns hassen die haben vor sich geraubet.
 
@@ -3838,9 +3838,9 @@
 
 **19.** Unser Hertz ist nicht zurück gewichen / daß unser Gang von deinem Pfad sich gewendet hätte.
 
-**20.** Wiewol du uns unterdrücken lässest an dem Ort der Drachen- und mit Todes-Schatten es über uns her bedecket hast.
+**20.** Wiewol du uns unterdrücken lässest an dem Ort der Drachen / und mit Todes-Schatten es über uns her bedecket hast.
 
-**21.** Wann wir des Namens unsers GOttes vergessen hätten / und unsere Hände ausgebreitet zu einem fremden GOtt;
+**21.** Wann wir des Namens unsers GOttes vergessen hätten / und unsere Hände ausgebreitet zu einem fremden Gott;
 
 **22.** Sollte das GOtt nicht erforschen? Dann er weiß des Hertzens Heimlichkeiten.
 
@@ -3864,7 +3864,7 @@
 
 **3.** Du bist viel schöner dann die Menschenkinder! Die Gnade ist ausgegossen in deinen Lippen: darum hat dich GOtt gesegnet in Ewigkeit!
 
-**4.** Gurte dein Schwerdt an die Seite du Held / zu deiner Majestät und deinem Pracht!
+**4.** Gürte dein Schwerdt an die Seite / du Held / zu deiner Majestät und deinem Pracht!
 
 **5.** Und in deinem Pracht fahre glücklich hindurch auf dem Wort der Wahrheit und der sanfftmüthigen Gerechtigkeit: so wird dir deine Rechte schröckliche Dinge weisen!
 
@@ -3884,7 +3884,7 @@
 
 **13.** Und die Tochter von Tyrus / die Reichen im Volck / werden dein Angesicht mit Geschenck anflehen.
 
-**14.** Des Königs Tochter ist gantz herrlich inwendig: Ihr Kleid ist aus gesticken Aeuglein von Gold.
+**14.** Des Königs Tochter ist gantz herrlich inwendig: Ihr Kleid ist aus gestickten Aeuglein von Gold.
 
 **15.** Sie wird in gestickten Kleidern zu dem König geführt; und die Jungfrauen / die ihr nachgehen / ihre Freundinnen / die werden dir zugebracht.
 
@@ -3914,7 +3914,7 @@
 
 **8.** Der HErr der Heerschaaren ist bey uns: der GOtt Jacobs ist uns ein hoher Ort! Sela.
 
-**9.** Komt her und schauet die Wercke des HErrn / der auf der Erden Verwüstungen anrichtet!
+**9.** Kommt her und schauet die Wercke des HErrn / der auf der Erden Verwüstungen anrichtet!
 
 **10.** Der den Kriegen ein Ende macht bis ans Aeusserste der Erden: der Bogen zerbricht und Spiesse zerschlägt / der Wagen mit Feuer verbrennet.
 
@@ -3986,7 +3986,7 @@
 
 **1.** Dem Fürsänger unter den Söhnen Korah / ein Psalm.
 
-**2.** Höret diß alle ihr Völcker! Rehmts zu Ohren alle die in der Zeitlichkeit wohnen!
+**2.** Höret diß alle ihr Völcker! Nehmts zu Ohren alle die in der Zeitlichkeit wohnen!
 
 **3.** Sowol ihr Menschenkinder als vornehme Leute / Reich und Arm zugleich.
 
@@ -4006,7 +4006,7 @@
 
 **11.** Dann er wirds sehen / daß die Weisen sterben / und die Narren und Unvernünfftige zugleich umkommen / und ihr Gut andern überlassen.
 
-**12.** Ihr Inwendiges ist / daß ihre Häuser seyn mögen in Ewigkeit / und ihre Wohnungen von Geschlecht zu Geschlecht. Sie nennen die Länder nach ihren Ramen.
+**12.** Ihr Inwendiges ist / daß ihre Häuser seyn mögen in Ewigkeit / und ihre Wohnungen von Geschlecht zu Geschlecht. Sie nennen die Länder nach ihren Namen.
 
 **13.** Kan doch ein Mensch in der Würde nicht verbleiben: er wird gleich wie das Vieh / das vergehet.
 
@@ -4062,7 +4062,7 @@
 
 **17.** So du doch Zucht hassest / und wirffest meine Worte hinter dich.
 
-**18.** Wann du einen Dieb sichest / so hast du einen Wolgefallen an ihm / und dein Theil ist mit den Ehebrechern.
+**18.** Wann du einen Dieb siehest / so hast du einen Wolgefallen an ihm / und dein Theil ist mit den Ehebrechern.
 
 **19.** Deinen Mund lässest du aus im Bösen / und deine Zunge koppelt mit Betrug zusammen.
 
@@ -4250,15 +4250,15 @@
 
 **4.** Des Tages da ich mich förchte will ich auf dich vertrauen.
 
-**5.** In GOTT will ich sein Wort rühmen: auf GOtt will ich vertrauen / und mich nicht förchten; was sollte mir Fleisch thun!
+**5.** In GOTT will ich sein Wort rühmen: auf GOtt will ich vertrauen / und mich nicht förchten; was sollte mir Fleisch thun?
 
 **6.** Allen Tag fechten sie meine Worte an: Alle ihre Gedancken sind wider mich zum Bösen.
 
-**7.** Sie halten zu Hauf und verstecken sich: Sie haben Acht auf meine Fersen / gleichwie die so auf meine Seele warten.
+**7.** Sie halten zu Hauf / und verstecken sich: Sie haben Acht auf meine Fersen / gleichwie die so auf meine Seele warten.
 
 **8.** Sollten sie in der Ungerechtigkeit frey ausgehen? Stosse o GOtt solch Volck im Zorn hinunter!
 
-**9.** Du hast mein Flüchten gezählet; Fasse du meine Thränen in deinen Schlauch! Sind sie nicht in deiner Rechnung?
+**9.** Du hast mein Flüchten gezählet: Fasse du meine Thränen in deinen Schlauch! Sind sie nicht in deiner Rechnung?
 
 **10.** Alsdann werden sich meine Feinde zurückkehren / des Tages da ich rufen werde! Diß weiß ich / daß GOtt vor mich ist.
 
@@ -4272,7 +4272,7 @@
 
 ### Der LVII. Psalm
 
-*Ein inständiges Gebehet um göttliche Hülffe.*
+*Ein inständiges Gebeht um göttliche Hülffe.*
 
 **1.** Dem Vorsänger: Wollest nicht verderben! Davids göldenes Kleinod / da er vor Saul flohe in die Höle.
 
@@ -4312,7 +4312,7 @@
 
 **5.** Sie haben einen Gifft der gleich ist wie der Schlangen-Gifft; wie eine taube Otter / die ihr Ohr zustopffet:
 
-**6.** Daß sie nicht höre nach der Stimme der Zauberer / dessen der unterwiesen ist daß er mit Beschwörungen umgehe.
+**6.** Daß sie nicht höre nach der Stimme der Zauberer / dessen der unterwiesen ist daß er mit Beschwörungen umgebe.
 
 **7.** GOtt / brich ihre Zähne ab in ihrem Maul! reisse aus / HErr / die Backen-Zähne der jungen Löwen!
 
@@ -4336,7 +4336,7 @@
 
 **3.** Errette mich von den Uebelthätern / und erlöse mich von den Blutgierigen!
 
-**4.** Dann siehe sie lauren auf meine Seele! Starcke samlen sich wider mich; ohne meine Uebertretung und ohne meine Sünde / o HErr!
+**4.** Dann siehe sie lauren auf meine Seele! Starcke sammlen sich wider mich; ohne meine Uebertretung und ohne meine Sünde / o HErr!
 
 **5.** Unverschuldet laufen sie und bereiten sich: Erwache mir entgegen / und siehe es!
 
@@ -4442,7 +4442,7 @@
 
 **9.** Vertrauet auf ihn zu aller Zeit / du Volck! schüttet euer Hertz für ihm aus: GOtt ist unsere Zuflucht! Sela.
 
-**10.** Menschenkinder sind nur Eitelkeit! Mit Kindern von Männern ists Lügen! Sollten sie auf die Wagschaalen komen / sie würden sämmtlich weniger seyn dann Eitelkeit.
+**10.** Menschenkinder sind nur Eitelkeit! Mit Kindern von Männern ists Lügen! Sollten sie auf die Wagschaalen kommen / sie würden sämmtlich weniger seyn dann Eitelkeit.
 
 **11.** Vertrauet nicht auf unrechten Gewalt / und werdet nicht eitel von dem Geraubten! Wann Reichthum zuwächset / so setzet das Hertz nicht darauf.
 
@@ -4538,7 +4538,7 @@
 
 ### Der LXVI. Psalm
 
-*Ein profetisches Lob- und Freuden-Lied der Kirchen über erfolgte Erlösung / beym Aufgang der Herrlichkeit des Reichs Christi.*
+*Ein profetisches Lob- und Freuden-Lied der Kirchen über erfolgter Erlösung / beym Aufgang der Herrlichkeit des Reichs Christi.*
 
 **1.** Dem Vorsänger / ein Lied und Lobgesang. Jauchzet GOtt / du gantze Erde!
 
@@ -4670,7 +4670,7 @@
 
 **33.** Ihr Königreiche der Erden singet GOTT / lobsinget dem HErrn! Sela.
 
-**34.** Dem der da fähret auf den Himmeln der Himmel von Anbeginn. Siehe er wird seine Stimme als einen starcken Donner auslassen!
+**34.** Dem der da fähret auf den Himmeln der Himmeln von Anbeginn. Siehe er wird seine Stimme als einen starcken Donner auslassen!
 
 **35.** Gebet GOtt Stärcke! Seine Hoheit ist in Israel / und seine Stärcke in den obersten Wolcken.
 
@@ -4678,7 +4678,7 @@
 
 ### Der LXIX. Psalm
 
-*Ein Gebeht des leidenden Christi / und allgemeine Dancksagung für dessen Erhöhung.*
+*Ein Gebeht des leidenden Christi / und allgemeine Dancksagung für dessen Erhörung.*
 
 **1.** Dem Vorsänger / auf den Instrumenten von sechs Sayten / von David.
 
@@ -4824,9 +4824,9 @@
 
 ### Der LXXII. Psalm
 
-*Dein Reich Komme.*
+*Dein Reich komme.*
 
-**1.** Von Salomo. Gott gib deine Rechten dem Könige / und deine Gerechtigkeit des Königs Sohn!
+**1.** Von Salomo. GOtt gib deine Rechten dem Könige / und deine Gerechtigkeit des Königs Sohn!
 
 **2.** So wird er dein Volck richten mit Gerechtigkeit / und deine Elenden mit Recht.
 
@@ -4870,7 +4870,7 @@
 
 *Das Geheimniß und Aergerniß des Creutzes.*
 
-**1.** Ein Psalm von Asaf. Gott ist dannoch gut dem Israel / denen die reines Hertzens sind.
+**1.** Ein Psalm von Asaf. GOtt ist dannoch gut dem Israel / denen die reines Hertzens sind.
 
 **2.** Was mich aber betrifft / so wären meine Füsse um ein weniges ausgewichen / meine Tritte hätten beynahe ausgeglitschet.
 
@@ -5008,7 +5008,7 @@
 
 **1.** Dem Vorsänger auf den Saytenspielen / ein Psalm Asafs und Lied.
 
-**2.** Gott ist in Juda bekannt: Sein Name ist gros in Israel!
+**2.** GOtt ist in Juda bekannt: Sein Name ist gros in Israel!
 
 **3.** Und zu Salem ist seine Hütte / und seine Wohnung zu Zion.
 
@@ -5086,7 +5086,7 @@
 
 **2.** Ich will meinen Mund aufthun zu Sprüchen / und Räthseln hervorquellen lassen von alters her.
 
-**3.** Die wir gehort haben / daß wir sie wissen / und unsere Väter uns erzehlet haben.
+**3.** Die wir gehört haben / daß wir sie wissen / und unsere Väter uns erzehlet haben.
 
 **4.** Wir wollen sie nicht verhölen vor ihren Kindern: wir wollen dem folgenden Geschlecht erzehlen die löbliche Thaten des HErrn / und seine Stärcke und seine Wunder / die er gethan hat.
 
@@ -5148,7 +5148,7 @@
 
 **33.** Darum ließ er ihre Tage vergehen in der Eitelkeit / und ihre Jahre mit Schrecken.
 
-**34.** Wenn er erwürgete / so fragten sie nach ihm / und suchten GOtt wieder früh;
+**34.** Wenn er sie erwürgete / so fragten sie nach ihm / und suchten GOtt wieder früh;
 
 **35.** Und gedachten / daß GOtt ihr Fels seye / und GOtt der Höchste ihr Erlöser.
 
@@ -5156,7 +5156,7 @@
 
 **37.** Dann ihr Hertz war nicht vest mit ihm / und waren nicht beständig in seinem Bunde.
 
-**38.** Er aber war barmhertzig / und versöhnete die Missethat / und verderbete sie nicht; und wendete seinen Zorn vielmals ab / und ließ nicht seinen gantzen Grimm aufwachen.
+**38.** Er aber war barmhertzig / und versöhnete die Missethat / und verderbete sie nicht; und wendete seinen Zorn vielmals ab / und ließ nicht seinen ganzen Grimm aufwachen.
 
 **39.** Dann er gedachte daran / daß sie Fleisch sind / ein Wind der dahinfähret / und nicht wieder kommt.
 
@@ -5210,13 +5210,13 @@
 
 **64.** Ihre Priester fielen durch das Schwerdt / und ihre Widwen weyneten nicht.
 
-**65.** Und der HErr erwachte wie ein Schlafender / wie ein Starcker der vom Wein jauchzet.
+**65.** Und der HErr erwachete wie ein Schlafender / wie ein Starcker der vom Wein jauchzet.
 
 **66.** Und er schlug seine Widerwärtigen hinterwärts; er thät ihnen eine ewige Schmach an.
 
 **67.** Und er verwarff die Hütten Josephs / und erwählete nicht den Stamm Ephraim:
 
-**68.** Sondern er erwählete den Stam Juda / den Berg Zion / welchen er liebet;
+**68.** Sondern er erwählete den Stamm Juda / den Berg Zion / welchen er liebet;
 
 **69.** Und bauete sein Heiligthum wie die erhabene Oerter; wie die Erde die er in Ewigkeit gegründet hat.
 
@@ -5370,7 +5370,7 @@
 
 **4.** Sie stellen listiglich eine heimliche Zusammenkunfft an wider dein Volck / und berathschlagen sich wider deine Verborgene.
 
-**5.** Sie sprechen: Komt her / so wollen wir sie vertilgen / daß sie kein Volck seyen / daß des Namens Israel nicht mehr gedacht werde!
+**5.** Sie sprechen: Kommt her / so wollen wir sie vertilgen / daß sie kein Volck seyen / daß des Namens Israel nicht mehr gedacht werde!
 
 **6.** Dann sie haben im Hertzen zusammen gerathschlaget: sie haben einen Bund wider dich gemacht.
 
@@ -5456,7 +5456,7 @@
 
 **11.** Güte und Treue werden einander begegnen: Gerechtigkeit und Friede werden sich küssen.
 
-**12.** Treue wird aus der Erden wachsen / und Gerechtigkeit vom Himel schauen.
+**12.** Treue wird aus der Erden wachsen / und Gerechtigkeit vom Himmel schauen.
 
 **13.** Auch wird der HErr das Gute geben: so wird unser Land sein Gewächs geben.
 
@@ -5498,7 +5498,7 @@
 
 **16.** Wende dich zu mir / und sey mir gnädig: Gib deine Stärcke deinem Knecht / und erlöse den Sohn deiner Magd!
 
-**17.** Thue ein Zeichen bey mir zum Guten / daß es sehen die mich haffen / und sich schämen müssen / daß du / HErr / mir geholffen und mich getröstet hast.
+**17.** Thue ein Zeichen bey mir zum Guten / daß es sehen die mich hassen / und sich schämen müssen / daß du / HErr / mir geholffen und mich getröstet hast.
 
 ### Der LXXXVII. Psalm
 
@@ -5558,7 +5558,7 @@
 
 **18.** Sie umgeben mich den gantzen Tag wie Wasser / und umringen mich mit einander.
 
-**19.** Du hast Freunde und Mitgsellen ferne von mir weggethan: Meine Bekannten sind im Finstern.
+**19.** Du hast Freunde und Mitgesellen ferne von mir weggethan: Meine Bekannten sind im Finstern.
 
 ### Der LXXXIX. Psalm
 
@@ -5574,7 +5574,7 @@
 
 **5.** Bis in Ewigkeit will ich bevestigen deinen Samen / und deinen Stul bauen von Geschlecht zu Geschlecht! Sela.
 
-**6.** Und die Himmel werden / HErr / dein Wunder bekennen / darzu deine Treue / in der Versamlung der Heiligen!
+**6.** Und die Himmel werden / HErr / dein Wunder bekennen / darzu deine Treue / in der Versammlung der Heiligen!
 
 **7.** Dann wer mag in den Wolcken gegen den HErrn verglichen werden / der dem HErrn gleich wäre unter den Kindern der Mächtigen?
 
@@ -5848,7 +5848,7 @@
 
 *Ermahnung zum Gehorsam und Glauben / und Abmahnung vom Ungehorsam und Unglauben.*
 
-**1.** Komt herzu / laßt uns dem HErrn frohlocken / und jauchzen dem Fels unsers Heyls!
+**1.** Kommt herzu / laßt uns dem HErrn frohlocken / und jauchzen dem Fels unsers Heyls!
 
 **2.** Lasset uns mit Dancken seinem Angesicht entgegengehen / und mit Psalmen ihm jauchzen!
 
@@ -5918,7 +5918,7 @@
 
 **7.** Schämen müssen sich alle die den Bildern dienen / und sich der Götzen rühmen! Betet ihn an alle Götter!
 
-**8.** Zion hörets und freuet sich / und die Töchter Juda sind frölich / HErr / wegen deiner Gerichte!
+**8.** Zion hörets und freuet sich / und die Töchter Juda sind frölch / HErr / wegen deiner Gerichte!
 
 **9.** Dann du HErr bist der Höchste auf der gantzen Erde! Du bist sehr hoch erhaben über alle Götter!
 
@@ -5948,7 +5948,7 @@
 
 **8.** Die Flüsse müssen mit Händen klappen; die Berge zugleich frohlocken!
 
-**9.** Vor dem HErrn: dann er komt / die Erde zu richten. Er wird den Erdboden richten in Gerechtigkeit / und die Völcker in aller Billigkeit!
+**9.** Vor dem HErrn: dann er kommt / die Erde zu richten. Er wird den Erdboden richten in Gerechtigkeit / und die Völcker in aller Billigkeit!
 
 ### Der XCIX. Psalm
 
@@ -6030,7 +6030,7 @@
 
 **10.** Dann ich esse Aschen wie das Brod / und mische meinen Tranck mit Weynen:
 
-**11.** Für deiner Erbitterung und deinem Zorn / daß du mich aufgehoben und mich hingeworffen hast.
+**11.** Für deiner Erbitterung und deinem Zorn / daß du mich aufgehoben und mich hingeworfen hast.
 
 **12.** Meine Tage sind wie ein sich neigender Schatten / und ich verdorre wie Gras.
 
@@ -6362,7 +6362,7 @@
 
 **37.** Und sie opfferten ihre Söhne und ihre Töchter den schädlichen Teufeln:
 
-**38.** Und vergossen unschuldig Blut / das Blut ihrer Söhne und ihrer Töchter / die sie opfferten den Götzen Canaan / daß das Land mit den Blutschulden beflecket ward.
+**38.** Und vergossen unschuldig Blut das Blut ihrer Söhne und ihrer Töchter / die sie opfferten den Götzen Canaan / daß das Land mit den Blutschulden beflecket ward.
 
 **39.** Also verunreinigten sie sich mit ihren Wercken / und hureten mit ihren Thaten.
 
@@ -6408,7 +6408,7 @@
 
 **10.** Die da sassen im Finstern und Todes-schatten / gebunden im Elend und Eisen:
 
-**11.** Dieweil sie Gottes Worten ungehorsam gewest waren / und den Rath des Höchsten verschmähet hatten:
+**11.** Dieweil sie GOttes Worten ungehorsam gewest waren / und den Rath des Höchsten verschmähet hatten:
 
 **12.** Und er ihr Hertz durch Mühseligkeit demüthigte / daß sie strauchelten / und kein Helffer da war:
 
@@ -6438,7 +6438,7 @@
 
 **25.** Wann er sprach und einen Sturmwind erweckte / und seine Wellen erhub:
 
-**26.** Daß sie aufuhren gen Himmel / und hinabfuhren in die Abgründe; daß ihre Seele im Unglück zerschmältzte:
+**26.** Daß sie auffuhren gen Himmel / und hinabfuhren in die Abgründe; daß ihre Seele im Unglück zerschmältzte:
 
 **27.** Daß sie taumelten und wancketen / wie ein Trunckener / und alle ihre Weißheit verschlungen ward:
 
@@ -6480,7 +6480,7 @@
 
 **1.** Ein Lied und Psalm / von David.
 
-**2.** Gott / mein Hertz ist bereit; ich will singen und spielen / auch meine Ehre.
+**2.** GOtt / mein Hertz ist bereit; ich will singen und spielen / auch meine Ehre.
 
 **3.** Wache auf Laute und Harffe! ich will mich mit der Morgenröthe erwecken.
 
@@ -6496,7 +6496,7 @@
 
 **9.** Gilead ist mein / Manasse ist auch mein / und Ephraim ist meine Haupt-Vestung: Juda ist mein Gesetzgeber.
 
-**10.** Moab ist mein Waschtöpffen: Ich will meinen Schuh auf Edom hinwerffen; Ueber das Philister Land will ich jauchzen!
+**10.** Moab ist mein Waschtöpffen: Ich will meinen Schuh auf Edom hinwerffen: Ueber das Philister Land will ich jauchzen!
 
 **11.** Wer wird mich bringen in eine veste Stadt? Wer leitet mich in Edom?
 
@@ -6694,7 +6694,7 @@
 
 **5.** Sie haben ein Maul und reden nicht: sie haben Augen und sehen nicht.
 
-**6.** Sie haben Ohren und hören nicht: sie haben eine Rase und riechen nicht.
+**6.** Sie haben Ohren und hören nicht: sie haben eine Nase und riechen nicht.
 
 **7.** Sie haben Hände und greiffen nicht: Füsse haben sie und gehen nicht; und bringen nichts hervor durch ihre Kehle.
 
@@ -6710,7 +6710,7 @@
 
 **13.** Er wird segnen die den HErrn förchten / die Kleinen mit den Grosen.
 
-**14.** Der HErr wird so über euch fortsahren / über euch und über eure Kinder.
+**14.** Der HErr wird so über euch fortfahren / über euch und über eure Kinder.
 
 **15.** Ihr seyt die Gesegneten des HErrn / der Himmel und Erden gemacht hat.
 
@@ -6794,7 +6794,7 @@
 
 **10.** Alle Heyden haben mich umgeben; im Namen des HErrn will ich sie gewißlich zerhauen.
 
-**11.** Sie haben mich zum öftern umgeben; im Namen des HErrn will ich sie gewißlich zerhauen!
+**11.** Sie haben mich zum öfftern umgeben; im Namen des HErrn will ich sie gewißlich zerhauen!
 
 **12.** Sie haben mich umgeben wie Bienen: sie sind gedämpfft worden wie von einem Dornen-Feur: im Namen des HErrn will ich sie gewißlich zerhauen!
 
@@ -6854,7 +6854,7 @@
 
 **9.** Wodurch wird ein Jüngling seinen Gang rein halten / als daß er sich bewahre nach deinem Wort?
 
-**10.** Ich suche dich mit meinem gantzen Hertzen: laß mich nicht abirren von deinen Geboten!
+**10.** Ich suche dich mit meinem ganzen Hertzen: laß mich nicht abirren von deinen Geboten!
 
 **11.** Ich habe deine Rede in meinem Hertzen beygelegt / auf daß ich nicht wider dich sündige.
 
@@ -7234,7 +7234,7 @@
 
 **2.** Unsere Füsse sind zu stehen gekommen in deinen Thoren / Jerusalem!
 
-**3.** Jerusalem ist gebauet wie eine Stadt die zugleich zusamengefüget ist.
+**3.** Jerusalem ist gebauet wie eine Stadt die zugleich zusammengefüget ist.
 
 **4.** Dann daselbst gehen hinauf die Stämme / nämlich die Stämme des HErrn / zum Zeugniß dem Israel / zu dancken dem Namen des HErrn.
 
@@ -7342,7 +7342,7 @@
 
 ### Der CXXIX. Psalm
 
-*Die stäte Erretung der Kirche von allen ihren Feinden.*
+*Die stäte Errettung der Kirche von allen ihren Feinden.*
 
 **1.** Ein Lied der Aufsteigungen. Sie haben mich vielmals geängstiget von meiner Jugend auf; so sage doch Israel!
 
@@ -7424,7 +7424,7 @@
 
 **15.** Ich will seine Nahrung reichlich segnen / und seine Armen mit Brod sättigen.
 
-**16.** Und seine Priester will ich mit Heylkleiden / und seine Heiligen sollen über die Maase frohlocken!
+**16.** Und seine Priester will ich mit Heyl kleiden / und seine Heiligen sollen über die Maase frohlocken!
 
 **17.** Daselbst will ich dem David lassen ein Horn hervorwachsen! Ich habe meinem Gesalbten eine Lampe zugerichtet.
 
@@ -7510,7 +7510,7 @@
 
 **5.** Dem der die Himmel mit Verstand gemacht hat; dann seine Güte ist in Ewigkeit.
 
-**6.** Dem der die Erde auf Wassern ausgedehnet hat; dann seine Güte ist in Ewigkeit.
+**6.** Dem der die Erde auf den Wassern ausgedehnet hat; dann seine Güte ist in Ewigkeit.
 
 **7.** Dem der grose Lichter gemacht hat; dann seine Güte ist in Ewigkeit.
 
@@ -7902,7 +7902,7 @@
 
 *Ein Lobgesang zu Ehren dem HErrn Christo.*
 
-**1.** Halleluja. Lobet den HErrn aus dem Himel! lobet ihn in den hohen Oertern!
+**1.** Halleluja. Lobet den HErrn aus dem Himmel! lobet ihn in den hohen Oertern!
 
 **2.** Lobet ihn alle seine Engel! lobet ihn alle seine Heere!
 
@@ -8016,7 +8016,7 @@
 
 **21.** Sie rufet auf den vornehmsten Versammlungs-Plätzen: In den Thüren der Thore in der Stadt spricht sie ihre Reden aus.
 
-**22.** Wielange wollt ihr Albernen die Alberkeit lieb haben / und die Spötter sich die Spotteren gelüsten lassen / und die Narren die Erkenntniß hassen!
+**22.** Wielange wollt ihr Albernen die Alberkeit lieb haben / und die Spötter sich die Spötterey gelüsten lassen / und die Narren die Erkenntniß hassen!
 
 **23.** Kehret wieder zu meiner Bestrafung! Siehe ich will euch meinen Geist hervorquellen lassen / und euch meine Worte kund thun!
 
@@ -8038,11 +8038,11 @@
 
 **32.** Dann die Abkehrung der Alberen wird sie tödten / und der Narren Wolstand wird sie umbringen.
 
-**33.** Wer aber mir gehorchet / wird sicher wohnen / und rubig seyn für den Schrecken eines Unglücks.
+**33.** Wer aber mir gehorchet / wird sicher wohnen / und ruhig seyn für den Schrecken eines Unglücks.
 
 ### Das II. Capitel
 
-*Fernere Einladung zur Liebe der weißheit.*
+*Fernere Einladung zur Liebe der Weißheit.*
 
 **1.** Mein Sohn / so du wirst meine Reden annehmen / und meine Gebote bey dir verwahren;
 
@@ -8054,7 +8054,7 @@
 
 **5.** Alsdann wirst du die Forcht des HErrn verstehen / und Gottes Erkenntniß finden.
 
-**6.** Dann der HErr gibt Weißheit / und aus seinem Munde komt Erkenntniß und Verstand.
+**6.** Dann der HErr gibt Weißheit / und aus seinem Munde kommt Erkenntniß und Verstand.
 
 **7.** Er verwahret den Aufrichtigen das wahrhaffte Wesen: Er ist ein Schild denen so in der Einfalt einhergehen.
 
@@ -8118,7 +8118,7 @@
 
 **13.** Selig ist der Mensch der Weißheit findet / und der Mensch der Verstand erlanget.
 
-**14.** Dann ihr Kauffhandel ist besser dann der Kauffhandel des Silbers / und ihr Einkomen ist besser dann Gold.
+**14.** Dann ihr Kauffhandel ist besser dann der Kaufhandel des Silbers / und ihr Einkommen ist besser dann Gold.
 
 **15.** Sie ist kostbarer dann Perlen / und alles woran du Lust haben magst ist ihr nicht zu gleichen.
 
@@ -8262,7 +8262,7 @@
 
 **19.** Sie ist eine liebreiche Hindin und eine angenehme Gemse: Laß dich ihre Brüste truncken machen zu aller Zeit / und habe stäts deine Lust in ihrer Liebe.
 
-**20.** Und warum wolltest du mein Sohn deine Lust haben an einer Fremden und den Schoos einer Unbekanten umarmen?
+**20.** Und warum wolltest du mein Sohn deine Lust haben an einer Fremden und den Schoos einer Unbekannten umarmen?
 
 **21.** Dann iedermans Wege sind vor den Augen des HErrn / und er erwäget alle ihre Bahnen.
 
@@ -8314,7 +8314,7 @@
 
 **20.** Behalte / mein Sohn / das Gebot deines Vaters / und laß nicht fahren das Gesetz deiner Mutter.
 
-**21.** Binde sie stäts zusamen auf dein Hertz / und hänge sie an deinen Hals.
+**21.** Binde sie stäts zusammen auf dein Hertz / und hänge sie an deinen Hals.
 
 **22.** Wann du wandelst / wird es dich führen: Wann du dich niederlegst / wird es über dir Wacht halten: Wann du aufwachest / wird dasselbe mit dir Gespräch halten.
 
@@ -8340,9 +8340,9 @@
 
 **33.** Darzu wird ihn Plage und Schande treffen / und seine Schmach wird nicht ausgelöschet werden.
 
-**34.** Dann beym Eifer ist der Grim des Mannes / und er wird nicht schonen am Tag der Rache.
+**34.** Dann beym Eifer ist der Grimm des Mannes / und er wird nicht schonen am Tag der Rache.
 
-**35.** Er wird gar kein Löse-Gelt ansehen / und nicht einwilligen / wann du gleich des Geschencks viel machen wollest.
+**35.** Er wird gar kein Löse-Gelt ansehen / und nicht einwilligen / wann du gleich des Geschencks viel machen wolltest.
 
 ### Das VII. Capitel
 
@@ -8386,11 +8386,11 @@
 
 **19.** Dann der Mann ist nicht in seinem Hause: er ist einen fernen Weg gezogen.
 
-**20.** Er hat den Gelt-Beutel in seine Hand genommen: er wird auf den bestimten Tag nach seinem Hause komen.
+**20.** Er hat den Gelt-Beutel in seine Hand genommen: er wird auf den bestimmten Tag nach seinem Hause kommen.
 
 **21.** Sie lenckete ihn durch die Menge ihrer Lehre / und trieb ihn an mit ihren glatten Lippen.
 
-**22.** Er gieng stracks hinter ihr her wie ein Ochs zur Schlachtbanck kommt / und wie zum Fässel / zur Zucht der Tohren.
+**22.** Er gieng stracks hinter ihr her / wie ein Ochs zur Schlachtbanck kommt / und wie zum Fässel / zur Zucht der Tohren.
 
 **23.** Bis ihm ein Pfeil die Leber spaltete: wie ein Vogel zum Strick eilet / und weiß nicht / daß derselbe wider sein Leben ist.
 
@@ -8414,7 +8414,7 @@
 
 **4.** Zu euch / o ihr Männer / rufe ich; und meine Stimme ist zu den Menschen-Kindern!
 
-**5.** Verstehet ihr Albern die Witz / und ihr Narren verstehet es im Hertzen!
+**5.** Verstehet ihr Albern die Witz / und ihr Narren verstehet es im Herzen!
 
 **6.** Höret! dann ich will reden was Fürstlich ist / und das Aufthun meiner Lippen soll lauter Billigkeit seyn.
 
@@ -8592,15 +8592,15 @@
 
 **1.** Betrügliche Wage ist dem HErrn ein Gräuel: aber ein völlig Gewicht ist sein Wolgefallen.
 
-**2.** Komt Stoltz / so wird auch Schande kommen: aber bey den Demüthigen ist Weißheit.
+**2.** Kommt Stoltz / so wird auch Schande kommen: aber bey den Demüthigen ist Weißheit.
 
 **3.** Die Einfalt der Aufrichtigen wird sie leiten: aber das verworrene Wesen der Treulosen wird sie verwüsten.
 
 **4.** Gut wird nichts nutzen am Tage des Grimms: aber Gerechtigkeit wird vom Tode erretten.
 
-**5.** Die Gerechtigkeit des Volkommenen macht seinen Weg richtig: aber der Gottlose wird fallen durch sein gottlos Wesen.
+**5.** Die Gerechtigkeit des Vollkommenen macht seinen Weg richtig: aber der Gottlose wird fallen durch sein gottlos Wesen.
 
-**6.** Die Gerechtigkeit der Aufrichtigen wird sie erretten; aber die Treulosen werden gefangen in dem Schadenthun.
+**6.** Die Gerechtigkeit der Aufrichtigen wird sie erretten: aber die Treulosen werden gefangen in dem Schadenthun.
 
 **7.** Wann ein gottloser Mensch stirbet / ist die Erwartung verlohren; und die Hoffnung die aufs Vermögen gehet ist verlohren.
 
@@ -8632,7 +8632,7 @@
 
 **21.** Der Böse wird nicht frey bleiben / wann auch Macht zu Macht käme: Aber der Gerechten Saame wird entrinnen.
 
-**22.** Ein schön Weib / wann sie sich ungebährdig stellet / ist wie ein golden Gehäng in der Nase einer Sau.
+**22.** Ein schön Weib / wann sie sich ungebährdig stellet / ist wie ein gölden Gehäng in der Nase einer Sau.
 
 **23.** Der Gerechten Begierde ist nur nach dem Guten: der Gottlosen Erwartung aber ist Grimm.
 
@@ -8672,7 +8672,7 @@
 
 **8.** Ein Mann wird gelobet werden nach dem Maß seines Verstands: aber der verkehrtes Hertzens ist / wird verachtet werden.
 
-**9.** Wer geringist / und einen Knecht hat; der ist besser / dann der sich sehr ehren lässet / und hat Mangel an Brod.
+**9.** Wer gering ist / und einen Knecht hat; der ist besser / dann der sich sehr ehren lässet / und hat Mangel an Brod.
 
 **10.** Der Gerechte nimmt sich der Seele seines Viehes an: aber der Gottlosen Erbarmung ist grausam.
 
@@ -8868,7 +8868,7 @@
 
 **12.** Der Spötter liebet nicht daß man ihn bestrafet / und gehet nicht zu den Weisen.
 
-**13.** Ein frölich Hertz macht das Angesicht angenehm: aber beym Schmertzen des Hertzens ist der Geist geschlagen.
+**13.** Ein frölich Hertz macht das Angesicht angenehm: aber beym Schmerzen des Hertzens ist der Geist geschlagen.
 
 **14.** Ein kluges Hertz suchet Erkenntniß: aber der Narren Mund weydet sich mit Tohrheit.
 
@@ -8914,7 +8914,7 @@
 
 *Des Guten und Bösen verschiedene Wirckungen.*
 
-**1.** Bey dem Menschen sind die Einrichtungen des Hertzens: aber vom HErrn komt was die Zunge antworten soll.
+**1.** Bey dem Menschen sind die Einrichtungen des Hertzens: aber vom HErrn kommt was die Zunge antworten soll.
 
 **2.** Alle Wege eines Manns sind wol rein in seinen Augen; aber der HErr wieget die Geister.
 
@@ -8948,7 +8948,7 @@
 
 **17.** Der Aufrichtigen gebahnter Weg ist weichen vom Bösen: und der bewahret seine Seele / wer seinen Weg behält.
 
-**18.** Vor der Zerstörung komt Hoffart / und vor dem Fall ein hoher Geist.
+**18.** Vor der Zerstörung kommt Hoffart / und vor dem Fall ein hoher Geist.
 
 **19.** Es ist besser niedrig seyn im Geist mit den Sanfftmüthigen / dann Raub austheilen mit den Hoffärtigen.
 
@@ -9076,7 +9076,7 @@
 
 **16.** Das Geschenck des Menschen macht ihm Raum / und führet ihn vor die Grosen.
 
-**17.** Der erste ist wol gerecht in seiner Streitsache; komt aber sein Nächster / so untersuchet er ihn.
+**17.** Der erste ist wol gerecht in seiner Streitsache; kommt aber sein Nächster / so untersuchet er ihn.
 
 **18.** Das Loos machet daß das Hadern aufhöret / und scheidet zwischen den Mächtigen.
 
@@ -9216,7 +9216,7 @@
 
 **29.** Der Jünglinge Zierde sind ihre Kräffte / und graues Haar ist der Alten Schmuck.
 
-**30.** Beulen und Wunden sind zur Aussegung an einem Bösen / und die Schläge in den innersten Theilen des Leibes.
+**30.** Beulen und Wunden sind zur Ausfegung an einem Bösen / und die Schläge in den innersten Theilen des Leibes.
 
 ### Das XXI. Capitel
 
@@ -9278,7 +9278,7 @@
 
 **28.** Ein lügenhafftiger Zeuge wird umkommen: ein Mann aber der es gehöret hat wird immerdar reden därffen.
 
-**29.** Ein gottloser Man bezeiget sich frech in seinem Angesicht: ein Aufrichtiger aber der wird seinen Weg bevestigen.
+**29.** Ein gottloser Mann bezeiget sich frech in seinem Angesicht: ein Aufrichtiger aber der wird seinen Weg bevestigen.
 
 **30.** Es hilfft keine Weißheit / noch Verstand / noch Rath / wider den HErrn.
 
@@ -9368,7 +9368,7 @@
 
 **9.** Rede nicht für des Narren Ohren: dann er verachtet die Klugheit deiner Reden.
 
-**10.** Verrücke nicht die alten Grenzen / und kome nicht auf der Waysen Aecker.
+**10.** Verrücke nicht die alten Grenzen / und komme nicht auf der Waysen Aecker.
 
 **11.** Dann ihr Erlöser ist starck der wird ihre Streitsache wider dich ausführen.
 
@@ -9442,7 +9442,7 @@
 
 **9.** Ein töhrichter Anschlag ist Sünde / und der Spötter ist den Menschen ein Gräuel.
 
-**10.** Erzeigest du dich nachläßig am Tage der Angst / so ist deine Krafft beklemt.
+**10.** Erzeigest du dich nachläßig am Tage der Angst / so ist deine Krafft beklemmt.
 
 **11.** Errette die so zum Tod hingenommen werden / und die zur Erwürgung werden / wenn du dich entziehest.
 
@@ -9498,7 +9498,7 @@
 
 **1.** Diß sind auch Sprüche Salomo / welche die Männer Hiskia / des Königes Juda / hieher gesetzt haben.
 
-**2.** Es ist GOttes Ehre / eine Sache verbergen: aber der Könige Ehre ists / eine Sache erforschen
+**2.** Es ist GOttes Ehre / eine Sache verbergen: aber der Könige Ehre ists / eine Sache erforschen.
 
 **3.** Der Himmel ist in der Höhe / und die Erde in der Tiefe / und der Könige Hertz unerforschlich.
 
@@ -9572,7 +9572,7 @@
 
 **8.** Wer einem Narren Ehre anthut / das ist als wenn man einen Stein in die Schleuder bünde.
 
-**9.** Ein Spruch in der Narren Mund ist wie ein Dorn / der in eines Truncke-nen Hand hineinfähret.
+**9.** Ein Spruch in der Narren Mund ist wie ein Dorn / der in eines Trunckenen Hand hineinfähret.
 
 **10.** Ein Groser thut iederman Verdruß an / der entweder einen Narren dinget / oder der Landstreicher dinget.
 
@@ -9594,7 +9594,7 @@
 
 **19.** Also ist ein Mann der seinen Nächsten betrogen hat / und spricht: Hab ich nicht geschertzet?
 
-**20.** Wann kein Holtz da ist / so verlöschet das Feur: also wann kein Verleumder mehr ist / so wird sich der Hader stillen.
+**20.** Wann kein Holtz da ist / so verlöschet das Feur: also wenn kein Verleumder mehr ist / so wird sich der Hader stillen.
 
 **21.** Wie todte Kohlen bey brennenden / und Holtz beym Feuer ist: also ist ein zänckischer Mann einen Streit anzuzünden.
 
@@ -9620,7 +9620,7 @@
 
 **2.** Laß einen andern dich loben / und nicht deinen Mund: einen Fremden / und nicht deine Lippen.
 
-**3.** Stein ist schwer / und Sand ist Last; aber eines Tohren Verdruß ist schwerer dann die bende.
+**3.** Stein ist schwer / und Sand ist Last; aber eines Tohren Verdruß ist schwerer dann die beyde.
 
 **4.** Grimm ist eine Grausamkeit / und Zorn ist eine Ueberschwemmung: Wer kan aber vor dem Neid bestehen?
 
@@ -9648,7 +9648,7 @@
 
 **16.** Wer sie verbergen will / verbirget den Wind / und das Oel seiner Rechten / das sich selbst ausrufet.
 
-**17.** Ein Eisen wird durch das andere geschäffet: so wird ein Mann durch seines Nächsten Angesicht geschäffet.
+**17.** Ein Eisen wird durch das andere geschärfet: so wird ein Mann durch seines Nächsten Angesicht geschärffet.
 
 **18.** Wer einen Feigenbaum behütet / der wird dessen Frucht essen: und wer seinen Herrn bewahret / der wird geehret werden.
 
@@ -9710,7 +9710,7 @@
 
 **18.** Wer vollkommen einhergehet / wird erlöset werden: Wer sich aber auf zweyen Wegen verkehrt bezeiget / der wird auf einem fallen.
 
-**19.** Wer sein Land bauet / wird Brods satt haben: Wer aber läre Sachen nachjaget / wird Armuth satt haben.
+**19.** Wer sein Land bauet / wird Brods satt haben: Wer aber lären Sachen nachjaget / wird Armuth satt haben.
 
 **20.** Ein recht treuer Mann wird viel Segen haben: Wer aber eilet reich zu werden / wird nicht unschuldig bleiben.
 
@@ -9738,7 +9738,7 @@
 
 **2.** Wann der Gerechten viel werden / freuet sich das Volck: Wann aber der Gottlose herrschet / seuffzet das Volck.
 
-**3.** Wer Weißheit liebet / erfreuet seinen Vater: Wer aber zu Huren sich gesellet / der bringet das Gut um
+**3.** Wer Weißheit liebet / erfreuet seinen Vater: Wer aber zu Huren sich gesellet / der bringet das Gut um.
 
 **4.** Ein König richtet das Land auf durch das Recht: aber einer der viel Aufflagen machet / wird es niederreissen.
 
@@ -9748,7 +9748,7 @@
 
 **7.** Der Gerechte erkennet die Rechts-Sache der Geringen: der Gottlose achtet keine Erkenntniß.
 
-**8.** Spöttische Leute bätzen eine Stadt an: aber die Weisen wenden den Zorn ab.
+**8.** Spöttische Leute hätzen eine Stadt an: aber die Weisen wenden den Zorn ab.
 
 **9.** Wann ein weiser Mann mit einem töhrichten Mann rechtet / es sey daß er zörne oder lache / so hat er nicht Ruhe.
 
@@ -9768,7 +9768,7 @@
 
 **17.** Züchtige deinen Sohn / so wird er dir Ruhe verschaffen / und wird deiner Seelen allerley Wollust geben
 
-**18.** Wo kein Gesichte ist / wir das Volck entblöset: Wer aber das Gesetz bewahret / der ist selig
+**18.** Wo kein Gesichte ist / wird das Volck entblöset: Wer aber das Gesetz bewahret / der ist selig.
 
 **19.** Ein Knecht lässet sich mit Worten nicht züchtigen: Ob ers gleich verstehet / so wird doch keine Antwort da seyn.
 
@@ -9780,7 +9780,7 @@
 
 **23.** Die Hoffart des Menschen wird ihn erniedrigen: Wer aber niedriges Geistes ist / wird Ehre erhalten.
 
-**24.** Wer mit einem Diebe theilet der hasset seine Seele: Höret er einen Fluch / so wird ers nicht anzeigen.
+**24.** Wer mit einem Diebe theilet / der hasset seine Seele: Höret er einen Fluch / so wird ers nicht anzeigen.
 
 **25.** Für einem Menschen erzittern / das bringet einen Fallstrick zuwegen: Wer aber auf den HErrn vertrauet / der wird auf einen hohen Ort gestellt werden.
 
@@ -9796,7 +9796,7 @@
 
 **2.** Ich bin gewißlich unvernünfftiger als iemand / und Menschen-Verstand habe ich nicht.
 
-**3.** Auch habe ich die Weißheit nicht gelernet: doch weiß ich die Eckenntniß des Allerheiligsten.
+**3.** Auch habe ich die Weißheit nicht gelernet: doch weiß ich die Erkenntniß des Allerheiligsten.
 
 **4.** Wer ist hinauf gen Himmel gefahren und herabgestiegen? Wer hat den Wind in seine Fäuste gesammlet? Wer hat die Wasser in ein Kleid zusammen gebunden? Wer hat alle Enden der Erde aufgerichtet? Welches ist sein Name / und welches ist seines Sohns Name? Solltest du das wol wissen können?
 
@@ -9818,7 +9818,7 @@
 
 **13.** Es ist ein Geschlecht dessen Augen sehr hoch sind / und dessen Augenlieder sich erheben.
 
-**14.** Ein Geschlecht dessen Zähne Schwerdter sind / und dessen Backen-Zähne Messer sind / zu verzehren die Elenden / daß sie aus dem Lande / und die Armen unter den Menschen wegkomen.
+**14.** Ein Geschlecht dessen Zähne Schwerdter sind / und dessen Backen-Zähne Messer sind / zu verzehren die Elenden / daß sie aus dem Lande / und die Armen unter den Menschen wegkommen.
 
 **15.** Die Blut-Igel hat zwo Töchter: Bringe her! bringe her! Diese drey werden nicht satt / ja viere sprechen nicht: Es ist genug.
 
@@ -9950,7 +9950,7 @@
 
 **10.** Ist wol ein Ding / davon man sagen mögte: Siehe dieses / das ist neu? Es ist allbereits geschehen / in den Zeitläufften die vor uns gewesen sind.
 
-**11.** Man hat der vorigen Dinge kein Gedenckmaal mehr: so wird man auch der letzteren Dinge / die noch seyn werden kein Gedenckmaal haben bey denen die zuletzt seyn werden.
+**11.** Man hat der vorigen Dinge kein Gedenckmaal mehr: so wird man auch der letzteren Dinge / die noch seyn werden / kein Gedenckmaal haben bey denen die zuletzt seyn werden.
 
 **12.** Ich Prediger bin König gewesen über Israel / zu Jerusalem;
 
@@ -9958,7 +9958,7 @@
 
 **14.** Ich habe alle die Wercke gesehen / die unter der Sonnen gethan werden: und siehe / es ist alles Eitelkeit und eine Verzehrung des Geistes.
 
-**15.** Was gekrümet ist kan nicht strack werden: und der Mangel kan nicht gezählet werden.
+**15.** Was gekrümmet ist kan nicht strack werden: und der Mangel kan nicht gezählet werden.
 
 **16.** Ich redete in meinem Hertzen und sprach: Was mich betrifft / siehe ich habe gros gemacht und vermehrt die Weißheit über alles was vor mir gewesen ist in Jerusalem / und mein Hertz hat viel Weißheit und Erkenntniß gesehen.
 
@@ -9988,7 +9988,7 @@
 
 **9.** Und ich ward gros und nahm zu über alle die vor mir zu Jerusalem gewesen waren: auch blieb meine Weißheit bey mir.
 
-**10.** Und alles was meine Augen begehrten / das habe ich ihnen nicht vorenthalten; ich wehrete meinem Hertzen keine Freude / sondern mein Hertz freute sich in aller meiner Arbeit: und diß war mein Theil in aller meiner Arbeit.
+**10.** Und alles was meine Augen begehrten / das habe ich ihnen nicht vorenthalten; ich wehrete meinem Hertzen keine Freude / sondern mein Hertz freuete sich in aller meiner Arbeit: und diß war mein Theil in aller meiner Arbeit.
 
 **11.** Da ich mich aber wandte zu allen meinen Wercken / die meine Hände gethan hatten / und zu der Arbeit die ich im Thun erarbeitet hatte; siehe da war es alles Eitelkeit und eine Verzehrung des Geistes / und war kein überbleibendes Gut unter der Sonnen.
 
@@ -10026,7 +10026,7 @@
 
 *Fernerer Beweis der Eitelkeit ausser und ohne GOtt.*
 
-**1.** In iegliches hat seine Stunde / und alles Fürnehmen unter dem Himmel hat seine Zeit.
+**1.** Ein iegliches hat seine Stunde / und alles Fürnehmen unter dem Himmel hat seine Zeit.
 
 **2.** Gebähren hat seine Zeit / und Sterben hat seine Zeit. Pflantzen hat seine Zeit / und das Gepflantzte ausräuten hat seine Zeit.
 
@@ -10066,7 +10066,7 @@
 
 **20.** Das alles gehet an einen Ort: das alles ist aus dem Staub geworden / und das alles kehret wieder zu dem Staub.
 
-**21.** Wer erkennt den Geist der Menschenkinder / der auswärts hinauffähret / und den Geist des Viehs / der unterwärts zur Erde hinabfähret?
+**21.** Wer erkennt den Geist der Menschenkinder / der aufwärts hinauffähret / und den Geist des Viehs / der unterwärts zur Erde hinabfähret?
 
 **22.** Also sahe ich daß da nichts bessers ist / als daß ein Mensch sich freue in seinen Wercken: dann das ist sein Theil. Dann wer will ihn dahin bringen / daß er sehe das was nach ihm seyn wird?
 
@@ -10114,7 +10114,7 @@
 
 **2.** Sey nicht zu schnell mit deinem Munde / und laß dein Hertz nicht eilen ein Wort hervorzubringen vor dem Angesicht GOttes: dann GOtt ist in dem Himmel / und du auf der Erden; darum sollen deiner Worte wenig seyn.
 
-**3.** Dann wo viel Bemühung ist / da komen die Träume: und wo viel Worte sind / da ist die Stimme des Tohren.
+**3.** Dann wo viel Bemühung ist / da kommen die Träume: und wo viel Worte sind / da ist die Stimme des Tohren.
 
 **4.** Wann du GOtt wirst ein Gelübde gethan haben / so verzeuch nicht es zu bezahlen; dann er hat keine Lust an den Tohren: Was du wirst gelobet haben / das bezahle.
 
@@ -10124,7 +10124,7 @@
 
 **7.** Dann wo viel Träume sind / da sind Eitelkeiten; und bey den vielen Worten: Förchte du aber GOtt.
 
-**8.** Wann du in einem Lande sehen wirst die Unterdrückung des Armen / und daß Recht und Gerechtigkeit weggerissen wird; so verwundere dich nicht über das Fürnehmen. Dann der / so höher ist als der Hohe / nimt es in Acht; und es sind noch Höhere über diese.
+**8.** Wann du in einem Lande sehen wirst die Unterdrückung des Armen / und daß Recht und Gerechtigkeit weggerissen wird; so verwundere dich nicht über das Fürnehmen. Dann der / so höher ist als der Hohe / nimmt es in Acht; und es sind noch Höhere über diese.
 
 **9.** Das Fürtrefflichste aber eines Landes bestehet überall darin / wann ein König sich vom Feld bedienen läßt.
 
@@ -10232,7 +10232,7 @@
 
 **25.** Ich kehrete mich / und zwar mein Hertz / zu erkennen und zu erforschen und zu suchen Weißheit und Kunst / auch zu erkennen die Gottlosigkeit der Tohrheit und die Tohrheit des tollen Wesens.
 
-**26.** Und ich fand das bitterer war als der Tod / nämlich ein Weib deren Hertz Retze und Garne sind / und ihre Hände Bande. Wer gut ist vor GOtt / der wird ihr entrinnen: der Sünder aber wird durch sie gefangen werden.
+**26.** Und ich fand das bitterer war als der Tod / nämlich ein Weib deren Hertz Netze und Garne sind / und ihre Hände Bande. Wer gut ist vor GOtt / der wird ihr entrinnen: der Sünder aber wird durch sie gefangen werden.
 
 **27.** Sehe / dieses hab ich gefunden / spricht der Prediger / von einem zum andern einen Vernunffts-Schluß zu finden.
 
@@ -10414,7 +10414,7 @@
 
 **12.** Was nun übrig bleibt von diesem / so lasse dich warnen / mein Sohn! Des vielen Bücher-machens ist kein Ende / und vieles Nachsinnen ist eine Ermüdung des Fleisches.
 
-**13.** Das Ende des Worts des allen so da gehöret ist worden / ist: Förchte GOtt / und bewahre seine Gebote; dann das ist der gantze Mensch.
+**13.** Das Ende des Worts / des allen so da gehöret ist worden / ist: Förchte GOtt / und bewahre seine Gebote; dann das ist der gantze Mensch.
 
 **14.** Dann GOtt wird alle Wercke ins Gericht bringen / nebst allem das verborgen ist / es sey gut oder bös.
 
@@ -10434,7 +10434,7 @@
 
 **5.** Ich bin schwartz / aber doch lieblich / ihr Töchter Jerusalems! Wie die Hütten Kedars / also sind die Teppiche Salomons.
 
-**6.** Sehet mich nicht an / daß ich so sehr schwartz bin / daß mich die Sonne beschienen hat! Meiner Mutter Kinder sind gegen mich entbrannt gewesen: sie haben mich zur Hüterin der Weinberge gesetzet. Mein Weinberg / der mein war / hab ich nicht gehütet.
+**6.** Sehet mich nicht an / daß ich so sehr schwartz bin / daß mich die Sonne beschienen hat! Meiner Mutter Kinder sind gegen mich entbrannt gewesen: sie haben mich zur Hüterin der Weinberge gesetzet. Meinen Weinberg / der mein war / hab ich nicht gehütet.
 
 **7.** Zeige mir an / du den meine Seele liebet / wo du weydest / wo du sie ruhen lässest im Mittag! Dann warum sollte ich seyn wie eine die sich verhüllen muß / bey den Heerden deiner Gesellen?
 
@@ -10482,7 +10482,7 @@
 
 **10.** Mein Geliebter antwortete und sprach zu mir: Stehe du auf meine Freundin / meine Schöne / und gehe du her!
 
-**11.** Dann siehe der Winter ist vorbergangen: es hat sich mit dem Regen verändert; er ist wegg gangen.
+**11.** Dann siehe der Winter ist vorbergangen: es hat sich mit dem Regen verändert; er ist weggegangen.
 
 **12.** Die Blumen lassen sich sehen in dem Lande: Die Singe-Zeit ist herbeygekommen / und die Stimme der Turtel-Daube lässet sich hören in unserm Lande.
 
@@ -10498,7 +10498,7 @@
 
 ### Das III. Capitel
 
-*Eine neue Liebes-Geschicht der Braut / nebst den Hochzeit-Anstalten des Bräutigams.*
+*Eine neue Liebes-Geschicht der Braut / nebst den Hochzeit-Anstallten des Bräutigams.*
 
 **1.** Auf meinem Lager in den Nächten suchte ich den meine Seele liebet: ich suchte ihn / aber ich fand ihn nicht!
 
@@ -10514,7 +10514,7 @@
 
 **7.** Siehe des Salomons sein Bette! Da sind sechzig Helden rings um dasselbe her von den Helden Israels.
 
-**8.** Sie sind allzumal mit einem Schwerdt begürtet: sie sind zum Krieg gelehret. Ein ieglicher hat sein Schwerdt an seiner Hüffte vonwegen des Schreckens in den Nächten.
+**8.** Sie sind allzumal mit einem Schwerdt begürtet: sie sind zum Krieg gelehret. Ein ieglicher hat sein Schwerdt an seiner Hüffte / vonwegen des Schreckens in den Nächten.
 
 **9.** Der König Salomo ließ ihm einen Braut-Wagen machen von dem Holtz des Libanons.
 
@@ -10528,7 +10528,7 @@
 
 **1.** Siehe du bist schön / meine Freundin! siehe schön bist du! Deine Augen sind Dauben-Augen zwischen deinen Zöpffen! Dein Haar ist wie eine Heerde der Ziegen / die sie auf dem Berge Gilead beschoren haben.
 
-**2.** Deine Zähne sind wie eine Heerde gleich-geschorner Schafe / die aus der Wäsche heraufgestiegen sind / welche allzumal Zwillinge tragen / und keines unter ihnen unfeuchtbar ist.
+**2.** Deine Zähne sind wie eine Heerge gleich-geschorner Schafe / die aus der Wäsche heraufgestiegen sind / welche allzumal Zwillinge tragen / und keines unter ihnen unfruchtbar ist.
 
 **3.** Deine Lippen sind wie eine Scharlacken-Schnur / und deine Rede ist lieblich. Deine Schläfe sind wie ein gespaltener Granatapffel zwischen deinen Zöpffen.
 
@@ -10608,7 +10608,7 @@
 
 **5.** Wende deine Augen von mir ab / dann sie haben mich so muthig gemacht. Deine Haare sind wie eine Heerde Ziegen / die sie auf Gilead beschoren haben.
 
-**6.** Deine Zähne sind wie eine Heerde Schafe / die aus der Wäsche heraufkomen / die allzumal Zwillinge tragen / und ist keines unfruchtbar unter ihnen.
+**6.** Deine Zähne sind wie eine Heerde Schafe / die aus der Wäsche heraufkommen / die allzumal Zwillinge tragen / und ist keines unfruchtbar unter ihnen.
 
 **7.** Deine Schläfe sind wie ein gespaltener Granat-Apffel zwischen deinen Zöpffen.
 
@@ -10618,7 +10618,7 @@
 
 **10.** Wer ist diese die herfürschauet wie die Morgenröthe / schön wie der Mond / rein wie die Sonne / erschröcklich wie die Kriegsheere mit Panieren?
 
-**11.** Ich bin hinabgangen in den Rußgarten / zu besehen die blühende Früchte des Thals; zu sehen / ob der Weinstock blühe / ob die Granatbäume ausgeschlagen.
+**11.** Ich bin hinabgangen in den Nußgarten / zu besehen die blühende Früchte des Thals; zu sehen / ob der Weinstock blühe / ob die Granatbäume ausgeschlagen.
 
 **12.** Ich wußte es nicht / so hatte mich meine Seele gesetzt zu Wagen meines freywilligen Volcks.
 
@@ -10656,9 +10656,9 @@
 
 ### Das VIII. Capitel
 
-*Der Braut Wünschen und Verlangen beantwortet und vergnüget*
+*Der Braut Wünschen und Verlangen beantwortet und vergnüget.*
 
-**1.** Daß du wie mein Bruder seyn mögtest / der meiner Mutter Brüste sauget! Werde ich dich draussen finden / so will ich dich küssen: auch sollte mich niemand verachten.
+**1.** O daß du wie mein Bruder seyn mögtest / der meiner Mutter Brüste sauget! Werde ich dich draussen finden / so will ich dich küssen: auch sollte mich niemand verachten.
 
 **2.** Ich wollte dich führen ich wollte dich bringen in meiner Mutter Haus! du solltest mich lehren. Ich wollte dich träncken mit gewürtztem Wein / und mit dem süssen Safft meiner Granatäpffel.
 
