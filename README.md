@@ -2,6 +2,11 @@
 
 Volltext der **Berleburger Bibel** als Markdown, ein Teil pro Datei. Enthalten ist nur der Bibeltext mit Büchern, Kapiteln samt Inhaltsangabe und Versen. Die umfangreichen Erklärungen und Anmerkungen der Herausgeber sind nicht aufgenommen.
 
+> **📖 Alle acht Teile in einer Datei, mit Inhaltsverzeichnis:**
+>
+> - **[PDF herunterladen](Berleburger_Bibel_Gesamt.pdf)** (A4, 1.415 Seiten, 12 MB)
+> - **[EPUB herunterladen](Berleburger_Bibel_Gesamt.epub)** (für E-Book-Reader, 2 MB)
+
 Die Berleburger Bibel ist eine pietistische Bibelübersetzung mit Kommentar. Sie erschien in acht Teilen von 1726 bis 1742 in Berleburg (Grafschaft Sayn-Wittgenstein-Berleburg) und wurde von Johann Friedrich Haug und anderen „nach dem Grund-Text aufs neue übersehen und übersetzet“. Neben dem Alten und Neuen Testament enthält sie die Apokryphen sowie im achten Teil zahlreiche weitere frühchristliche und jüdische Schriften.
 
 ## Dateien
